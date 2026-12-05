@@ -294,3 +294,14 @@ body.dark-mode .perfil-foto img{box-shadow:0 16px 40px rgba(0,0,0,.4)}
  .perfil-foto{width:min(250px,66vw)}
  .perfil-inner{gap:1.6rem}
 }
+
+/* ===== Menú de escritorio en una sola línea (también con el móvil en horizontal, 901–1080 px) ===== */
+@media (min-width:901px){
+ .nav-brand, .nav-links a{white-space:nowrap}
+}
+@media (min-width:901px) and (max-width:1080px){
+ .nav-inner{gap:1rem}
+ .nav-links{gap:.9rem}
+ .nav-links a{font-size:.84rem}
+ .nav-brand{font-size:1.1rem}
+}
