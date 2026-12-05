@@ -51,6 +51,7 @@ Archivos del repo que las skills dan por hechos (no van dentro de la skill, ya e
 - **El visto bueno de tu padre es el filtro de contenido**, y va siempre en la etapa 1 (texto adaptado en español), antes de migrar. Lo que viene después (HTML, inglés) es maquetación e idioma.
 - **Trabaja en rama.** Nada toca lo publicado hasta que tu padre aprueba el diff de la rama.
 - **Antes de migrar, el Markdown va limpio.** La skill de migración lo verifica, pero conviene saberlo: quita el bloque **"Control de publicación"** y el **"Informe de cambios"** que añade la etapa 1 (son notas de edición, no el artículo) y resuelve cualquier **`[BLOQUE PARA JOSÉ JAVIER]`** antes (lo rellena tu padre; no se maqueta un placeholder).
+- **Imagen al compartir.** Después de migrar o traducir un artículo, o de cambiar un título, ejecuta `python3 herramientas/imagenes-compartir.py`: crea en `og/` la imagen que se ve al compartir el enlace (WhatsApp, Instagram, LinkedIn…) y la enlaza en la página. Solo crea las que faltan; con `--todas` las rehace todas.
 - **Cierra el bucle de mejora.** Cada corrección nueva de tu padre se captura como precedente numerado en la skill de adaptación (`references/correcciones-del-autor.md`); y cada término inglés nuevo que decida la traducción se añade a `translation-glossary.md`. Así las skills dejan de repetir los mismos fallos.
 
 ---
