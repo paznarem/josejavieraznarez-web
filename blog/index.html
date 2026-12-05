@@ -1434,7 +1434,7 @@
             }
         });
     </script>
-    <script>if(localStorage.getItem('dark-mode')==='true')document.documentElement.classList.add('dark-mode');</script>
+    <script>(function(){var s=null;try{s=localStorage.getItem('dark-mode');}catch(e){}var d=s!==null?s==='true':!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.classList.add('dark-mode');})();</script>
     <!-- Papel calido + vignette sutil (atmosfera de lectura) -->
     <style>
         :root {
@@ -1486,6 +1486,7 @@
         .blog-card-excerpt { font-size: 0.94rem; font-weight: 400; }
     </style>
     <link rel="stylesheet" href="/css/comun.css">
+    <script src="/js/comun.js" defer></script>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -1975,7 +1976,7 @@ document.addEventListener("DOMContentLoaded", function() {
     var toggle = document.getElementById('dark-toggle');
     if (!toggle) return;
     var saved = localStorage.getItem('dark-mode');
-    if (saved === 'true') {
+    if (saved === 'true' || (saved === null && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
         document.body.classList.add('dark-mode');
         toggle.setAttribute('aria-checked', 'true');
     }
