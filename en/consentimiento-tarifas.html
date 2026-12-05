@@ -823,8 +823,15 @@
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
+    <style>
+        /* Revisión de diseño, fase 1: texto legal más legible */
+        .content-block p, .content-block ul li, .consent-list li, .tariff-note { font-weight: 400; }
+        .content-block p { max-width: 65ch; }
+    </style>
+    <link rel="stylesheet" href="/css/comun.css">
 </head>
 <body>
+    <a class="skip-link" href="#contenido">Skip to content</a>
 
     <button class="dark-toggle" id="dark-toggle" role="switch" aria-checked="false" aria-label="Dark mode">
         <svg class="dark-toggle-icon sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
@@ -856,7 +863,7 @@
     <header class="page-header">
         <div class="page-header-inner">
             <div class="page-tag">Legal</div>
-            <h1>Informed Consent and Fees</h1>
+            <h1 id="contenido">Informed Consent and Fees</h1>
             <p class="subtitle">Online psychological consulting and advisory services</p>
         </div>
     </header>
