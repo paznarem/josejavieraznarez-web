@@ -363,6 +363,8 @@
             padding: 1.5rem 1.2rem;
             text-align: center;
             border: 1px solid var(--cream-dark);
+            display: flex;
+            flex-direction: column;
         }
 
         .tariff-card .tariff-name {
@@ -386,9 +388,13 @@
             font-weight: 400;
             color: var(--text-primary);
             line-height: 1;
+            margin-top: auto;
         }
 
         .tariff-card .tariff-price span {
+            display: block;
+            margin-top: 0.5rem;
+            line-height: 1.4;
             font-size: 0.9rem;
             color: var(--text-light);
             font-family: 'Work Sans', sans-serif;
@@ -924,7 +930,7 @@
             <h2>Honorarios 2026</h2>
             <div class="tariff-grid">
                 <div class="tariff-card">
-                    <div class="tariff-name">Primera sesión</div>
+                    <div class="tariff-name">Primera sesión individual</div>
                     <div class="tariff-duration">60 minutos</div>
                     <div class="tariff-price">63€ <span>impuestos incluidos</span></div>
                 </div>
@@ -934,9 +940,9 @@
                     <div class="tariff-price">63€ <span>impuestos incluidos</span></div>
                 </div>
                 <div class="tariff-card">
-                    <div class="tariff-name">Sesión de pareja</div>
-                    <div class="tariff-duration">50 minutos</div>
-                    <div class="tariff-price">80€ <span>impuestos incluidos</span></div>
+                    <div class="tariff-name">Pareja o familia</div>
+                    <div class="tariff-duration">Primera sesión de 60 minutos y siguientes de 50 minutos</div>
+                    <div class="tariff-price">95€ <span>por sesión, impuestos incluidos</span></div>
                 </div>
             </div>
             <div class="tariff-note">El pago siempre se realizará antes de la sesión, enviando el justificante con el nombre del consultante y la fecha de la consulta. Cuando se le asigna una cita, se reserva ese tiempo exclusivamente para usted: si no acude sin haberla cancelado con al menos <strong>48 horas de antelación</strong>, se cobrará el 100% de la sesión, salvo justificación de causa mayor.</div>
