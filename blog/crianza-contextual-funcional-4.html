@@ -634,7 +634,7 @@
         .dark-toggle.toggle-pulse,
         .immersive-toggle.toggle-pulse { animation: toggle-pulse 1s ease-out 1.2s 1; }
 </style>
-    <script>(function(){var s=null;try{s=localStorage.getItem('dark-mode');}catch(e){}var d=s!==null?s==='true':!!(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches);if(d)document.documentElement.classList.add('dark-mode');})();</script>
+    <script src="/js/tema.js"></script>
 
     <style>
         .article-body p, .article-body li,
@@ -1617,19 +1617,7 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var toggle = document.getElementById('dark-toggle');
         if (!toggle) return;
-        var saved = localStorage.getItem('dark-mode');
-        if (saved === 'true' || (saved === null && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
-            document.body.classList.add('dark-mode');
-            toggle.setAttribute('aria-checked', 'true');
-        }
-        toggle.addEventListener('click', function() {
-            document.body.classList.toggle('dark-mode');
-            var nowDark = document.body.classList.contains('dark-mode');
-            localStorage.setItem('dark-mode', nowDark);
-            toggle.setAttribute('aria-checked', String(nowDark));
-            var tip = document.querySelector('.dark-toggle-tooltip');
-            if (tip) tip.classList.remove('visible');
-        });
+        // Apariencia (claro, oscuro o automático): js/tema.js
         // Tooltip on first visit (per device)
         var darkTip = document.querySelector('.dark-toggle-tooltip');
         if (darkTip) {
