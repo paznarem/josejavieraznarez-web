@@ -1,18 +1,6 @@
 /* Comportamiento común — josejavieraznarez.com (revisión de diseño, fase 1b) */
 (function () {
-    // Modo oscuro automático: si el lector no ha elegido con el botón,
-    // la web sigue el ajuste del sistema, también si cambia mientras lee.
-    var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-    function saved() { try { return localStorage.getItem('dark-mode'); } catch (e) { return null; } }
-    if (mq && mq.addEventListener) {
-        mq.addEventListener('change', function (e) {
-            if (saved() !== null) return;
-            document.documentElement.classList.toggle('dark-mode', e.matches);
-            document.body.classList.toggle('dark-mode', e.matches);
-            var t = document.getElementById('dark-toggle');
-            if (t) t.setAttribute('aria-checked', String(e.matches));
-        });
-    }
+    // El modo oscuro (automático, claro u oscuro) está en js/tema.js.
 
     // Botón flotante de WhatsApp: aparece al pasar la cabecera y se oculta
     // cuando hay otro botón de WhatsApp a la vista o el aviso de cookies está abierto.

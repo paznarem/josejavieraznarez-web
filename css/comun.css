@@ -245,3 +245,26 @@ body.dark-mode .ig-temas a{color:#9DB38F;text-decoration-color:rgba(157,179,143,
  .trust-item{white-space:nowrap}
 }
 @media (max-width:600px){.ig-lecturas-boton{padding:.7rem 1rem;font-size:.92rem}}
+
+/* ===== Menú de apariencia (botón del sol): Automático, Claro, Oscuro — lógica en js/tema.js ===== */
+.menu-apariencia{position:fixed;z-index:1002;min-width:220px;padding:.4rem;border-radius:14px;background:#FFFDF9;border:1px solid rgba(107,127,94,.25);box-shadow:0 10px 30px rgba(44,44,44,.14);font-family:'Work Sans',sans-serif}
+.menu-apariencia[hidden]{display:none}
+.menu-apariencia-titulo{margin:.35rem .7rem .3rem;font-size:.78rem;font-weight:500;color:#5A5A5A}
+.menu-apariencia button{display:flex;align-items:center;gap:.7rem;width:100%;min-height:44px;padding:.5rem .7rem;border:0;border-radius:10px;background:none;color:#2C2C2C;font:inherit;font-size:.95rem;text-align:left;cursor:pointer}
+.menu-apariencia button span{flex:1}
+.menu-apariencia button small{display:block;font-size:.78rem;color:#5A5A5A;margin-top:.05rem}
+.menu-apariencia button svg{flex:none;color:#596C4D}
+.menu-apariencia-marca{visibility:hidden}
+.menu-apariencia button[aria-checked="true"]{background:rgba(107,127,94,.12);font-weight:500}
+.menu-apariencia button[aria-checked="true"] .menu-apariencia-marca{visibility:visible}
+.menu-apariencia button:hover{background:rgba(107,127,94,.08)}
+.menu-apariencia button:focus-visible{outline:2px solid #4A5B3F;outline-offset:-2px}
+body.dark-mode .menu-apariencia{background:#262626;border-color:rgba(255,255,255,.1);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+body.dark-mode .menu-apariencia-titulo,body.dark-mode .menu-apariencia button small{color:#B0ADA6}
+body.dark-mode .menu-apariencia button{color:#E8E4DC}
+body.dark-mode .menu-apariencia button svg{color:#9DB38F}
+body.dark-mode .menu-apariencia button[aria-checked="true"]{background:rgba(157,179,143,.16)}
+body.dark-mode .menu-apariencia button:hover{background:rgba(157,179,143,.1)}
+body.dark-mode .menu-apariencia button:focus-visible{outline-color:#9DB38F}
+@media (prefers-reduced-motion:no-preference){.menu-apariencia:not([hidden]){animation:menu-apariencia-entra .14s ease-out}}
+@keyframes menu-apariencia-entra{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
