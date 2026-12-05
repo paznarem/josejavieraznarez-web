@@ -118,7 +118,7 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -129,7 +129,7 @@
             --cream-dark: #EDE7DD;
             --warm: #C4A882;
             --warm-light: #D4BFA3;
-            --terracotta: #B8705A;
+            --terracotta: #A85F49;
             --text-primary: #2C2C2C;
             --text-secondary: #5A5A5A;
             --text-light: #6E6E6E;
@@ -1510,8 +1510,8 @@
             }
 
             .hero-content { order: 1; grid-column: auto; grid-row: auto; }
-            .hero-visual { order: 2; grid-column: auto; grid-row: auto; }
-            .hero-actions { order: 3; grid-column: auto; grid-row: auto; justify-content: center; }
+            .hero-visual { order: 3; grid-column: auto; grid-row: auto; margin-top: 2.5rem; }
+            .hero-actions { order: 2; grid-column: auto; grid-row: auto; justify-content: center; }
 
             .hero-subtitle {
                 margin-left: auto;
@@ -1605,8 +1605,8 @@
                 text-align: center;
             }
             .hero-content { order: 1; grid-column: auto; grid-row: auto; }
-            .hero-visual { order: 2; grid-column: auto; grid-row: auto; }
-            .hero-actions { order: 3; grid-column: auto; grid-row: auto; justify-content: center; }
+            .hero-visual { order: 3; grid-column: auto; grid-row: auto; margin-top: 2.5rem; }
+            .hero-actions { order: 2; grid-column: auto; grid-row: auto; justify-content: center; }
             .hero-subtitle {
                 margin-left: auto;
                 margin-right: auto;
@@ -1990,8 +1990,26 @@
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
+    <style>
+        /* Revisión de diseño, fase 1: ajustes propios de la portada */
+        .hero-subtitle { font-weight: 400; }
+        .faq-answer p { max-width: 65ch; }
+        @media (min-width: 1101px) {
+            .trust-inner { max-width: 1160px; gap: 2.25rem; flex-wrap: nowrap; }
+        }
+        @media (max-width: 900px) {
+            .hero-tag { letter-spacing: 0.01em; padding-left: 0.9rem; padding-right: 0.9rem; }
+        }
+        @media (max-width: 600px) {
+            .hero-inner { padding-top: 6.5rem; }
+            .hero h1 { font-size: 1.85rem; text-wrap: balance; }
+            .hero-subtitle { line-height: 1.65; }
+        }
+    </style>
+    <link rel="stylesheet" href="/css/comun.css">
 </head>
 <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
     <button class="dark-toggle" id="dark-toggle" role="switch" aria-checked="false" aria-label="Modo oscuro">
         <svg class="dark-toggle-icon sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
         <svg class="dark-toggle-icon moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -2025,7 +2043,7 @@
         <div class="hero-inner">
             <div class="hero-content">
                 <div class="hero-tag">Sesiones online · En español · Sin fronteras</div>
-                <h1>Cuando comprender no basta, hace falta un <em>acompañamiento que transforme cómo respondes</em></h1>
+                <h1 id="contenido">Cuando comprender no basta, hace falta un <em>acompañamiento que transforme cómo respondes</em></h1>
                 <p class="hero-subtitle">
                     Soy psicólogo contextual. Acompaño a personas y familias a identificar qué mantiene su malestar y a intervenir sobre ello en su vida real.
                 </p>
@@ -2147,7 +2165,7 @@
             <p class="method-note">
                 No necesitas saber qué terapia es para ti, porque no trabajamos con etiquetas, sino con los procesos que están organizando lo que haces. Mi trabajo es diseñar un proceso personalizado ajustado a tu situación para que puedas relacionarte de otra manera con lo que piensas y sientes, dejar de quedar atrapado en la lucha con el malestar y avanzar hacia una vida más coherente con lo que te importa.
             </p>
-            <a href="como-trabajo.html" class="blog-link" style="display:inline-flex;margin-top:1.5rem;color:rgba(255,255,255,0.85);" onmouseover="this.style.color='white'" onmouseout="this.style.color='rgba(255,255,255,0.85)'">Conoce mi metodología en detalle →</a>
+            <a href="como-trabajo.html" class="blog-link enlace-claro" style="display:inline-flex;margin-top:1.5rem;">Conoce mi metodología en detalle →</a>
         </div>
     </section>
 
@@ -2164,7 +2182,7 @@
                     Trabajo con personas y familias desde la ciencia conductual contextual. Analizo cómo se organizan los patrones que generan malestar —especialmente cómo lo que te dices influye en lo que haces— y te acompaño a desarrollar formas más flexibles de responder cuando aparece lo difícil, sin necesidad de eliminarlo.
                 </p>
                 <p>
-                    Soy licenciado en Psicología, con Máster en Terapias Contextuales y en Procesos de Enseñanza y Aprendizaje Conductual. Miembro de la <a href="https://contextualscience.org/" target="_blank" rel="noopener">Association for Contextual Behavioral Science (ACBS)</a>, la comunidad internacional de referencia en este enfoque.
+                    Soy licenciado en Psicología, con Máster en Terapias Contextuales y en Procesos de Enseñanza y Aprendizaje Conductual. Miembro de la <a href="https://contextualscience.org/" target="_blank" rel="noopener" class="enlace-texto">Association for Contextual Behavioral Science (ACBS)</a>, la comunidad internacional de referencia en este enfoque.
                 </p>
                 <p>
                     Ofrezco consultoría psicológica y acompañamiento en el ámbito personal, de pareja y en crianza, orientados a que puedas dejar de quedar atrapado en la lucha con tu experiencia interna y empezar a actuar, de forma sostenida, en dirección a lo que realmente importa en tu vida.
@@ -2198,7 +2216,7 @@
                         <span>Desregulación emocional</span>
                         <span>Autoestima dependiente</span>
                     </div>
-                    <a href="blog/flexibilidad-psicologica-1.html" style="display: inline-block; margin-top: 0.8rem; font-size: 0.88rem; color: var(--sage); font-weight: 500; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='var(--sage-dark)'" onmouseout="this.style.color='var(--sage)'">Explora la serie Flexibilidad psicológica →</a>
+                    <a href="blog/flexibilidad-psicologica-1.html" class="enlace-salvia">Explora la serie Flexibilidad psicológica →</a>
                 </div>
                 <div class="service-card">
                     <span class="service-emoji">🌱</span>
@@ -2209,7 +2227,7 @@
                         <span>Límites que protegen</span>
                         <span>Co-regulación</span>
                     </div>
-                    <a href="blog/crianza-contextual-funcional-1.html" style="display: inline-block; margin-top: 0.8rem; font-size: 0.88rem; color: var(--sage); font-weight: 500; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='var(--sage-dark)'" onmouseout="this.style.color='var(--sage)'">Explora la serie Crianza Contextual Funcional →</a>
+                    <a href="blog/crianza-contextual-funcional-1.html" class="enlace-salvia">Explora la serie Crianza Contextual Funcional →</a>
                 </div>
                 <div class="service-card">
                     <span class="service-emoji">💞</span>
@@ -2230,7 +2248,7 @@
                         <span>Músicos</span>
                         <span>Rendimiento</span>
                     </div>
-                    <a href="blog/index.html#ansiedad-escenica" style="display: inline-block; margin-top: 0.8rem; font-size: 0.88rem; color: var(--sage); font-weight: 500; text-decoration: none; transition: color 0.3s;" onmouseover="this.style.color='var(--sage-dark)'" onmouseout="this.style.color='var(--sage)'">Explora la serie Toca aunque tiembles →</a>
+                    <a href="blog/index.html#ansiedad-escenica" class="enlace-salvia">Explora la serie Toca aunque tiembles →</a>
                 </div>
             </div>
         </div>

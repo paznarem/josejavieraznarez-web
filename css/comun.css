@@ -1,0 +1,115 @@
+/* ==========================================================================
+   Estilos comunes — josejavieraznarez.com
+   Se carga en todas las páginas, después de sus estilos propios.
+   Primer paso hacia la hoja de estilos común (revisión de diseño, fase 1,
+   diciembre de 2026). Aquí va lo que es igual en todas las páginas.
+   ========================================================================== */
+
+/* --- Saltar al contenido (teclado y lectores de pantalla) --------------- */
+.skip-link {
+    position: absolute;
+    left: 1rem;
+    top: -100px;
+    z-index: 2000;
+    padding: 0.75rem 1.25rem;
+    border-radius: 100px;
+    background: var(--sage-dark, #4A5B3F);
+    color: #fff;
+    font-family: 'Work Sans', sans-serif;
+    font-size: 0.95rem;
+    font-weight: 500;
+    text-decoration: none;
+}
+.skip-link:focus { top: 1rem; }
+#contenido { scroll-margin-top: 6rem; }
+
+/* --- Foco visible y común ----------------------------------------------- */
+:focus-visible {
+    outline: 2px solid var(--sage-dark, #4A5B3F);
+    outline-offset: 3px;
+}
+body.dark-mode :focus-visible { outline-color: #9DB38F; }
+
+/* --- Zonas táctiles de al menos 44 px, sin cambiar el dibujo ------------ */
+button.hamburger {
+    padding: 14px 10px;
+    margin: -14px -10px;
+    box-sizing: content-box;
+}
+.dark-toggle,
+.immersive-toggle { overflow: visible; }
+.dark-toggle::after,
+.immersive-toggle::after {
+    content: "";
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+}
+.share-icons { gap: 22px; }
+.share-icon {
+    padding: 11px;
+    margin: -11px;
+}
+.share-btn-pdf,
+.series-index-toggle {
+    position: relative;
+}
+.share-btn-pdf::after,
+.series-index-toggle::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 44px;
+    transform: translateY(-50%);
+}
+.back-to-blog a {
+    display: inline-block;
+    padding: 12px 0;
+    margin: -12px 0;
+}
+
+/* --- Banner de cookies en móvil: que no tape media pantalla ------------- */
+.cookie-banner button { min-height: 44px; }
+@media (max-width: 600px) {
+    .cookie-banner .cookie-banner-inner p { flex: none; }
+}
+
+/* --- Etiqueta terracota con estilo en línea («Nuevo libro»): texto oscuro en modo oscuro */
+body.dark-mode [style*="background:var(--terracotta)"] { color: #1a1a1a !important; }
+
+/* --- Enlaces con hover en CSS (antes se hacía con JavaScript en línea) -- */
+a.enlace-salvia {
+    display: inline-block;
+    margin-top: 0.8rem;
+    font-size: 0.88rem;
+    font-weight: 500;
+    color: var(--sage-dark, #4A5B3F);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+a.enlace-salvia:hover,
+a.enlace-salvia:focus-visible { color: var(--text-primary, #2C2C2C); text-decoration: underline; text-underline-offset: 3px; }
+body.dark-mode a.enlace-salvia { color: #9DB38F; }
+body.dark-mode a.enlace-salvia:hover { color: var(--text-primary); }
+
+a.enlace-claro { color: rgba(255,255,255,0.85); transition: color 0.3s; }
+a.enlace-claro:hover,
+a.enlace-claro:focus-visible { color: #fff; }
+
+/* --- Enlaces dentro del texto: estilo propio, no el azul del navegador -- */
+a.enlace-texto {
+    color: var(--sage-dark, #4A5B3F);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+}
+a.enlace-texto:hover { color: var(--text-primary, #2C2C2C); }
+body.dark-mode a.enlace-texto { color: #9DB38F; }
+body.dark-mode a.enlace-texto:hover { color: var(--text-primary); }
+
+/* --- Reducir movimiento: también el desplazamiento suave ---------------- */
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto !important; }
+}
