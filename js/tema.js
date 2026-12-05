@@ -12,6 +12,7 @@
    PARA CAMBIAR LA REGLA de quien no ha elegido, basta con tocar
    la función porDefecto(). Por ejemplo, para empezar siempre en claro:
        function porDefecto() { return false; }
+   Después de cambiar este archivo: python3 herramientas/version-recursos.py
    --------------------------------------------------------------------------- */
 (function () {
     var CLAVE = 'dark-mode';
@@ -104,6 +105,9 @@
         menu.setAttribute('role', 'menu');
         menu.setAttribute('aria-label', TXT.titulo);
         menu.hidden = true;
+        // Lo imprescindible va aquí también, por si la hoja de estilos aún no ha cargado.
+        menu.style.position = 'fixed';
+        menu.style.zIndex = '1002';
         menu.innerHTML = '<p class="menu-apariencia-titulo" aria-hidden="true">' + TXT.titulo + '</p>' +
             ['auto', 'claro', 'oscuro'].map(function (m) {
                 return '<button type="button" role="menuitemradio" data-modo="' + m + '" aria-checked="false">' +

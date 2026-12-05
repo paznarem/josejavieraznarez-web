@@ -3,6 +3,9 @@
    Se carga en todas las páginas, después de sus estilos propios.
    Primer paso hacia la hoja de estilos común (revisión de diseño, fase 1,
    diciembre de 2026). Aquí va lo que es igual en todas las páginas.
+   DESPUÉS DE CAMBIAR ESTE ARCHIVO (o js/comun.js, o js/tema.js), ejecuta
+   python3 herramientas/version-recursos.py para que los navegadores
+   descarguen la versión nueva y no usen la que tienen guardada.
    ========================================================================== */
 
 /* --- Saltar al contenido (teclado y lectores de pantalla) --------------- */
