@@ -75,7 +75,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Malestar | Distress (nunca 'discomfort' en contexto clínico) |
 | Crianza | Parenting |
 | Pareja | Couples / Relationships |
-| Vivir lo que vale (categoría) | Living what matters |
+| Vida cotidiana (categoría del blog) | Everyday life |
+| Crianza y familia (categoría del blog) | Parenting and family |
+| Música y miedo escénico (categoría del blog) | Music and stage fright |
 
 ## Términos musicales (serie MPA):
 

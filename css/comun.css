@@ -268,3 +268,8 @@ body.dark-mode .menu-apariencia button:hover{background:rgba(157,179,143,.1)}
 body.dark-mode .menu-apariencia button:focus-visible{outline-color:#9DB38F}
 @media (prefers-reduced-motion:no-preference){.menu-apariencia:not([hidden]){animation:menu-apariencia-entra .14s ease-out}}
 @keyframes menu-apariencia-entra{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+
+/* ===== Escenas («Escena cotidiana», «En consulta»): relato en letra redonda, con su fondo y su rótulo.
+   La cursiva queda solo para las frases marcadas con <em> dentro del relato. ===== */
+.scenario-block p { font-style: normal; }
+.scenario-block p em, .scenario-block p i { font-style: italic; }
