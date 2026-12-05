@@ -162,3 +162,86 @@ body.dark-mode .whatsapp-float svg { fill: #1a1a1a; }
 @media (prefers-reduced-motion: reduce) {
     .whatsapp-float { transition: none; }
 }
+
+/* ===== Contacto y precio (decisiones de José Javier, 5-12-2026) ===== */
+
+/* Portada: precio bajo los botones */
+.hero-precio{flex-basis:100%;margin-top:.4rem;font-size:.92rem;line-height:1.55;color:var(--text-secondary)}
+.hero-precio p{margin:0}
+.hero-precio-sin{color:var(--text-primary);margin-bottom:.7rem!important}
+.hero-precio-titulo{font-weight:500;color:var(--text-primary)}
+.hero-precio-lista{list-style:none;margin:.15rem 0 .45rem;padding:0}
+.hero-precio-lista strong{font-weight:500;color:var(--text-primary)}
+.hero-precio-enlace{display:inline-block;padding:10px 0;margin:-10px 0;color:var(--sage-ink,#596C4D);text-decoration:underline;text-underline-offset:3px}
+.hero-precio-enlace:hover{color:var(--sage-dark)}
+body.dark-mode .hero-precio{color:var(--text-secondary)}
+body.dark-mode .hero-precio-sin,body.dark-mode .hero-precio-titulo,body.dark-mode .hero-precio-lista strong{color:#E8E4DC}
+body.dark-mode .hero-precio-enlace{color:#9DB38F}
+
+/* Portada: otras formas de escribir, bajo el botón de WhatsApp */
+.cta-otros{list-style:none;margin:1.4rem 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.8rem}
+.cta-otros a{display:inline-flex;align-items:center;gap:.5rem;min-height:44px;color:var(--text-secondary);text-decoration:underline;text-decoration-color:rgba(89,108,77,.35);text-underline-offset:4px;font-size:.95rem}
+.cta-otros a:hover{color:var(--sage-dark);text-decoration-color:currentColor}
+.cta-otros svg{flex:none}
+body.dark-mode .cta-otros a{color:#C9C4BA;text-decoration-color:rgba(157,179,143,.45)}
+body.dark-mode .cta-otros a:hover{color:#9DB38F}
+
+/* Pie: número de colegiado bajo el nombre */
+.footer-colegiado{display:block;margin-top:.25rem;font-family:'Work Sans',sans-serif;font-size:.82rem;font-weight:400;color:rgba(255,255,255,.75)}
+
+/* Tarifas: resumen al principio de la página */
+.fees-summary{background:var(--white,#fff);border:1px solid rgba(107,127,94,.22);border-radius:16px;padding:1.5rem 1.5rem 1.3rem;margin:0 0 2.5rem;box-shadow:0 6px 24px rgba(74,91,63,.07)}
+.fees-summary .fs-title{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--text-primary);margin:0 0 .5rem}
+.fees-summary .fs-title span{font-family:'Work Sans',sans-serif;font-size:.82rem;color:var(--text-secondary);margin-left:.35rem}
+.fees-summary .fs-list{list-style:none;margin:0;padding:0}
+.fees-summary .fs-list li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--cream-dark,#EFE7D8);color:var(--text-primary);font-size:1rem;margin:0}
+.fees-summary .fs-list li::before{content:none}
+.fees-summary .fs-nombre small{display:block;font-size:.84rem;color:var(--text-secondary);margin-top:.1rem}
+.fees-summary .fs-list strong{font-family:'Playfair Display',serif;font-weight:400;font-size:1.4rem;white-space:nowrap;text-align:right}
+.fees-summary .fs-list strong small{display:block;font-family:'Work Sans',sans-serif;font-size:.78rem;color:var(--text-secondary)}
+.fees-summary .fs-note{font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin:1rem 0 1.2rem;max-width:none}
+.fees-summary .fs-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.6rem}
+.fees-summary .fs-cta{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.85rem 1.8rem;border-radius:100px;background:var(--sage-ink,#596C4D);color:#fff;text-decoration:none;font-family:'Work Sans',sans-serif;font-weight:500;font-size:.98rem;white-space:nowrap}
+.fees-summary .fs-cta:hover{background:var(--sage-dark)}
+.fees-summary .fs-mas{display:inline-block;padding:12px 0;margin:-12px 0;color:var(--sage-ink,#596C4D);text-decoration:underline;text-underline-offset:3px;font-size:.92rem}
+#condiciones-honorarios,#honorarios{scroll-margin-top:6rem}
+@media (max-width:600px){.fees-summary{padding:1.2rem 1.1rem 1.1rem}.fees-summary .fs-cta{width:100%}.fees-summary .fs-actions{justify-content:center}}
+body.dark-mode .fees-summary{background:#232323;border-color:rgba(255,255,255,.09);box-shadow:none}
+body.dark-mode .fees-summary .fs-title,body.dark-mode .fees-summary .fs-list li{color:#E8E4DC}
+body.dark-mode .fees-summary .fs-list li{border-bottom-color:rgba(255,255,255,.08)}
+body.dark-mode .fees-summary .fs-cta{background:var(--sage,#6B7F5E);color:#1a1a1a}
+body.dark-mode .fees-summary .fs-cta:hover{background:#9DB38F}
+body.dark-mode .fees-summary .fs-mas{color:#9DB38F}
+
+/* Bloque «Más lecturas prácticas en Instagram» (portada y blog, solo en español) */
+.ig-lecturas{margin:2.5rem auto 0;max-width:760px;padding:1.6rem 1.6rem 1.4rem;border:1px solid rgba(107,127,94,.22);border-radius:16px;background:var(--cream,#F7F3ED);text-align:left}
+.ig-lecturas h3{font-family:'Playfair Display',serif;font-weight:400;font-size:1.35rem;line-height:1.3;color:var(--text-primary);margin:0 0 .5rem}
+.ig-lecturas p{font-size:.95rem;line-height:1.65;color:var(--text-secondary);margin:0 0 1.1rem;max-width:62ch}
+.ig-lecturas-boton{display:inline-flex;align-items:center;gap:.55rem;min-height:46px;padding:.7rem 1.4rem;border-radius:100px;border:1.5px solid var(--sage-ink,#596C4D);color:var(--sage-ink,#596C4D);text-decoration:none;font-weight:500;font-size:.95rem}
+.ig-lecturas-boton:hover{background:var(--sage-ink,#596C4D);color:#fff}
+.ig-lecturas .ig-temas-titulo{margin:1.3rem 0 .3rem;font-size:.9rem;color:var(--text-secondary)}
+.ig-temas{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 1.3rem}
+.ig-temas li{margin:0;padding:0}
+.ig-temas li::before{content:none}
+.ig-temas a{display:inline-flex;align-items:center;min-height:44px;color:var(--sage-ink,#596C4D);text-decoration:underline;text-decoration-color:rgba(89,108,77,.35);text-underline-offset:4px;font-size:.95rem}
+.ig-temas a:hover{text-decoration-color:currentColor;color:var(--sage-dark)}
+.ig-lecturas-seccion{padding:1rem 1.5rem 4rem}
+@media (max-width:600px){.ig-lecturas{padding:1.3rem 1.15rem 1.1rem}.ig-lecturas-boton{width:100%;justify-content:center;box-sizing:border-box}}
+body.dark-mode .ig-lecturas{background:#232323;border-color:rgba(255,255,255,.09)}
+body.dark-mode .ig-lecturas h3{color:#E8E4DC}
+body.dark-mode .ig-lecturas p{color:#C9C4BA}
+body.dark-mode .ig-lecturas-boton{border-color:#9DB38F;color:#9DB38F}
+body.dark-mode .ig-lecturas-boton:hover{background:#9DB38F;color:#1a1a1a}
+body.dark-mode .ig-temas a{color:#9DB38F;text-decoration-color:rgba(157,179,143,.45)}
+@media (max-width:900px){
+ .hero-actions .btn-primary{order:0}
+ .hero-precio{order:1;margin:.2rem 0 .6rem}
+ .hero-actions .btn-outline{order:2}
+ .hero-actions .hero-actions-meta{order:3}
+ .hero-visual{margin-top:3rem}
+}
+@media (min-width:901px){
+ .trust-inner{flex-wrap:wrap!important;row-gap:.9rem!important;column-gap:2.25rem!important}
+ .trust-item{white-space:nowrap}
+}
+@media (max-width:600px){.ig-lecturas-boton{padding:.7rem 1rem;font-size:.92rem}}
