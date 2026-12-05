@@ -273,3 +273,21 @@ body.dark-mode .menu-apariencia button:focus-visible{outline-color:#9DB38F}
    La cursiva queda solo para las frases marcadas con <em> dentro del relato. ===== */
 .scenario-block p { font-style: normal; }
 .scenario-block p em, .scenario-block p i { font-style: italic; }
+
+/* ===== «Sobre mí»: cabecera con foto, nombre y titulación ===== */
+.perfil-header{text-align:left}
+.perfil-inner{position:relative;z-index:2;max-width:980px;margin:0 auto;display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:3.5rem;align-items:center}
+.perfil-foto{margin:0}
+.perfil-foto img{display:block;width:100%;height:auto;border-radius:20px;box-shadow:0 16px 40px rgba(44,44,44,.12)}
+.perfil-texto .page-tag{margin-left:0}
+.perfil-header .perfil-texto h1{margin-bottom:.6rem;font-size:clamp(2.2rem,4.2vw,3.2rem);text-wrap:balance}
+.perfil-titulo{font-size:1.05rem;font-weight:500;color:var(--sage-ink,#596C4D);margin:0 0 1rem}
+.perfil-texto .subtitle{margin-left:0;margin-right:0}
+body.dark-mode .perfil-titulo{color:#9DB38F}
+body.dark-mode .perfil-foto img{box-shadow:0 16px 40px rgba(0,0,0,.4)}
+@media (max-width:760px){
+ .perfil-header{text-align:center}
+ .perfil-inner{grid-template-columns:1fr;gap:2rem;justify-items:center}
+ .perfil-foto{width:min(250px,66vw)}
+ .perfil-inner{gap:1.6rem}
+}
