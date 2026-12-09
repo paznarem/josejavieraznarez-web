@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/blog/aceptamos-y-no-nos-resignamos.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/aceptamos-y-no-nos-resignamos.html" />
@@ -109,6 +109,8 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/autocompasion-2.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/autocompasion-2.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/autocompasion-2.html" />
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/blog/autocompasion-3.html</loc>
@@ -116,13 +118,17 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/autocompasion-3.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/autocompasion-3.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/autocompasion-3.html" />
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/blog/autocompasion-autoestima-genuina.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/autocompasion-autoestima-genuina.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/autocompasion-autoestima-genuina.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/autocompasion-autoestima-genuina.html" />
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/blog/colecho-1.html</loc>
@@ -271,7 +277,7 @@
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/blog/flexibilidad-psicologica-3.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/flexibilidad-psicologica-3.html" />
@@ -280,7 +286,7 @@
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/blog/humanidad-compartida.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/humanidad-compartida.html" />
@@ -361,7 +367,7 @@
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/blog/que-ocurre-en-cada-sesion.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/que-ocurre-en-cada-sesion.html" />
@@ -377,7 +383,7 @@
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/blog/sesgo-de-negatividad-narrativa-personal.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/sesgo-de-negatividad-narrativa-personal.html" />
@@ -534,6 +540,33 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/ansiedad-audicion-1.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/ansiedad-audicion-1.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/ansiedad-audicion-1.html" />
+  </url>
+  <url>
+    <loc>https://www.josejavieraznarez.com/en/blog/autocompasion-2.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/autocompasion-2.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/autocompasion-2.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/autocompasion-2.html" />
+  </url>
+  <url>
+    <loc>https://www.josejavieraznarez.com/en/blog/autocompasion-3.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/autocompasion-3.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/autocompasion-3.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/autocompasion-3.html" />
+  </url>
+  <url>
+    <loc>https://www.josejavieraznarez.com/en/blog/autocompasion-autoestima-genuina.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/autocompasion-autoestima-genuina.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/autocompasion-autoestima-genuina.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/autocompasion-autoestima-genuina.html" />
   </url>
   <url>
     <loc>https://www.josejavieraznarez.com/en/blog/colecho-1.html</loc>
