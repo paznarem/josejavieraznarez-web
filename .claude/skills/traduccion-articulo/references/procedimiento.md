@@ -121,3 +121,14 @@ Cuando Pablo fusione: comprobar que GitHub Pages ha publicado y que las dos vers
 - Enlaces que apuntan a la versión española (con TODO), uno por línea.
 - Términos que no estaban en el glosario y la traducción elegida.
 - Cualquier texto que no se haya podido traducir o que dependa de una decisión.
+
+---
+
+## Aprendizajes
+
+Lo que se ha aprendido al traducir. **Cada vez que Pablo o José Javier corrijan una traducción, se añade aquí una línea** (fecha, artículo, qué pasó y qué hacer) y, si es un término, también a `translation-glossary.md`, en la misma PR.
+
+- **9-12-2026, serie «Autocompasión».** Los nombres de las series se traducen («Colecho» → «Co-sleeping», «Autocompasión» → «Self-compassion»); la línea antigua del glosario que decía lo contrario se ha corregido.
+- **9-12-2026.** «Malestar» es siempre «distress»; «contacto con el momento presente», «present-moment awareness» (glosario), aunque la literatura use también «contact with the present moment».
+- **9-12-2026.** En inglés se aplica el mismo criterio que en español: en el cuerpo, «contextual psychology» y los procesos, sin nombres de terapias ni autores; la nota final los lista todos.
+- **9-12-2026.** La navegación de series en `en/blog/` también es manual: al añadir una serie, revisar el `series-transition` de la serie anterior y el `article-nav` del artículo siguiente, y quitar los TODO que dejen de hacer falta.
