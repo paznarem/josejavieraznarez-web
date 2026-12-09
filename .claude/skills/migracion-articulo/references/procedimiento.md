@@ -144,6 +144,8 @@ Estructura
 - [ ] Ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')" <archivo>` → nada).
 - [ ] Ningún marcador `{{…}}` ni comentario de instrucciones de la plantilla (`grep -n "{{" <archivo>` → nada).
 - [ ] HTML bien cerrado.
+- [ ] Fuera del cuerpo, la página nueva solo difiere de su base en lo previsto (título, metadatos, cabecera, navegación, CTA, relacionados): compara con `diff` la página y la base. Que no falte la barra de compartir ni ningún script.
+- [ ] En ancho de móvil, el menú (hamburguesa), la lectura inmersiva y el selector de apariencia se abren al pulsarlos.
 - [ ] Serie: insignia, índice y navegación correctos en **todas** las partes.
 - [ ] Tarjeta en `blog/index.html` (artículo nuevo o título cambiado).
 - [ ] Imagen al compartir creada en `og/blog/` y enlazada.
@@ -182,3 +184,4 @@ Lo que se ha aprendido al migrar, para no repetir errores. **Cada vez que Pablo 
 - **9-12-2026.** Cuando una parte sustituye a un artículo publicado, buscar todos los enlaces a su URL (`grep -rn "<archivo>.html"`): los relacionados de otros artículos llevan el título antiguo escrito y hay que cambiarlo.
 - **9-12-2026.** Las pausas para el lector («Antes de seguir leyendo…», «Pausa aquí un momento…») van en una `infobox` con el rótulo «Para reflexionar» (validado por José Javier, precedente 19). Inglés: «For reflection».
 - **9-12-2026.** CTA de artículo: sin «sin compromiso» hasta que José Javier decida sobre esa expresión (revisión de presencia, punto 7 de `pendientes.md`).
+- **9-12-2026, serie «Autocompasión» (PR #17 → arreglo).** Al reconstruir las partes con un script, una sustitución de la navegación de la serie (`series-transition`) se tragó la barra de compartir y su script: en la web publicada no se abrían el menú ni la lectura inmersiva en el móvil. La comprobación solo había mirado el texto del cuerpo y capturas de la parte de arriba. Desde ahora: comparar la página entera con su base y pulsar los botones en móvil antes de abrir la PR (lista del Paso 6).
