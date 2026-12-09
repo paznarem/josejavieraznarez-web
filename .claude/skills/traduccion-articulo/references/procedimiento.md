@@ -57,7 +57,7 @@ Los textos que generan los scripts (marcador de lectura, tiempo de lectura, men�
 - **Rutas** (la página está un nivel más abajo): lo que en español es `../` pasa a `../../`, salvo:
   - Páginas principales que tienen versión inglesa: `../como-trabajo.html`, `../sobre-mi.html`, `../index.html#servicios`, `../index.html#contacto`, `../aviso-legal.html`, `../consentimiento-tarifas.html` (apuntan a `en/…`).
   - Enlaces entre artículos ingleses: relativos dentro de `en/blog/` (`colecho-2.html`).
-  - «Back to blog» y «Blog» del menú: `index.html`, como en los demás artículos ingleses. Ese índice inglés todavía no existe y da 404; se crea en la sesión 5 del plan. No inventes otra ruta.
+  - «Back to blog» y «Blog» del menú: `index.html` (el índice inglés, `en/blog/index.html`).
   - Los archivos comunes van con ruta absoluta (`/js/tema.js?v=…`, `/css/comun.css?v=…`, `/js/comun.js?v=…`) y no cambian.
 - **Instagram:** la cuenta inglesa `https://www.instagram.com/jjaznarez.psychologist/` en el menú y en el flotante. TikTok sigue siendo `@jjaznarez.psicologo`.
 - **Selector de idioma**, justo antes de «Contact» / «Contactar»:
@@ -66,7 +66,16 @@ Los textos que generan los scripts (marcador de lectura, tiempo de lectura, men�
 - **Enlaces a artículos sin versión inglesa** (índice de serie, anterior/siguiente, relacionados): apuntan a `../../blog/<nombre>.html` con `<!-- TODO: update link when EN version exists -->` al final de la línea.
 - Google Analytics con consentimiento, intacto (G-B6YNTT8HL4).
 
-## Paso 5 — Herramientas del repo
+## Paso 5 — Tarjeta en el índice inglés
+
+`en/blog/index.html` lista solo los artículos traducidos, con la misma estructura que el índice español (tres secciones con los mismos `id`: `vivir-lo-que-vale`, `crianza-consciente`, `ansiedad-escenica`).
+
+- **Artículo suelto:** una `blog-card` en su sección, con el formato de las que ya hay (categoría en inglés, título, extracto y «Read →»). El extracto, a partir de la `meta description` inglesa.
+- **Parte de una serie:** un `<li>` en la `series-card` de esa serie, en su orden, y actualiza el contador («Series · N articles»). Si es la primera parte traducida de la serie, crea la `series-card` (copia el formato y traduce el título y la descripción de la tarjeta española).
+- Si la sección de música deja de tener solo un artículo en inglés, revisa la nota de su descripción que remite al blog en español.
+- El índice español no se toca: su selector «EN» ya apunta al índice inglés.
+
+## Paso 6 — Herramientas del repo
 
 ```bash
 python3 herramientas/imagenes-compartir.py en/blog/<archivo>.html   # imagen al compartir en inglés
@@ -75,7 +84,7 @@ python3 generate_sitemap.py
 
 Si el título inglés ha cambiado en una página que ya tenía imagen, pásale el archivo igualmente (solo crea las que faltan si no se le indica).
 
-## Paso 6 — Comprobación
+## Paso 7 — Comprobación
 
 - [ ] `<html lang="en">`.
 - [ ] Ningún texto visible en español (salvo nombres propios, la firma y siglas de leyes españolas): revisa la página entera, también `aria-label`, `alt` y `title`.
@@ -83,17 +92,18 @@ Si el título inglés ha cambiado en una página que ya tenía imagen, pásale e
 - [ ] Canónica y hreflang correctos en las dos versiones.
 - [ ] Selector ES en la inglesa y EN en la española.
 - [ ] Instagram `jjaznarez.psychologist` en el menú y el flotante.
-- [ ] Rutas: ningún enlace roto (comprueba que cada `href` relativo existe en el repo, salvo el `index.html` del blog inglés).
+- [ ] Rutas: ningún enlace roto (comprueba que cada `href` relativo existe en el repo).
 - [ ] Cada enlace a un artículo sin versión inglesa lleva el comentario TODO.
 - [ ] `js/tema.js`, `css/comun.css` y `js/comun.js` enlazados; ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')"` → nada).
 - [ ] Términos técnicos según el glosario.
+- [ ] Tarjeta o entrada de serie en `en/blog/index.html`, con el enlace funcionando.
 - [ ] Imagen al compartir en `og/en/blog/` y sitemap actualizado.
 
-## Paso 7 — Glosario
+## Paso 8 — Glosario
 
 Cada término nuevo que hayas decidido se añade a `translation-glossary.md`, en su tabla, con el mismo formato. Así la próxima traducción usa el mismo.
 
-## Paso 8 — Commits y PR
+## Paso 9 — Commits y PR
 
 Commits en español, por ejemplo:
 - `Versión inglesa: «<Title>» (en/blog/<archivo>.html)`
