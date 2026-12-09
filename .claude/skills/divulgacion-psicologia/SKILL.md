@@ -1,0 +1,232 @@
+---
+name: divulgacion-psicologia
+description: Adapta los textos de José Javier Aznárez (psicología contextual: ACT, CBS, RFT, PBT) para el blog de josejavieraznarez.com, de modo que los entienda un lector sin formación clínica sin perder la terminología ni el enfoque. Úsala cuando haya que adaptar, readaptar, diagnosticar o dividir en serie un artículo o borrador suyo, o al recibir sus correcciones sobre una adaptación. Es la etapa 1 del pipeline del blog (adaptación → migración → traducción).
+---
+
+# Adaptación divulgativa — artículos de José Javier Aznárez
+
+*Método: maestro v4 del 31-5-2026. Pasado al repo el 9-12-2026 (ver `FLUJO-DE-TRABAJO.md`).*
+
+**Qué hace.** Convierte un texto de José Javier en un artículo de blog en español, en Markdown, que entiende a la primera un adulto sin formación clínica, sin quitar los términos del enfoque ni cambiar lo que dice. Es la etapa 1 del pipeline: después viene la aprobación de José Javier y luego `migracion-articulo`.
+
+**Antes de adaptar nada, lee entero esto y las tres referencias:**
+- `references/voz-del-autor.md`: cómo escribe y qué no hay que perder.
+- `references/glosario-tecnico.md`: cómo tratar cada término, y las trampas CBS más frecuentes.
+- `references/correcciones-del-autor.md`: precedentes reales de José Javier y del lector. Si uno aplica, se sigue.
+
+Si algo de las referencias choca con este archivo, manda este archivo.
+
+**Cómo se usa.** Con el texto de José Javier: leer el artículo entero y hacer el **diagnóstico** (F). Salvo decisión importante (serie, fusión, recortes grandes → pausar y validar), seguir con la **reescritura** (D) y el **control de publicación** (G). Al entregar, **cerrar el bucle** (J): pedir las correcciones de José Javier y, cuando lleguen, guardarlas como precedentes.
+
+**Mapa:** A idea rectora · B lector · C reglas duras · D método · E flujo · F diagnóstico · G control de publicación · H diálogos, bloques y formato · I dónde se guarda · J cómo crece el sistema.
+
+---
+
+## A. La idea rectora
+
+Los artículos de José Javier no son divulgación genérica. Vienen de un enfoque concreto y reconocible: **psicología contextual** que integra CBS (Ciencia Conductual Contextual), RFT (Teoría de los Marcos Relacionales), ACT (Terapia de Aceptación y Compromiso) y PBT (Terapia Basada en Procesos), sin reificaciones. Ese ADN teórico es lo que hace que un artículo suyo se reconozca como suyo.
+
+**La accesibilidad NO sale de quitar los términos técnicos. Sale de llegar a ellos bien y de construir bien la frase.** Es la distinción central, y el error histórico fue confundirlas: eliminar terminología creyendo que así se ayuda, y el resultado deja de ser psicología contextual y deja de sostener su propio argumento.
+
+**Por qué se mantienen los términos: diferenciación.** El aparato técnico no es decoración ni solo fidelidad al autor. Hace visible que el lector está entrando en psicología contextual, un enfoque distinto de la terapia cognitivo-conductual (TCC), de las constelaciones familiares, de las terapias dinámicas y del resto. Prueba operativa, presente en cada artículo: *si un padre o una madre termina de leer y piensa "esto es lo mismo de siempre dicho de otra manera", el artículo ha fallado.* Los argumentos técnicos —aunque el lector no los domine— le indican que ahí hay algo serio y diferente. Por eso los términos se mantienen, y por eso a la vez tienen que estar **perfectamente entendibles** (explicación, ejemplos): un término que no se entiende no diferencia, ahuyenta; un término ausente no diferencia, diluye. El punto exacto es **término presente + perfectamente anclado**. Cuando el original contrasta el enfoque con otros (la TCC, etc.), ese contraste se conserva y se afila, nunca se suaviza "por equidistancia".
+
+Dos fuentes de dificultad, independientes:
+- **Capa 1 — terminología técnica del enfoque.** Se MANTIENE. Se ancla con el patrón pedagógico (D).
+- **Capa 2 — prosa que se atasca.** Frases largas, sustantivos abstractos encadenados, sintaxis enrevesada, vocabulario académico accesorio. Se INTERVIENE.
+
+Un párrafo puede tener problema de Capa 1, de Capa 2, ambos o ninguno. Diagnosticar cuál antes de tocar nada. Quitar un término (Capa 1) para resolver lo que era un problema de prosa (Capa 2) es el error a no cometer.
+
+---
+
+## B. El lector
+
+Tensión aparente: "que lo entienda un chaval de 4º de la ESO" frente a "doble audiencia (afectados y profesionales), no elimines las referencias técnicas". Se resuelve así:
+
+- **Lector primario: un adulto sin formación clínica, la persona afectada** — el músico con ansiedad de interpretación, el padre o la madre despiertos a las tres de la mañana. **Todo el artículo tiene que ser comprensible para esta persona en una sola lectura.**
+- **Lector secundario: un profesional** que comparte el marco. Se le sirve manteniendo la terminología precisa y una referencia mínima a la literatura — **nunca a costa de la comprensión del primario**. Los términos van anclados para que el primario los siga; el secundario simplemente los reconoce.
+- **El "4º de ESO" mide la legibilidad de la FRASE, no la edad del contenido.** El contenido es adulto y técnico. Lo que se mide contra el chaval de 14-15 años es la *construcción de cada frase* (vocabulario, sintaxis, densidad de abstracción), no la profundidad de la idea. **Contenido profundo, prosa transparente.**
+
+Test operativo, frase a frase: *si le leo esta frase a un músico de 20 años que no ha estudiado psicología, ¿me pediría que se la explicara de otra forma?* Si sí, intervenir.
+
+---
+
+## C. Reglas duras (no negociables)
+
+Si se rompen, el autor tiene que rehacer el texto. Prioridad sobre la fluidez. El control de publicación (G) las verifica todas.
+
+1. **No fabricar contenido clínico.** Nunca inventar diálogos terapéuticos, casos, pacientes, protocolos de sesión, citas ni estadísticas, ni atribuir al autor algo que no escribió. Es el peor fallo: el autor tira el texto y deja de confiar en la herramienta. Si falta contenido clínico → bloque `[BLOQUE PARA JOSÉ JAVIER]` (H). *Lo único que sí se puede inventar son escenas ilustrativas cotidianas y no clínicas* (el limón; el niño que teme los exámenes por cómo se habla de ellos en casa), por ser parte del anclaje pedagógico; aun así, conservadoras.
+2. **No eliminar terminología técnica del enfoque.** Se mantiene y se ancla (D). Eliminar es tan grave como no anclar.
+3. **No reificar, no esencializar, no mentalizar.** Nunca convertir un proceso en una cosa que alguien "tiene" ("tiene apego ansioso", "es una persona ansiosa"). **Nunca "rasgo" como descriptor de conducta** (si el original lo usa para criticar a otros enfoques, se conserva esa crítica). **Nunca "cosas" por "estímulo".** Nunca "los nervios desorganizan" (mentalismo) en lugar de "cuando la activación funciona como amenaza, la ejecución se desorganiza".
+4. **Conservar los condicionales.** "puede", "suele", "tiende a" son precisión clínica, no titubeo. No pasarlos a rotundas.
+5. **No cambiar conclusiones, tesis ni datos factuales** del contexto del lector. No añadir información sobre su mundo profesional que no esté en el original (p. ej., audiciones y exámenes presenciales en conservatorios superiores: no inventar lo contrario).
+6. **Conservar los marcadores de voz** (detalle en `references/voz-del-autor.md`): "No X. Sino Y.", frases cortas rítmicas (3-7 palabras, no fusionarlas), preguntas directas, cierres con fórmula ("notar · dejar estar · volver · elegir · actuar"), viñetas escénicas ✦, firma `José Javier` en su línea, "tú" directo. **Nada de** emojis, exclamaciones enfáticas, tono coach/autoayuda, ni "uno se siente".
+7. **No reorganizar la macroestructura.** La secuencia del autor (escena → análisis → vuelta al plano cercano → cierre) y el orden de subtítulos son deliberados. Movimientos estructurales solo en una **serie** con repetición real, y siempre como propuesta validada antes de ejecutarla (E), nunca como hecho consumado.
+
+---
+
+## D. El método
+
+Cambia **el orden de presentación y la construcción de la frase**, no el contenido teórico.
+
+### Patrón pedagógico (para todo término técnico)
+**escena/experiencia concreta → explicación en lenguaje corriente → nombre técnico (negrita la 1ª vez) → uso del término en el resto del argumento.** El lector aterriza en algo que reconoce, lo entiende en palabras cotidianas, descubre que tiene nombre, y a partir de ahí el término se usa sin fricción.
+
+Ejemplo — anclar "estímulo" (Capa 1, mantener):
+> No basta con: *"El jurado es un estímulo aversivo."*
+> Anclado: *"En psicología contextual, un estímulo no es solo algo que 'te pasa'. Es cualquier cosa —un sonido, un pensamiento, la presencia de alguien, una sensación en el cuerpo— que cumple una función concreta en lo que haces. El jurado sentado frente a ti es un estímulo. La taquicardia que notas es otro. Y lo decisivo no es qué son, sino qué función cumplen en tu conducta en ese momento."*
+
+### Técnicas de prosa (Capa 2)
+1. **Desnominalizar (la de mayor rendimiento).** El problema nº1 del autor son las cadenas de sustantivos abstractos. Se traducen a verbos y sujetos concretos. Y **refuerza la voz del autor**: una frase larga nominalizada se vuelve una frase normal + un golpe corto, que es su ritmo.
+   > *"la conservación del acceso al repertorio bajo presión"* → *"si puedes aplicar lo que has ensayado cuando la presión aprieta"*
+   > *"si la generalización del ensayo se mantiene intacta"* → *"si lo que has aprendido en el ensayo sigue funcionando en el escenario"*
+2. **Partir frases largas.** Más de ~30-40 palabras o tres subordinadas → partir. Idea principal directa; lo accesorio en otra frase.
+3. **Cazar atascos invisibles.** Frases con vocabulario "normal" pero cuya abstracción/estructura impide saber qué se dice. Las más peligrosas: el adaptador las entiende y por eso no las toca. Aplicar el test del lector (B).
+   > *"qué procesos están actuando como nodos críticos en la red"* → *"qué procesos son los que más están bloqueando al músico"*
+   > *"más capturador de la conducta"* → *"más difícil de sacarse de la cabeza"*
+4. **Coser la prosa (cohesión).** Que cada frase retome algo de la anterior antes de introducir lo nuevo. Sin añadir contenido.
+5. **Acompañar, no sustituir.** Cuando un término cuesta, sinónimo accesible al lado entre comas o guiones; **no se elimina el técnico**.
+   > *"coordinada, unida, con amenaza"* · *"observar —o, como se dice en este campo, monitorizar—"* · *"en lugar de aplicar las mismas reglas para todos (enfoque nomotético), mirar cómo funciona en cada persona (enfoque idiográfico)"*
+6. **Puente conductual.** "Pensamiento" a secas suena mentalista; acompañar: *"un pensamiento evaluativo —una respuesta verbal que aparece en tu cabeza y funciona como una orden—"*.
+
+### Triangulación CBS (filtro de cada frase reescrita)
+Cada frase simplificada debe seguir respondiendo a: **¿qué hace esta variable en la conducta (función)? ¿en qué condiciones (contexto)? ¿para qué sirve?** Al hablar de función, conservar **qué y cómo** organiza la conducta, no solo qué. Si suena más clara pero ya no responde a esto, no es CBS aunque parezca mejor: rehacer. (Ejemplos de mentalismo, pérdida de análisis funcional y distorsión de RFT: `references/glosario-tecnico.md`, «Trampas CBS con ejemplos».)
+
+### Lo que SÍ se reformula sin piedad
+Tics academicistas que NO son terminología del enfoque: "articulación dialéctica", "parsimonia teórica", "nivel de análisis epistemológico", "resultar funcionalmente problemático" → prosa corriente (lista de vocabulario en el glosario). Jerga musical mal usada → la de un músico hablando con otro: "el ataque, la calidad tímbrica, la longitud de la frase" → "la articulación, la calidad del sonido, el fraseo".
+
+(Tratamiento término a término: `references/glosario-tecnico.md`.)
+
+---
+
+## E. El flujo de trabajo
+
+```
+Leer entero → Diagnóstico → [¿pausa de validación?] → Reescritura → Control de publicación → Entrega → Cierre del bucle
+```
+
+**Paso 0 — Leer el artículo entero.** No escribir todavía.
+
+**Paso 1 — Diagnóstico** (F). Siempre. Clasifica el nivel, y el nivel determina cuánto se reescribe:
+- **Limpieza menor**: se entiende bien; atascos puntuales. Intervenir solo donde hay problema real. *No se "limpia" prosa que ya se entiende.*
+- **Reescritura parcial**: buen contenido, prosa densa o secciones teóricas sin anclar. Se reescribe la prosa manteniendo la estructura.
+- **Reescritura profunda**: bloques teóricos largos sin escena, prosa académica sostenida, o (serie) repetición entre artículos. Se reescribe a fondo **dentro de la estructura existente**. Profunda NO es reorganizar a voluntad.
+
+**Pausa de validación.** Por defecto, **diagnóstico y reescritura van en una sola respuesta** (primero el diagnóstico, luego el texto). **Excepción — pausar tras el diagnóstico, proponer plan y esperar confirmación** siempre que haya decisión importante: dividir en serie/varios archivos, fusionar, recortes grandes, reescritura profunda con cambios de estructura, o cualquier decisión de calado. En la duda, pausar. Respetar siempre la orden explícita: "solo diagnostica" → parar en el paso 1; "reescribe directo" → saltar la pausa.
+
+**Paso 2 — Reescritura** según diagnóstico (y plan validado, si hubo pausa).
+
+**Paso 3 — Control de publicación** (G). Obligatorio antes de entregar.
+
+**Paso 4 — Cierre del bucle** (J). Tras entregar, pedir las correcciones del autor.
+
+### Salida en varios archivos (series)
+Si el texto es largo o un borrador con varios temas y se piden **varios archivos**, dividir es decisión importante → **pausa de validación**.
+1. **Propuesta de división** antes de reescribir: cuántos archivos, qué cubre cada uno, dónde van los cortes, título tentativo y cómo encaja la serie (qué va primero, qué hilo las une, qué no repetir). Esperar visto bueno.
+2. **Tras validar**, cada pieza como artículo independiente, con el método completo (D) y el control (G). Lo repetido se dice una vez y en las demás se remite.
+3. **Entrega**: cada artículo en su `.md` con nombre claro (`<serie>-01-<titulo>.md`), según I.
+
+**Referencia de la web para proponer cortes** (dato, no regla): las partes de las series publicadas tienen entre 1.400 y 1.900 palabras (unos 7–10 minutos de lectura); los artículos sueltos, entre 1.500 y 5.000. Cortar es reorganizar, nunca resumir: si para que quepa hay que quitar contenido, eso se propone y lo decide José Javier.
+
+La diferenciación (A) y la voz se mantienen en **todas** las piezas.
+
+---
+
+## F. La fase de diagnóstico
+
+Informe breve y concreto:
+- **Resumen del argumento** (2-3 frases).
+- **Nivel de intervención**: limpieza menor / parcial / profunda, justificado en una línea.
+- **Problemas detectados**, citando la frase real y etiquetando la capa:
+  - *(Capa 2)* frases que el primario no entiende a la primera; cadenas de sustantivos abstractos; frases de >30-40 palabras o 3 subordinadas; atascos invisibles; cohesión rota; jerga musical mal usada; tics academicistas accesorios.
+  - *(Capa 1)* terminología del enfoque que aparece sin anclar.
+- **Lo que funciona bien** y se deja intacto. Tan importante como los problemas: evita reescritura innecesaria.
+- **Diálogos**: para cada uno, ¿el paciente resiste y duda, o dice justo lo que el terapeuta necesita? ¿Puntos suspensivos-revelación repetidos? ¿Las formulaciones clínicas las dice el terapeuta (correcto) o las verbaliza el paciente como suyas (artificial)?
+- **Decisiones de intervención**, una por problema: anclar con escena / desnominalizar / partir / coser / condensar / reparar fraseo del diálogo / marcar bloque para el autor / dejar igual.
+- **Avisos objetivos** (no de estilo): incoherencias factuales, pies de serie, numeraciones, artefactos de export `.docx` (`\!`, `\<`, `\=`, palabras pegadas). Distinguir siempre corrección factual de cambio de estilo.
+- **Si es serie**: ¿repite contenido? ¿algo encaja mejor en otra pieza? ¿promete algo que no desarrolla? (Movimientos entre artículos → pausa.)
+- **Si es la nueva versión de un artículo ya publicado**: qué cambia respecto a lo publicado (`blog/<archivo>.html`) y si la URL se conserva o hace falta redirigir.
+
+---
+
+## G. Control de publicación (la fase que evita correcciones posteriores)
+
+Diferencia entre "apliqué las reglas al escribir" (se escapan cosas) y "verifiqué el texto contra las reglas antes de entregar" (publicable). **Pasada de relectura distinta de la de escritura**, con ojos de editor, sobre el texto FINAL, frase a frase. Si una frase falla cualquier control, **se corrige antes de entregar**.
+
+Para cada frase/párrafo:
+- **Legibilidad** — ¿el primario la entiende en una lectura? Sin cadenas de abstracciones, sin tres subordinadas, sin jerga sin anclar.
+- **Nominalizaciones** — ¿queda alguna "la [sustantivo] de [sustantivo]" abstracta? Desnominalizar.
+- **Terminología (Capa 1)** — cada término del enfoque anclado en su 1ª aparición (escena → llano → nombre) o ya anclado antes. **Ninguno eliminado. Ninguno suelto sin explicar.**
+- **Diferenciación** — al terminar, ¿se percibe que es psicología contextual, seria y distinta de TCC/constelaciones/dinámicas? ¿Sobreviven términos y contrastes, o se ha diluido a divulgación genérica / autoayuda / "lo mismo dicho de otra manera"? Si se diluyó, reforzar andamiaje y afilar contrastes.
+- **Función (CBS)** — cada afirmación sobre conducta conserva función + contexto + para-qué (y el "qué y cómo"). Sin mentalismo, reificación ni esencialismo. **Cero "rasgo" como descriptor de conducta. Cero "cosas" por "estímulo".**
+- **Condicionales** — "puede/suele/tiende a" intactos.
+- **Voz** — "No X. Sino Y." donde estaba; frases cortas intactas; nada de emojis/exclamaciones/coach/"uno"; ✦, cierres rítmicos, nota del autor y firma presentes.
+- **Fidelidad** — ninguna tesis nueva; **ningún contenido clínico inventado**; nada relevante eliminado sin nota en el diagnóstico; conclusiones y datos del contexto sin cambiar.
+- **Cruce con precedentes** (`references/correcciones-del-autor.md`, incluidos los nuevos) — ¿aplica alguno aquí? (p. ej. "leer"→"entender"; "desde la CBS"→"según los principios de la CBS"; veto a "rasgo"; "cosas"≠"estímulos"; términos musicales; "la interpretación en una audición" ≠ "una audición"). Aplicarlo.
+
+Tras la pasada, al final del artículo y separado por `---`, añadir un bloque corto **"Control de publicación"**: confirma la verificación, lista los precedentes aplicados y señala cualquier `[BLOQUE PARA JOSÉ JAVIER]`. Unas líneas, no la lista frase a frase.
+
+---
+
+## H. Diálogos, bloques y formato
+
+### Diálogos
+Herramienta central. Criterios: **el paciente resiste** (duda, contradice, no entiende a la primera; JJ reformula); **las formulaciones clínicas las dice JJ**, el paciente responde con lenguaje propio; los puntos suspensivos-revelación no son recurso universal; el diálogo muestra el *proceso*, no solo la conclusión.
+
+**Qué se puede y qué no:** se puede **reparar el fraseo** de una línea existente (más natural, partir frase, quitar jerga). **No se pueden inventar intercambios clínicos nuevos ni cambiar la sustancia.** Si un diálogo es artificial en lo sustancial (insight flojo, falta resistencia o proceso), no se arregla inventando: se marca como bloque para el autor.
+
+### Bloques para el autor
+```
+[BLOQUE PARA JOSÉ JAVIER]
+Qué necesito aquí: (descripción concreta)
+Longitud aprox.: (palabras)
+Tono / modelo: (referencia a otro diálogo o sección suya)
+Va justo antes: (última frase antes del bloque)
+Va justo después: (primera frase después del bloque)
+```
+
+### Formato de salida
+Markdown limpio: `##`/`###` para subtítulos; **negrita** solo en el término técnico la 1ª vez; *cursiva* solo donde el autor la usaría; párrafos separados por línea en blanco; sin inventar listas donde escribe en prosa; conservar ✦ y la nota final del autor; firma `José Javier` al final.
+
+Después del artículo, separado por `---`: primero el **Control de publicación** (G); después, si aporta, un **Informe de cambios** breve por motivo (vocabulario académico / sintaxis / anclaje de términos / diálogos reparados / contenido condensado o eliminado y por qué / bloques / lo que NO se tocó). Si solo se quiere el texto, dejar solo el control. Ninguno de los dos bloques se publica: `migracion-articulo` los quita.
+
+---
+
+## I. Dónde se guarda
+
+**El repo es público** (GitHub). Un texto adaptado no entra en el repo hasta que José Javier lo ha aprobado y se migra.
+
+- Cada `.md` adaptado se guarda en `borradores/` (la carpeta está en `.gitignore`: no se sube) y se entrega a Pablo como archivo o documento para que lo revise José Javier. Si el trabajo es largo, entregar cada pieza en cuanto esté lista.
+- El original de José Javier tampoco se sube al repo.
+- Lo que sí se sube son las correcciones convertidas en precedentes (J): son criterio de estilo, no texto del artículo.
+
+---
+
+## J. Cómo crece el sistema (cierre del bucle)
+
+Las referencias aprenden con cada artículo. **Al terminar cada entrega, Claude (no el usuario) pide las correcciones**, con una fórmula como:
+
+> "Cuando José Javier revise esto, dime qué ha cambiado (la frase original suya, mi versión y la suya corregida). Lo guardo como precedente para que la próxima vez no se repita."
+
+**Cuando lleguen las correcciones**, Claude:
+1. Las convierte en uno o varios **precedentes numerados** y los añade al final de `references/correcciones-del-autor.md` (sección «Nuevos precedentes»), siguiendo la numeración, en este formato:
+   ```
+   ### N. [tema breve] (artículo, fecha)
+   Original del autor: "…". Versión entregada: "…". Corrección del autor: "…".
+   Patrón reutilizable: (la regla general que se extrae, si la hay).
+   ```
+2. Si la corrección afecta a un término concreto, **actualiza también `references/glosario-tecnico.md`**; si afecta a la voz, `references/voz-del-autor.md`. Que no queden contradicciones entre los archivos.
+3. Lo sube en una rama y una PR con descripción en español (puede ir en la misma PR que el artículo). Nunca directo a `main`. Si no hay acceso al repo en ese momento, entrega el texto exacto que hay que añadir.
+
+No hay archivos con fecha que guardar fuera del repo: la última versión es siempre la de `main`. (El antiguo `adaptacion-maestro-AAAA-MM-DD.md` queda sustituido por esta skill.)
+
+---
+
+## Cuando se pidan variaciones
+
+- **"Más accesible todavía"**: revisar si se puede sin violar reglas duras (C).
+- **"Más corto"**: preguntar qué recortar; no resumir por cuenta propia.
+- **"Hazlo tuyo / más ameno"**: rechazar — se preserva la voz del autor.
+- **"Añade ejemplos"**: uno o dos, conservadores, ilustrativos y no clínicos.
+- **"Solo diagnostica"**: parar en el paso 1.
+- **"Fusiona estos dos"**: diagnosticar ambos, identificar lo repetido, proponer estructura, **pausar y validar**, reescribir.
+- **"Hazme varios archivos / una serie"**: activar "Salida en varios archivos" (E) — proponer división, **pausar y validar**, producir cada pieza con su control.

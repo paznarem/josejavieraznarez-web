@@ -1,0 +1,216 @@
+# Glosario técnico — cómo tratar cada término
+
+Esta guía indica, para los términos más frecuentes en los artículos de José Javier, cómo presentarlos al adaptar para blog. El criterio general es: **los términos se mantienen**, porque son lo que identifica el enfoque del autor (psicología contextual desde ACT, CBS, RFT y PBT, versión 2026, sin reificaciones). La accesibilidad se consigue con el orden de presentación, no eliminando la terminología.
+
+**Patrón pedagógico estándar para introducir un término técnico:**
+
+1. Una escena breve o experiencia reconocible que lo ancle en algo concreto.
+2. La explicación en lenguaje corriente, directa y sin rodeos.
+3. El nombre técnico (en **negrita** la primera vez).
+4. El uso del término con naturalidad en el resto del argumento.
+
+Este orden es lo que convierte un concepto técnico en una herramienta de comprensión para el lector en vez de en una barrera.
+
+## Siglas y marcos teóricos
+
+Las siglas principales identifican el enfoque y **se mantienen**. La primera aparición lleva el nombre completo. A partir de ahí se puede usar la sigla o la paráfrasis ("este enfoque", "la psicología contextual") de forma alternada.
+
+| Sigla | Nombre completo | Tratamiento |
+|---|---|---|
+| **ACT** | Terapia de Aceptación y Compromiso | SE MANTIENE. Primera vez: nombre completo + sigla entre paréntesis. Luego cualquiera de las dos. Es el marco que organiza la mayoría de los artículos del autor; si aparece en el texto, aparece en la versión adaptada. |
+| **CBS** | Ciencia Conductual Contextual | SE MANTIENE cuando el autor la cita como marco de origen. Explicación breve útil la primera vez: "un enfoque dentro de la psicología científica que estudia el comportamiento humano siempre en relación con el contexto en que ocurre". |
+| **RFT** | Teoría de los Marcos Relacionales | SE MANTIENE cuando aparece. Es la base teórica de ACT y de cómo el autor entiende el lenguaje y el aprendizaje. Requiere anclaje previo: antes de nombrarla, una escena que muestre cómo una palabra puede evocar una emoción entera, cómo una idea se conecta con otras ideas sin que lo elijamos, etc. Explicación breve: "teoría que estudia cómo aprendemos a conectar palabras, ideas y experiencias entre sí, y cómo esas conexiones nos afectan aunque no las hayamos vivido directamente". |
+| **PBT** | Terapia Basada en Procesos | SE MANTIENE cuando el autor la cita. Explicación útil: "un enfoque que, en lugar de aplicar un protocolo general según el diagnóstico, interviene sobre los procesos psicológicos concretos que mantienen el problema en esta persona y en este momento". |
+| **EEMM** | Modelo Evolutivo Extendido | Se mantiene si aparece en el artículo (sobre todo en los que hablan de crianza y colecho). Explicación: "un marco que entiende el comportamiento humano teniendo en cuenta que ha sido moldeado a la vez por la evolución biológica, por la historia cultural y por la historia personal de cada uno". |
+| **CCF** | Crianza Contextual Funcional | SE MANTIENE siempre. Es el nombre del enfoque propio del autor para la serie de crianza. |
+| **MPA** | Music Performance Anxiety / Ansiedad de Rendimiento Musical | Se usa el nombre en español la primera vez. La sigla en inglés (MPA) puede aparecer entre paréntesis si el autor la usa, pero no es imprescindible. |
+| **TCC** | Terapia Cognitivo-Conductual | Se mantiene. Conocida fuera de la psicología. El autor a menudo la menciona para contrastar con su enfoque. |
+| **DSM / CIE** | Manuales diagnósticos internacionales | Se mantienen tal cual. No requieren explicación. |
+
+**Regla práctica**: si una sigla aparece una sola vez y de forma decorativa (no añade al argumento), se puede sustituir por "este enfoque" o "desde la psicología contextual". Pero si el autor la usa para diferenciar su forma de trabajar de otras, la sigla **es parte del argumento** y se mantiene.
+
+## Conceptos nucleares de ACT (se mantienen, no se sustituyen)
+
+### Flexibilidad psicológica
+Nunca se traduce. Es el concepto central. Explicación típica la primera vez: *"la capacidad de mantener o cambiar lo que hacemos en función de lo que nos importa, incluso cuando aparecen pensamientos, emociones o sensaciones difíciles"*. Variar la formulación según contexto, pero nunca reducirla a "ser flexible" o "adaptarse", que pierden el sentido técnico.
+
+### Valores
+En ACT, un **valor** NO es una preferencia ("me gusta la música") ni una meta ("quiero aprobar el máster"). Es una **dirección de acción elegida** que da sentido a lo que haces. Cuando aparece el término, se mantiene y se explica la primera vez, distinguiéndolo explícitamente de **meta** (resultado concreto) y **acción comprometida** (lo que haces ahora en esa dirección).
+
+Trampa frecuente: convertir "valores" en "cosas que te importan" genéricamente. Pierde la operatividad. Mejor: *"direcciones que tú eliges para tu vida y que siguen teniendo sentido aunque no obtengas el resultado"*.
+
+### Acción comprometida
+Se mantiene. Explicación: la conducta concreta que haces en la dirección de tus valores, ahora, incluso cuando aparece malestar.
+
+### Aceptación (en sentido ACT)
+Ojo: NO es "resignarse" ni "aguantar". En ACT, aceptación es **hacer sitio de forma activa** a la experiencia interna sin gastar energía en eliminarla, para poder dedicarla a lo que importa. Se mantiene el término y se explica la primera vez, contrastándolo con resignación y con tolerancia (que es aguantar esperando que pase).
+
+### Defusión / fusión cognitiva
+**Fusión**: cuando los pensamientos actúan sobre nosotros como órdenes automáticas, como si fueran la realidad.
+**Defusión**: notar que un pensamiento es un pensamiento, introduciendo una pequeña distancia entre pensarlo y obedecerlo.
+
+Ambos términos suelen aparecer. Se explican la primera vez y se mantienen. Formulación típica de José Javier: *"estoy teniendo el pensamiento de que no puedo"* (eso es defusión aplicada).
+
+### Yo como contexto / yo como observador
+Concepto ACT. Suele explicarse en el propio texto de José Javier con frases como *"la perspectiva desde la que ocurre todo"*. Se mantiene su formulación.
+
+### Contacto con el momento presente
+Se mantiene. Es uno de los seis procesos nucleares de ACT.
+
+### Desesperanza creativa
+Término técnico y poético al mismo tiempo. Se mantiene siempre. José Javier suele explicarlo en el propio texto.
+
+## Conceptos conductuales y de RFT (se mantienen, se explican con anclaje)
+
+Todos estos conceptos **se mantienen con su nombre técnico** porque son parte del ADN del enfoque. La accesibilidad viene del patrón pedagógico: escena → explicación llana → nombre técnico → uso en el resto del argumento.
+
+### Estímulo (unidad funcional)
+Concepto central de CBS/CBA. **No se sustituye por "cosas".** "Estímulo" es la unidad funcional en contingencias: cualquier evento (interno o externo) que cumple una función en la conducta. Anclaje posible: *"en psicología contextual, un estímulo no es solo algo que 'te pasa'. Es cualquier cosa —un sonido, un pensamiento, la presencia de una persona, una sensación en el cuerpo— que cumple una función concreta en lo que haces. El jurado sentado frente a ti es un estímulo. La taquicardia que notas es otro. Y lo decisivo no es qué son, sino qué función cumplen en tu conducta en ese momento"*. A partir de ahí el término se puede usar con naturalidad. **NUNCA sustituir "estímulo" por "cosas"**: pierde el eje analítico del enfoque.
+
+### Estímulo aversivo condicionado
+Cuando un estímulo adquiere función de amenaza por aprendizaje, no por contacto directo. Se mantiene el concepto completo (estímulo + aversividad + condicionamiento). Formulación accesible preferida por el autor: *"una señal que el cuerpo aprende como amenaza dentro de esa red de significados"*. Esta formulación conserva: aprendizaje conductual + función de amenaza + red relacional.
+
+### Contingencias de reforzamiento
+Concepto: una conducta se mantiene o se apaga según las consecuencias que tiene en su contexto. Anclaje posible: *"cuando una respuesta del bebé es atendida de forma consistente, esa respuesta tiende a consolidarse; cuando no es atendida, tiende a apagarse. Es un aprendizaje básico. A este mecanismo se le llama contingencia de reforzamiento: la relación entre lo que la persona hace y lo que ocurre después"*. Después se puede usar el término con naturalidad.
+
+### Estímulo discriminativo
+Algo presente en el contexto que señala que cierta conducta va a tener cierta consecuencia. Anclaje posible: *"el niño aprende, por ejemplo, que cuando su cuidador está de buen humor es más fácil pedir ayuda con los deberes. El estado de ánimo del adulto funciona aquí como una señal que le indica que cierta conducta va a obtener cierta respuesta. En términos técnicos, esto se llama estímulo discriminativo"*. Luego se puede volver a usar.
+
+### Función / topografía
+Distinción clave y uno de los pilares del enfoque del autor. **No se elimina, es un concepto central.** Anclaje posible: *"dos niños pueden llorar de forma muy parecida por fuera. Uno llora porque está triste, otro porque está cansado, otro para evitar una tarea. El llanto (la forma que tiene la conducta, o topografía) es el mismo; lo que hace ese llanto en la vida del niño (su función) es completamente distinto. Este enfoque se fija siempre en la función, no en la forma"*. A partir de ahí el contraste **proceso/categoría** y **función/topografía** es operativo para el lector.
+
+### Marcos relacionales
+Concepto central de RFT. Se mantiene con su nombre. Anclaje posible: *"piensa en lo que te ocurre al oír la palabra 'limón'. Puede que se te haga la boca agua, o que recuerdes un sabor. Nadie te ha puesto un limón delante, pero tu cuerpo responde casi como si lo tuviera. Eso ocurre porque tu mente ha aprendido a conectar la palabra con la experiencia. Esa red de conexiones entre palabras, ideas y experiencias es lo que se llama marcos relacionales"*. Una vez anclado, el término se puede usar con normalidad.
+
+### Marcos relacionales deícticos (YO-TÚ, AQUÍ-ALLÍ, AHORA-ENTONCES)
+De los más densos. Se mantienen cuando el autor los usa como argumento (frecuente en los artículos de crianza y colecho). Anclaje posible: *"hay un momento muy concreto en el desarrollo del bebé en el que empieza a distinguir lo que le ocurre a él de lo que le ocurre al otro; lo que pasa aquí de lo que pasa allí; lo que está pasando ahora de lo que pasó antes o va a pasar después. Estas distinciones —entre yo y tú, entre aquí y allí, entre ahora y entonces— son la base sobre la que se construye buena parte de la vida mental del niño. Son lo que en este enfoque llamamos marcos relacionales deícticos"*. Luego se puede usar el término tal cual.
+
+### Derivación / transferencia de funciones
+Muy técnico pero conservable con buen anclaje. Ejemplo: *"un niño que nunca ha tenido una experiencia directamente mala con los exámenes puede, sin embargo, llegar a temerles profundamente solo por cómo su familia habla de ellos en casa. Ha aprendido a temerles sin haber vivido ninguno. A este fenómeno —una palabra o una idea adquiere el mismo efecto emocional que la experiencia a la que se asocia, sin que hayamos vivido esa experiencia— se le llama transferencia de funciones"*.
+
+### Condicionamiento (clásico / operante)
+Se mantiene el nombre. El autor suele darlo por conocido y el ejemplo de Pavlov es suficiente anclaje si hace falta.
+
+### Exposición (en sentido clínico)
+Se mantiene el nombre. Anclaje mínimo: *"exponerse de forma gradual a lo que la persona evita, para que la respuesta automática de alarma se vaya desactivando"*.
+
+### Co-regulación
+Se mantiene. Anclaje: *"cuando un bebé llora, no puede calmarse solo. Se calma porque el adulto que lo sostiene le presta, momentáneamente, su propia calma: su respiración, su voz, su cuerpo regulado. Con el tiempo, el niño va aprendiendo a hacer eso por sí mismo. Pero primero lo aprende con otro. A ese aprendizaje lo llamamos co-regulación"*.
+
+### Ventana de tolerancia
+Se mantiene. Anclaje: *"hay un rango de activación emocional dentro del cual uno puede seguir pensando, sintiendo y actuando con claridad. Fuera de ese rango —por encima, cuando uno se desborda; por debajo, cuando uno se apaga— eso ya no ocurre. A ese rango se le llama ventana de tolerancia"*.
+
+### Reglas (reglas verbales)
+Concepto central que el autor usa a menudo. Se mantiene con su nombre técnico. Anclaje: *"los seres humanos nos movemos en buena medida siguiendo reglas verbales: frases que hemos aprendido y que organizan lo que hacemos, a veces sin que nos demos cuenta. 'Si no estoy seguro, mejor no lo intento'. 'Los hombres no lloran'. 'Si me enfado, estropeo las cosas'. Unas reglas nos facilitan la vida; otras la limitan"*. Después el término "reglas" se puede usar con normalidad.
+
+### Activación (en sentido técnico)
+Se mantiene. No es sinónimo de "nervios" ni de "ansiedad": es un término más preciso que incluye la respuesta fisiológica de alerta. Anclaje: *"lo que llamamos 'activación' es todo lo que pasa en tu cuerpo cuando algo relevante ocurre: se acelera el pulso, cambia la respiración, la atención se estrecha. No es lo mismo que ansiedad. Es el estado fisiológico que puede leerse como ansiedad, como excitación, como alerta, dependiendo del contexto"*.
+
+### Repertorio
+Se mantiene. Tiene el doble sentido de repertorio de conductas disponibles. Anclaje: *"el conjunto de respuestas que una persona tiene a su disposición en un momento dado. No lo que sabe hacer en abstracto, sino lo que de verdad puede hacer cuando la situación aprieta"*.
+
+### Reificación / no reificar
+**Importante para este autor.** Aparece a veces explícitamente, a veces como advertencia implícita. Significa tratar un proceso como si fuera una cosa fija que la persona tiene ("tiene un apego ansioso", "tiene baja tolerancia a la frustración"). El autor evita cuidadosamente reificar, y esa advertencia hay que preservarla. Anclaje: *"estos no son rasgos que la persona tiene como quien tiene el pelo castaño. Son procesos que ocurren, y que cambian según el contexto, la historia y el momento. Hablar de ellos como si fueran cosas fijas que alguien 'es' distorsiona lo que de verdad está pasando. Por eso desde este enfoque se habla siempre de procesos, no de cualidades"*.
+
+### Monitorizar
+Se mantiene. Se introduce asimilándolo con "observar" la primera vez: *"observar —o, en términos más precisos, monitorizar— los cambios conductuales"*. El autor considera que el lector puede incorporar este término si se le presenta bien. No eliminarlo.
+
+### Nomotético / idiográfico
+Se mantienen ambos. La distinción nomotético (reglas generales para todos) vs. idiográfico (análisis funcional de cada persona) es clave en PBT. Formulación preferida por el autor: *"en lugar de aplicar reglas generales para todos (nomotético), mirar cómo funciona en cada persona (idiográfico)"*. No eliminar "nomotético" aunque sea técnico: la oposición entre los dos términos es operativa y el lector la necesita.
+
+### Esencialismo / anti-esencialismo
+Relacionado con reificación pero distinto. Esencialismo es atribuir la conducta a entidades estables internas ("es un rasgo", "es un tipo de persona"). En CBS/PBT, la conducta se describe como **patrones funcionales contextuales**: patrones aprendidos que aparecen en determinados contextos y que pueden cambiar. **NUNCA usar "rasgo" como descriptor de conducta en los artículos de José Javier.** Si el original usa "rasgo" críticamente (para señalar que otros enfoques hablan de rasgos), se conserva la crítica. Pero la adaptación nunca introduce "rasgo" por su cuenta.
+
+## Conceptos de crianza y apego
+
+### Estilos parentales (autoritativo / autoritario / permisivo / negligente)
+José Javier los usa críticamente: los menciona para **proponer un marco distinto** (el de procesos, no categorías). Se mantienen tal cual, incluyendo su contextualización crítica.
+
+### Apego (seguro / ansioso / evitativo / desorganizado)
+Se mantienen. Son nomenclatura clínica estándar.
+
+### Crianza respetuosa / consciente / con apego
+Términos de moda. José Javier los trata también con cautela crítica. **Se mantiene su posicionamiento**: no se suaviza ni se endurece. Si él dice que operan en el nivel de la categoría y no del proceso, la versión adaptada lo dice igual, con esas palabras u otras equivalentes, pero sin perder el sentido crítico.
+
+## Términos musicales (artículos sobre audición)
+
+### Ansiedad de rendimiento musical (MPA)
+Se traduce en primera aparición como "la ansiedad que aparece específicamente en situaciones de interpretación ante otros".
+
+### Repertorio
+Se mantiene, porque en estos artículos tiene doble sentido: el repertorio musical aprendido y el "repertorio conductual" (las respuestas que la persona tiene disponibles). Muchas veces José Javier juega con esa polisemia; hay que dejarla.
+
+### Audición / tribunal / jurado
+Términos concretos del mundo del músico, no se traducen.
+
+## Trampas frecuentes al adaptar
+
+1. **Perder el "puede" / "suele"**. Los condicionales son matices clínicos importantes. Nunca se convierten en afirmaciones rotundas.
+2. **Reemplazar "flexibilidad psicológica" por "resiliencia"**. No son lo mismo. La resiliencia evoca volver al estado anterior tras una dificultad; la flexibilidad psicológica es algo distinto y más preciso.
+3. **Traducir "valores" como "lo que te hace feliz"**. Error. Un valor puede sostenerse aunque no te haga feliz.
+4. **Reducir "aceptación" a "aceptar las cosas como son"**. En ACT, aceptación es una acción activa, no pasiva; y es hacia la experiencia interna, no hacia las circunstancias externas.
+5. **Convertir el enfoque crítico en descriptivo**. Cuando José Javier critica las categorías diagnósticas o los estilos de crianza, la versión adaptada **mantiene la crítica**. No la convierte en descripción neutra "por equidistancia".
+6. **Resolver ambigüedades intencionales**. A veces el autor deja deliberadamente dos lecturas abiertas (clínica y cotidiana). Respetar esa doble lectura es parte del trabajo.
+7. **Eliminar terminología técnica "para hacerlo más accesible"**. La accesibilidad no viene de eliminar los términos. Viene de introducirlos bien (escena → explicación llana → nombre). Si un concepto del enfoque se elimina, el artículo pierde capacidad de sostener su argumento y deja de ser reconocible como psicología contextual. Mantener los términos y anclarlos.
+8. **Diluir el marco teórico**. El lector debe poder reconocer, aunque sea implícitamente, que esto viene de un enfoque concreto (psicología contextual desde ACT, CBS, RFT y PBT, actualizada y sin reificaciones). Si al terminar la lectura ese ADN no es perceptible, falta trabajo. La nota final del autor ("este texto describe la forma de trabajar de...") es parte importante de ese reconocimiento.
+9. **Reificar sin darse cuenta**. Trampa frecuente al simplificar: convertir un proceso ("la flexibilidad psicológica se ejerce") en una cualidad fija ("la gente con flexibilidad psicológica"), o un momento funcional ("en ese momento la ansiedad organiza la conducta") en un rasgo ("esta persona es ansiosa"). El autor cuida esto con precisión y hay que preservarlo. Revisar cada sustantivo abstracto para comprobar que no se ha convertido en una cosa que alguien "tiene".
+
+## Trampas CBS con ejemplos
+
+*(Rescatado el 9-12-2026 de la primera versión de la skill, que tenía estos ejemplos más detallados.)*
+
+**Trampa 1 — Mentalismo encubierto.** Atribuir causalidad a entidades internas ("los nervios desorganizan", "el cuerpo asocia", "la mente produce"). En CBS/CBA, la conducta no la causan cosas internas; la organiza la función de la activación en contexto. La activación no "hace" nada por sí sola: lo que importa es qué función cumple en ese contexto y cómo organiza la conducta.
+
+- ❌ "los nervios desorganizan" → ✅ "cuando la activación funciona como amenaza, la ejecución se desorganiza"
+- ❌ "el cuerpo asocia" → ✅ "esas situaciones empiezan a provocar activación"
+- ❌ "la mente genera" → ✅ "aparecen pensamientos que funcionan como..."
+- ❌ "un cuerpo desactivado" → ✅ "un nivel bajo de activación" (en CBS no se trabaja "cuerpo" como entidad separada, sino organismo)
+
+El test: ¿la frase sugiere que algo interno CAUSA la conducta? Si sí, es mentalismo. Reformular para que describa la FUNCIÓN de esa variable en contexto.
+
+**Trampa 2 — Pérdida de análisis funcional.** Sustituir palabras que describen función por palabras genéricas. Cada vez que se quita "funcional", "función", "funcionalmente" o se sustituye por una palabra más llana que pierde ese eje, se borra el ADN del enfoque.
+
+- ❌ "problemática" → ✅ "interfiere con lo que el músico necesita hacer" (la función, no el juicio)
+- ❌ "de verdad" → ✅ "en condiciones reales de ejecución" o "en la práctica" (la función real, no un intensificador)
+- ❌ "algo previo" → ✅ "condiciones previas que cambian cómo responde" (la función del antecedente)
+- ❌ "situación concreta" → ✅ "situación donde está siendo evaluado" (la función evaluativa del contexto)
+- ❌ "idea bonita" → ✅ "idea que no guía lo que hace" (la función —o la ausencia de función— de esa idea)
+- ❌ "algo concreto" → ✅ "una referencia clara para actuar" (la función operativa)
+- ❌ "relación dañina" → ✅ "relación que interfiere con la ejecución" (función, no juicio moral)
+
+El test: ¿la frase dice QUÉ HACE esta variable en la conducta? Si solo dice que "existe" o que "es problemática" sin decir cómo interfiere, ha perdido el análisis funcional.
+
+**Trampa 3 — Distorsión de RFT.** El lenguaje no es "solo palabras": es un modulador de conducta. Cada simplificación que borra esa función del lenguaje rompe la lógica del artículo.
+
+- ❌ "no es de palabras" → ✅ "no depende solo de lo que se dice, sino de cómo influye en lo que se hace"
+- ❌ "no es de pensamiento, es de función" → ✅ "no es solo lo que se piensa, sino cómo eso influye en lo que se hace"
+- ❌ "la sombra de la audición futura" → ✅ "cómo lo que anticipa sobre la audición cambia lo que hace ahora" (metáfora literaria ≠ metáfora contextual; la literaria rompe la precisión de RFT)
+
+El test: ¿la frase conserva el papel del lenguaje como modulador de conducta? Si lo reduce a "solo pensamiento" o a "solo palabras", es distorsión de RFT.
+
+**Otros errores del enfoque:**
+
+- ❌ "pensamientos más positivos" → es TCC clásica (cambio de contenido), NO CBS (cambio de función). En ACT/PBT no se buscan pensamientos "mejores", se busca otra forma de relacionarse con los pensamientos. ✅ "otra forma de relacionarse con los pensamientos", "formas de relacionarse con los pensamientos que no interfieran en la ejecución"
+- ❌ "regulación de las emociones" → ambiguo, desliza el control emocional como objetivo. En ACT/PBT no es regular para reducir, sino cambiar la relación funcional con lo que se siente. ✅ "relacionarse de otra forma con lo que se siente", "dejar de responder automáticamente a la emoción"
+- ❌ "cómo el músico se siente" (sin más) → pierde la función de la experiencia. ✅ "cómo el músico se siente y cómo responde a eso que siente"
+- ❌ "pensados para llegar" → impreciso funcionalmente. ✅ "organizados para llegar a ese punto"
+- ❌ "los tratamientos más conocidos para la ansiedad en músicos" (sin más) → queda descriptivo, no analítico. ✅ "los tratamientos más conocidos para la ansiedad en músicos, centrados en reducir lo que se siente"
+- ❌ "respuesta al contexto presente" → demasiado genérico. ✅ "respuesta que depende de lo que está ocurriendo en ese momento"
+
+**Comprobación de cada sustitución:**
+
+1. ¿He introducido causalidad interna donde el original describía función en contexto? → Mentalismo. Rehacer.
+2. ¿He perdido "función" o "funcional" sin poner algo que conserve ese eje? → Pérdida de análisis funcional. Rehacer.
+3. ¿He reducido el papel del lenguaje a "solo pensamiento" o "solo palabras"? → Distorsión de RFT. Rehacer.
+4. ¿He puesto un juicio moral ("dañina", "problemática") donde el original describía interferencia funcional? → Rehacer con lenguaje funcional.
+5. ¿He puesto un intensificador genérico ("de verdad", "concreto", "bonito") donde el original tenía un descriptor funcional? → Rehacer con un descriptor funcional accesible.
+
+## Vocabulario académico que se reformula (no es terminología del enfoque)
+
+Palabras de ensayo o de manual que el lector primario no maneja. Se cambian por prosa corriente:
+
+- Ostentar, suscitar, emerger (en usos abstractos), configurar, articular, constituir, operar (en abstracto), resultar (salvo en "resulta que"), manifestar, abordar, discernir, dilucidar, concernir, contemplar, devenir.
+- "Por consiguiente", "asimismo", "en aras de", "en cuanto a", "en tanto que", "con independencia de" (cuando "al margen de" funciona), "a efectos de", "en última instancia", "en torno a" (cuando "sobre" o "alrededor de" funciona).
+- Tipología, dimensión (como eje de análisis), correlación, parsimonia, epistemológico, meramente, subyacente, acumulativo.
+
+Ojo: "función" y "funcional" **no** están en esta lista. Son vocabulario del enfoque (Trampa 2).

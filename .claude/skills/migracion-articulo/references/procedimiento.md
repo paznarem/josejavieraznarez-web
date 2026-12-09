@@ -1,0 +1,171 @@
+# Procedimiento de migración — v5 (9-12-2026)
+
+Sustituye al «Prompt de migración v4 (post-auditoría UX + i18n)». Lo que cambia respecto a la v4: el modo oscuro ya no va en cada artículo (lo hace `js/tema.js`, desde el PR #7); los estilos y scripts comunes están en `css/comun.css` y `js/comun.js`; hay imagen al compartir, sitemap y navegación automática; cubre artículos nuevos y series, no solo reescrituras; y todo va por rama y PR.
+
+---
+
+## Paso 0 — Comprobar la entrada
+
+Recibes:
+1. El texto aprobado, en Markdown (normalmente en `borradores/`, que no se sube al repo).
+2. El archivo de destino: uno que ya existe en `blog/` (reescritura), uno nuevo (`blog/<slug>.html`) o varios (serie).
+
+Antes de tocar nada:
+- **Parar si** quedan «Control de publicación», «Informe de cambios» o algún `[BLOQUE PARA JOSÉ JAVIER]`. Los dos primeros se quitan; el bloque lo tiene que rellenar José Javier.
+- **No se corrige el contenido.** Si ves una errata, una frase rota o algo que parece un error de fondo, se apunta para el informe final y se pregunta. La única excepción son artefactos de exportación evidentes (`\!`, `\<`, `\=`, palabras pegadas): se limpian y se dice.
+- **Rama** desde `main` actualizado: `git checkout main && git pull && git checkout -b <rama>`.
+- **Slug** (artículo nuevo): minúsculas, sin tildes ni eñes, palabras separadas por guiones, corto. Series: `<serie>-1.html`, `<serie>-2.html`… como `colecho-1.html`.
+
+---
+
+## Paso 1 — Leer la plantilla
+
+`blog-template.html` es la **fuente de verdad** para todo lo que no es el texto: `<head>`, CSS, bloques de diseño, scripts, nav, pie. Si un artículo antiguo difiere de la plantilla, manda la plantilla.
+
+La plantilla lleva comentarios de instrucciones (el bloque largo del principio del `<head>` y los ejemplos de bloques del cuerpo) y marcadores `{{TITULO}}`, `{{DESCRIPCION}}`, `{{CONTENIDO}}`… Léelos. En el archivo final no queda ningún marcador `{{…}}` ni ningún comentario de instrucciones; los rótulos cortos como `<!-- NAV -->` pueden quedarse, como en los artículos publicados.
+
+Lo que ya resuelven archivos comunes y **no se escribe en cada artículo**:
+- `js/tema.js` (en el `<head>`): apariencia Automático/Claro/Oscuro. Nada de `if(localStorage.getItem('dark-mode')==='true')…` ni del antiguo «script dark mode (localStorage toggle)». Las reglas CSS `html.dark-mode` y `body.dark-mode` de la plantilla sí se quedan: son los colores del modo oscuro.
+- `css/comun.css` y `js/comun.js`: botón flotante de WhatsApp, eventos de contacto de GA4 y el enlace «Cookies» del pie.
+- Se enlazan con `?v=<huella>`. Cópialos tal cual de la plantilla. Si la plantilla y un artículo tienen huellas distintas, `python3 herramientas/version-recursos.py` las pone al día en todo el sitio.
+
+---
+
+## Paso 2A — Artículo que ya existe (reescritura)
+
+Se cambia **solo el cuerpo**: lo que hay entre `<article class="article-body">` y la firma. No queda nada del texto antiguo: ni párrafos, ni `<hr>`, ni separadores.
+
+Se conserva todo lo demás: `<head>` (GA con consentimiento, meta, canónica, hreflang, og, ld+json, fuentes), nav, cabecera (categoría, insignia e índice de serie, H1, autor y tiempo de lectura), «Volver al blog», navegación de la serie, barra de compartir, CTA, relacionados, pie, flotantes, aviso de cookies y scripts.
+
+Cambian además, solo si el texto aprobado los cambia: el título (H1, `<title>`, `og:title`, `headline` del ld+json y la tarjeta de `blog/index.html`), la descripción (`meta description`, `og:description`, ld+json y la tarjeta) y el tiempo de lectura. Un título nuevo pide imagen nueva al compartir (Paso 5).
+
+Si el artículo está desfasado respecto a la plantilla (le falta `tema.js`, `comun.css`/`comun.js`, el `footer-colegiado` o el aviso de cookies, o aún lleva el script antiguo del modo oscuro), se toma esa parte de la plantilla. Se avisa en el informe.
+
+## Paso 2B — Artículo nuevo
+
+Copia `blog-template.html` a `blog/<slug>.html` y rellena:
+
+- `<html lang="es">`.
+- `<title>`: `<Título> — José Javier Aznárez | Psicólogo Contextual`.
+- `meta description` y `og:description`: una o dos frases, con las palabras que buscaría el lector.
+- Canónica y hreflang, como en `blog/colecho-1.html`:
+  ```html
+  <link rel="canonical" href="https://www.josejavieraznarez.com/blog/<slug>.html">
+  <link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/<slug>.html">
+  <link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/<slug>.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/<slug>.html">
+  ```
+  La línea `hreflang="en"` solo si se publica también la versión inglesa en la misma PR (lo normal, porque se encadena la traducción). Si no, se quita y la añade la traducción cuando llegue.
+- `og:title` y el ld+json (`headline`, `description` y, si es serie, `isPartOf` como en `blog/colecho-1.html`). `og:image` y `og:image:alt` los pone la herramienta del Paso 5. (Ningún artículo lleva todavía `og:url` ni fechas en el ld+json: los añadirá para todo el sitio la fase técnica de la revisión de presencia. No los pongas sueltos en uno.)
+- Categoría (`article-category`): una de las del blog, **Crianza y familia**, **Música y miedo escénico** o **Vida cotidiana**. Si no encaja ninguna, preguntar.
+- Tiempo de lectura en `article-meta` («N min de lectura», a unas 200 palabras por minuto; el script de la página lo afina). Los artículos no muestran fecha.
+- Relacionados: tres artículos del blog de la misma serie o del mismo tema, con su categoría y título reales.
+- El selector de idioma «EN» del menú, solo si hay versión inglesa (lo añade la traducción).
+- **Tarjeta en `blog/index.html`**, con el formato de las demás (`blog-card` con categoría, título, extracto y «Leer →»), en su categoría. El orden de las tarjetas es el que usa `update-nav.js` para anterior y siguiente.
+
+## Paso 2C — Serie
+
+Cada parte es un artículo (2A o 2B) y además lleva, como `blog/colecho-*.html`:
+- `series-badge`: `Serie: <Nombre> · Artículo N de M`.
+- `series-index`: el desplegable con todas las partes y la actual marcada (`series-index-current`).
+- Al final, el bloque `article-nav series-transition` (anterior y siguiente) **o** `series-nav-bar`, nunca los dos.
+- Relacionados: las otras partes de la serie.
+- En `blog/index.html`, una tarjeta de serie (`series-card`) con su lista de partes, en vez de una tarjeta por parte. Copia el formato de las existentes.
+- Si una serie sustituye a un artículo publicado, la URL antigua no se borra sin más: se propone a Pablo qué hacer (redirigir a la parte 1 o convertirla en la parte 1).
+
+---
+
+## Paso 3 — Maquetar el cuerpo
+
+Bloques de diseño de la plantilla según lo que hace cada párrafo:
+
+| Bloque | Uso |
+|---|---|
+| `.article-intro` | Primer párrafo si funciona como entrada (itálica con borde) |
+| `.infobox` | Afirmaciones clave, principios centrales, definiciones |
+| `.emotional-block` | Síntesis dirigidas al lector, momentos de reconexión personal |
+| `.dialog-block` | Diálogos terapeuta/paciente |
+| `.scenario-block` | Escenas cotidianas o de consulta (las ✦ del autor) |
+| `.practice-block` | Ejercicios, instrucciones prácticas |
+| `.closing-block` | Cierre final con tono solemne |
+| `.collapsible-note` | Ampliaciones técnicas opcionales |
+| `.case-box` | Casos clínicos |
+| `h2` / `h3` | Subtítulos de sección |
+
+- Elige el bloque que mejor sirve al tono y la función del párrafo. Ningún artículo es solo párrafos planos: lo normal son **al menos 3 bloques distintos**. Pero los bloques son presentación: **no se inventa texto para llenarlos**, no se parte ni se mueve contenido y no se convierte prosa en listas.
+- Solo un H1 (el de la cabecera); en el cuerpo, `h2` y `h3`.
+- **Negrita** y *cursiva* donde las puso el Markdown, nada más.
+- La nota final del autor y el «Si quieres ir más lejos» se conservan.
+- Firma, siempre la última línea del cuerpo, sin `style=""` ni `<hr>` antes:
+  ```html
+  <p class="article-signature">José Javier</p>
+  ```
+- Si el artículo usa un bloque cuyo CSS no está en la página, se copia de la plantilla (también su versión `body.dark-mode`, que ya viene allí).
+
+## Paso 4 — Enlaces internos
+
+Si el texto antiguo tenía enlaces a otras páginas del sitio:
+1. Recolócalos en el texto nuevo cuando el concepto aparezca en una frase equivalente.
+2. Si el concepto ya no aparece, quita el enlace.
+3. Al final, lista los enlaces que no hayas podido recolocar.
+
+Los enlaces entre artículos son relativos (`colecho-2.html`); a las páginas principales, `../como-trabajo.html`, etc.
+
+---
+
+## Paso 5 — Herramientas del repo
+
+Desde la raíz del repo, en este orden:
+
+```bash
+node update-nav.js                                        # anterior/siguiente de todo el blog
+python3 herramientas/imagenes-compartir.py blog/<slug>.html   # imagen al compartir (las de la serie, todas)
+python3 generate_sitemap.py                               # sitemap.xml
+```
+
+- Si cambiaste el título de un artículo que ya tenía imagen, añade `--todas` o pásale ese archivo: la herramienta solo crea las que faltan.
+- `python3 herramientas/version-recursos.py` solo si has tocado `css/comun.css`, `js/comun.js` o `js/tema.js` (no debería pasar en una migración).
+- Revisa el diff de lo que han cambiado: `update-nav.js` reescribe enlaces en otros artículos; es normal, pero que no haya nada raro.
+
+## Paso 6 — Comprobación antes del commit
+
+Contenido
+- [ ] El cuerpo es exactamente el texto aprobado: ni frases añadidas ni quitadas (compara el texto visible del cuerpo con el Markdown).
+- [ ] Sin «Control de publicación», «Informe de cambios» ni `[BLOQUE PARA JOSÉ JAVIER]`.
+- [ ] Firma `José Javier` al final, sin estilos en línea.
+- [ ] Un solo H1.
+
+Estructura
+- [ ] `<title>`, descripción, og, ld+json, canónica y hreflang coherentes con el título y la URL.
+- [ ] Nav con `id="navbar"`, cabecera, «Volver al blog», barra de compartir (WhatsApp, X, Facebook, copiar, PDF), CTA, relacionados, pie con `footer-colegiado`, flotantes y aviso de cookies.
+- [ ] `js/tema.js`, `css/comun.css` y `js/comun.js` enlazados como en la plantilla, con su `?v=`.
+- [ ] Ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')" <archivo>` → nada).
+- [ ] Ningún marcador `{{…}}` ni comentario de instrucciones de la plantilla (`grep -n "{{" <archivo>` → nada).
+- [ ] HTML bien cerrado.
+- [ ] Serie: insignia, índice y navegación correctos en **todas** las partes.
+- [ ] Tarjeta en `blog/index.html` (artículo nuevo o título cambiado).
+- [ ] Imagen al compartir creada en `og/blog/` y enlazada.
+- [ ] Sitemap actualizado.
+- [ ] Si se ha sustituido un valor (un título, una URL), el antiguo no queda en ningún archivo: `grep -rn "<valor antiguo>" --include=*.html --include=*.xml --include=*.md .`
+
+## Paso 7 — Commit
+
+En español, uno por artículo o uno por serie:
+- Reescritura: `Reescribir «<Título>» (blog/<archivo>.html)`
+- Nuevo: `Nuevo artículo: «<Título>»`
+- Serie: `Nueva serie: «<Nombre>» (N partes)`
+
+Con las líneas de coautoría que correspondan a la sesión.
+
+## Paso 8 — Traducción y PR
+
+- **Encadena `traduccion-articulo`** en la misma rama, salvo que Pablo haya dicho que todavía no.
+- La PR, con descripción en español, la abre la traducción al terminar. Si no se traduce, ábrela aquí: qué artículo, qué cambia, enlaces que no se pudieron recolocar, lo que se haya corregido sin ser contenido (artefactos, partes desfasadas de la plantilla) y lo que haya que decidir.
+- Nunca `git push` a `main`. Después de que Pablo fusione: comprobar que GitHub Pages ha publicado y que la página en directo muestra el cambio.
+
+## Informe final (para Pablo, breve)
+
+- Archivos creados o cambiados.
+- Enlaces internos que no se han podido recolocar.
+- Erratas o dudas de contenido vistas y **no** corregidas.
+- Lo que haya que decidir (URL antigua, categoría dudosa…).

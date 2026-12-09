@@ -1,0 +1,20 @@
+---
+name: traduccion-articulo
+description: Crea o actualiza la versión inglesa (en/blog/) de un artículo del blog de josejavieraznarez.com y enlaza las dos versiones, con el glosario obligatorio translation-glossary.md. Úsala después de migrar un artículo (va encadenada a migracion-articulo) o cuando haya que traducir un artículo español ya publicado. Es la etapa 3 del pipeline del blog.
+---
+
+# Traducción de artículo al inglés
+
+Etapa 3 del pipeline (`FLUJO-DE-TRABAJO.md`): **contenido → presentación → idioma**. Parte del `blog/<archivo>.html` ya maquetado y aprobado, y crea o actualiza `en/blog/<archivo>.html`.
+
+**Lee entero `references/procedimiento.md` antes de empezar** y síguelo paso a paso. Lee también `translation-glossary.md` (en la raíz del repo): si un término está ahí, se usa exactamente esa traducción.
+
+Resumen:
+1. Misma rama que la migración (nunca `main`).
+2. Copiar la página española a `en/blog/` y traducir todo lo visible y los metadatos. La terminología técnica (CBS, ACT, RFT…) se mantiene y sale del glosario.
+3. Ajustes técnicos: `lang="en"`, rutas, canónica y hreflang en las dos versiones, cuenta inglesa de Instagram, selectores ES/EN.
+4. Imagen al compartir y sitemap.
+5. Verificar, commit en español y abrir la PR con la descripción en español.
+6. Añadir a `translation-glossary.md` los términos nuevos que hayas decidido.
+
+Como en la migración: **el modo oscuro lo hace `js/tema.js`**. No copies scripts de modo oscuro de prompts o artículos antiguos.
