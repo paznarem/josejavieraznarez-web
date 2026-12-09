@@ -1,0 +1,1937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) — solo se carga si el usuario acepta las cookies de análisis -->
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.loadGA = function() {
+        if (window.__gaLoaded) return;
+        window.__gaLoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-B6YNTT8HL4';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-B6YNTT8HL4');
+    };
+    try { if (localStorage.getItem('cookie-consent') === 'accepted') window.loadGA(); } catch (e) {}
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contextual Psychology Blog — Articles on ACT, Parenting and Performance Anxiety | José Javier Aznárez</title>
+    <meta name="description" content="Free articles on psychological flexibility, parenting and performance anxiety from contextual psychology (ACT, CBS). Practical psychoeducation for living better.">
+
+    <!-- Open Graph -->
+    <!-- Canonical -->
+    <link rel="canonical" href="https://www.josejavieraznarez.com/en/blog/index.html">
+    <link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/index.html">
+    <link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/index.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/index.html">
+
+    <meta property="og:title" content="Contextual Psychology Blog — Articles on ACT, Parenting and Performance Anxiety">
+    <meta property="og:description" content="Psychoeducation articles on psychological flexibility, parenting and performance anxiety.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.josejavieraznarez.com/og/en/blog/index.jpg">
+    <meta property="og:image:alt" content="Learning to understand ourselvesto live better">
+    
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:url" content="https://www.josejavieraznarez.com/en/blog/">
+
+    <link rel="icon" type="image/png" href="../../favicon-32.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --sage: #6B7F5E;
+            --sage-light: #8A9E7C;
+            --sage-dark: #4A5B3F;
+            --cream: #F9F4EB;
+            --cream-dark: #EDE7DD;
+            --warm: #C4A882;
+            --warm-light: #D4BFA3;
+            --terracotta: #A85F49;
+            --text-primary: #2C2C2C;
+            --text-secondary: #5A5A5A;
+            --text-light: #6E6E6E;
+            --white: #FDFBF7;
+            --whatsapp: #25D366;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+
+        body {
+            font-family: 'Work Sans', sans-serif;
+            color: var(--text-primary);
+            background: var(--white);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1;
+            opacity: 0.045;
+            mix-blend-mode: multiply;
+            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.9 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+            background-size: 220px 220px;
+        }
+
+        body.dark-mode::before {
+            opacity: 0.05;
+            mix-blend-mode: screen;
+        }
+
+        section, footer, .article-header, .article-body, .back-to-blog, .article-cta, .related, .page-header, .category-section, .cta-section, .trust-bar {
+            position: relative;
+            z-index: 2;
+        }
+
+
+        /* ==================== NAV ==================== */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1rem 2rem;
+            transition: all 0.4s ease;
+            background: transparent;
+        }
+
+        nav.scrolled {
+            background: rgba(254, 253, 251, 0.95);
+            backdrop-filter: blur(20px);
+            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
+            padding: 0.7rem 2rem;
+        }
+
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .nav-brand {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            font-size: 1.1rem;
+            color: var(--sage-dark);
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links li {
+            display: flex;
+            align-items: center;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-secondary);
+            font-size: 0.93rem;
+            font-weight: 400;
+            letter-spacing: 0.02em;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover { color: var(--sage-dark); }
+
+        .nav-links a.active {
+            color: var(--sage-dark);
+            font-weight: 500;
+        }
+
+        .nav-cta {
+            background: var(--sage);
+            color: var(--white) !important;
+            padding: 0.5rem 1.3rem;
+            border-radius: 100px;
+            font-weight: 500;
+            transition: background 0.3s, transform 0.2s !important;
+        }
+
+        .nav-cta:hover {
+            background: var(--sage-dark);
+            transform: translateY(-1px);
+        }
+
+        .hamburger {
+            display: none;
+            flex-direction: column;
+            cursor: pointer;
+            gap: 5px;
+        }
+        .hamburger span {
+            width: 24px;
+            height: 2px;
+            background: var(--text-primary);
+            transition: 0.3s;
+        }
+
+        /* ==================== PAGE HEADER ==================== */
+        .page-header {
+            padding: 9rem 2rem 5rem;
+            background: linear-gradient(165deg, var(--white) 0%, var(--cream) 60%, var(--cream) 100%);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-header::before {
+            content: '';
+            position: absolute;
+            top: -20%;
+            right: -10%;
+            width: 50vw;
+            height: 50vw;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(107,127,94,0.07) 0%, transparent 70%);
+            pointer-events: none;
+        }
+
+        .page-header-inner {
+            max-width: 760px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .page-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(107,127,94,0.1);
+            color: var(--sage-dark);
+            padding: 0.4rem 1rem;
+            border-radius: 100px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            letter-spacing: 0.05em;
+            margin-bottom: 1.5rem;
+        }
+
+        .page-tag::before {
+            content: '';
+            width: 6px;
+            height: 6px;
+            background: var(--sage);
+            border-radius: 50%;
+        }
+
+        .page-header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+            font-weight: 300;
+            line-height: 1.15;
+            letter-spacing: -0.03em;
+            margin-bottom: 2.5rem;
+            color: var(--text-primary);
+        }
+
+        /* ==================== INTRO ==================== */
+        .intro-text {
+            text-align: left;
+        }
+
+        .intro-text p {
+            font-size: 1.05rem;
+            color: #2C2C2C;
+            font-weight: 400;
+            line-height: 1.85;
+            margin-bottom: 1.2rem;
+        }
+
+        .intro-text p:last-child { margin-bottom: 0; }
+
+        .intro-text p em {
+            font-style: italic;
+            color: var(--text-primary);
+        }
+
+        /* ==================== CATEGORY SECTIONS ==================== */
+        .category-section {
+            padding: 5rem 2rem;
+            position: relative;
+        }
+
+        .category-section:nth-child(even) {
+            background: #FBF8F1;
+        }
+
+        .category-section:nth-child(odd) {
+            background: var(--white);
+        }
+
+        .category-section:nth-child(even)::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(to bottom, var(--white), #FBF8F1);
+            pointer-events: none;
+        }
+
+        .category-section:nth-child(odd)::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 60px;
+            background: linear-gradient(to bottom, #FBF8F1, var(--white));
+            pointer-events: none;
+        }
+
+        .category-section:first-of-type::before {
+            display: none;
+        }
+
+        .category-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            position: relative;
+        }
+
+        .category-header {
+            margin-bottom: 2.5rem;
+        }
+
+        .category-label {
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--sage);
+            margin-bottom: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+        }
+
+        .category-label::after {
+            content: '';
+            height: 1px;
+            width: 3rem;
+            background: var(--sage);
+            opacity: 0.4;
+        }
+
+        .category-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.5rem);
+            font-weight: 300;
+            color: var(--text-primary);
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+            position: relative;
+        }
+
+        .category-desc {
+            font-size: 0.97rem;
+            color: var(--text-secondary);
+            font-weight: 300;
+            max-width: 680px;
+            line-height: 1.75;
+            opacity: 0;
+            transform: translateY(12px);
+            transition: opacity 0.6s ease 0.2s, transform 0.6s ease 0.2s;
+        }
+
+        .category-section.visible .category-desc,
+        .category-section.reveal.visible .category-desc {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==================== BLOG GRID ==================== */
+        .blog-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1.75rem;
+            align-items: start;
+        }
+
+        .blog-grid > .blog-card {
+            min-height: 320px;
+        }
+
+        .blog-grid > .series-card {
+            min-height: 320px;
+        }
+
+        .blog-grid > .series-card .series-card-summary {
+            min-height: 320px;
+        }
+
+        .blog-grid > * {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+
+        .blog-grid.cards-visible > *:nth-child(1) { transition-delay: 0s; }
+        .blog-grid.cards-visible > *:nth-child(2) { transition-delay: 0.08s; }
+        .blog-grid.cards-visible > *:nth-child(3) { transition-delay: 0.16s; }
+        .blog-grid.cards-visible > *:nth-child(4) { transition-delay: 0.24s; }
+        .blog-grid.cards-visible > *:nth-child(5) { transition-delay: 0.32s; }
+        .blog-grid.cards-visible > *:nth-child(6) { transition-delay: 0.4s; }
+        .blog-grid.cards-visible > *:nth-child(n+7) { transition-delay: 0.45s; }
+
+        .blog-grid.cards-visible > * {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .blog-grid.expanded .blog-card[data-collapsible] {
+            opacity: 1 !important;
+            transform: none !important;
+            transition-delay: 0s !important;
+        }
+
+        /* ==================== SERIES CARD (expandible) ==================== */
+        .series-card {
+            border: 1px solid var(--cream-dark);
+            border-left: 3.5px solid var(--sage);
+            border-radius: 1.2rem;
+            transition: border-color 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .series-card-summary {
+            display: flex;
+            flex-direction: column;
+            padding: 2rem;
+            position: relative;
+            flex: 1;
+            border-bottom: 1px solid transparent;
+        }
+
+        .series-card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 0.75rem;
+            margin-bottom: 0.7rem;
+        }
+
+        .series-card-label {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.1);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.18);
+            padding: 0.22rem 0.7rem;
+            border-radius: 100px;
+            font-size: 0.7rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+        }
+
+        .series-card-arrow {
+            color: var(--text-light);
+            font-size: 0.85rem;
+            transition: transform 0.3s;
+            flex-shrink: 0;
+        }
+
+        .series-card.open .series-card-arrow {
+            transform: rotate(180deg);
+        }
+
+        .series-card-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.12rem;
+            font-weight: 500;
+            color: var(--text-primary);
+            line-height: 1.4;
+            margin-bottom: 0.6rem;
+        }
+
+        .series-card-desc {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            font-weight: 300;
+            flex: 1;
+            /* Sin line-clamp — descripción completa siempre visible */
+        }
+
+        .series-card-hint {
+            display: inline-block;
+            font-size: 0.82rem;
+            color: var(--sage);
+            font-weight: 500;
+            margin-top: auto;
+            padding-top: 1rem;
+            letter-spacing: 0.03em;
+            line-height: 1;
+            opacity: 1;
+            transition: opacity 0.3s ease 0.4s;
+        }
+
+        /* --- Open state --- */
+        .series-card.open {
+            border-color: var(--sage);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+        }
+
+        .series-card.open .series-card-summary {
+            border-bottom-color: var(--cream-dark);
+        }
+
+        .series-card.open .series-card-hint {
+            opacity: 0;
+            transition: opacity 0.15s ease;
+        }
+
+        /* --- Expandable body (animated con CSS Grid 0fr → 1fr) --- */
+        .series-card-body {
+            display: grid;
+            grid-template-rows: 0fr;
+            transition: grid-template-rows 0.4s ease;
+        }
+
+        .series-card.open .series-card-body {
+            grid-template-rows: 1fr;
+        }
+
+        .series-card-body-inner {
+            overflow: hidden;
+            min-height: 0;
+            padding: 0 2rem;
+            opacity: 0;
+            transition: opacity 0.25s ease, padding 0.4s ease;
+        }
+
+        .series-card.open .series-card-body-inner {
+            padding: 1.25rem 2rem 1.5rem;
+            opacity: 1;
+            transition: opacity 0.3s ease 0.15s, padding 0.4s ease;
+        }
+
+        .series-card-list {
+            list-style: none;
+            padding: 0;
+            counter-reset: series-item;
+        }
+
+        .series-card-list li {
+            counter-increment: series-item;
+            display: flex;
+            align-items: baseline;
+            gap: 0.75rem;
+            padding: 0.55rem 0;
+            border-bottom: 1px solid var(--cream-dark);
+        }
+
+        .series-card-list li:last-child { border-bottom: none; }
+
+        .series-card-list li::before {
+            content: counter(series-item, decimal-leading-zero);
+            color: var(--sage);
+            font-size: 0.78rem;
+            font-weight: 500;
+            min-width: 1.4rem;
+            font-family: 'Work Sans', sans-serif;
+        }
+
+        .series-card-list a {
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            line-height: 1.5;
+            transition: color 0.2s;
+        }
+
+        .series-card-list a:hover { color: var(--sage); }
+
+        /* En secciones con fondo blanco (odd), las cards usan cream */
+        .category-section:nth-child(odd) .series-card {
+            background: #FBF8F1;
+        }
+
+        /* En secciones con fondo cream (even), las cards usan white */
+        .category-section:nth-child(even) .series-card {
+            background: var(--white);
+        }
+
+        .blog-card {
+            background: var(--white);
+            border-radius: 1.2rem;
+            padding: 2rem;
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid transparent;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .category-section:nth-child(odd) .blog-card {
+            background: #FBF8F1;
+        }
+
+        .blog-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 14px 40px rgba(0,0,0,0.07);
+            border-color: rgba(107,127,94,0.2);
+        }
+
+        .blog-card-category {
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage);
+            margin-bottom: 0.8rem;
+        }
+
+        .blog-card h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.05rem;
+            font-weight: 400;
+            line-height: 1.45;
+            color: var(--text-primary);
+        }
+
+        .blog-card-excerpt {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            line-height: 1.6;
+            font-weight: 300;
+            margin-top: 0.5rem;
+            margin-bottom: 0;
+            flex: 1;
+        }
+
+        .blog-card-arrow {
+            display: inline-block;
+            margin-top: auto;
+            padding-top: 1rem;
+            font-size: 0.82rem;
+            color: var(--sage);
+            font-weight: 500;
+            line-height: 1;
+            transition: transform 0.2s ease, color 0.2s ease;
+        }
+
+        .blog-card:hover .blog-card-arrow {
+            transform: translateX(6px);
+            color: var(--sage-dark);
+        }
+
+        /* ==================== ESCENAS SECTION ==================== */
+        /* ==================== CTA ==================== */
+        .cta-section {
+            padding: 7rem 2rem;
+            background: var(--white);
+            text-align: center;
+        }
+
+        .cta-inner { max-width: 650px; margin: 0 auto; }
+
+        .section-label {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 500;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--sage);
+            margin-bottom: 1rem;
+        }
+
+        .cta-section h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+            font-weight: 300;
+            line-height: 1.3;
+            margin-bottom: 1.2rem;
+            letter-spacing: -0.02em;
+        }
+
+        .cta-section p {
+            color: var(--text-secondary);
+            font-size: 1.05rem;
+            margin-bottom: 0.8rem;
+            font-weight: 300;
+        }
+
+        .cta-section .note {
+            font-size: 0.88rem;
+            color: var(--text-secondary);
+            font-style: italic;
+            margin-bottom: 2.5rem;
+        }
+
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .btn-whatsapp {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.6rem;
+            background: var(--whatsapp);
+            color: white;
+            padding: 1.1rem 2.2rem;
+            border-radius: 100px;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s;
+            box-shadow: 0 4px 20px rgba(37,211,102,0.3);
+        }
+
+        .btn-whatsapp:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(37,211,102,0.4);
+        }
+
+        .btn-email {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: transparent;
+            color: var(--text-secondary);
+            padding: 1.1rem 2.2rem;
+            border-radius: 100px;
+            text-decoration: none;
+            font-size: 0.95rem;
+            border: 1px solid rgba(0,0,0,0.12);
+            transition: all 0.3s;
+        }
+
+        .btn-email:hover {
+            border-color: var(--sage);
+            color: var(--sage-dark);
+        }
+
+        /* ==================== FOOTER ==================== */
+        footer {
+            background: var(--sage-dark);
+            color: rgba(255,255,255,0.6);
+            padding: 3rem 2rem;
+        }
+
+        .footer-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .footer-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 1rem;
+            color: rgba(255,255,255,0.85);
+        }
+
+        .footer-links { display: flex; gap: 2rem; }
+
+        .footer-links a {
+            color: rgba(255,255,255,0.5);
+            text-decoration: none;
+            font-size: 0.82rem;
+            transition: color 0.3s;
+        }
+
+        .footer-links a:hover { color: rgba(255,255,255,0.85); }
+
+        .footer-legal {
+            width: 100%;
+            text-align: center;
+            font-size: 0.75rem;
+            color: rgba(255,255,255,0.3);
+            margin-top: 1.5rem;
+            padding-top: 1.5rem;
+            border-top: 1px solid rgba(255,255,255,0.06);
+            line-height: 1.7;
+        }
+
+        /* ==================== FLOATING WHATSAPP ==================== */
+        .instagram-float {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            z-index: 999;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+        }
+        .instagram-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
+        }
+        .instagram-float svg {
+            width: 28px;
+            height: 28px;
+            stroke: white;
+            fill: none;
+        }
+        .tiktok-float {
+            position: fixed;
+            bottom: calc(2rem + 76px);
+            left: 2rem;
+            z-index: 999;
+            width: 60px;
+            height: 60px;
+            background: #000;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+        }
+        .tiktok-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
+        }
+        .tiktok-float svg {
+            width: 24px;
+            height: 24px;
+            fill: white;
+        }
+        body.dark-mode .tiktok-float {
+            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            z-index: 999;
+            width: 60px;
+            height: 60px;
+            background: var(--whatsapp);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-decoration: none;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
+        }
+
+        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
+
+        /* ==================== ANIMATIONS ==================== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        .reveal.visible { opacity: 1; transform: translateY(0); }
+
+        /* ==================== RESPONSIVE ==================== */
+        @media (max-width: 900px) {
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(254, 253, 251, 0.98);
+                flex-direction: column;
+                padding: 1.5rem 2rem;
+                gap: 1rem;
+                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            }
+
+            .nav-links.open { display: flex; }
+            .hamburger { display: flex; }
+
+            .blog-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .series-card-summary {
+                padding: 1.5rem;
+            }
+            .series-card-body-inner {
+                padding: 0 1.5rem;
+            }
+            .series-card.open .series-card-body-inner {
+                padding: 1rem 1.5rem 1.25rem;
+            }
+            .blog-card {
+                padding: 1.5rem;
+            }
+            .series-card-title {
+                font-size: 1rem;
+            }
+            .series-card-desc {
+                font-size: 0.82rem;
+            }
+            .blog-card-excerpt {
+                font-size: 0.82rem;
+            }
+        }
+
+        /* ==================== EXPAND BUTTON ==================== */
+        /* Las series-cards nunca se ocultan */
+        .blog-grid .series-card { display: flex; }
+
+        /* Blog-cards marcadas como colapsables se ocultan por defecto */
+        .blog-grid .blog-card[data-collapsible] { display: none; }
+
+        /* Expandido: mostrar todas (override del inline style.display='none') */
+        .blog-grid.expanded .blog-card[data-collapsible] { display: flex !important; }
+
+        /* Button lives inside .blog-grid as a grid item */
+        .expand-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.65rem 1.25rem;
+            background: transparent;
+            border: 1.5px solid var(--sage);
+            border-radius: 2rem;
+            color: var(--sage-dark);
+            font-family: 'Work Sans', sans-serif;
+            font-size: 0.85rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+            align-self: center;
+            justify-self: start;
+            width: fit-content;
+            grid-column: 1 / -1;
+            position: relative;
+            z-index: 2;
+        }
+        .expand-btn:hover {
+            background: var(--sage);
+            color: var(--white);
+        }
+
+        @media (max-width: 600px) {
+            .page-header { padding: 8rem 1.25rem 4rem; }
+
+            .category-section { padding: 3.5rem 1.25rem; }
+
+            .blog-grid { grid-template-columns: 1fr; }
+
+            .footer-inner { flex-direction: column; text-align: center; }
+
+            .footer-links { flex-wrap: wrap; justify-content: center; gap: 1.2rem; }
+        }
+
+        /* ==================== CATEGORY NAV ==================== */
+        .category-nav {
+            position: sticky;
+            top: 60px;
+            z-index: 100;
+            background: var(--white);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--cream-dark);
+            padding: 0.8rem 2rem;
+        }
+
+        .category-nav ul {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            list-style: none;
+            overflow-x: auto;
+            white-space: nowrap;
+            flex-wrap: nowrap;
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .category-nav ul::-webkit-scrollbar { display: none; }
+
+        .category-nav a {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 400;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid transparent;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+
+        .category-nav a:hover {
+            color: var(--sage-dark);
+        }
+
+        .category-nav a.active {
+            color: var(--sage-dark);
+            font-weight: 500;
+            border-bottom-color: var(--sage);
+        }
+
+        .category-section {
+            scroll-margin-top: 120px;
+        }
+
+        @media (max-width: 600px) {
+            .category-nav {
+                top: 52px;
+                padding: 0.6rem 1rem;
+            }
+            .category-nav ul {
+                gap: 0.6rem 1.2rem;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            .category-nav a {
+                font-size: 0.78rem;
+            }
+        }
+
+        /* ==================== HIDE FLOATING BUTTONS ==================== */
+        .whatsapp-float,
+        .instagram-float,
+        .tiktok-float {
+            display: none;
+        }
+
+        /* ==================== DARK MODE TOGGLE ==================== */
+        .dark-toggle {
+            position: fixed;
+            top: 4.5rem;
+            right: 1.5rem;
+            z-index: 1001;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            border: 1.5px solid var(--cream-dark);
+            background: var(--cream);
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.3s, border-color 0.3s, opacity 0.3s, transform 0.3s;
+            opacity: 0.85;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .dark-toggle:hover {
+            opacity: 1;
+            border-color: var(--sage);
+            transform: scale(1.08);
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        .dark-toggle .moon { display: none; color: var(--sage); }
+        .dark-toggle .sun { display: block; color: var(--sage); }
+
+        .dark-toggle-tooltip {
+            position: fixed;
+            top: 4.7rem;
+            right: 4.5rem;
+            background: var(--cream);
+            color: var(--text-secondary);
+            font-family: 'Work Sans', sans-serif;
+            font-size: 0.78rem;
+            font-weight: 400;
+            padding: 0.4rem 0.8rem;
+            border-radius: 0.5rem;
+            border: 1px solid var(--cream-dark);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            pointer-events: none;
+            z-index: 1001;
+        }
+        .dark-toggle-tooltip.visible { opacity: 0.9; }
+
+        body.dark-mode .dark-toggle-tooltip {
+            display: none;
+        }
+
+        @keyframes tooltip-appear {
+            to { opacity: 0.9; }
+        }
+
+        @keyframes tooltip-disappear {
+            from { opacity: 0.9; }
+            to { opacity: 0; visibility: hidden; }
+        }
+
+        @media (max-width: 600px) {
+            .dark-toggle-tooltip { top: 4.2rem; right: 4rem; font-size: 0.7rem; padding: 0.3rem 0.6rem; }
+            .dark-toggle { top: 4rem; right: 1rem; width: 38px; height: 38px; }
+        }
+
+        /* ==================== DARK MODE ==================== */
+        body.dark-mode {
+            --white: #1a1a1a;
+            --cream: #222222;
+            --cream-dark: #2a2a2a;
+            --text-primary: #e0ddd8;
+            --text-secondary: #b0ada6;
+            --text-light: #9B9893;
+            --sage: #8A9E7C;
+            --sage-light: #9DB38F;
+            --sage-dark: #8A9E7C;
+            --warm: #C4A882;
+            --warm-light: #D4BFA3;
+            --terracotta: #D4886E;
+            background: #1a1a1a;
+        }
+
+        body.dark-mode .dark-toggle {
+            background: #2a2a2a;
+            border-color: #444;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+        }
+
+        body.dark-mode .dark-toggle:hover {
+            border-color: var(--sage);
+        }
+
+        body.dark-mode .dark-toggle .moon { display: block; color: var(--sage-light); }
+        body.dark-mode .dark-toggle .sun { display: none; }
+
+        body.dark-mode nav,
+        body.dark-mode nav.scrolled {
+            background: rgba(26, 26, 26, 0.95);
+        }
+        body.dark-mode .nav-brand { color: var(--sage); }
+        body.dark-mode .nav-links a { color: var(--text-secondary); }
+        body.dark-mode .nav-links a:hover,
+        body.dark-mode .nav-links a.active { color: var(--sage-light); }
+        body.dark-mode .nav-cta { background: var(--sage); color: #1a1a1a !important; }
+        body.dark-mode .nav-cta:hover { background: var(--sage-light); }
+        body.dark-mode .hamburger span { background: var(--text-primary); }
+
+        body.dark-mode .nav-links {
+            background: rgba(26, 26, 26, 0.98);
+        }
+
+        /* Page header */
+        body.dark-mode .page-header {
+            background: linear-gradient(165deg, #222 0%, #1a1a1a 60%, #2a2a2a 100%);
+        }
+        body.dark-mode .page-header h1 { color: var(--text-primary); }
+        body.dark-mode .page-tag {
+            background: rgba(138, 158, 124, 0.15);
+            color: var(--sage-light);
+        }
+        body.dark-mode .intro-text p { color: var(--text-secondary); }
+        body.dark-mode .intro-text p em { color: var(--text-primary); }
+
+        /* Category nav (sticky) */
+        body.dark-mode .category-nav {
+            background: rgba(26, 26, 26, 0.95);
+            border-bottom-color: #333;
+        }
+        body.dark-mode .category-nav a { color: var(--text-secondary); }
+        body.dark-mode .category-nav a:hover,
+        body.dark-mode .category-nav a.active { color: var(--sage-light); }
+
+        /* Category sections */
+        body.dark-mode .category-section:nth-child(even) { background: #222; }
+        body.dark-mode .category-section:nth-child(odd) { background: #1a1a1a; }
+        body.dark-mode .category-section:nth-child(even)::before {
+            background: linear-gradient(to bottom, #1a1a1a, #222);
+        }
+        body.dark-mode .category-section:nth-child(odd)::before {
+            background: linear-gradient(to bottom, #222, #1a1a1a);
+        }
+        body.dark-mode .category-header h2 { color: var(--text-primary); }
+        body.dark-mode .category-desc { color: var(--text-secondary); }
+        body.dark-mode .category-label { color: var(--sage-light); }
+
+        /* Series card */
+        body.dark-mode .series-card {
+            border-color: #333;
+            border-left-color: var(--sage);
+        }
+        body.dark-mode .category-section:nth-child(odd) .series-card {
+            background: #222;
+        }
+        body.dark-mode .category-section:nth-child(even) .series-card {
+            background: #252525;
+        }
+        body.dark-mode .series-card.open {
+            border-color: var(--sage);
+            box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+        }
+        body.dark-mode .series-card.open .series-card-summary {
+            border-bottom-color: #333;
+        }
+        body.dark-mode .series-card-label {
+            background: rgba(138, 158, 124, 0.15);
+            color: var(--sage-light);
+            border-color: rgba(138, 158, 124, 0.25);
+        }
+        body.dark-mode .series-card-list li {
+            border-bottom-color: #333;
+        }
+        body.dark-mode .series-card-list a { color: var(--text-primary); }
+        body.dark-mode .series-card-list a:hover { color: var(--sage-light); }
+
+        /* Blog cards */
+        body.dark-mode .blog-card {
+            background: #2a2a2a;
+            border-color: transparent;
+        }
+        body.dark-mode .category-section:nth-child(odd) .blog-card {
+            background: #222;
+        }
+        body.dark-mode .blog-card:hover {
+            box-shadow: 0 12px 40px rgba(0,0,0,0.5);
+            border-color: rgba(138, 158, 124, 0.25);
+        }
+        body.dark-mode .blog-card h3 { color: var(--text-primary); }
+        body.dark-mode .blog-card-category { color: var(--sage-light); }
+        body.dark-mode .blog-card-arrow { color: var(--sage-light); }
+
+        /* Expand button */
+        body.dark-mode .expand-btn {
+            border-color: var(--sage);
+            color: var(--sage-light);
+            background: transparent;
+        }
+        body.dark-mode .expand-btn:hover {
+            background: var(--sage);
+            color: #1a1a1a;
+        }
+
+        /* CTA section */
+        body.dark-mode .cta-section { background: #1a1a1a; }
+        body.dark-mode .cta-section h2 { color: var(--text-primary); }
+        body.dark-mode .cta-section p { color: var(--text-secondary); }
+        body.dark-mode .cta-section .note { color: var(--text-light); }
+        body.dark-mode .section-label { color: var(--sage-light); }
+        body.dark-mode .btn-email {
+            color: var(--text-secondary);
+            border-color: #333;
+        }
+        body.dark-mode .btn-email:hover {
+            border-color: var(--sage);
+            color: var(--sage-light);
+        }
+
+        /* Footer */
+        body.dark-mode footer { background: #111; }
+        html.dark-mode { background: #1a1a1a; }
+    
+        @keyframes toggle-pulse {
+            0%   { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 0 rgba(107,127,94,0.45); }
+            60%  { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 8px rgba(107,127,94,0); }
+            100% { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 0 rgba(107,127,94,0); }
+        }
+        .dark-toggle.toggle-pulse,
+        .immersive-toggle.toggle-pulse { animation: toggle-pulse 1s ease-out 1.2s 1; }
+</style>
+
+    <script>
+        function toggleBlogSection(btn) {
+            var grid = btn.closest('.blog-grid');
+            var expanded = grid.classList.toggle('expanded');
+            btn.textContent = expanded ? 'See less ↑' : 'See all articles →';
+            if (window.equalizeBlogRows) window.equalizeBlogRows();
+        }
+
+        // Colapso inicial de blog-cards: 5 visibles desktop, 3 mobile/tablet.
+        document.addEventListener('DOMContentLoaded', function() {
+            var VISIBLE_MOBILE = 3;
+            var VISIBLE_DESKTOP = 5;
+            var isDesktop = window.matchMedia('(min-width: 901px)').matches;
+            var maxVisible = isDesktop ? VISIBLE_DESKTOP : VISIBLE_MOBILE;
+
+            document.querySelectorAll('.blog-grid').forEach(function(grid) {
+                var blogCards = grid.querySelectorAll('.blog-card');
+                var hasHidden = false;
+
+                blogCards.forEach(function(card, i) {
+                    if (i >= maxVisible) {
+                        card.setAttribute('data-collapsible', '');
+                        card.style.display = 'none';
+                        hasHidden = true;
+                    }
+                });
+
+                // Solo mostrar el botón si hay cards ocultas
+                var btn = grid.querySelector('.expand-btn');
+                if (btn && !hasHidden) {
+                    btn.style.display = 'none';
+                }
+            });
+
+            // Igualar la altura de las cards por row (solo las cerradas).
+            // Cuando se abre una, mantiene su min-height previo y crece sola.
+            function equalizeRows() {
+                document.querySelectorAll('.blog-grid').forEach(function(grid) {
+                    var items = Array.from(grid.querySelectorAll('.series-card, .blog-card'))
+                        .filter(function(c) { return c.offsetParent !== null && !c.classList.contains('open'); });
+                    items.forEach(function(c) { c.style.minHeight = ''; });
+                    requestAnimationFrame(function() {
+                        var rows = {};
+                        items.forEach(function(c) {
+                            var top = Math.round(c.offsetTop);
+                            (rows[top] = rows[top] || []).push(c);
+                        });
+                        Object.keys(rows).forEach(function(top) {
+                            var row = rows[top];
+                            var max = 0;
+                            row.forEach(function(c) {
+                                if (c.offsetHeight > max) max = c.offsetHeight;
+                            });
+                            row.forEach(function(c) { c.style.minHeight = max + 'px'; });
+                        });
+                    });
+                });
+            }
+
+            equalizeRows();
+            window.addEventListener('load', equalizeRows);
+            var resizeTimer = null;
+            window.addEventListener('resize', function() {
+                if (resizeTimer) clearTimeout(resizeTimer);
+                resizeTimer = setTimeout(equalizeRows, 150);
+            });
+            window.equalizeBlogRows = equalizeRows;
+        });
+
+        // Series-card: hover en desktop, tap en mobile
+        document.addEventListener('DOMContentLoaded', function() {
+            var isTouch = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+            var cards = document.querySelectorAll('.series-card');
+            var currentOpen = null;
+            var locked = false;
+
+            if (!isTouch) {
+                var style = document.createElement('style');
+                style.textContent = '.series-card.siblings-disabled { pointer-events: none !important; }';
+                document.head.appendChild(style);
+            }
+
+            function disableSiblings(activeCard) {
+                cards.forEach(function(c) {
+                    if (c !== activeCard) c.classList.add('siblings-disabled');
+                });
+            }
+
+            function enableSiblings() {
+                cards.forEach(function(c) {
+                    c.classList.remove('siblings-disabled');
+                });
+            }
+
+            function openCard(card) {
+                if (locked || currentOpen === card) return;
+                locked = true;
+
+                if (currentOpen) {
+                    currentOpen.classList.remove('open');
+                }
+
+                card.classList.add('open');
+                currentOpen = card;
+
+                setTimeout(function() { locked = false; }, 500);
+            }
+
+            function closeCard(card) {
+                if (!card || !card.classList.contains('open')) return;
+                card.classList.remove('open');
+                if (currentOpen === card) currentOpen = null;
+            }
+
+            if (!isTouch) {
+                cards.forEach(function(card) {
+                    var closeTimer = null;
+
+                    card.addEventListener('mouseenter', function() {
+                        if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+                        if (locked) return;
+                        disableSiblings(card);
+                        openCard(card);
+                        setTimeout(enableSiblings, 550);
+                    });
+
+                    card.addEventListener('mouseleave', function() {
+                        closeTimer = setTimeout(function() {
+                            closeCard(card);
+                            enableSiblings();
+                        }, 300);
+                    });
+
+                    card.querySelector('.series-card-summary').addEventListener('click', function(e) {
+                        if (e.target.closest('a')) return;
+                        e.stopPropagation();
+                        locked = false;
+                        enableSiblings();
+                        if (card.classList.contains('open')) {
+                            closeCard(card);
+                        } else {
+                            disableSiblings(card);
+                            openCard(card);
+                            setTimeout(enableSiblings, 550);
+                        }
+                    });
+                });
+
+            } else {
+                cards.forEach(function(card) {
+                    card.querySelector('.series-card-summary').addEventListener('click', function(e) {
+                        if (e.target.closest('a')) return;
+                        e.stopPropagation();
+                        var wasOpen = card.classList.contains('open');
+                        if (currentOpen) closeCard(currentOpen);
+                        if (!wasOpen) {
+                            card.classList.add('open');
+                            currentOpen = card;
+                        }
+                    });
+                });
+
+                document.addEventListener('click', function(e) {
+                    if (!e.target.closest('.series-card') && currentOpen) {
+                        closeCard(currentOpen);
+                    }
+                });
+
+                // NO hay cierre automático por scroll — eliminado intencionalmente
+                // para evitar saltos de página y respetar la intención del usuario
+            }
+        });
+    </script>
+    <script src="/js/tema.js?v=b8a622ef2e"></script>
+    <!-- Papel calido + vignette sutil (atmosfera de lectura) -->
+    <style>
+        :root {
+            --white: #FDFBF7;
+            --cream: #F8F3EA;
+            --cream-dark: #EFE7D8;
+        }
+
+        .article-body {
+            background: var(--white);
+        }
+
+        body::after {
+            content: '';
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 1;
+            background: radial-gradient(ellipse at center, transparent 40%, rgba(196,168,130,0.04) 100%);
+        }
+
+        body.dark-mode::after {
+            background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.25) 100%);
+        }
+    </style>
+    <!-- Ajustes de accesibilidad y contraste -->
+    <style>
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: 0.01ms !important;
+                animation-iteration-count: 1 !important;
+                transition-duration: 0.01ms !important;
+            }
+            html { scroll-behavior: auto !important; }
+            .reveal { opacity: 1 !important; transform: none !important; }
+        }
+        .section-label { color: var(--sage-dark); }
+        body.dark-mode .section-label { color: var(--sage-light); }
+        .method .section-label { color: #E8DCC6; }
+        .footer-links a { color: rgba(255,255,255,0.75); }
+        .footer-legal { color: rgba(255,255,255,0.75); }
+        .blog-card-badge, .libro-badge { background: #9C5540; }
+        body.dark-mode .blog-card-badge, body.dark-mode .libro-badge { background: var(--terracotta); color: #1a1a1a; }
+        button.hamburger { background: none; border: 0; padding: 0; }
+        @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
+    </style>
+    <style>
+        /* Revisión de diseño, fase 1: extractos más legibles */
+        .blog-card-excerpt { font-size: 0.94rem; font-weight: 400; }
+    </style>
+    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <script src="/js/comun.js?v=cf3556cae8" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <button class="dark-toggle" id="dark-toggle" role="switch" aria-checked="false" aria-label="Dark mode">
+        <svg class="dark-toggle-icon sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+        <svg class="dark-toggle-icon moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+    </button>
+    <span class="dark-toggle-tooltip">Night reading mode</span>
+
+    <!-- NAV -->
+    <nav id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-brand"><img src="../../logo-nav.png" alt="" width="32" height="32" style="vertical-align:middle;margin-right:0.5rem;border-radius:4px;">José Javier Aznárez</a>
+            <ul class="nav-links">
+                <li><a href="../como-trabajo.html">How I work</a></li>
+                <li><a href="../sobre-mi.html">About me</a></li>
+                <li><a href="../index.html#servicios">Services</a></li>
+                <li><a href="index.html" class="active">Blog</a></li>
+                <li><a href="https://www.instagram.com/jjaznarez.psychologist/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+                <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../../blog/index.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">ES</a></li>
+                <li><a href="../index.html#contacto" class="nav-cta">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger-btn" aria-label="Open menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- PAGE HEADER -->
+    <header class="page-header">
+        <div class="page-header-inner">
+            <div class="page-tag">Psychoeducation</div>
+            <h1 id="contenido">Learning to understand ourselves<br>to live better</h1>
+            <div class="intro-text reveal">
+                <p>Psychoeducation isn't theory: it's learning to observe how your emotions, thoughts and behaviors work in everyday life, so you can respond from your values rather than from impulse.</p>
+                <p>These are the articles translated into English so far, organized in three sections: <em>Being present, living what matters</em> — how to relate to what you feel in order to move toward the life you want; <em>Accompanying with love, raising what matters</em> — the processes that sustain the bond with your children; and <em>Play, even if you're shaking</em> — living with performance anxiety from contextual science. The full blog, with more than 40 articles, is <a href="../../blog/index.html" lang="es" hreflang="es" style="color:var(--sage-dark);">in Spanish</a>.</p>
+                <p>You don't need to read them in order. Each article is written to stand on its own, so you can start with the one that connects most with what you're living now.</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- CATEGORY NAV -->
+    <nav class="category-nav" id="category-nav">
+        <ul>
+            <li><a href="#vivir-lo-que-vale" data-section="vivir-lo-que-vale">Everyday life</a></li>
+            <li><a href="#crianza-consciente" data-section="crianza-consciente">Parenting and family</a></li>
+            <li><a href="#ansiedad-escenica" data-section="ansiedad-escenica">Music and stage fright</a></li>
+        </ul>
+    </nav>
+
+    <!-- CATEGORY 1 -->
+    <section class="category-section reveal" id="vivir-lo-que-vale">
+        <div class="category-inner">
+            <div class="category-header">
+                <div class="category-label">Everyday life</div>
+                <h2>Being present, living what matters</h2>
+                <p class="category-desc">Keys to learning to live the life we want to live. Articles on psychological flexibility and acceptance, and on how to relate to our difficult thoughts and emotions.</p>
+            </div>
+            <div class="blog-grid">
+                <!-- Series first -->
+                <!-- BEGIN series-card: Psychological flexibility -->
+                <div class="series-card" tabindex="0">
+                    <div class="series-card-summary">
+                        <div class="series-card-top">
+                            <span class="series-card-label">◈ Series · 3 articles</span>
+                            <span class="series-card-arrow">▾</span>
+                        </div>
+                        <div class="series-card-title">Psychological flexibility</div>
+                        <div class="series-card-desc">A trilogy on the pattern that keeps us from living the life we want: organizing our behavior around avoiding distress. Three ways this pattern shows up, and how to relate to it differently. From Acceptance and Commitment Therapy (ACT).</div>
+                        <span class="series-card-hint">See articles ▾</span>
+                    </div>
+                    <div class="series-card-body">
+                        <div class="series-card-body-inner">
+                            <ol class="series-card-list">
+                                <li><a href="flexibilidad-psicologica-1.html">When giving up trying to feel better lets you start living better</a></li>
+                                <li><a href="flexibilidad-psicologica-2.html">When life shrinks and it feels like there's no way out</a></li>
+                                <li><a href="flexibilidad-psicologica-3.html">When you know it isn't dangerous… yet still can't do it</a></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <!-- END series-card: Psychological flexibility -->
+
+                <!-- Single articles after -->
+                <a href="que-ocurre-en-cada-sesion.html" class="blog-card">
+                    <div class="blog-card-category">Everyday life</div>
+                    <h3>What happens in each contextual psychotherapy session?</h3>
+                    <p class="blog-card-excerpt">Discover how contextual psychotherapy works, what sessions look like, and how you can start building a life more aligned with what truly matters.</p>
+                    <span class="blog-card-arrow">Read →</span>
+                </a>
+                <button class="expand-btn" onclick="toggleBlogSection(this)">See all articles →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORY 2 -->
+    <section class="category-section reveal" id="crianza-consciente">
+        <div class="category-inner">
+            <div class="category-header">
+                <div class="category-label">Parenting and family</div>
+                <h2>Accompanying with love, raising what matters</h2>
+                <p class="category-desc">Processes that organize the bond between adults and children. Articles on co-regulation and psychological flexibility, limits as a learning context, verbal rules learned in different contexts and functional reciprocity in the family system.</p>
+            </div>
+            <div class="blog-grid">
+                <!-- Series first -->
+                <!-- BEGIN series-card: Contextual Functional Parenting -->
+                <div class="series-card" tabindex="0">
+                    <div class="series-card-summary">
+                        <div class="series-card-top">
+                            <span class="series-card-label">♡ Series · 7 articles</span>
+                            <span class="series-card-arrow">▾</span>
+                        </div>
+                        <div class="series-card-title">Contextual Functional Parenting</div>
+                        <div class="series-card-desc">A series on why our children's behavior makes sense when we look at context and function. From secure attachment to adolescence, a complete journey based on Contextual Behavioral Science.</div>
+                        <span class="series-card-hint">See articles ▾</span>
+                    </div>
+                    <div class="series-card-body">
+                        <div class="series-card-body-inner">
+                            <ol class="series-card-list">
+                                <li><a href="crianza-contextual-funcional-1.html">You are not the problem: why the question «am I a good mother?» has no useful answer</a></li>
+                                <li><a href="crianza-contextual-funcional-2.html">What your child teaches you without knowing it: parenting as a system of mutual learning</a></li>
+                                <li><a href="crianza-contextual-funcional-3.html">The words that build your child: how language shapes the bond</a></li>
+                                <li><a href="crianza-contextual-funcional-4.html">What happens to you when your child cries: the processes that organize your responses</a></li>
+                                <li><a href="crianza-contextual-funcional-5.html">What your child learns before anyone teaches them anything: co-regulation as a transfer of flexibility</a></li>
+                                <li><a href="crianza-contextual-funcional-6.html">The processes that sustain the bond: from repair to compassionate empathy</a></li>
+                                <li><a href="crianza-contextual-funcional-7.html">When other bonds compete with yours: the child between family, peers and the screen</a></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <!-- END series-card: Contextual Functional Parenting -->
+
+                <!-- BEGIN series-card: Co-sleeping -->
+                <div class="series-card" tabindex="0">
+                    <div class="series-card-summary">
+                        <div class="series-card-top">
+                            <span class="series-card-label">♡ Series · 4 articles</span>
+                            <span class="series-card-arrow">▾</span>
+                        </div>
+                        <div class="series-card-title">Co-sleeping</div>
+                        <div class="series-card-desc">A short series on sleeping close to your baby in the first three years. From the bond and physiological regulation to the myths about dependence and limits, seen from Contextual Behavioral Science and with honesty about what the caregiver goes through.</div>
+                        <span class="series-card-hint">See articles ▾</span>
+                    </div>
+                    <div class="series-card-body">
+                        <div class="series-card-body-inner">
+                            <ol class="series-card-list">
+                                <li><a href="colecho-1.html">Our baby is here. Co-sleeping?</a></li>
+                                <li><a href="colecho-2.html">The three stages: from closeness to autonomy</a></li>
+                                <li><a href="colecho-3.html">You are not failing: the environment, distress, and what no one asks</a></li>
+                                <li><a href="colecho-4.html">Neither tyrants nor dependents: empathy, limits, and reciprocity</a></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <!-- END series-card: Co-sleeping -->
+
+                <!-- BEGIN series-card: What is transmitted across generations -->
+                <div class="series-card" tabindex="0">
+                    <div class="series-card-summary">
+                        <div class="series-card-top">
+                            <span class="series-card-label">♡ Series · 4 articles</span>
+                            <span class="series-card-arrow">▾</span>
+                        </div>
+                        <div class="series-card-title">What is transmitted across generations</div>
+                        <div class="series-card-desc">What is really transmitted across generations are response patterns, not harm as an entity. How the framework from which we read our parents' story organizes what our children learn.</div>
+                        <span class="series-card-hint">See articles ▾</span>
+                    </div>
+                    <div class="series-card-body">
+                        <div class="series-card-body-inner">
+                            <ol class="series-card-list">
+                                <li><a href="sin-traumas-1.html">From which framework are you reading your parents' story?</a></li>
+                                <li><a href="sin-traumas-2.html">What hurts isn't always what harms</a></li>
+                                <li><a href="sin-traumas-3.html">What really gets transmitted across generations</a></li>
+                                <li><a href="sin-traumas-4.html">Emotional reciprocity: what your children learn from how you look at your own parents</a></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <!-- END series-card: What is transmitted across generations -->
+
+                <!-- Single articles after -->
+                <a href="la-clave-de-una-crianza-saludable.html" class="blog-card">
+                    <div class="blog-card-category">Parenting and family</div>
+                    <h3>The key to healthy parenting: the compassionate balance between giving and receiving</h3>
+                    <p class="blog-card-excerpt">Healthy parenting is not boundless sacrifice: it is teaching how to give and receive with awareness, gratitude and shared responsibility.</p>
+                    <span class="blog-card-arrow">Read →</span>
+                </a>
+                <button class="expand-btn" onclick="toggleBlogSection(this)">See all articles →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORY 3 -->
+    <section class="category-section reveal" id="ansiedad-escenica">
+        <div class="category-inner">
+            <div class="category-header">
+                <div class="category-label">Music and stage fright</div>
+                <h2>Play, even if you're shaking: musical performance under pressure</h2>
+                <p class="category-desc">Articles based on Contextual Behavioral Science (ACT/CBS) for musicians who live with performance anxiety. It is not about eliminating fear, but about learning to play with it present. For now, only the first article of the series <em>When anxiety and stress come along</em> is in English; the rest of this section, including the series <em>Play, even if you're shaking</em>, is <a href="../../blog/index.html#ansiedad-escenica" lang="es" hreflang="es" style="color:var(--sage-dark);">in Spanish</a>.</p>
+            </div>
+            <div class="blog-grid">
+                <!-- Series first -->
+
+                <!-- Single articles after -->
+                <a href="ansiedad-audicion-1.html" class="blog-card">
+                    <div class="blog-card-category">Music and stage fright</div>
+                    <h3>Anxiety, stress and competent performance: a functional reframe</h3>
+                    <p class="blog-card-excerpt">Anxiety and stress are fully compatible with a competent musical audition. This article proposes a shift of direction: not to reduce activation, but to keep the repertoire available when it matters most. From Contextual Behavioral Science (CBS).</p>
+                    <span class="blog-card-arrow">Read →</span>
+                </a>
+                <button class="expand-btn" onclick="toggleBlogSection(this)">See all articles →</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="cta-inner reveal">
+            <span class="section-label">Did something resonate?</span>
+            <h2>If something connects with what you're living, write to me</h2>
+            <p>Reading and recognizing yourself is already a first step. A short message is enough to start a conversation, with no obligation.</p>
+            <p class="note">Writing doesn't mean starting therapy. It's just a first conversation.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." class="btn-whatsapp" target="_blank">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                    Message me on WhatsApp
+                </a>
+                <a href="mailto:psicologo_terapiacontextual@josejavieraznarez.com" class="btn-email">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
+                    Email me
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-brand">José Javier Aznárez Barrio<span class="footer-colegiado">Registered psychologist · COP-N-02089</span></div>
+            <div class="footer-links">
+                <a href="../aviso-legal.html">Legal Notice</a>
+                <a href="../aviso-legal.html#politica-privacidad">Privacy Policy</a>
+                <a href="../consentimiento-tarifas.html">Consent and Fees</a>
+            </div>
+            <div class="footer-legal">
+                My services do not constitute clinical or healthcare attention, and do not include the diagnosis or treatment of psychological disorders or pathologies, in accordance with Spanish Law 44/2003 on the Regulation of Health Professions and the Code of Ethics of the Psychologist in Spain.
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING INSTAGRAM -->
+    <a href="https://www.instagram.com/jjaznarez.psychologist/" class="instagram-float" target="_blank" aria-label="Follow on Instagram">
+        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
+    </a>
+    <!-- FLOATING TIKTOK -->
+    <a href="https://www.tiktok.com/@jjaznarez.psicologo" class="tiktok-float" target="_blank" rel="noopener" aria-label="Follow on TikTok">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+    </a>
+    <!-- FLOATING WHATSAPP -->
+    <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." class="whatsapp-float" target="_blank" aria-label="Contact via WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <script>
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, { threshold: 0.08 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // Stagger reveal for blog-grid cards
+        const gridObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('cards-visible');
+                    gridObserver.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.blog-grid').forEach(grid => gridObserver.observe(grid));
+
+        // Category nav active state
+        const categoryLinks = document.querySelectorAll('.category-nav a[data-section]');
+        const categorySections = document.querySelectorAll('.category-section[id]');
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    categoryLinks.forEach(link => {
+                        link.classList.toggle('active', link.dataset.section === entry.target.id);
+                    });
+                }
+            });
+        }, { rootMargin: '-120px 0px -60% 0px', threshold: 0 });
+
+        categorySections.forEach(section => sectionObserver.observe(section));
+    </script>
+<script>
+document.addEventListener("DOMContentLoaded", function() {
+  var btn = document.getElementById("hamburger-btn");
+  var navLinks = document.querySelector(".nav-links");
+  if (!btn || !navLinks) return;
+  btn.addEventListener("click", function(e) {
+    e.stopPropagation();
+    navLinks.classList.toggle("open");
+    btn.setAttribute("aria-expanded", navLinks.classList.contains("open") ? "true" : "false");
+  });
+  document.addEventListener("click", function(e) {
+    if (navLinks.classList.contains("open") && !navLinks.contains(e.target) && !btn.contains(e.target)) {
+      navLinks.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    }
+  });
+  document.addEventListener("touchstart", function(e) {
+    if (navLinks.classList.contains("open") && !navLinks.contains(e.target) && !btn.contains(e.target)) {
+      navLinks.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    }
+  });
+});
+</script>
+<script>
+(function() {
+    var toggle = document.getElementById('dark-toggle');
+    if (!toggle) return;
+    // Apariencia (claro, oscuro o automático): js/tema.js
+    var darkTip = document.querySelector('.dark-toggle-tooltip');
+    if (darkTip) {
+        var DARK_TIP_KEY = 'dark-tooltip-shown';
+        var darkShown = false;
+        try { darkShown = localStorage.getItem(DARK_TIP_KEY) === '1'; } catch (e) {}
+        if (!darkShown && !document.body.classList.contains('dark-mode')) {
+            var ddur = window.matchMedia && window.matchMedia('(max-width: 600px)').matches ? 1500 : 4000;
+            setTimeout(function() {
+                darkTip.classList.add('visible');
+                try { localStorage.setItem(DARK_TIP_KEY, '1'); } catch (e) {}
+                setTimeout(function() { darkTip.classList.remove('visible'); }, ddur);
+            }, 800);
+        }
+    }
+    setTimeout(function() {
+        toggle.classList.add('toggle-pulse');
+        var imm = document.getElementById('immersive-toggle');
+        if (imm) imm.classList.add('toggle-pulse');
+        setTimeout(function() {
+            toggle.classList.remove('toggle-pulse');
+            if (imm) imm.classList.remove('toggle-pulse');
+        }, 2400);
+    }, 600);
+})();
+</script>
+
+<!-- Hover-en-táctil: replicar efectos de :hover por intersección en dispositivos sin hover -->
+<style>
+    @media (hover: none) {
+        .blog-card.in-view {
+            box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+            border-color: rgba(107,127,94,0.12);
+            transform: translateY(-3px);
+        }
+        .blog-card.in-view .blog-card-arrow {
+            transform: translateX(4px);
+            color: var(--sage-dark);
+        }
+        body.dark-mode .blog-card.in-view {
+            border-color: rgba(138,158,124,0.20);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+        }
+    }
+</style>
+<script>
+(function() {
+    if (!window.matchMedia || !window.matchMedia('(hover: none)').matches) return;
+    if (!('IntersectionObserver' in window)) return;
+    var cards = document.querySelectorAll('.blog-card');
+    if (!cards.length) return;
+    var obs = new IntersectionObserver(function(entries) {
+        entries.forEach(function(e) {
+            e.target.classList.toggle('in-view', e.isIntersecting && e.intersectionRatio > 0.5);
+        });
+    }, { threshold: [0, 0.5, 1] });
+    cards.forEach(function(c) { obs.observe(c); });
+})();
+</script>
+    <style>
+        .cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1002; background: var(--cream, #F9F4EB); border-top: 1px solid rgba(107,127,94,0.25); box-shadow: 0 -4px 20px rgba(0,0,0,0.08); padding: 1rem 1.5rem; display: none; font-family: 'Work Sans', sans-serif; }
+        .cookie-banner.visible { display: block; }
+        .cookie-banner-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
+        .cookie-banner p { margin: 0; flex: 1 1 300px; font-size: 0.88rem; color: var(--text-secondary, #5A5A5A); line-height: 1.5; }
+        .cookie-banner a { color: var(--sage-dark, #4A5B3F); text-decoration: underline; }
+        .cookie-banner-actions { display: flex; gap: 0.6rem; }
+        .cookie-banner button { font-family: 'Work Sans', sans-serif; font-size: 0.88rem; padding: 0.55rem 1.3rem; border-radius: 100px; cursor: pointer; }
+        .cookie-accept { background: var(--sage, #6B7F5E); color: #fff; border: 1.5px solid var(--sage, #6B7F5E); }
+        .cookie-accept:hover { background: var(--sage-dark, #4A5B3F); border-color: var(--sage-dark, #4A5B3F); }
+        .cookie-reject { background: transparent; color: var(--text-secondary, #5A5A5A); border: 1.5px solid rgba(0,0,0,0.25); }
+        .cookie-reject:hover { border-color: var(--sage, #6B7F5E); color: var(--sage-dark, #4A5B3F); }
+        body.dark-mode .cookie-banner { background: #222; border-top-color: rgba(255,255,255,0.12); }
+        body.dark-mode .cookie-banner p { color: #b0ada6; }
+        body.dark-mode .cookie-banner a { color: #9DB38F; }
+        body.dark-mode .cookie-reject { color: #b0ada6; border-color: #555; }
+        @media (max-width: 600px) {
+            .cookie-banner-inner { flex-direction: column; align-items: stretch; text-align: center; }
+            .cookie-banner-actions { justify-content: center; }
+        }
+    </style>
+    <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Cookie notice">
+        <div class="cookie-banner-inner">
+            <p>I use analytics cookies (Google Analytics) to understand which content is most helpful. They are only set if you accept; if you decline, the site works exactly the same. <a href="/en/aviso-legal.html#cookies">More information</a></p>
+            <div class="cookie-banner-actions">
+                <button type="button" class="cookie-reject" id="cookie-reject">Decline</button>
+                <button type="button" class="cookie-accept" id="cookie-accept">Accept</button>
+            </div>
+        </div>
+    </div>
+    <script>
+    (function() {
+        var KEY = 'cookie-consent';
+        var banner = document.getElementById('cookie-banner');
+        if (!banner) return;
+        var choice = null;
+        try { choice = localStorage.getItem(KEY); } catch (e) {}
+        if (choice === 'accepted' || choice === 'rejected') return;
+        banner.classList.add('visible');
+        function close(value) {
+            try { localStorage.setItem(KEY, value); } catch (e) {}
+            banner.classList.remove('visible');
+            if (value === 'accepted' && window.loadGA) window.loadGA();
+        }
+        document.getElementById('cookie-accept').addEventListener('click', function() { close('accepted'); });
+        document.getElementById('cookie-reject').addEventListener('click', function() { close('rejected'); });
+    })();
+    </script>
+</body>
+</html>

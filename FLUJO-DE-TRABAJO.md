@@ -10,7 +10,7 @@ El trabajo de un artículo pasa por tres etapas **separadas y en orden**. Cada u
 
 1. **Adaptación** — *contenido*. Skill `divulgacion-psicologia`. Convierte el texto de tu padre en un artículo que entiende a la primera alguien sin formación clínica, sin quitar la terminología del enfoque. En español y en Markdown. (Diagnóstico → reescritura → control de publicación.) → al terminar, **pausa para la revisión del autor**.
 2. **Migración** — *presentación*. Skill `migracion-articulo`. Mete el texto aprobado en la web a partir de `blog-template.html`: artículo reescrito, nuevo o serie, con su tarjeta en el índice, la navegación, la imagen al compartir y el sitemap. → al terminar, **encadena la traducción**.
-3. **Traducción** — *idioma*. Skill `traduccion-articulo`. Crea o actualiza la versión inglesa (`en/blog/<archivo>.html`), enlaza las dos y abre la PR.
+3. **Traducción** — *idioma*. Skill `traduccion-articulo`. Crea o actualiza la versión inglesa (`en/blog/<archivo>.html`), enlaza las dos, la añade al índice del blog en inglés y abre la PR.
 
 Regla de oro: **contenido → presentación → idioma**. Nunca al revés. Se adapta primero (en limpio), luego se maqueta, luego se traduce.
 
