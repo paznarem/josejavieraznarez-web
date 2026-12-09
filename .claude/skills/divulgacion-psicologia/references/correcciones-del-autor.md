@@ -146,3 +146,15 @@ Estas correcciones vienen del hijo del autor, que lee los textos como lo haría 
 Cuando la skill esté adaptando un artículo y dude sobre una reformulación, consultar este archivo para ver si hay un precedente del autor que aplique. Si lo hay, seguir el criterio del autor. Si no lo hay, aplicar el patrón general como guía.
 
 **Importante**: estas correcciones son ajustes puntuales, no un freno general a la adaptación. El objetivo sigue siendo un texto accesible para el lector modelo. Cada corrección se aplica en el punto concreto donde es relevante, sin endurecer la prosa general del artículo.
+
+## Nuevos precedentes
+
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 20). Formato (ver la sección J de `SKILL.md`):
+
+```
+### N. [tema breve] (artículo, fecha)
+Original del autor: "…". Versión entregada: "…". Corrección del autor: "…".
+Patrón reutilizable: (la regla general que se extrae, si la hay).
+```
+
+*(De momento, ninguno.)*

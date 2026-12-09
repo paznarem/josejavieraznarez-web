@@ -1,0 +1,113 @@
+# Procedimiento de traducción al inglés — v3 (9-12-2026)
+
+Sustituye al «Prompt de traducción v2 (post-auditoría UX)». Lo que cambia respecto a la v2: el modo oscuro ya no se copia en cada página (lo hace `js/tema.js`); se añaden canónica, hreflang, imagen al compartir y sitemap; los commits van en español; y nada se sube a `main`: se abre una PR.
+
+---
+
+## Paso 0 — Antes de empezar
+
+- Estás en la rama de la migración (o en una nueva desde `main` actualizado, si solo se traduce). Nunca en `main`.
+- Archivos de referencia:
+  - `translation-glossary.md`: **terminología obligatoria**. Si un término aparece ahí, usa exactamente esa traducción.
+  - Un artículo inglés existente como modelo de rutas, menú y selector: `en/blog/colecho-1.html` (de serie) o `en/blog/que-ocurre-en-cada-sesion.html` (suelto).
+  - `blog-template.html`, fuente de verdad para CSS, scripts y estructura.
+- Si `en/blog/<archivo>.html` ya existe (artículo reescrito), se actualiza: cambia el cuerpo y lo que haya cambiado en español; el resto se conserva.
+
+## Paso 1 — Crear la página
+
+Parte de la versión española ya maquetada (`blog/<archivo>.html`): mismo `<style>`, mismos scripts y misma estructura. Se traduce el texto y se ajustan rutas; no se rehace la maqueta.
+
+## Paso 2 — Qué se traduce (todo lo visible y los metadatos)
+
+- `<title>`, `meta description`, `og:title`, `og:description`.
+- ld+json: `headline`, `description`, `isPartOf.name`, `author.jobTitle` («Contextual Psychologist»).
+- Menú: Cómo trabajo → How I work, Sobre mí → About me, Servicios → Services, Blog, Contactar → Contact; `aria-label` del botón del menú.
+- Categoría (Crianza y familia → Parenting and family, Música y miedo escénico → Music and stage fright, Vida cotidiana → Everyday life; comprueba cómo la traducen los demás artículos ingleses y usa la misma).
+- Serie: nombre traducido en `<title>`, meta, ld+json, insignia («Series: <Name> · Article N of M»), índice («See all articles in the series»), `series-transition` («SERIES:», «Article X of Y», «← Previous», «Next →») y relacionados. **Nada en español.**
+- Títulos de las otras partes de la serie y de los relacionados.
+- «Por» → «By»; «N min de lectura» → «N min read»; «Volver al blog» → «Back to blog».
+- Todo el cuerpo: párrafos, `h2`, `h3`, rótulos de los bloques (infobox, scenario, practice…), diálogos, cierre. Se mantiene la estructura exacta de párrafos y bloques, las negritas y las cursivas. La firma sigue siendo `José Javier`.
+- Barra de compartir: «Compartir» → «Share», «¡Copiado!» → «Copied!», «Descargar PDF» → «Download PDF», y sus `aria-label`.
+- CTA: título («Did this article resonate with you?»), texto y botón «Message me on WhatsApp»; el mensaje del enlace de WhatsApp en inglés, como en los demás artículos ingleses.
+- Relacionados: «Más artículos de la serie» → «More articles in the series».
+- Pie: enlaces («Legal Notice», «Privacy Policy», «Consent and Fees»), texto legal y `footer-colegiado` («Registered psychologist · COP-N-02089», como en los demás). El enlace «Cookies» lo añade `js/comun.js`: no se escribe.
+- Botones y avisos: apariencia (`aria-label="Dark mode"`, tooltip «Night reading mode»), lectura inmersiva («Immersive reading»), aviso de cookies (`aria-label="Cookie notice"` y su texto), `aria-label` de los flotantes.
+- Nota de intensidad, si la hay.
+
+Los textos que generan los scripts (marcador de lectura, tiempo de lectura, menú de apariencia) ya detectan el idioma por `lang`: no se tocan.
+
+## Paso 3 — Tono
+
+- Inglés natural, claro y directo; no una traducción palabra por palabra.
+- Mismo registro clínico-divulgativo y misma voz: frases cortas, «Not X. But Y.», preguntas directas, condicionales («can», «tends to») intactos.
+- **Términos técnicos: siempre del glosario.** Si un término no está, usa la traducción estándar de la literatura de CBS/ACT en inglés, apúntalo para el informe y añádelo al glosario (Paso 7).
+- Nunca se simplifica la terminología técnica (CBS, ACT, RFT, PBT, *psychological flexibility*, *defusion*…): se mantiene visible, igual que en español.
+
+## Paso 4 — Ajustes técnicos
+
+- `<html lang="en">`.
+- **Canónica y hreflang** en la versión inglesa, como en `en/blog/colecho-1.html`:
+  ```html
+  <link rel="canonical" href="https://www.josejavieraznarez.com/en/blog/<archivo>.html">
+  <link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/<archivo>.html">
+  <link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/<archivo>.html">
+  <link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/<archivo>.html">
+  ```
+  Y en la española, que esté la línea `hreflang="en"`; si no está, añádela.
+- **Rutas** (la página está un nivel más abajo): lo que en español es `../` pasa a `../../`, salvo:
+  - Páginas principales que tienen versión inglesa: `../como-trabajo.html`, `../sobre-mi.html`, `../index.html#servicios`, `../index.html#contacto`, `../aviso-legal.html`, `../consentimiento-tarifas.html` (apuntan a `en/…`).
+  - Enlaces entre artículos ingleses: relativos dentro de `en/blog/` (`colecho-2.html`).
+  - «Back to blog» y «Blog» del menú: `index.html`, como en los demás artículos ingleses. Ese índice inglés todavía no existe y da 404; se crea en la sesión 5 del plan. No inventes otra ruta.
+  - Los archivos comunes van con ruta absoluta (`/js/tema.js?v=…`, `/css/comun.css?v=…`, `/js/comun.js?v=…`) y no cambian.
+- **Instagram:** la cuenta inglesa `https://www.instagram.com/jjaznarez.psychologist/` en el menú y en el flotante. TikTok sigue siendo `@jjaznarez.psicologo`.
+- **Selector de idioma**, justo antes de «Contact» / «Contactar»:
+  - En la inglesa: `<li><a href="../../blog/<archivo>.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">ES</a></li>`
+  - En la española (si no lo tiene): `<li><a href="../en/blog/<archivo>.html" style="…mismo estilo…">EN</a></li>`
+- **Enlaces a artículos sin versión inglesa** (índice de serie, anterior/siguiente, relacionados): apuntan a `../../blog/<nombre>.html` con `<!-- TODO: update link when EN version exists -->` al final de la línea.
+- Google Analytics con consentimiento, intacto (G-B6YNTT8HL4).
+
+## Paso 5 — Herramientas del repo
+
+```bash
+python3 herramientas/imagenes-compartir.py en/blog/<archivo>.html   # imagen al compartir en inglés
+python3 generate_sitemap.py
+```
+
+Si el título inglés ha cambiado en una página que ya tenía imagen, pásale el archivo igualmente (solo crea las que faltan si no se le indica).
+
+## Paso 6 — Comprobación
+
+- [ ] `<html lang="en">`.
+- [ ] Ningún texto visible en español (salvo nombres propios, la firma y siglas de leyes españolas): revisa la página entera, también `aria-label`, `alt` y `title`.
+- [ ] Nombre de la serie en inglés en todos sus sitios.
+- [ ] Canónica y hreflang correctos en las dos versiones.
+- [ ] Selector ES en la inglesa y EN en la española.
+- [ ] Instagram `jjaznarez.psychologist` en el menú y el flotante.
+- [ ] Rutas: ningún enlace roto (comprueba que cada `href` relativo existe en el repo, salvo el `index.html` del blog inglés).
+- [ ] Cada enlace a un artículo sin versión inglesa lleva el comentario TODO.
+- [ ] `js/tema.js`, `css/comun.css` y `js/comun.js` enlazados; ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')"` → nada).
+- [ ] Términos técnicos según el glosario.
+- [ ] Imagen al compartir en `og/en/blog/` y sitemap actualizado.
+
+## Paso 7 — Glosario
+
+Cada término nuevo que hayas decidido se añade a `translation-glossary.md`, en su tabla, con el mismo formato. Así la próxima traducción usa el mismo.
+
+## Paso 8 — Commits y PR
+
+Commits en español, por ejemplo:
+- `Versión inglesa: «<Title>» (en/blog/<archivo>.html)`
+- `Enlace EN en la versión española de <archivo>`
+- `Glosario de traducción: términos nuevos` (si los hay)
+
+Con las líneas de coautoría que correspondan a la sesión.
+
+Después, `git push` de la rama (nunca a `main`) y **PR con la descripción en español**: qué artículo, qué se ha creado o cambiado en cada idioma, enlaces que apuntan a la versión española (TODO), términos nuevos del glosario y lo que haya que decidir. Si va encadenada a la migración, la PR cubre las dos etapas.
+
+Cuando Pablo fusione: comprobar que GitHub Pages ha publicado y que las dos versiones en directo muestran el cambio.
+
+## Informe final (para Pablo, breve)
+
+- Enlaces que apuntan a la versión española (con TODO), uno por línea.
+- Términos que no estaban en el glosario y la traducción elegida.
+- Cualquier texto que no se haya podido traducir o que dependa de una decisión.

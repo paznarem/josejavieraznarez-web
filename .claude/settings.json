@@ -117,7 +117,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "node /workspaces/josejavieraznarez-web/update-nav.js 2>&1 | grep -E '(✓|actualizada|omitido)'"
+            "command": "node \"$CLAUDE_PROJECT_DIR\"/update-nav.js 2>&1 | grep -E '(✓|actualizada|omitido)'"
           }
         ]
       }

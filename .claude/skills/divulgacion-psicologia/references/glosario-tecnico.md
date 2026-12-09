@@ -154,3 +154,63 @@ Términos concretos del mundo del músico, no se traducen.
 7. **Eliminar terminología técnica "para hacerlo más accesible"**. La accesibilidad no viene de eliminar los términos. Viene de introducirlos bien (escena → explicación llana → nombre). Si un concepto del enfoque se elimina, el artículo pierde capacidad de sostener su argumento y deja de ser reconocible como psicología contextual. Mantener los términos y anclarlos.
 8. **Diluir el marco teórico**. El lector debe poder reconocer, aunque sea implícitamente, que esto viene de un enfoque concreto (psicología contextual desde ACT, CBS, RFT y PBT, actualizada y sin reificaciones). Si al terminar la lectura ese ADN no es perceptible, falta trabajo. La nota final del autor ("este texto describe la forma de trabajar de...") es parte importante de ese reconocimiento.
 9. **Reificar sin darse cuenta**. Trampa frecuente al simplificar: convertir un proceso ("la flexibilidad psicológica se ejerce") en una cualidad fija ("la gente con flexibilidad psicológica"), o un momento funcional ("en ese momento la ansiedad organiza la conducta") en un rasgo ("esta persona es ansiosa"). El autor cuida esto con precisión y hay que preservarlo. Revisar cada sustantivo abstracto para comprobar que no se ha convertido en una cosa que alguien "tiene".
+
+## Trampas CBS con ejemplos
+
+*(Rescatado el 9-12-2026 de la primera versión de la skill, que tenía estos ejemplos más detallados.)*
+
+**Trampa 1 — Mentalismo encubierto.** Atribuir causalidad a entidades internas ("los nervios desorganizan", "el cuerpo asocia", "la mente produce"). En CBS/CBA, la conducta no la causan cosas internas; la organiza la función de la activación en contexto. La activación no "hace" nada por sí sola: lo que importa es qué función cumple en ese contexto y cómo organiza la conducta.
+
+- ❌ "los nervios desorganizan" → ✅ "cuando la activación funciona como amenaza, la ejecución se desorganiza"
+- ❌ "el cuerpo asocia" → ✅ "esas situaciones empiezan a provocar activación"
+- ❌ "la mente genera" → ✅ "aparecen pensamientos que funcionan como..."
+- ❌ "un cuerpo desactivado" → ✅ "un nivel bajo de activación" (en CBS no se trabaja "cuerpo" como entidad separada, sino organismo)
+
+El test: ¿la frase sugiere que algo interno CAUSA la conducta? Si sí, es mentalismo. Reformular para que describa la FUNCIÓN de esa variable en contexto.
+
+**Trampa 2 — Pérdida de análisis funcional.** Sustituir palabras que describen función por palabras genéricas. Cada vez que se quita "funcional", "función", "funcionalmente" o se sustituye por una palabra más llana que pierde ese eje, se borra el ADN del enfoque.
+
+- ❌ "problemática" → ✅ "interfiere con lo que el músico necesita hacer" (la función, no el juicio)
+- ❌ "de verdad" → ✅ "en condiciones reales de ejecución" o "en la práctica" (la función real, no un intensificador)
+- ❌ "algo previo" → ✅ "condiciones previas que cambian cómo responde" (la función del antecedente)
+- ❌ "situación concreta" → ✅ "situación donde está siendo evaluado" (la función evaluativa del contexto)
+- ❌ "idea bonita" → ✅ "idea que no guía lo que hace" (la función —o la ausencia de función— de esa idea)
+- ❌ "algo concreto" → ✅ "una referencia clara para actuar" (la función operativa)
+- ❌ "relación dañina" → ✅ "relación que interfiere con la ejecución" (función, no juicio moral)
+
+El test: ¿la frase dice QUÉ HACE esta variable en la conducta? Si solo dice que "existe" o que "es problemática" sin decir cómo interfiere, ha perdido el análisis funcional.
+
+**Trampa 3 — Distorsión de RFT.** El lenguaje no es "solo palabras": es un modulador de conducta. Cada simplificación que borra esa función del lenguaje rompe la lógica del artículo.
+
+- ❌ "no es de palabras" → ✅ "no depende solo de lo que se dice, sino de cómo influye en lo que se hace"
+- ❌ "no es de pensamiento, es de función" → ✅ "no es solo lo que se piensa, sino cómo eso influye en lo que se hace"
+- ❌ "la sombra de la audición futura" → ✅ "cómo lo que anticipa sobre la audición cambia lo que hace ahora" (metáfora literaria ≠ metáfora contextual; la literaria rompe la precisión de RFT)
+
+El test: ¿la frase conserva el papel del lenguaje como modulador de conducta? Si lo reduce a "solo pensamiento" o a "solo palabras", es distorsión de RFT.
+
+**Otros errores del enfoque:**
+
+- ❌ "pensamientos más positivos" → es TCC clásica (cambio de contenido), NO CBS (cambio de función). En ACT/PBT no se buscan pensamientos "mejores", se busca otra forma de relacionarse con los pensamientos. ✅ "otra forma de relacionarse con los pensamientos", "formas de relacionarse con los pensamientos que no interfieran en la ejecución"
+- ❌ "regulación de las emociones" → ambiguo, desliza el control emocional como objetivo. En ACT/PBT no es regular para reducir, sino cambiar la relación funcional con lo que se siente. ✅ "relacionarse de otra forma con lo que se siente", "dejar de responder automáticamente a la emoción"
+- ❌ "cómo el músico se siente" (sin más) → pierde la función de la experiencia. ✅ "cómo el músico se siente y cómo responde a eso que siente"
+- ❌ "pensados para llegar" → impreciso funcionalmente. ✅ "organizados para llegar a ese punto"
+- ❌ "los tratamientos más conocidos para la ansiedad en músicos" (sin más) → queda descriptivo, no analítico. ✅ "los tratamientos más conocidos para la ansiedad en músicos, centrados en reducir lo que se siente"
+- ❌ "respuesta al contexto presente" → demasiado genérico. ✅ "respuesta que depende de lo que está ocurriendo en ese momento"
+
+**Comprobación de cada sustitución:**
+
+1. ¿He introducido causalidad interna donde el original describía función en contexto? → Mentalismo. Rehacer.
+2. ¿He perdido "función" o "funcional" sin poner algo que conserve ese eje? → Pérdida de análisis funcional. Rehacer.
+3. ¿He reducido el papel del lenguaje a "solo pensamiento" o "solo palabras"? → Distorsión de RFT. Rehacer.
+4. ¿He puesto un juicio moral ("dañina", "problemática") donde el original describía interferencia funcional? → Rehacer con lenguaje funcional.
+5. ¿He puesto un intensificador genérico ("de verdad", "concreto", "bonito") donde el original tenía un descriptor funcional? → Rehacer con un descriptor funcional accesible.
+
+## Vocabulario académico que se reformula (no es terminología del enfoque)
+
+Palabras de ensayo o de manual que el lector primario no maneja. Se cambian por prosa corriente:
+
+- Ostentar, suscitar, emerger (en usos abstractos), configurar, articular, constituir, operar (en abstracto), resultar (salvo en "resulta que"), manifestar, abordar, discernir, dilucidar, concernir, contemplar, devenir.
+- "Por consiguiente", "asimismo", "en aras de", "en cuanto a", "en tanto que", "con independencia de" (cuando "al margen de" funciona), "a efectos de", "en última instancia", "en torno a" (cuando "sobre" o "alrededor de" funciona).
+- Tipología, dimensión (como eje de análisis), correlación, parsimonia, epistemológico, meramente, subyacente, acumulativo.
+
+Ojo: "función" y "funcional" **no** están en esta lista. Son vocabulario del enfoque (Trampa 2).

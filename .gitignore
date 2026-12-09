@@ -5,3 +5,7 @@
 # IMPORTANTE: .claude/skills/ SÍ se versiona a propósito.
 # Las skills del pipeline del blog viven aquí y GitHub es lo único que
 # sobrevive si se borra el Codespace. NO volver a ignorar esta carpeta.
+
+# Borradores de artículos (textos adaptados pendientes de aprobación y
+# originales de José Javier). El repo es público: no se suben hasta publicarse.
+borradores/

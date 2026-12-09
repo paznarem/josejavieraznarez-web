@@ -70,13 +70,17 @@ Estas son palabras que forman parte de su manera de pensar, no jerga decorativa.
 - **reglas** (en el sentido de reglas verbales que organizan la conducta: "reglas limitantes", "reglas flexibles").
 - **valor operativo / valor real** (distinguido de frases prestadas).
 
-## Vocabulario que SÍ se traduce o explica en contexto
+## Vocabulario que se explica en contexto (sin quitar el término)
 
-- **Marcos relacionales** (RFT): casi siempre se puede decir "formas de relacionar ideas", "redes de significados aprendidos", o similar, dependiendo del contexto. La mención técnica puede ir entre paréntesis.
-- **Contingencias de reforzamiento**: "el hecho de que una respuesta aparezca de forma consistente produce aprendizaje", o similar.
-- **Estímulo discriminativo / función evocadora / función aversiva**: se explican según el caso. La jerga técnica se puede mantener en el texto para profesionales si el artículo tiene doble audiencia, pero añadiendo siempre una formulación en lenguaje corriente al lado.
+Estos términos necesitan una formulación en lenguaje corriente, pero **el término técnico se queda, visible, al lado**. No se sustituye por la paráfrasis ni se relega a un paréntesis opcional. El anclaje de cada uno está en `glosario-tecnico.md`.
+
+- **Marcos relacionales** (RFT): se ancla con una escena (el "limón" que hace la boca agua sin limón delante) y una formulación como "redes de conexiones entre palabras, ideas y experiencias"; después se nombra y se usa el término.
+- **Contingencias de reforzamiento**: "la relación entre lo que la persona hace y lo que ocurre después", con el término al lado.
+- **Estímulo discriminativo / función evocadora / función aversiva**: se explican según el caso, siempre con una formulación en lenguaje corriente al lado del término.
 - **Condicionamiento operante/clásico**: si aparece, se explica con ejemplos cotidianos.
-- **Derivación simbólica / marcos deícticos (YO-TÚ, AQUÍ-ALLÍ, AHORA-ENTONCES)**: si aparece, se traduce con cuidado. Es uno de los pasajes más densos típicos de sus artículos.
+- **Derivación simbólica / marcos deícticos (YO-TÚ, AQUÍ-ALLÍ, AHORA-ENTONCES)**: si aparece, se explica con cuidado. Es uno de los pasajes más densos típicos de sus artículos.
+
+*(9-12-2026: este apartado decía que "marcos relacionales" casi siempre se podía cambiar por "formas de relacionar ideas", con el término solo entre paréntesis, y que la jerga se podía dejar únicamente si había público profesional. Se alineó con el método de la skill y con el glosario, que mandan mantener el término y anclarlo.)*
 
 ## Cosas que NO hacer con sus textos
 
