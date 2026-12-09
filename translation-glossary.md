@@ -12,6 +12,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Terapia Dialéctico-Conductual | Dialectical Behavior Therapy (DBT) |
 | Terapia Centrada en la Compasión | Compassion-Focused Therapy (CFT) |
 | Mindfulness y Autocompasión | Mindful Self-Compassion (MSC) |
+| Terapia Integral de Pareja (TIP) | Integrative Behavioral Couple Therapy (IBCT) |
+| Modelo metateórico evolutivo extendido (EEMM) | Extended Evolutionary Meta-Model (EEMM) |
 | Activación Conductual | Behavioral Activation (BA) |
 | Terapia Interpersonal | Interpersonal Therapy (IPT) |
 | Contextualismo funcional | Functional contextualism |
@@ -24,6 +26,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Inflexibilidad psicológica | Psychological inflexibility |
 | Fusión cognitiva | Cognitive fusion |
 | Defusión cognitiva | Cognitive defusion |
+| Fusión / defusión (sin «cognitiva») | Fusion / defusion |
 | Evitación experiencial | Experiential avoidance |
 | Aceptación | Acceptance (nunca 'resignation' ni 'tolerance') |
 | Yo como contexto / Yo observador | Self-as-context / The observing self |
@@ -36,6 +39,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Marcos relacionales | Relational frames |
 | Transformación de funciones | Transformation of functions |
 | Perspectiva deíctica | Deictic perspective |
+| Marcos deícticos | Deictic frames |
 | Reglas verbales | Verbal rules |
 | Eventos privados | Private events |
 | Metas de realización | Achievement goals |
@@ -48,6 +52,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 |---|---|
 | Activación / Arousal | Activation (nunca 'arousal') |
 | Análisis funcional | Functional analysis |
+| Función (de la conducta) | Function (of behavior) |
 | Evaluación funcional | Functional assessment |
 | Procesos de cambio | Change processes |
 | Repertorio conductual | Behavioral repertoire |
@@ -57,6 +62,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Autocompasión | Self-compassion |
 | Autocompasión tierna | Tender self-compassion |
 | Autocompasión feroz | Fierce self-compassion |
+| Autocompasión firme | Fierce self-compassion |
+| Humanidad compartida (el concepto) | Common humanity |
+| Autoaceptación | Self-acceptance |
 | Autoestima dependiente | Contingent self-esteem |
 | Exposición gradual | Graded exposure |
 | Exposición interoceptiva | Interoceptive exposure |
@@ -66,6 +74,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Español | English |
 |---|---|
 | Psicólogo contextual | Contextual psychologist |
+| Psicología contextual | Contextual psychology |
+| Para reflexionar (rótulo de las pausas) | For reflection |
 | Consultoría psicológica | Psychological consulting |
 | Acompañamiento | Support / Accompaniment (según contexto) |
 | Intervención contextual | Contextual intervention |
@@ -98,12 +108,14 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Cuando la ansiedad y el estrés acompañan | When anxiety and stress come along |
 | Toca aunque tiembles | Play even if you tremble |
 | Flexibilidad psicológica | Psychological flexibility |
+| Colecho | Co-sleeping |
+| Autocompasión | Self-compassion |
 
 ## No traducir nunca:
 
 - Nombres propios: José Javier Aznárez Barrio, ACBS, UNED, Universidad de Almería
 - Siglas de leyes españolas: LOPDGDD, RGPD (pero añadir equivalente inglés entre paréntesis: GDPR)
 - Número de colegiado: COP-N-02089
-- Nombres de series de artículos: mantener el título original en español y añadir traducción
+- (Los nombres de las series sí se traducen, con la tabla «Nombres de series de artículos». Decidido con «Colecho» → «Co-sleeping», 8-12-2026.)
 
 Cuando un término no esté en este glosario, usa la traducción estándar en la literatura académica de CBS/ACT en inglés.

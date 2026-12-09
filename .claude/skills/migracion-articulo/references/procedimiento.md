@@ -72,6 +72,8 @@ Cada parte es un artículo (2A o 2B) y además lleva, como `blog/colecho-*.html`
 - Relacionados: las otras partes de la serie.
 - En `blog/index.html`, una tarjeta de serie (`series-card`) con su lista de partes, en vez de una tarjeta por parte. Copia el formato de las existentes.
 - Si una serie sustituye a un artículo publicado, la URL antigua no se borra sin más: se propone a Pablo qué hacer (redirigir a la parte 1 o convertirla en la parte 1).
+- La nota de los modelos («Este artículo describe cómo trabajo…») va solo al final de la **última** parte, antes de la firma.
+- `update-nav.js` no toca las partes de las series (no son `blog-card` en el índice): su `series-transition` se escribe a mano, y también la del vecino que apunta a la serie (la última parte de la serie anterior o el artículo siguiente).
 
 ---
 
@@ -169,3 +171,14 @@ Con las líneas de coautoría que correspondan a la sesión.
 - Enlaces internos que no se han podido recolocar.
 - Erratas o dudas de contenido vistas y **no** corregidas.
 - Lo que haya que decidir (URL antigua, categoría dudosa…).
+
+---
+
+## Aprendizajes
+
+Lo que se ha aprendido al migrar, para no repetir errores. **Cada vez que Pablo o José Javier corrijan algo de la maqueta, se añade aquí una línea** (fecha, artículo, qué pasó y qué hacer), en la misma PR. Si es una norma de contenido, va además a `divulgacion-psicologia` (sección J).
+
+- **9-12-2026, serie «Autocompasión».** `blog-template.html` no trae el marcado de serie (insignia, índice desplegable, `series-transition`) y su firma aún lleva `style=""`: para una serie, la base de estructura es la serie más reciente (`blog/colecho-1.html` y `en/blog/colecho-1.html`), cambiando cabecera, cuerpo, navegación, CTA y relacionados. Su CSS no tenía `.practice-block`: se copia de la plantilla si se usa.
+- **9-12-2026.** Cuando una parte sustituye a un artículo publicado, buscar todos los enlaces a su URL (`grep -rn "<archivo>.html"`): los relacionados de otros artículos llevan el título antiguo escrito y hay que cambiarlo.
+- **9-12-2026.** Las pausas para el lector («Antes de seguir leyendo…», «Pausa aquí un momento…») van en una `infobox` con el rótulo «Para reflexionar» (validado por José Javier, precedente 19). Inglés: «For reflection».
+- **9-12-2026.** CTA de artículo: sin «sin compromiso» hasta que José Javier decida sobre esa expresión (revisión de presencia, punto 7 de `pendientes.md`).

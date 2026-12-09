@@ -89,6 +89,8 @@ El autor quiere que el lector incorpore vocabulario técnico nuevo. Pero eso no 
 
 El blog tiene doble audiencia (músicos + terapeutas). No eliminar las referencias al respaldo científico: mantener una mención mínima como "como muestran los estudios en este campo".
 
+*(Desde el 9-12-2026, esa referencia mínima no incluye nombres de terapias ni de autores en el cuerpo: van en la nota final. Ver precedentes 21 y 25.)*
+
 ### 18. "especificidades funcionales" — mantener en partes clave
 
 "Especificidad" implica discriminación funcional. Mantener en las partes del argumento donde esa discriminación es central.
@@ -149,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 20). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 27). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -157,4 +159,30 @@ Original del autor: "…". Versión entregada: "…". Corrección del autor: "�
 Patrón reutilizable: (la regla general que se extrae, si la hay).
 ```
 
-*(De momento, ninguno.)*
+### 20. La nota de los modelos va solo al final de la última parte de cada serie (Autocompasión, 9-12-2026)
+Propuesta: «¿La nota final de los modelos solo en la parte 3, o en las tres?». Decisión del autor: «En la tres, siempre al final del último artículo de la serie. Esto para siempre.»
+Patrón reutilizable: en toda serie, la nota «Este artículo describe cómo trabajo…» va una sola vez, al final de la última parte, antes de la firma.
+
+### 21. Sin autores en el cuerpo del artículo (Autocompasión, 9-12-2026)
+Propuesta: decir que la distinción entre autocompasión tierna y firme es de Kristin Neff. Corrección del autor: «No, no poner autores (los autores ya figuran al final).»
+Patrón reutilizable: los autores y los modelos se nombran solo en la nota final. En el cuerpo, los términos se anclan sin atribuirlos a nadie.
+
+### 22. Marcos deícticos sí, la RFT no en ese punto (Autocompasión, 9-12-2026)
+Propuesta: en «empezaste a aprenderla de pequeño, cada vez que alguien te preguntó «¿qué te pasa?»», nombrar la RFT y los marcos deícticos. Decisión del autor: no nombrar ahí la RFT; los marcos deícticos, sí.
+Patrón reutilizable: se puede nombrar el proceso (marcos deícticos: yo-tú, aquí-allí, ahora-entonces) sin cargar el mismo pasaje con la teoría de la que viene.
+
+### 23. Nombrar en el cuerpo los procesos de ACT que el texto ya describe (Autocompasión, 9-12-2026)
+Propuesta: nombrar, donde el texto ya los describe, aceptación, flexibilidad psicológica, función, yo como contexto, fusión y defusión, contacto con el momento presente, acción comprometida, desesperanza creativa, evitación experiencial y reglas verbales, sin añadir ideas. Decisión del autor: «De acuerdo, y esto habrá que hacerlo en los cambios de artículos siguientes. No se añade ninguna idea nueva salvo que sea necesario para la congruencia, coherencia o cohesión de los textos. El lector debe sentir fluidez y jerarquía de los textos.»
+Patrón reutilizable: en toda adaptación o readaptación, si el texto describe un proceso de ACT sin nombrarlo, se nombra ahí con el patrón pedagógico. Solo se añade lo necesario para que el texto sea congruente, coherente y cohesionado.
+
+### 24. Cada concepto se explica una sola vez en la serie (Autocompasión, 9-12-2026)
+Versión entregada: flexibilidad psicológica explicada en la parte 1 y otra vez en la parte 3 («A esa capacidad de elegir lo que haces mientras el malestar sigue ahí es a lo que en la Terapia de Aceptación y Compromiso (ACT) llamamos flexibilidad psicológica»). Corrección del autor: «Como norma para cualquier concepto, que se explique solamente una vez si es necesario. Se supone que quien lee la tercera parte ha leído la primera.» Se quitó la frase.
+Patrón reutilizable: en una serie, cada término se ancla una sola vez, en su primera aparición; en las partes siguientes se usa sin volver a explicarlo.
+
+### 25. En el cuerpo, la fuente es «psicología contextual», no ACT ni otra terapia (Autocompasión, 9-12-2026)
+Versión entregada: «está en el centro de la Terapia de Aceptación y Compromiso (ACT)…», «es lo que en ACT se llama aceptación», «en ACT se habla de evitación experiencial». Corrección del autor: «Quitaría la referencia a terapias en las partes, porque la mayor parte de ellas comparten todos los conceptos, y de hecho los usan en sus textos. Todos incluyen aceptación, compromiso, cambio, perspectiva, atención al presente… Por eso reservamos al final. En las partes basta con indicar la fuente como psicología contextual.» Versión corregida: «está en el centro de la psicología contextual…», «es lo que se llama aceptación», «en psicología contextual se habla de evitación experiencial»; también «Las terapias contextuales, con las que trabajo» → «La psicología contextual, con la que trabajo».
+Patrón reutilizable: los procesos se nombran en el cuerpo atribuidos a la psicología contextual (o sin atribuir); los nombres de las terapias (ACT, CFT, FAP…) y de los autores van solo en la nota final.
+
+### 26. La nota de los modelos no incluye «mindfulness contextual» (Autocompasión, 9-12-2026)
+Original del autor: «…la psicoterapia analítica funcional (FAP) y el mindfulness contextual.» Corrección del autor: quitarlo, «porque ya está incluido en el hexaflex de ACT».
+Patrón reutilizable: en la nota final no se lista el mindfulness contextual aparte de ACT.

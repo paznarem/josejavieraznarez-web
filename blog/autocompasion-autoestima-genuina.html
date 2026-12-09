@@ -19,17 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>La autocompasión nos ofrece un camino, libre de comparaciones, hacia la calma y la plenitud — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="La autoestima dependiente puede ser una embarcación frágil. La autocompasión nos ofrece una alternativa genuina: ser amables con nosotros mismos en la tormenta.">
-    <!-- Canonical -->
+    <title>Autocompasión: para cuando la ansiedad, la culpa o el vacío pesan en tu día a día — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Primera parte de la serie Autocompasión: tratarte con autocompasión cuando la ansiedad, la culpa o el vacío pesan, y sus dos caras, tierna y firme.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://www.josejavieraznarez.com/blog/autocompasion-autoestima-genuina.html">
+    <link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/autocompasion-autoestima-genuina.html">
+    <link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/autocompasion-autoestima-genuina.html">
+    <link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/autocompasion-autoestima-genuina.html">
 
-    <meta property="og:title" content="La autocompasión nos ofrece un camino, libre de comparaciones, hacia la calma y la plenitud — José Javier Aznárez">
-    <meta property="og:description" content="La autoestima dependiente puede ser una embarcación frágil. La autocompasión nos ofrece una alternativa genuina: ser amables con nosotros mismos en la tormenta.">
+    <meta property="og:title" content="Autocompasión: para cuando la ansiedad, la culpa o el vacío pesan en tu día a día — José Javier Aznárez">
+    <meta property="og:description" content="Primera parte de la serie Autocompasión: tratarte con autocompasión cuando la ansiedad, la culpa o el vacío pesan, y sus dos caras, tierna y firme.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://www.josejavieraznarez.com/og/blog/autocompasion-autoestima-genuina.jpg">
-    <meta property="og:image:alt" content="La autocompasión nos ofrece un camino, libre de comparaciones, hacia la calma y la plenitud">
+    <meta property="og:image:alt" content="Autocompasión: para cuando la ansiedad, la culpa o el vacío pesan en tu día a día">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -37,8 +40,12 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "La autocompasión nos ofrece un camino, libre de comparaciones, hacia la calma y la plenitud",
-      "description": "La autoestima dependiente puede ser una embarcación frágil. La autocompasión nos ofrece una alternativa genuina: ser amables con nosotros mismos en la tormenta.",
+      "headline": "Autocompasión: para cuando la ansiedad, la culpa o el vacío pesan en tu día a día",
+      "description": "Primera parte de la serie Autocompasión: tratarte con autocompasión cuando la ansiedad, la culpa o el vacío pesan, y sus dos caras, tierna y firme.",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "Autocompasión"
+      },
       "author": {
         "@type": "Person",
         "name": "José Javier Aznárez Barrio",
@@ -51,15 +58,16 @@
     }
     </script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="icon" type="image/png" href="../favicon-32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" href="https://fonts.gstatic.com/s/worksans/v19/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K0nXBi8Jpg.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="https://fonts.gstatic.com/s/playfairdisplay/v37/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTbtbK-F2rA.woff2" as="font" type="font/woff2" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -78,13 +86,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -108,140 +110,33 @@
         }
 
 
-        /* ==================== NAV ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-links a.active {
-            color: var(--sage-dark);
-            font-weight: 500;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
+        .back-to-blog a:hover { color: var(--sage-dark); }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
 
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            cursor: pointer;
-            gap: 5px;
-        }
-        .hamburger span {
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            transition: 0.3s;
-        }
-
-        /* ==================== ARTICLE LAYOUT ==================== */
-        .article-header {
-            padding: 8rem 2rem 3rem;
-            background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%);
-            text-align: center;
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .article-category {
-            display: inline-block;
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 1.2rem;
-            background: rgba(107,127,94,0.1);
-            padding: 0.4rem 1rem;
-            border-radius: 100px;
-        }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.8rem, 4vw, 2.8rem);
-            font-weight: 300;
-            line-height: 1.3;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: 1.2rem;
-        }
-
-        .article-meta {
-            font-size: 0.88rem;
-            color: var(--sage);
-        }
-
-        .article-meta a {
-            color: var(--sage);
-            text-decoration: none;
-        }
-
-        /* ==================== ARTICLE BODY ==================== */
         .article-body {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -258,99 +153,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
+        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
+        .article-body strong { color: var(--text-primary); font-weight: 600; }
+        .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.01em;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.2rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 2.5rem;
-            margin-bottom: 0.8rem;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body ul, .article-body ol {
-            margin-bottom: 1.6rem;
-            padding-left: 1.5rem;
-        }
-
-        .article-body li {
-            font-size: 1.02rem;
-            line-height: 1.8;
-            color: #2C2C2C;
-            margin-bottom: 0.5rem;
-            font-weight: 400;
-        }
-
-        .article-body blockquote {
-            border-left: 3px solid var(--sage-light);
-            padding: 1.2rem 1.8rem;
-            margin: 2rem 0;
-            background: var(--cream);
-            border-radius: 0 1rem 1rem 0;
-            font-style: italic;
-            color: #2C2C2C;
-            font-size: 1.05rem;
-            line-height: 1.8;
-        }
-
-        .article-body strong {
-            font-weight: 600;
-            color: var(--text-primary);
-        }
-
-        .article-body em { color: inherit; }
-
-        .article-body a {
-            color: var(--sage);
-            text-decoration: underline;
-            text-decoration-color: rgba(107,127,94,0.3);
-            text-underline-offset: 3px;
-            transition: text-decoration-color 0.3s;
-        }
-
-        .article-body a:hover { text-decoration-color: var(--sage); }
-
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
-        /* ==================== CTA BOX ==================== */
-        .article-cta {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2rem 5rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -358,313 +175,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.4rem;
-            font-weight: 400;
-            margin-bottom: 0.8rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            font-weight: 300;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            padding: 0.9rem 1.8rem;
-            border-radius: 100px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: all 0.3s;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.3);
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(37,211,102,0.4);
-        }
-
-        /* ==================== BACK LINK ==================== */
-        .back-to-blog {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 0 2rem 3rem;
-        }
-
-        .back-to-blog a {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: var(--sage);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: gap 0.3s;
-        }
-
-        .back-to-blog a:hover { gap: 0.8rem; }
-
-        /* ==================== ARTICLE NAVIGATION ==================== */
-        .article-nav {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 2.5rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 1.5rem;
-        }
-
-        .article-nav-prev,
-        .article-nav-next {
-            display: flex;
-            flex-direction: column;
-            gap: 0.3rem;
-            text-decoration: none;
-            max-width: 46%;
-        }
-
-        .article-nav-next {
-            text-align: right;
-        }
-
-        .article-nav-label {
-            font-size: 0.78rem;
-            font-weight: 500;
-            letter-spacing: 0.06em;
-            color: var(--sage);
-            text-transform: uppercase;
-        }
-
-        .article-nav-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 0.98rem;
-            font-weight: 400;
-            color: var(--text-secondary);
-            line-height: 1.4;
-            transition: color 0.3s;
-        }
-
-        .article-nav-prev:hover .article-nav-title,
-        .article-nav-next:hover .article-nav-title {
-            color: var(--sage-dark);
-        }
-
-        /* ==================== RELATED ARTICLES ==================== */
-        .related {
-            padding: 4rem 2rem;
-            background: var(--cream);
-        }
-
-        .related-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 300;
-            margin-bottom: 2rem;
-            text-align: center;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 1.2rem;
-            padding: 2rem;
-            text-decoration: none;
-            color: inherit;
-            display: block;
-            border: 1px solid transparent;
-            transition: all 0.3s;
-        }
-
-        .related-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.06);
-            border-color: rgba(107,127,94,0.15);
-        }
-
-        .related-card-category {
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.8rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.05rem;
-            font-weight: 400;
-            line-height: 1.4;
-        }
-
-        /* ==================== FOOTER ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.6);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            color: rgba(255,255,255,0.85);
-        }
-
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
         .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
+        .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .footer-links a {
-            color: rgba(255,255,255,0.5);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
-
-        .footer-links a:hover { color: rgba(255,255,255,0.85); }
-
-        .footer-legal {
-            width: 100%;
-            text-align: center;
-            font-size: 0.75rem;
-            color: rgba(255,255,255,0.3);
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            line-height: 1.7;
-        }
-
-        /* ==================== FLOATING BUTTONS ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
-
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: var(--whatsapp);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
         .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        /* ==================== RESPONSIVE ==================== */
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
+
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -674,9 +235,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -707,109 +269,99 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -821,7 +373,100 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1835,6 +1480,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/autocompasion-autoestima-genuina.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -1850,9 +1496,18 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">La autocompasión nos ofrece un camino, libre de comparaciones, hacia la calma y la plenitud</h1>
+            <span class="series-badge">Serie: Autocompasión · Artículo 1 de 3</span>
+            <div class="series-index">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. Autocompasión: para cuando la ansiedad, la culpa o el vacío pesan en tu día a día</li>
+                    <li><a href="autocompasion-2.html">2. El esfuerzo que agota sin resolver nada</a></li>
+                    <li><a href="autocompasion-3.html">3. Esto se aprende poco a poco</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">Autocompasión: para cuando la ansiedad, la culpa o el vacío pesan en tu día a día</h1>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">5 min de lectura</span>
+                <span class="reading-time">9 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1860,633 +1515,81 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p>En el mar tempestuoso de nuestra vida —la de todos los seres humanos—, la autoestima dependiente y contingente (alta, baja, estable o inestable) puede ser una embarcación frágil. Sujeta a las olas de la validación y de la comparación externas, esta condición nos expone a la crítica interna, a la autocrítica, al narcisismo, al ensimismamiento… y la autodestrucción en los momentos más difíciles. Sin embargo, la brújula de la autocompasión nos ofrece una alternativa que nos lleva a una autoestima genuina, propia: la de ser amables y comprensivos con nosotros mismos en la tormenta, abrazando la humanidad compartida.</p>
+        <h2>No estás solo en esto</h2>
 
-        <p>La autocompasión no busca que neguemos las emociones turbulentas que todos tenemos, sino navegarlas con aceptación y sin juicio. Reconocemos que todos —nuestros padres, nuestros hermanos, nuestros abuelos, nuestros hijos, nuestros amigos, nuestros profesores, nuestros jefes, nuestros líderes…— experimentamos las mismas tormentas: errores, dificultades y emociones negativas. Esta comprensión nos libera del lastre de sentirnos imperfectos, defectuosos, rotos o incompletos. Aceptarnos tal y como somos, con nuestras fortalezas y debilidades, crea un puerto seguro para una vida más plena y significativa, transformando la lucha en aceptación.</p>
+        <p class="article-intro">Hay días en que el peso de lo que sientes no te deja hacer casi nada. No porque no quieras. Sino porque, antes de que puedas decidir, ya estás respondiendo: con una voz que te habla por dentro, con una sensación, con un vacío. Si estás aquí, probablemente sabes de qué hablamos.</p>
 
-        <p>La autocompasión nos dota de aprendizajes que implementamos para enfrentar las olas con flexibilidad y compasión. En lugar de combatir las emociones negativas con hiperreflexividad, aprendemos a observarlas con atención y gentileza, como un capitán experimentado que observa las olas. Hablamos con nosotros mismos con la misma compasión que ofreceríamos a nuestro mejor amigo en apuros.</p>
+        <p>Esa voz que te dice que no eres suficiente. El corazón que se acelera sin aviso en situaciones sociales, y las ganas de evitar, de esconderte, de escapar —no porque seas cobarde, sino porque aprendiste que exponerte duele. El agotamiento de levantarte cada mañana sin saber muy bien para qué, cuando las cosas que antes tiraban de ti han dejado de hacerlo. La sensación de estar desbordado por dentro mientras por fuera intentas seguir funcionando. La culpa que aparece cada vez que sientes que no llegas como padre, como pareja, como profesional —no como rasgo de carácter, sino como respuesta aprendida ante lo que más te importa. El vacío. La parálisis. Todo eso tiene algo en común: son respuestas humanas, comprensibles, con una historia de aprendizajes en muchos contextos, en muchos vínculos. Y muchas veces, cuanto más luchas contra ellas, más espacio ocupan: el esfuerzo por dejar de sentir todo eso acaba llenando buena parte del día.</p>
 
-        <blockquote>
-            Es importante recordar que las experiencias difíciles no nos convierten en náufragos solitarios. Nos conectan con la tribu humana, compartiendo las mismas tormentas.
-        </blockquote>
+        <p>Míralo así. Llega un mensaje de un amigo: «¿Quedamos el viernes?». Apenas lo has leído y ya notas cómo respondes: tensión en el pecho, aceleración, un pensamiento que dice «van a notar que estoy mal». El impulso es inmediato: buscar una excusa. Y aquí está el momento exacto. No el viernes. No cuando cancelas. Ahora. En este segundo. Porque lo que hagas aquí influye en lo que pasa después.</p>
 
-        <p>La lucha constante contra nuestros monstruos internos, como marineros contra la tempestad, puede ser más agotadora que beneficiosa. Es válido querer navegar estas aguas turbulentas, pero hacerlo desde la aceptación y la humanidad, en lugar de solo buscar mejorar la autoestima contingente con herramientas que siempre son ineficaces para vivir la vida que deseamos vivir, nos permite encontrar la calma y permitir espacio para lo difícil.</p>
+        <p>Si cancelas, notas alivio enseguida. Es un alivio real: la consecuencia a corto plazo. ¿Y después? Depende de para qué cancelaste. Si necesitabas descansar, puede que al día siguiente te apetezca llamar a tu amigo: el alivio te ha servido. Si llevas semanas buscando excusas y echas de menos verlo, ese mismo alivio hace más fácil volver a aplazar el encuentro. Cancelas el plan, te sientes mejor y vuelves a cancelarlo. La próxima vez la excusa llega un poco antes, y tu mundo se estrecha un milímetro más: esa es la consecuencia a largo plazo, y en el momento del alivio casi nunca se ve. Para entender lo que te ocurre no basta con mirar lo que hiciste. Hay que mirar qué consiguió: lo de ahora y lo de después. A eso, a lo que una conducta consigue en tu vida, la psicología contextual lo llama su <strong>función</strong>. Por eso el mismo gesto, cancelar, puede cumplir funciones muy distintas: descansar, o no tener que pasar miedo.</p>
 
-        <p>¿Por qué es crucial permitir espacio para las olas difíciles? Al dejar de resistir y luchar contra nuestros propios monstruos internos, recuperamos la capacidad de actuar de manera más auténtica. A menudo, cuando intentamos eliminar las emociones negativas solo las magnificamos, como las olas que crecen al luchar contra ellas. Al aceptar su presencia en nuestra mente y vernos por encima de ellas, nuestras emociones pierden su poder sobre nosotros, permitiéndonos enfocarnos en lo que realmente importa en la travesía de la vida.</p>
+        <p>Ahora imagina que en ese segundo exacto —tensión en el pecho, pensamiento disparado, impulso de cancelar— haces algo diferente. No eliminas la activación. No te convences de que todo irá bien. Simplemente notas: «Esto es lo que siento cuando algo me importa y me da miedo». Y escribes: «Sí, quedamos». Sigues acelerado. El pensamiento sigue ahí. Pero la conducta ha cambiado. Y el viernes, aunque cueste, ocurre algo que no ocurre cuando cancelas: aprendes algo nuevo, de primera mano. Quizá descubras que puedes disfrutar de su compañía aun estando nervioso. Quizá la conversación no vaya tan mal como anticipabas, o vaya regular y la sostengas de todas formas. O quizá algo de ese encuentro te incomode y quieras hablarlo con él. También puedes proponerle un paseo más corto, si eso encaja mejor con lo que necesitas hoy. En cualquiera de esos casos, has respondido con algo más que la excusa. A veces la autocompasión empieza por algo así de pequeño: no cancelar. Todavía no.</p>
 
-        <p>Al abrazar nuestras experiencias difíciles con autocompasión, descubrimos la conexión entre nuestro dolor y nuestros valores más profundos. En esta intersección, encontramos la fuerza para seguir adelante y vivir de acuerdo con lo que realmente importa en nuestras vidas. La autocompasión, por lo tanto, no solo es un salvavidas en tiempos difíciles, sino también una brújula que ilumina el camino hacia una vida más auténtica y significativa.</p>
+        <div class="infobox">
+            <div class="infobox-label">Para reflexionar</div>
+            <p>Antes de seguir leyendo, un segundo. Piensa en una situación reciente —no la más difícil, una cualquiera— donde hiciste algo parecido: evitaste, cancelaste, te alejaste. No para juzgarla. Solo para tenerla presente. ¿Qué ganaste en ese momento? ¿Qué costó después? No hace falta responder en voz alta. Solo notarlo.</p>
 
-        <p>Navegar la vida con nuestra autoestima dependiente es un desafío, pero la autocompasión nos ofrece un camino hacia la calma y la plenitud, hacia nuestra autoestima no dependiente. Al aceptar nuestras emociones y experiencias con compasión, encontramos la fuerza para navegar las olas turbulentas y construir una vida más significativa.</p>
+        </div>
 
-        <p>Los momentos más relevantes de nuestras vidas rara vez se centran en la fortuna fácil o logros sin esfuerzo. En cambio, los hitos de nuestra vida llevan consigo un gran esfuerzo y mucho significado; son aquellos que forjan nuestro carácter y nos definen como personas: obtener una calificación importante, criar hijos, superar una enfermedad o adquirir una habilidad. Curiosamente, estos hitos, si bien cargados de significado, paradójicamente están cargados de valores personales y también suelen ser fuente de angustia, sufrimiento y autocrítica.</p>
+        <p>La autocompasión empieza justo ahí. No cuando el malestar desaparece. Sino cuando dejas de tratarlo como el enemigo. Te propone algo más difícil y más honesto que pensar en positivo, que quererte más o que ignorar lo que duele: aprender a relacionarte de otra manera con lo que sientes. No para que desaparezca. Sino para que, mientras está, seas tú quien elige qué hacer.</p>
 
-        <p>Las experiencias que más valoramos, aquellas que nos hacen crecer y nos conectan con nuestro ser más profundo, a menudo están teñidas de esfuerzo y sacrificio. Incluso las experiencias positivas, como criar hijos o adquirir una habilidad, pueden generar momentos de estrés, duda e inseguridad. La búsqueda de nuestra autenticidad implica aceptar esta paradoja y aprender a navegar las aguas turbulentas de la incomodidad con autocompasión, abrazando nuestra historia, con nuestros monstruos.</p>
+        <p>Esa otra manera de relacionarte con lo que sientes está en el centro de la psicología contextual, el enfoque desde el que está escrito este artículo. Hacer sitio a lo que sientes, de forma activa y sin gastar la energía en eliminarlo, es lo que se llama <strong>aceptación</strong>. No es resignarte ni aguantar esperando a que pase. Y poder mantener o cambiar lo que haces según lo que te importa, aunque el malestar siga ahí, se llama <strong>flexibilidad psicológica</strong>.</p>
 
-        <p>¿Por qué no dejar de luchar contra la incomodidad y permitir que la experiencia fluya sin resistencia? La respuesta no es simple. El miedo a lo desconocido, la resistencia al cambio y la presión social por mantener una imagen ideal, perfecta, con estatus, positiva pueden influir en nuestra decisión de evitar la incomodidad, incluso de procrastinar. Sin embargo, negarla nos priva de la oportunidad de crecer y aprender.</p>
+        <h2>No estás roto. Eres humano.</h2>
 
-        <p>La autocompasión nos permite enfrentar la incomodidad y la inseguridad con mayor flexibilidad y resiliencia. En lugar de flagelarnos por nuestras emociones difíciles, podemos aprender a observarlas con atención y sin juicio, aceptándolas como parte natural del camino hacia la búsqueda de nuestra autenticidad.</p>
+        <p>La autocompasión no comienza con una técnica. Comienza con un reconocimiento. Lo primero que ofrece no es alivio. Es esto: la vergüenza, la duda y el agotamiento son experiencias humanas. Otras personas también conocen lo que es temer el rechazo, aunque sus circunstancias sean distintas de las tuyas. Alarmarte ante el rechazo, compararte con otros o adelantarte a lo que puede salir mal son formas de responder que los seres humanos hemos ido seleccionando a lo largo de la historia de la especie, y que cada persona aprende a su manera en su propia vida. No es un defecto tuyo. Es lo que hacemos las personas.</p>
 
-        <p>Nuestra vida tiene sentido si es un viaje con propósito: la búsqueda a través de nuestros valores, aceptando nuestro dolor, hacia nuestra autenticidad. La búsqueda de la autenticidad requiere navegar las olas de nuestra incomodidad cotidiana con autocompasión. Cuando aceptamos la paradoja del valor y el sufrimiento, y al practicar la autoaceptación, podemos descubrir qué es lo que realmente nos importa y vivir una vida plena y significativa.</p>
+        <p>No eres tu ansiedad. No eres tu estado de ánimo. No eres la etiqueta que te han puesto ni la historia que te has contado sobre ti mismo. Hay un lugar desde el que puedes notar todo eso: tú, aquí, ahora, viendo pasar lo que piensas, lo que sientes y lo que notas en el cuerpo, sin confundirte del todo con nada de ello. A ese lugar se le llama <strong>yo como contexto</strong>: la perspectiva desde la que notas lo que te ocurre, y que no es ninguna de las experiencias que notas.</p>
 
-        <p>La autocompasión no es un acto de debilidad, sino una herramienta poderosa que nos permite navegar las aguas turbulentas de la vida con mayor serenidad. Abraza nuestra incomodidad, nuestra inseguridad, nuestra vulnerabilidad y descubre la belleza creativa que se esconde detrás de ellas.</p>
+        <p>Esa forma de mirar no viene de fábrica. Se aprende. Empezaste a aprenderla de pequeño, cada vez que alguien te preguntó «¿qué te pasa?» y tuviste que responder desde ti: desde tu lugar y no desde el del otro, desde lo que sentías en ese momento y no antes. Esas distinciones aprendidas —entre yo y tú, entre aquí y allí, entre ahora y entonces— son lo que en psicología contextual se llama <strong>marcos deícticos</strong>. Y precisamente porque se aprenden, se pueden practicar y ampliar.</p>
 
-        <p class="article-signature" style="font-style:italic; color: var(--text-light); margin-top: 2.5rem;">José Javier</p>
+        <p>Una manera sencilla de practicarla es notar cuándo estás sacando una conclusión sobre ti. No es lo mismo «soy un fracaso» que «desde que me equivoqué esta mañana, llevo horas diciéndome que soy un fracaso». No se trata de cambiar esa frase por otra más amable: puede seguir apareciendo. Pero en el segundo caso ya no estás dentro de ella. Cuando una frase así funciona como si fuera la realidad y decide lo que haces, se habla de <strong>fusión</strong>. Notarla como lo que es —algo que te estás diciendo— y abrir un poco de distancia entre pensarla y obedecerla se llama <strong>defusión</strong>. Desde ahí puedes preguntarte qué ocurrió, adónde te lleva seguir dándole vueltas y si hay algo que quieras hacer al respecto.</p>
+
+        <div class="emotional-block">
+            <p>La autocompasión tierna —o amable— es precisamente eso: no resignación, sino presencia. No rendirse, sino quedarse. Quedarse contigo cuando más te cuesta hacerlo.</p>
+
+        </div>
+
+        <p>Y quedarse con lo difícil no significa que estés solo en ello. Cada persona que ha perdido el sentido, que evita por miedo, que se machaca cuando falla, que no llega a todo lo que se exige —forma parte de la misma tribu humana. La autocompasión te conecta con esa tribu. El sufrimiento no es una anomalía tuya. Es la condición compartida desde la que todos navegamos. A esto se le llama <strong>humanidad compartida</strong>: saber que lo que te pasa forma parte de lo que nos pasa a todos. Y reconocerlo es ya, en sí mismo, un acto de autocompasión.</p>
+
+        <h2>Quedarse con lo que duele. Moverse desde lo que importa.</h2>
+
+        <p>La autocompasión no es solo amabilidad con uno mismo, ternura. Tiene otra cara. A veces necesitas las dos a la vez.</p>
+
+        <p>Imagina un capitán experimentado: no lucha contra las olas, las observa. Las respeta. Incluso las entiende. Habla con su tripulación con la misma calma que le gustaría recibir. Eso es la autocompasión tierna: la capacidad de ser amables con nosotros mismos y acoger lo que sentimos —la vergüenza, el miedo, el agotamiento— sin que dicte lo que hacemos. Sin añadir a la dificultad la guerra contra la dificultad.</p>
+
+        <p>Pero ese mismo capitán, cuando la tormenta lo exige, actúa. Toma el timón. Cambia el rumbo. Protege la embarcación. Eso es la autocompasión firme: no huir del malestar, sino moverse desde el cuidado propio en la dirección de lo que importa. Poner un límite sin desaparecer de la relación. Pedir ayuda. Comprometerse con algo aunque cueste. Actuar, no desde el miedo o la autocrítica, sino desde el reconocimiento de que lo que haces importa y tú importas.</p>
+
+        <p>Ni la ternura es pasividad, ni la firmeza es dureza. Las dos nacen del mismo lugar: el reconocimiento de que mereces cuidado, especialmente cuando más te cuesta creerlo. Y las dos sostienen lo mismo: la capacidad de estar en contacto con la experiencia presente —incluso cuando es difícil— y actuar desde lo que importa en lugar de desde el miedo a lo que duele. Lo primero se llama <strong>contacto con el momento presente</strong>.</p>
+
+        <p>Y la autocompasión firme no es solo fuerza o protección. Es movimiento comprometido hacia lo que importa aunque el malestar siga presente: lo que se llama <strong>acción comprometida</strong>. Esa distinción —actuar no cuando el dolor desaparece, sino con el dolor dentro— es la que cambia lo que ocurre después.</p>
+
+        <p>En la próxima parte de esta serie miramos el esfuerzo que haces por no sentir lo que duele, y lo que ese esfuerzo te va quitando sin que lo decidas.</p>
+
+
+        <p class="article-signature">José Javier</p>
 
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="que-ocurre-en-cada-sesion.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
-            </a>
-            <a href="humanidad-compartida.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">Humanidad compartida</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: Autocompasión</span>
+            <span class="series-transition-progress">Artículo 1 de 3</span>
         </div>
-    </div>
-
-    <!-- SHARE BAR -->
-    <div class="share-bar">
-        <span class="share-bar-label">Compartir</span>
-        <div class="share-icons">
-            <!-- WhatsApp -->
-            <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            </a>
-            <!-- Twitter/X -->
-            <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <!-- Facebook -->
-            <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-            </a>
-            <!-- Copiar enlace -->
-            <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-            </button>
-            <span class="share-copy-tooltip" id="copy-tooltip">¡Copiado!</span>
-        </div>
-        <div class="share-bar-sep"></div>
-        <button class="share-btn-pdf" id="share-pdf" aria-label="Descargar como PDF">↓ Descargar PDF</button>
-    </div>
-
-    <script>
-    (function(){
-        var url = window.location.href;
-        var title = document.title;
-        var eu = encodeURIComponent(url);
-        var et = encodeURIComponent(title);
-        document.getElementById('share-whatsapp').href = 'https://wa.me/?text=' + et + '%20' + eu;
-        document.getElementById('share-twitter').href = 'https://twitter.com/intent/tweet?text=' + et + '&url=' + eu;
-        document.getElementById('share-facebook').href = 'https://www.facebook.com/sharer/sharer.php?u=' + eu;
-        document.getElementById('share-copy').addEventListener('click', function(){
-            navigator.clipboard.writeText(url).then(function(){
-                var t = document.getElementById('copy-tooltip');
-                t.classList.add('visible');
-                setTimeout(function(){ t.classList.remove('visible'); }, 2000);
-            });
-        });
-        document.getElementById('share-pdf').addEventListener('click', function(){
-            window.print();
-        });
-    })();
-    </script>
-
-    <!-- CTA BOX -->
-    <div class="article-cta">
-        <div class="article-cta-box">
-            <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
-            <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
-        </div>
-    </div>
-
-    <!-- RELATED ARTICLES -->
-    <section class="related">
-        <div class="related-inner">
-            <h2>Sigue leyendo</h2>
-            <div class="related-grid">
-                <a href="que-ocurre-en-cada-sesion.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>¿Qué ocurre en cada sesión de psicoterapia contextual?</h3>
-                </a>
-                <a href="#" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>Aceptamos y no nos resignamos</h3>
-                </a>
-                <a href="#" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>De una autoestima dependiente e incapacitante a una autoestima genuina</h3>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- FOOTER -->
-    <footer>
-        <div class="footer-inner">
-            <div class="footer-brand">José Javier Aznárez Barrio<span class="footer-colegiado">Psicólogo colegiado · COP-N-02089</span></div>
-            <div class="footer-links">
-                <a href="../aviso-legal.html">Aviso Legal</a>
-                <a href="../aviso-legal.html#politica-privacidad">Política de Privacidad</a>
-                <a href="../consentimiento-tarifas.html">Consentimiento y Tarifas</a>
-            </div>
-            <div class="footer-legal">
-                Mis servicios no constituyen atención clínica ni sanitaria, y no incluyen diagnóstico ni tratamiento de trastornos o patologías psicológicas, conforme a la Ley 44/2003 de Ordenación de las Profesiones Sanitarias y al Código Deontológico del Psicólogo en España.
-            </div>
-        </div>
-    </footer>
-
-    <!-- FLOATING INSTAGRAM -->
-    <a href="https://www.instagram.com/jjaznarez.psicologo/" class="instagram-float" target="_blank" aria-label="Seguir en Instagram">
-        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
-    </a>
-    <!-- FLOATING TIKTOK -->
-    <a href="https://www.tiktok.com/@jjaznarez.psicologo" class="tiktok-float" target="_blank" rel="noopener" aria-label="Seguir en TikTok">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-    </a>
-    <!-- FLOATING WHATSAPP -->
-    <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
-        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    </a>
-
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-  var btn = document.getElementById("hamburger-btn");
-  var navLinks = document.querySelector(".nav-links");
-  if (!btn || !navLinks) return;
-  btn.addEventListener("click", function(e) {
-    e.stopPropagation();
-    navLinks.classList.toggle("open");
-    btn.setAttribute("aria-expanded", navLinks.classList.contains("open") ? "true" : "false");
-  });
-  document.addEventListener("click", function(e) {
-    if (navLinks.classList.contains("open") && !navLinks.contains(e.target) && !btn.contains(e.target)) {
-      navLinks.classList.remove("open");
-      btn.setAttribute("aria-expanded", "false");
-    }
-  });
-  document.addEventListener("touchstart", function(e) {
-    if (navLinks.classList.contains("open") && !navLinks.contains(e.target) && !btn.contains(e.target)) {
-      navLinks.classList.remove("open");
-      btn.setAttribute("aria-expanded", "false");
-    }
-  });
-});
-</script>
-    <script>
-    (function() {
-        var bar = document.getElementById('reading-progress');
-        var article = document.querySelector('.article-body');
-        if (!bar || !article) return;
-
-        var WEIGHTS = {
-            'practice-block': 2.0,
-            'case-box': 1.5,
-            'infobox': 1.3,
-            'emotional-block': 1.2,
-            'scenario-block': 0.9,
-            'dialog-block': 0.7
-        };
-        var SECONDS_PER_UNIT = 15;
-
-        function weightOf(el) {
-            for (var cls in WEIGHTS) {
-                if (el.classList && el.classList.contains(cls)) return WEIGHTS[cls];
-            }
-            if (el.tagName === 'DETAILS' || (el.classList && el.classList.contains('collapsible-note'))) {
-                return el.open ? 1.0 : 0.0;
-            }
-            var tag = el.tagName;
-            if (tag === 'P') return 1.0;
-            if (tag === 'H2' || tag === 'H3') return 0.3;
-            if (tag === 'IMG') return 0.5;
-            if (tag === 'UL' || tag === 'OL') {
-                var lis = el.querySelectorAll(':scope > li').length;
-                return Math.max(0.5, lis * 0.3);
-            }
-            if (tag === 'BLOCKQUOTE') return 1.0;
-            if (tag === 'FIGURE') return 0.5;
-            return 0.5;
-        }
-
-        var blocks = [];
-        function rebuild() {
-            blocks = [];
-            var children = article.children;
-            for (var i = 0; i < children.length; i++) {
-                var c = children[i];
-                if (c.id === 'reading-progress') continue;
-                var w = weightOf(c);
-                if (w > 0) blocks.push({ el: c, weight: w });
-            }
-        }
-        rebuild();
-
-        function totalWeight() {
-            var t = 0;
-            for (var i = 0; i < blocks.length; i++) t += blocks[i].weight;
-            return t || 1;
-        }
-
-        function updateMeta() {
-            var meta = document.querySelector('.reading-time');
-            if (!meta) return;
-            var total = totalWeight();
-            var seconds = total * SECONDS_PER_UNIT;
-            var minutes = Math.max(1, Math.round(seconds / 60));
-            var hasPractice = false;
-            for (var i = 0; i < blocks.length; i++) {
-                if (blocks[i].el.classList && blocks[i].el.classList.contains('practice-block')) {
-                    hasPractice = true; break;
-                }
-            }
-            var isEnglish = /read/i.test(meta.textContent);
-            if (isEnglish) {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min slow read' : ' min read');
-            } else {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min de lectura pausada' : ' min de lectura');
-            }
-        }
-        updateMeta();
-
-        var ticking = false;
-        function update() {
-            ticking = false;
-            var vh = window.innerHeight;
-            var threshold = vh * 0.5;
-            var passed = 0;
-            var total = totalWeight();
-            for (var i = 0; i < blocks.length; i++) {
-                var b = blocks[i];
-                var rect = b.el.getBoundingClientRect();
-                var blockHeight = rect.height || 1;
-                var topRel = rect.top;
-                var bottomRel = rect.bottom;
-                if (bottomRel <= threshold) {
-                    passed += b.weight;
-                } else if (topRel < threshold) {
-                    var visiblePast = threshold - topRel;
-                    var frac = Math.max(0, Math.min(1, visiblePast / blockHeight));
-                    passed += b.weight * frac;
-                }
-            }
-            var pct = Math.max(0, Math.min(100, (passed / total) * 100));
-            var docBottom = (window.scrollY + vh) >= (document.documentElement.scrollHeight - 2);
-            if (docBottom) pct = 100;
-            bar.style.width = pct + '%';
-        }
-
-        function onScroll() {
-            if (!ticking) {
-                ticking = true;
-                requestAnimationFrame(update);
-            }
-        }
-        window.addEventListener('scroll', onScroll, { passive: true });
-        window.addEventListener('resize', onScroll);
-        update();
-
-        article.addEventListener('toggle', function(e) {
-            if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
-                rebuild();
-                updateMeta();
-                update();
-            }
-        }, true);
-    })();
-    </script>
-
-
-    <script>
-    (function() {
-        var toggle = document.getElementById('dark-toggle');
-        if (!toggle) return;
-        // Apariencia (claro, oscuro o automático): js/tema.js
-        // Tooltip on first visit (per device)
-        var darkTip = document.querySelector('.dark-toggle-tooltip');
-        if (darkTip) {
-            var DARK_TIP_KEY = 'dark-tooltip-shown';
-            var darkShown = false;
-            try { darkShown = localStorage.getItem(DARK_TIP_KEY) === '1'; } catch (e) {}
-            if (!darkShown && !document.body.classList.contains('dark-mode')) {
-                var ddur = window.matchMedia && window.matchMedia('(max-width: 600px)').matches ? 1500 : 4000;
-                setTimeout(function() {
-                    darkTip.classList.add('visible');
-                    try { localStorage.setItem(DARK_TIP_KEY, '1'); } catch (e) {}
-                    setTimeout(function() { darkTip.classList.remove('visible'); }, ddur);
-                }, 800);
-            }
-        }
-        // Subtle pulse once per page load on both toggles
-        setTimeout(function() {
-            toggle.classList.add('toggle-pulse');
-            var imm = document.getElementById('immersive-toggle');
-            if (imm) imm.classList.add('toggle-pulse');
-            setTimeout(function() {
-                toggle.classList.remove('toggle-pulse');
-                if (imm) imm.classList.remove('toggle-pulse');
-            }, 2400);
-        }, 600);
-    })();
-    </script>
-
-    <style>
-        .reading-bookmark {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: var(--cream-dark);
-            border-top: 1px solid var(--cream-dark);
-            padding: 0.9rem 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 1rem;
-            z-index: 1000;
-            opacity: 0;
-            transition: opacity 0.4s ease;
-            box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
-        }
-        .reading-bookmark.visible { opacity: 1; }
-        .reading-bookmark-text {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.88rem;
-            color: var(--sage-dark);
-            margin: 0;
-        }
-        .reading-bookmark-continue {
-            font-family: 'Work Sans', sans-serif;
-            background: var(--sage);
-            color: var(--white);
-            border: none;
-            border-radius: 6px;
-            padding: 0.4rem 1.2rem;
-            font-size: 0.88rem;
-            cursor: pointer;
-            transition: background 0.2s ease;
-        }
-        .reading-bookmark-continue:hover { background: var(--sage-dark); }
-        .reading-bookmark-close {
-            background: none;
-            border: none;
-            color: var(--text-light);
-            font-size: 1.3rem;
-            cursor: pointer;
-            line-height: 1;
-            padding: 0 0.3rem;
-        }
-        .reading-bookmark-close:hover { color: var(--text-secondary); }
-        .reading-section-highlight {
-            background: rgba(107,127,94,0.08);
-            transition: background 2s ease;
-        }
-        body.dark-mode .reading-bookmark {
-            background: #222;
-            border-top: 1px solid #333;
-        }
-        body.dark-mode .reading-bookmark-text { color: var(--text-secondary); }
-        body.dark-mode .reading-bookmark-continue {
-            background: var(--sage);
-            color: var(--white);
-        }
-        body.dark-mode .reading-bookmark-continue:hover { background: var(--sage-light, #8a9d7d); }
-        @media (max-width: 600px) {
-            .reading-bookmark {
-                padding: 0.8rem 1.2rem;
-                font-size: 0.82rem;
-                flex-wrap: wrap;
-            }
-            .reading-bookmark-text { font-size: 0.82rem; flex: 1 1 100%; text-align: center; }
-            .reading-bookmark-continue { flex: 1 1 auto; width: 100%; }
-            .reading-bookmark-close { position: absolute; top: 0.4rem; right: 0.6rem; }
-        }
-    </style>
-    <script>
-    (function() {
-        var article = document.querySelector('.article-body');
-        if (!article || !('IntersectionObserver' in window)) return;
-        var slug = window.location.pathname;
-        var storageKey = 'reading-pos-' + slug;
-        var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
-        var SCROLL_THRESHOLD_PCT = 0.10;
-        var END_SELECTOR = '.article-cta, .share-bar';
-        var heads = article.querySelectorAll('h2');
-        heads.forEach(function(h, i) {
-            if (!h.id) h.id = 'reading-section-' + i;
-        });
-        var stored = null;
-        try {
-            var raw = localStorage.getItem(storageKey);
-            if (raw) {
-                stored = JSON.parse(raw);
-                if (!stored || !stored.timestamp || (Date.now() - stored.timestamp) > THIRTY_DAYS) {
-                    localStorage.removeItem(storageKey);
-                    stored = null;
-                }
-            }
-        } catch (e) { stored = null; }
-        var dismissed = false;
-        var bannerShown = false;
-        var initialScrollY = window.scrollY;
-        function showBanner() {
-            if (dismissed || bannerShown || !stored) return;
-            var target = document.getElementById(stored.sectionId);
-            if (!target) return;
-            bannerShown = true;
-            var banner = document.createElement('div');
-            banner.className = 'reading-bookmark';
-            banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
-            document.body.appendChild(banner);
-            requestAnimationFrame(function() { banner.classList.add('visible'); });
-            banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
-                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-                target.classList.add('reading-section-highlight');
-                setTimeout(function() {
-                    target.style.background = 'transparent';
-                    setTimeout(function() {
-                        target.classList.remove('reading-section-highlight');
-                        target.style.background = '';
-                    }, 2000);
-                }, 100);
-                dismissBanner();
-            });
-            banner.querySelector('.reading-bookmark-close').addEventListener('click', dismissBanner);
-            function dismissBanner() {
-                dismissed = true;
-                banner.classList.remove('visible');
-                setTimeout(function() {
-                    if (banner.parentNode) banner.parentNode.removeChild(banner);
-                }, 400);
-            }
-            window._dismissReadingBanner = dismissBanner;
-        }
-        if (stored) {
-            setTimeout(showBanner, 1000);
-            window.addEventListener('scroll', function onScroll() {
-                if (!bannerShown || dismissed) return;
-                if (Math.abs(window.scrollY - initialScrollY) > 200) {
-                    if (window._dismissReadingBanner) window._dismissReadingBanner();
-                    window.removeEventListener('scroll', onScroll);
-                }
-            });
-        }
-        var observer = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-                if (!entry.isIntersecting) return;
-                var articleHeight = article.offsetHeight;
-                var scrolled = window.scrollY - article.offsetTop;
-                if (articleHeight <= 0 || scrolled / articleHeight < SCROLL_THRESHOLD_PCT) return;
-                try {
-                    localStorage.setItem(storageKey, JSON.stringify({
-                        sectionId: entry.target.id,
-                        scrollY: window.scrollY,
-                        timestamp: Date.now()
-                    }));
-                } catch (e) {}
-            });
-        }, { threshold: 0.5 });
-        heads.forEach(function(h) { observer.observe(h); });
-        var endEls = document.querySelectorAll(END_SELECTOR);
-        if (endEls.length && 'IntersectionObserver' in window) {
-            var endObs = new IntersectionObserver(function(entries) {
-                entries.forEach(function(entry) {
-                    if (entry.isIntersecting) {
-                        try { localStorage.removeItem(storageKey); } catch (e) {}
-                    }
-                });
-            }, { threshold: 0.1 });
-            endEls.forEach(function(el) { endObs.observe(el); });
-        }
-    })();
-    </script>
-
-
-    <script>
-    (function() {
-        var btn = document.getElementById('immersive-toggle');
-        if (!btn) return;
-        var tooltip = document.getElementById('immersive-tooltip');
-        var body = document.body;
-        var SESSION_KEY = 'immersive-mode';
-        var TOOLTIP_SHOWN_KEY = 'immersive-tooltip-shown';
-        var hideTimer = null;
-
-        function activate() {
-            body.classList.add('immersive-mode');
-            btn.setAttribute('aria-pressed', 'true');
-            if (hideTimer) clearTimeout(hideTimer);
-            hideTimer = setTimeout(function() {
-                body.classList.add('immersive-hidden');
-            }, 400);
-            try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (e) {}
-        }
-        function deactivate() {
-            body.classList.remove('immersive-hidden');
-            requestAnimationFrame(function() {
-                body.classList.remove('immersive-mode');
-            });
-            btn.setAttribute('aria-pressed', 'false');
-            if (hideTimer) clearTimeout(hideTimer);
-            try { sessionStorage.removeItem(SESSION_KEY); } catch (e) {}
-        }
-        function toggle() {
-            if (body.classList.contains('immersive-mode')) deactivate();
-            else activate();
-        }
-
-        try {
-            if (sessionStorage.getItem(SESSION_KEY) === '1') activate();
-        } catch (e) {}
-
-        btn.addEventListener('click', toggle);
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && body.classList.contains('immersive-mode')) deactivate();
-        });
-
-        if (tooltip) {
-            var shown = false;
-            try { shown = localStorage.getItem(TOOLTIP_SHOWN_KEY) === '1'; } catch (e) {}
-            if (!shown) {
-                var dur = window.matchMedia && window.matchMedia('(max-width: 600px)').matches ? 1500 : 4000;
-                setTimeout(function() {
-                    tooltip.classList.add('visible');
-                    try { localStorage.setItem(TOOLTIP_SHOWN_KEY, '1'); } catch (e) {}
-                    setTimeout(function() { tooltip.classList.remove('visible'); }, dur);
-                }, 800);
-            }
-        }
-
-        var cta = document.querySelector('.article-cta');
-        if (cta && 'IntersectionObserver' in window) {
-            var endObs = new IntersectionObserver(function(entries) {
-                entries.forEach(function(entry) {
-                    if (entry.isIntersecting && body.classList.contains('immersive-mode')) {
-                        deactivate();
-                    }
-                });
-            }, { threshold: 0.1 });
-            endObs.observe(cta);
-        }
-    })();
-    </script>
-
-
-    <script>
-    (function() {
-        if (!document.querySelector('.article-body')) return;
-        var body = document.body;
-        var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-        function update() {
-            var h = new Date().getHours();
-            var night = (h >= 21 || h < 6);
-            var sysDark = mq && mq.matches;
-            if (sysDark && (h >= 19 || h < 8)) night = true;
-            body.classList.toggle('night-reading', night);
-        }
-        update();
-        setInterval(update, 30 * 60 * 1000);
-        if (mq && mq.addEventListener) mq.addEventListener('change', update);
-    })();
-    </script>
-
-    <style>
-        .cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1002; background: var(--cream, #F9F4EB); border-top: 1px solid rgba(107,127,94,0.25); box-shadow: 0 -4px 20px rgba(0,0,0,0.08); padding: 1rem 1.5rem; display: none; font-family: 'Work Sans', sans-serif; }
-        .cookie-banner.visible { display: block; }
-        .cookie-banner-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
-        .cookie-banner p { margin: 0; flex: 1 1 300px; font-size: 0.88rem; color: var(--text-secondary, #5A5A5A); line-height: 1.5; }
-        .cookie-banner a { color: var(--sage-dark, #4A5B3F); text-decoration: underline; }
-        .cookie-banner-actions { display: flex; gap: 0.6rem; }
-        .cookie-banner button { font-family: 'Work Sans', sans-serif; font-size: 0.88rem; padding: 0.55rem 1.3rem; border-radius: 100px; cursor: pointer; }
-        .cookie-accept { background: var(--sage, #6B7F5E); color: #fff; border: 1.5px solid var(--sage, #6B7F5E); }
-        .cookie-accept:hover { background: var(--sage-dark, #4A5B3F); border-color: var(--sage-dark, #4A5B3F); }
-        .cookie-reject { background: transparent; color: var(--text-secondary, #5A5A5A); border: 1.5px solid rgba(0,0,0,0.25); }
-        .cookie-reject:hover { border-color: var(--sage, #6B7F5E); color: var(--sage-dark, #4A5B3F); }
-        body.dark-mode .cookie-banner { background: #222; border-top-color: rgba(255,255,255,0.12); }
-        body.dark-mode .cookie-banner p { color: #b0ada6; }
-        body.dark-mode .cookie-banner a { color: #9DB38F; }
-        body.dark-mode .cookie-reject { color: #b0ada6; border-color: #555; }
-        @media (max-width: 600px) {
-            .cookie-banner-inner { flex-direction: column; align-items: stretch; text-align: center; }
-            .cookie-banner-actions { justify-content: center; }
-        }
-    </style>
-    <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
-        <div class="cookie-banner-inner">
-            <p>Uso cookies de análisis (Google Analytics) para entender qué contenidos resultan más útiles. Solo se activan si las aceptas; si las rechazas, la web funciona exactamente igual. <a href="/aviso-legal.html#cookies">Más información</a></p>
-            <div class="cookie-banner-actions">
-                <button type="button" class="cookie-reject" id="cookie-reject">Rechazar</button>
-                <button type="button" class="cookie-accept" id="cookie-accept">Aceptar</button>
-            </div>
+        <div class="series-transition-cards">
+        <a href="flexibilidad-psicologica-3.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">Cuando sabes que no es peligroso… pero aun así no puedes hacerlo</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="autocompasion-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">El esfuerzo que agota sin resolver nada</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
     <script>

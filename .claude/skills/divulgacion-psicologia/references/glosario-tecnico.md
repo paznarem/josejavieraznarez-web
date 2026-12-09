@@ -13,7 +13,9 @@ Este orden es lo que convierte un concepto técnico en una herramienta de compre
 
 ## Siglas y marcos teóricos
 
-Las siglas principales identifican el enfoque y **se mantienen**. La primera aparición lleva el nombre completo. A partir de ahí se puede usar la sigla o la paráfrasis ("este enfoque", "la psicología contextual") de forma alternada.
+**Criterio vigente (José Javier, 9-12-2026; textos nuevos y readaptaciones):** en el cuerpo del artículo no se nombran las terapias (ACT, CFT, FAP, DBT, PBT…) ni los autores: la fuente es «psicología contextual», y los procesos se nombran sin atribuirlos a ninguna terapia. Las terapias, los marcos (RFT, EEMM…) y los autores van solo en la nota final. Ver `SKILL.md`, sección A, y los precedentes 21, 22 y 25. La tabla siguiente describe cómo se trataban las siglas en los artículos publicados antes de esa fecha, que no se cambian solo por esto; sirve también para entender los originales del autor, que a veces las traen en el cuerpo.
+
+Antes de ese criterio, las siglas principales se mantenían: la primera aparición llevaba el nombre completo y a partir de ahí se alternaba la sigla con la paráfrasis ("este enfoque", "la psicología contextual").
 
 | Sigla | Nombre completo | Tratamiento |
 |---|---|---|
@@ -27,7 +29,7 @@ Las siglas principales identifican el enfoque y **se mantienen**. La primera apa
 | **TCC** | Terapia Cognitivo-Conductual | Se mantiene. Conocida fuera de la psicología. El autor a menudo la menciona para contrastar con su enfoque. |
 | **DSM / CIE** | Manuales diagnósticos internacionales | Se mantienen tal cual. No requieren explicación. |
 
-**Regla práctica**: si una sigla aparece una sola vez y de forma decorativa (no añade al argumento), se puede sustituir por "este enfoque" o "desde la psicología contextual". Pero si el autor la usa para diferenciar su forma de trabajar de otras, la sigla **es parte del argumento** y se mantiene.
+**Regla práctica (vigente):** si el original trae en el cuerpo el nombre de una terapia (ACT, CFT…), en la adaptación se pasa a "psicología contextual" (o se nombra el proceso sin atribuirlo) y la terapia queda para la nota final. Si el autor contrasta su enfoque con otro distinto (TCC, constelaciones, terapias dinámicas), ese contraste se conserva: es diferenciación, no atribución. En la duda, se propone en el diagnóstico y lo decide José Javier.
 
 ## Conceptos nucleares de ACT (se mantienen, no se sustituyen)
 
@@ -152,7 +154,7 @@ Términos concretos del mundo del músico, no se traducen.
 5. **Convertir el enfoque crítico en descriptivo**. Cuando José Javier critica las categorías diagnósticas o los estilos de crianza, la versión adaptada **mantiene la crítica**. No la convierte en descripción neutra "por equidistancia".
 6. **Resolver ambigüedades intencionales**. A veces el autor deja deliberadamente dos lecturas abiertas (clínica y cotidiana). Respetar esa doble lectura es parte del trabajo.
 7. **Eliminar terminología técnica "para hacerlo más accesible"**. La accesibilidad no viene de eliminar los términos. Viene de introducirlos bien (escena → explicación llana → nombre). Si un concepto del enfoque se elimina, el artículo pierde capacidad de sostener su argumento y deja de ser reconocible como psicología contextual. Mantener los términos y anclarlos.
-8. **Diluir el marco teórico**. El lector debe poder reconocer, aunque sea implícitamente, que esto viene de un enfoque concreto (psicología contextual desde ACT, CBS, RFT y PBT, actualizada y sin reificaciones). Si al terminar la lectura ese ADN no es perceptible, falta trabajo. La nota final del autor ("este texto describe la forma de trabajar de...") es parte importante de ese reconocimiento.
+8. **Diluir el marco teórico**. (Hoy se consigue nombrando los procesos y atribuyéndolos a la psicología contextual, sin siglas de terapias en el cuerpo: ver el criterio vigente al principio de este archivo.) El lector debe poder reconocer, aunque sea implícitamente, que esto viene de un enfoque concreto (psicología contextual desde ACT, CBS, RFT y PBT, actualizada y sin reificaciones). Si al terminar la lectura ese ADN no es perceptible, falta trabajo. La nota final del autor ("este texto describe la forma de trabajar de...") es parte importante de ese reconocimiento.
 9. **Reificar sin darse cuenta**. Trampa frecuente al simplificar: convertir un proceso ("la flexibilidad psicológica se ejerce") en una cualidad fija ("la gente con flexibilidad psicológica"), o un momento funcional ("en ese momento la ansiedad organiza la conducta") en un rasgo ("esta persona es ansiosa"). El autor cuida esto con precisión y hay que preservarlo. Revisar cada sustantivo abstracto para comprobar que no se ha convertido en una cosa que alguien "tiene".
 
 ## Trampas CBS con ejemplos

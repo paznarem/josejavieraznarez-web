@@ -36,6 +36,14 @@ Dos fuentes de dificultad, independientes:
 
 Un párrafo puede tener problema de Capa 1, de Capa 2, ambos o ninguno. Diagnosticar cuál antes de tocar nada. Quitar un término (Capa 1) para resolver lo que era un problema de prosa (Capa 2) es el error a no cometer.
 
+**Cómo se nombra el enfoque en el cuerpo (criterio de José Javier, 9-12-2026; rige para textos nuevos y readaptaciones).**
+- **Se nombran los procesos, no las terapias.** Si el texto describe un proceso sin nombrarlo (aceptación, defusión, yo como contexto, contacto con el momento presente, acción comprometida, valores, función, evitación experiencial, desesperanza creativa, reglas verbales…), se nombra ahí, con el patrón pedagógico (D). Esto es lo que diferencia el artículo.
+- **La fuente en el cuerpo es «psicología contextual»** («en psicología contextual se llama…», o simplemente «se llama…»). Ni ACT, ni CFT, ni FAP, ni ninguna otra terapia, porque todas comparten esos conceptos. Tampoco autores.
+- **Las terapias y los autores van solo en la nota final** («Este artículo describe cómo trabajo como psicólogo contextual. Integro…»). En una serie, la nota va una sola vez, al final de la última parte. No incluye «mindfulness contextual», que ya está en ACT.
+- **Cada concepto se explica una sola vez**, si hace falta. En una serie se da por leída la parte anterior: en las siguientes, el término se usa sin volver a explicarlo (como mucho, «como veíamos en la primera parte»).
+- **No se añaden ideas nuevas**, salvo lo necesario para la congruencia, la coherencia o la cohesión del texto: el lector tiene que sentir fluidez y jerarquía.
+- Los artículos ya publicados que nombran ACT en el cuerpo no se tocan solo por esto; se ajustan cuando se readapten.
+
 ---
 
 ## B. El lector
@@ -70,6 +78,8 @@ Cambia **el orden de presentación y la construcción de la frase**, no el conte
 
 ### Patrón pedagógico (para todo término técnico)
 **escena/experiencia concreta → explicación en lenguaje corriente → nombre técnico (negrita la 1ª vez) → uso del término en el resto del argumento.** El lector aterriza en algo que reconoce, lo entiende en palabras cotidianas, descubre que tiene nombre, y a partir de ahí el término se usa sin fricción.
+
+**Una sola vez.** Cada término se ancla en su primera aparición y no se vuelve a explicar, tampoco en otra parte de la misma serie (A).
 
 Ejemplo — anclar "estímulo" (Capa 1, mantener):
 > No basta con: *"El jurado es un estímulo aversivo."*
@@ -129,6 +139,8 @@ Si el texto es largo o un borrador con varios temas y se piden **varios archivos
 
 La diferenciación (A) y la voz se mantienen en **todas** las piezas.
 
+En series, además: cada término se explica solo en la parte donde aparece por primera vez; al final de cada parte menos la última, una frase de enlace con la siguiente («En la próxima parte de esta serie…»), que José Javier aprueba con el texto; la nota final de los modelos, solo al final de la última parte.
+
 ---
 
 ## F. La fase de diagnóstico
@@ -161,6 +173,7 @@ Para cada frase/párrafo:
 - **Condicionales** — "puede/suele/tiende a" intactos.
 - **Voz** — "No X. Sino Y." donde estaba; frases cortas intactas; nada de emojis/exclamaciones/coach/"uno"; ✦, cierres rítmicos, nota del autor y firma presentes.
 - **Fidelidad** — ninguna tesis nueva; **ningún contenido clínico inventado**; nada relevante eliminado sin nota en el diagnóstico; conclusiones y datos del contexto sin cambiar.
+- **Enfoque en el cuerpo** (A) — procesos nombrados donde el texto los describe; fuente «psicología contextual»; ningún nombre de terapia ni de autor fuera de la nota final; cada concepto explicado una sola vez (en series, solo en la primera parte donde aparece); nota final solo al final del artículo o de la última parte.
 - **Cruce con precedentes** (`references/correcciones-del-autor.md`, incluidos los nuevos) — ¿aplica alguno aquí? (p. ej. "leer"→"entender"; "desde la CBS"→"según los principios de la CBS"; veto a "rasgo"; "cosas"≠"estímulos"; términos musicales; "la interpretación en una audición" ≠ "una audición"). Aplicarlo.
 
 Tras la pasada, al final del artículo y separado por `---`, añadir un bloque corto **"Control de publicación"**: confirma la verificación, lista los precedentes aplicados y señala cualquier `[BLOQUE PARA JOSÉ JAVIER]`. Unas líneas, no la lista frase a frase.
@@ -207,7 +220,9 @@ Las referencias aprenden con cada artículo. **Al terminar cada entrega, Claude 
 
 > "Cuando José Javier revise esto, dime qué ha cambiado (la frase original suya, mi versión y la suya corregida). Lo guardo como precedente para que la próxima vez no se repita."
 
-**Cuando lleguen las correcciones**, Claude:
+Aprenden de todo lo que José Javier decide, no solo de las frases que corrige: también cuando acepta, rechaza o matiza una propuesta del diagnóstico (un recorte, un término, un título, dónde va la nota final). Y aprenden de las correcciones de Pablo como lector modelo.
+
+**Cuando lleguen las correcciones o las decisiones**, Claude:
 1. Las convierte en uno o varios **precedentes numerados** y los añade al final de `references/correcciones-del-autor.md` (sección «Nuevos precedentes»), siguiendo la numeración, en este formato:
    ```
    ### N. [tema breve] (artículo, fecha)
@@ -215,7 +230,9 @@ Las referencias aprenden con cada artículo. **Al terminar cada entrega, Claude 
    Patrón reutilizable: (la regla general que se extrae, si la hay).
    ```
 2. Si la corrección afecta a un término concreto, **actualiza también `references/glosario-tecnico.md`**; si afecta a la voz, `references/voz-del-autor.md`. Que no queden contradicciones entre los archivos.
-3. Lo sube en una rama y una PR con descripción en español (puede ir en la misma PR que el artículo). Nunca directo a `main`. Si no hay acceso al repo en ese momento, entrega el texto exacto que hay que añadir.
+3. **Si José Javier la da como norma** («como norma», «para siempre», «en los siguientes artículos», «esto habrá que hacerlo…»), no basta con el precedente: se convierte en regla en este archivo (A, D, E o G, donde corresponda) y en los criterios editoriales de `guia-del-proyecto.md` del proyecto, y se revisan las otras referencias por si la contradicen. Si la norma toca la maqueta o la traducción, va también a la sección «Aprendizajes» de `migracion-articulo` o `traduccion-articulo`.
+4. Antes de dar por cerrada una adaptación, relee los «Nuevos precedentes» para comprobar que el texto entregado ya los cumple.
+5. Lo sube en una rama y una PR con descripción en español (puede ir en la misma PR que el artículo). Nunca directo a `main`. Si no hay acceso al repo en ese momento, entrega el texto exacto que hay que añadir.
 
 No hay archivos con fecha que guardar fuera del repo: la última versión es siempre la de `main`. (El antiguo `adaptacion-maestro-AAAA-MM-DD.md` queda sustituido por esta skill.)
 

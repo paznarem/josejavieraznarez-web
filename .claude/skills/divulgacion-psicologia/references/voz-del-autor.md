@@ -54,6 +54,8 @@ Usa recuadros o marcadores (**✦ Escena cotidiana**, **✦ En consulta**) para 
 ### 8. Cierre y firma
 Sus artículos suelen cerrar con una sección **"Si quieres ir más lejos"** o similar que invita discretamente a la consulta. Al final firma con su nombre: `José Javier` (sin apellido, en su propia línea). Conservar ambos.
 
+La nota de los modelos («Este artículo describe cómo trabajo como psicólogo contextual. Integro…») es el único sitio donde se nombran terapias y autores. Va antes de la firma; en una serie, solo al final de la última parte. No lista el «mindfulness contextual» aparte (ya está en ACT). Precedentes 20, 21, 25 y 26.
+
 ## Vocabulario característico que NO se traduce
 
 Estas son palabras que forman parte de su manera de pensar, no jerga decorativa. Si aparecen, se quedan (y se explican la primera vez si el contexto lo pide):
