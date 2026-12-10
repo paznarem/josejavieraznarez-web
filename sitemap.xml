@@ -285,11 +285,31 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/flexibilidad-psicologica-3.html" />
   </url>
   <url>
+    <loc>https://josejavieraznarez.com/blog/humanidad-compartida-2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/humanidad-compartida-2.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/humanidad-compartida-2.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/humanidad-compartida-2.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/blog/humanidad-compartida-3.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/humanidad-compartida-3.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/humanidad-compartida-3.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/humanidad-compartida-3.html" />
+  </url>
+  <url>
     <loc>https://josejavieraznarez.com/blog/humanidad-compartida.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/humanidad-compartida.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/humanidad-compartida.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/humanidad-compartida.html" />
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/index.html</loc>
@@ -693,6 +713,33 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/flexibilidad-psicologica-3.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/flexibilidad-psicologica-3.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/flexibilidad-psicologica-3.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/humanidad-compartida-2.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/humanidad-compartida-2.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/humanidad-compartida-2.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/humanidad-compartida-2.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/humanidad-compartida-3.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/humanidad-compartida-3.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/humanidad-compartida-3.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/humanidad-compartida-3.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/humanidad-compartida.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/humanidad-compartida.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/humanidad-compartida.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/humanidad-compartida.html" />
   </url>
   <url>
     <loc>https://josejavieraznarez.com/en/blog/index.html</loc>
