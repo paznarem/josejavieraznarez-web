@@ -7,4 +7,4 @@ Disallow: /generate_sitemap.py
 Disallow: /update-nav.js
 Disallow: /README.md
 
-Sitemap: https://www.josejavieraznarez.com/sitemap.xml
+Sitemap: https://josejavieraznarez.com/sitemap.xml
