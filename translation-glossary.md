@@ -64,6 +64,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Autocompasión feroz | Fierce self-compassion |
 | Autocompasión firme | Fierce self-compassion |
 | Humanidad compartida (el concepto) | Common humanity |
+| Aislamiento (contrario de la humanidad compartida) | Isolation |
 | Autoaceptación | Self-acceptance |
 | Autoestima dependiente | Contingent self-esteem |
 | Exposición gradual | Graded exposure |
@@ -76,6 +77,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Psicólogo contextual | Contextual psychologist |
 | Psicología contextual | Contextual psychology |
 | Para reflexionar (rótulo de las pausas) | For reflection |
+| ✦ Escena cotidiana (rótulo de las escenas) | ✦ Everyday scene |
 | Consultoría psicológica | Psychological consulting |
 | Acompañamiento | Support / Accompaniment (según contexto) |
 | Intervención contextual | Contextual intervention |
@@ -110,6 +112,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Flexibilidad psicológica | Psychological flexibility |
 | Colecho | Co-sleeping |
 | Autocompasión | Self-compassion |
+| Humanidad compartida (insignias y navegación) | Common humanity |
+| No solo me pasa a mí: humanidad compartida (tarjeta de la serie) | It's not just me: common humanity |
 
 ## No traducir nunca:
 
