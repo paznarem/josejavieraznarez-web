@@ -1,0 +1,70 @@
+# Avisa a Bing (IndexNow) de las páginas que cambian, cuando ya están publicadas.
+# Lo hace solo en cada fusión a main que toque algún .html. Para enviar todas
+# las páginas del sitemap: Actions → «Aviso a Bing (IndexNow)» → Run workflow
+# → marcar «todas».
+name: Aviso a Bing (IndexNow)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**.html"
+      - "!.claude/**"
+      - "!borradores/**"
+      - "!herramientas/**"
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: "Enviar todas las páginas del sitemap"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      # Si se avisa antes de que Pages publique, Bing puede leer la versión vieja.
+      - name: Esperar a que GitHub Pages publique este cambio
+        if: github.event_name == 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.sha }}
+        run: |
+          for i in $(seq 1 60); do
+            git fetch --quiet origin main
+            for s in $(gh api "repos/${{ github.repository }}/actions/runs?event=dynamic&status=success&per_page=10" \
+                --jq '.workflow_runs[] | select(.name == "pages build and deployment") | .head_sha'); do
+              if git merge-base --is-ancestor "$SHA" "$s" 2>/dev/null; then
+                echo "Publicado en GitHub Pages ($s)."
+                exit 0
+              fi
+            done
+            sleep 20
+          done
+          echo "::warning::Pages no terminó en 20 minutos; se avisa igualmente."
+
+      - name: Avisar a IndexNow
+        env:
+          ANTES: ${{ github.event.before }}
+          TODAS: ${{ inputs.todas }}
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "$TODAS" = "true" ]; then
+              python3 herramientas/indexnow.py --todas
+            else
+              python3 herramientas/indexnow.py --desde HEAD~1 --hasta HEAD
+            fi
+          elif [ -z "$ANTES" ] || [ "$ANTES" = "0000000000000000000000000000000000000000" ]; then
+            python3 herramientas/indexnow.py --desde HEAD~1 --hasta HEAD
+          else
+            python3 herramientas/indexnow.py --desde "$ANTES" --hasta "$GITHUB_SHA"
+          fi
