@@ -50,10 +50,10 @@ Copia `blog-template.html` a `blog/<slug>.html` y rellena:
 - `meta description` y `og:description`: una o dos frases, con las palabras que buscaría el lector.
 - Canónica y hreflang, como en `blog/colecho-1.html`:
   ```html
-  <link rel="canonical" href="https://www.josejavieraznarez.com/blog/<slug>.html">
-  <link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/<slug>.html">
-  <link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/<slug>.html">
-  <link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/<slug>.html">
+  <link rel="canonical" href="https://josejavieraznarez.com/blog/<slug>.html">
+  <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/<slug>.html">
+  <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/<slug>.html">
+  <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/<slug>.html">
   ```
   La línea `hreflang="en"` solo si se publica también la versión inglesa en la misma PR (lo normal, porque se encadena la traducción). Si no, se quita y la añade la traducción cuando llegue.
 - `og:title` y el ld+json (`headline`, `description` y, si es serie, `isPartOf` como en `blog/colecho-1.html`). `og:image` y `og:image:alt` los pone la herramienta del Paso 5. (Ningún artículo lleva todavía `og:url` ni fechas en el ld+json: los añadirá para todo el sitio la fase técnica de la revisión de presencia. No los pongas sueltos en uno.)

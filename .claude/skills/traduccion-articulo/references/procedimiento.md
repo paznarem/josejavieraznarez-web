@@ -48,10 +48,10 @@ Los textos que generan los scripts (marcador de lectura, tiempo de lectura, men�
 - `<html lang="en">`.
 - **Canónica y hreflang** en la versión inglesa, como en `en/blog/colecho-1.html`:
   ```html
-  <link rel="canonical" href="https://www.josejavieraznarez.com/en/blog/<archivo>.html">
-  <link rel="alternate" hreflang="es" href="https://www.josejavieraznarez.com/blog/<archivo>.html">
-  <link rel="alternate" hreflang="en" href="https://www.josejavieraznarez.com/en/blog/<archivo>.html">
-  <link rel="alternate" hreflang="x-default" href="https://www.josejavieraznarez.com/blog/<archivo>.html">
+  <link rel="canonical" href="https://josejavieraznarez.com/en/blog/<archivo>.html">
+  <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/<archivo>.html">
+  <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/<archivo>.html">
+  <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/<archivo>.html">
   ```
   Y en la española, que esté la línea `hreflang="en"`; si no está, añádela.
 - **Rutas** (la página está un nivel más abajo): lo que en español es `../` pasa a `../../`, salvo:

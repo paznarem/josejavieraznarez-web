@@ -17,7 +17,7 @@ import glob, html, os, re, sys
 from PIL import Image, ImageDraw, ImageFont, ImageOps
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOMINIO = 'https://www.josejavieraznarez.com'
+DOMINIO = 'https://josejavieraznarez.com'
 F = os.path.join(RAIZ, 'herramientas', 'fuentes')
 W, H = 1200, 630
 CREMA, SALVIA, SALVIA_OSC, TEXTO, TEXTO2 = '#F8F3EA', '#6B7F5E', '#4A5B3F', '#2C2C2C', '#5A5A5A'

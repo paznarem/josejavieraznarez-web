@@ -5,6 +5,15 @@ Generate sitemap.xml for josejavieraznarez.com
 Scans all published HTML files, excludes drafts and templates,
 and supports multi-language pages via hreflang alternates.
 
+Each <loc> is the page's own canonical, and its alternates are the page's own
+hreflang links, so the sitemap always says the same as the pages.
+
+<lastmod> is the date of the last commit that changed the page's content.
+Commits whose message contains SIN_FECHA ("[sin-fecha]") are ignored: use it
+for mechanical changes across many pages (domain, shared CSS/JS versions…),
+so that the dates keep meaning "content changed here".
+It needs a clone with history: in a shallow clone every page gets the same day.
+
 Usage:
     python generate_sitemap.py
 """
@@ -16,8 +25,9 @@ from xml.etree import ElementTree as ET
 
 # ── Config ────────────────────────────────────────────────────────────────────
 
-BASE_URL = "https://www.josejavieraznarez.com"
+BASE_URL = "https://josejavieraznarez.com"
 ROOT = pathlib.Path(__file__).parent
+SIN_FECHA = "[sin-fecha]"
 
 # Files/dirs to exclude from the sitemap
 EXCLUDE_PATTERNS = [
@@ -40,7 +50,8 @@ INCLUDE_DIRS = [
 PRIORITY_RULES = [
     (r"^/$",              "1.0", "weekly"),
     (r"^/en/$",           "0.9", "weekly"),
-    (r"^/blog/$",         "0.9", "weekly"),
+    (r"^/blog/(index\.html)?$",    "0.9", "weekly"),
+    (r"^/en/blog/(index\.html)?$", "0.8", "weekly"),
     (r"^/blog/",          "0.8", "monthly"),
     (r"^/en/blog/",       "0.7", "monthly"),
     (r".*",               "0.6", "monthly"),
@@ -97,12 +108,34 @@ def collect_html_files() -> list[pathlib.Path]:
     files = []
     for directory in INCLUDE_DIRS:
         for html in sorted(directory.glob("*.html")):
-            if not is_excluded(html):
+            if not is_excluded(html) and not is_noindex(html):
                 files.append(html)
     return files
 
 
+def read_head(path: pathlib.Path) -> str:
+    text = path.read_text(encoding="utf-8")
+    end = text.find("</head>")
+    return text if end == -1 else text[:end]
+
+
+def canonical_of(path: pathlib.Path) -> str | None:
+    m = re.search(r'<link rel="canonical" href="([^"]+)"', read_head(path))
+    return m.group(1) if m else None
+
+
+def hreflangs_of(path: pathlib.Path) -> dict[str, str]:
+    return dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', read_head(path)))
+
+
+def is_noindex(path: pathlib.Path) -> bool:
+    return re.search(r'<meta name="robots" content="[^"]*noindex', read_head(path)) is not None
+
+
 def path_to_url(path: pathlib.Path) -> str:
+    canonical = canonical_of(path)
+    if canonical:
+        return canonical
     rel = path.relative_to(ROOT)
     url_path = "/" + rel.as_posix()
     # Shorten index.html → directory URL
@@ -120,11 +153,12 @@ def get_priority_and_freq(url: str) -> tuple[str, str]:
 
 
 def get_lastmod(path: pathlib.Path) -> str:
-    """Use git last-commit date if available, else today."""
+    """Date of the last commit that changed the content (see SIN_FECHA), else today."""
     try:
         import subprocess
         result = subprocess.run(
-            ["git", "log", "-1", "--format=%cs", "--", str(path)],
+            ["git", "log", "-1", "--format=%cs", "--fixed-strings",
+             f"--grep={SIN_FECHA}", "--invert-grep", "--", str(path)],
             capture_output=True, text=True, cwd=ROOT
         )
         date_str = result.stdout.strip()
@@ -161,16 +195,25 @@ def build_sitemap(files: list[pathlib.Path]) -> ET.Element:
         ET.SubElement(url_el, f"{{{SITEMAP_NS}}}priority").text = priority
 
         # hreflang alternates (multi-language support)
-        alternates = LANGUAGE_ALTERNATES.get(rel_path) or get_auto_alternates(rel_path)
+        page_alternates = hreflangs_of(path)
+        if page_alternates:
+            alternates = page_alternates
+        else:
+            alternates = {
+                lang: BASE_URL + lang_path
+                for lang, lang_path in (
+                    LANGUAGE_ALTERNATES.get(rel_path) or get_auto_alternates(rel_path) or {}
+                ).items()
+            }
         if alternates:
-            for lang, lang_path in alternates.items():
+            for lang, href in alternates.items():
                 ET.SubElement(
                     url_el,
                     "{http://www.w3.org/1999/xhtml}link",
                     {
                         "rel": "alternate",
                         "hreflang": lang,
-                        "href": BASE_URL + lang_path,
+                        "href": href,
                     },
                 )
         else:
