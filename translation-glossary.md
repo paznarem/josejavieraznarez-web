@@ -45,6 +45,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Metas de realización | Achievement goals |
 | Objetivos de resultado | Outcome goals |
 | Persistencia consciente | Conscious persistence |
+| Aceptación radical | Radical acceptance |
+| Mindfulness / atención plena | Mindfulness |
 
 ## Conceptos clínicos:
 
@@ -78,6 +80,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Psicología contextual | Contextual psychology |
 | Para reflexionar (rótulo de las pausas) | For reflection |
 | ✦ Escena cotidiana (rótulo de las escenas) | ✦ Everyday scene |
+| Concepto clave (rótulo de recuadro) | Key concept |
+| Principio central (rótulo de recuadro) | Core principle |
 | Consultoría psicológica | Psychological consulting |
 | Acompañamiento | Support / Accompaniment (según contexto) |
 | Intervención contextual | Contextual intervention |
@@ -114,6 +118,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Autocompasión | Self-compassion |
 | Humanidad compartida (insignias y navegación) | Common humanity |
 | No solo me pasa a mí: humanidad compartida (tarjeta de la serie) | It's not just me: common humanity |
+| Aceptamos y no nos resignamos | We accept, we don't resign ourselves |
 
 ## No traducir nunca:
 
