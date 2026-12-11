@@ -19,17 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aceptación vs resignación: qué significa aceptar en terapia ACT — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="Aceptar no es resignarse ni escapar. Es seguir escalando nuestra montaña con las emociones difíciles como parte del camino, sin intentar controlarlas ni eliminarlas.">
-    <!-- Canonical -->
+    <title>«Cuando me sienta mejor, lo haré»: ¿y si aceptar no fuera aguantar, sino dejar de esperar? — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Primera parte de la serie Aceptamos y no nos resignamos: por qué aceptar no es aguantar ni resignarse, y cómo el alivio inmediato enseña a aplazar lo que te importa.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/aceptamos-y-no-nos-resignamos.html">
+    <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/aceptamos-y-no-nos-resignamos.html">
+    <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/aceptamos-y-no-nos-resignamos.html">
+    <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/aceptamos-y-no-nos-resignamos.html">
 
-    <meta property="og:title" content="Aceptación vs resignación: qué significa aceptar en terapia ACT — José Javier Aznárez">
-    <meta property="og:description" content="Aceptar no es resignarse ni escapar. Es seguir escalando nuestra montaña con las emociones difíciles como parte del camino, sin intentar controlarlas ni eliminarlas.">
+    <meta property="og:title" content="«Cuando me sienta mejor, lo haré»: ¿y si aceptar no fuera aguantar, sino dejar de esperar? — José Javier Aznárez">
+    <meta property="og:description" content="Primera parte de la serie Aceptamos y no nos resignamos: por qué aceptar no es aguantar ni resignarse, y cómo el alivio inmediato enseña a aplazar lo que te importa.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://josejavieraznarez.com/og/blog/aceptamos-y-no-nos-resignamos.jpg">
-    <meta property="og:image:alt" content="Aceptamos y no nos resignamos">
+    <meta property="og:image:alt" content="«Cuando me sienta mejor, lo haré»: ¿y si aceptar no fuera aguantar, sino dejar de esperar?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -37,8 +40,12 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Aceptamos y no nos resignamos",
-      "description": "Aceptar no es resignarse ni escapar. Es seguir escalando nuestra montaña con las emociones difíciles como parte del camino, sin intentar controlarlas ni eliminarlas.",
+      "headline": "«Cuando me sienta mejor, lo haré»: ¿y si aceptar no fuera aguantar, sino dejar de esperar?",
+      "description": "Primera parte de la serie Aceptamos y no nos resignamos: por qué aceptar no es aguantar ni resignarse, y cómo el alivio inmediato enseña a aplazar lo que te importa.",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "Aceptamos y no nos resignamos"
+      },
       "author": {
         "@type": "Person",
         "name": "José Javier Aznárez Barrio",
@@ -51,15 +58,16 @@
     }
     </script>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="icon" type="image/png" href="../favicon-32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preload" href="https://fonts.gstatic.com/s/worksans/v19/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K0nXBi8Jpg.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="https://fonts.gstatic.com/s/playfairdisplay/v37/nuFRD-vYSZviVYUb_rj3ij__anPXDTnCjmHKM4nYO7KN_qiTbtbK-F2rA.woff2" as="font" type="font/woff2" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -78,13 +86,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -108,140 +110,33 @@
         }
 
 
-        /* ==================== NAV ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-links a.active {
-            color: var(--sage-dark);
-            font-weight: 500;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
+        .back-to-blog a:hover { color: var(--sage-dark); }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
 
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            cursor: pointer;
-            gap: 5px;
-        }
-        .hamburger span {
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            transition: 0.3s;
-        }
-
-        /* ==================== ARTICLE LAYOUT ==================== */
-        .article-header {
-            padding: 8rem 2rem 3rem;
-            background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%);
-            text-align: center;
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .article-category {
-            display: inline-block;
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 1.2rem;
-            background: rgba(107,127,94,0.1);
-            padding: 0.4rem 1rem;
-            border-radius: 100px;
-        }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.8rem, 4vw, 2.8rem);
-            font-weight: 300;
-            line-height: 1.3;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: 1.2rem;
-        }
-
-        .article-meta {
-            font-size: 0.88rem;
-            color: var(--sage);
-        }
-
-        .article-meta a {
-            color: var(--sage);
-            text-decoration: none;
-        }
-
-        /* ==================== ARTICLE BODY ==================== */
         .article-body {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -258,99 +153,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
+        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
+        .article-body strong { color: var(--text-primary); font-weight: 600; }
+        .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.01em;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.2rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 2.5rem;
-            margin-bottom: 0.8rem;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body ul, .article-body ol {
-            margin-bottom: 1.6rem;
-            padding-left: 1.5rem;
-        }
-
-        .article-body li {
-            font-size: 1.02rem;
-            line-height: 1.8;
-            color: #2C2C2C;
-            margin-bottom: 0.5rem;
-            font-weight: 400;
-        }
-
-        .article-body blockquote {
-            border-left: 3px solid var(--sage-light);
-            padding: 1.2rem 1.8rem;
-            margin: 2rem 0;
-            background: var(--cream);
-            border-radius: 0 1rem 1rem 0;
-            font-style: italic;
-            color: #2C2C2C;
-            font-size: 1.05rem;
-            line-height: 1.8;
-        }
-
-        .article-body strong {
-            font-weight: 600;
-            color: var(--text-primary);
-        }
-
-        .article-body em { color: inherit; }
-
-        .article-body a {
-            color: var(--sage);
-            text-decoration: underline;
-            text-decoration-color: rgba(107,127,94,0.3);
-            text-underline-offset: 3px;
-            transition: text-decoration-color 0.3s;
-        }
-
-        .article-body a:hover { text-decoration-color: var(--sage); }
-
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
-        /* ==================== CTA BOX ==================== */
-        .article-cta {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2rem 5rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -358,313 +175,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.4rem;
-            font-weight: 400;
-            margin-bottom: 0.8rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            font-weight: 300;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            padding: 0.9rem 1.8rem;
-            border-radius: 100px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: all 0.3s;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.3);
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(37,211,102,0.4);
-        }
-
-        /* ==================== BACK LINK ==================== */
-        .back-to-blog {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 0 2rem 3rem;
-        }
-
-        .back-to-blog a {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: var(--sage);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: gap 0.3s;
-        }
-
-        .back-to-blog a:hover { gap: 0.8rem; }
-
-        /* ==================== ARTICLE NAVIGATION ==================== */
-        .article-nav {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 2.5rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 1.5rem;
-        }
-
-        .article-nav-prev,
-        .article-nav-next {
-            display: flex;
-            flex-direction: column;
-            gap: 0.3rem;
-            text-decoration: none;
-            max-width: 46%;
-        }
-
-        .article-nav-next {
-            text-align: right;
-        }
-
-        .article-nav-label {
-            font-size: 0.78rem;
-            font-weight: 500;
-            letter-spacing: 0.06em;
-            color: var(--sage);
-            text-transform: uppercase;
-        }
-
-        .article-nav-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 0.98rem;
-            font-weight: 400;
-            color: #3D3D3D;
-            line-height: 1.4;
-            transition: color 0.3s;
-        }
-
-        .article-nav-prev:hover .article-nav-title,
-        .article-nav-next:hover .article-nav-title {
-            color: var(--sage-dark);
-        }
-
-        /* ==================== RELATED ARTICLES ==================== */
-        .related {
-            padding: 4rem 2rem;
-            background: var(--cream);
-        }
-
-        .related-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 300;
-            margin-bottom: 2rem;
-            text-align: center;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 1.2rem;
-            padding: 2rem;
-            text-decoration: none;
-            color: inherit;
-            display: block;
-            border: 1px solid transparent;
-            transition: all 0.3s;
-        }
-
-        .related-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.06);
-            border-color: rgba(107,127,94,0.15);
-        }
-
-        .related-card-category {
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.8rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.05rem;
-            font-weight: 400;
-            line-height: 1.4;
-        }
-
-        /* ==================== FOOTER ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.6);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            color: rgba(255,255,255,0.85);
-        }
-
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
         .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
+        .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .footer-links a {
-            color: rgba(255,255,255,0.5);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
-
-        .footer-links a:hover { color: rgba(255,255,255,0.85); }
-
-        .footer-legal {
-            width: 100%;
-            text-align: center;
-            font-size: 0.75rem;
-            color: rgba(255,255,255,0.3);
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            line-height: 1.7;
-        }
-
-        /* ==================== FLOATING BUTTONS ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
-
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: var(--whatsapp);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
         .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        /* ==================== RESPONSIVE ==================== */
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
+
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -674,9 +235,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -707,109 +269,99 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -821,7 +373,109 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .practice-block {
+            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
+            border: 1px solid rgba(107,127,94,0.18);
+            border-radius: 12px;
+            padding: 2rem 2.2rem;
+            margin: 2.5rem 0;
+        }
+        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+        .practice-block p:last-child { margin-bottom: 0; }
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1050,6 +704,52 @@
 
         body.dark-mode .scenario-block p {
             color: #c0bdb7;
+        }
+
+
+        /* ==================== DIALOG ==================== */
+        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
+        .dialog-block {
+            background: var(--cream);
+            border-left: 3px solid var(--sage-light);
+            border-radius: 0 10px 10px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
+        .dialog-block p:last-child { margin-bottom: 0; }
+
+        .dialog-m { color: var(--text-secondary); }
+        .dialog-jj { color: var(--sage-dark); }
+
+        .speaker {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-right: 0.4rem;
+        }
+        .dialog-m .speaker { color: var(--terracotta); }
+        .dialog-jj .speaker { color: var(--sage-dark); }
+
+        /* Línea de acotación (itálica tenue) dentro del diálogo */
+        .dialog-stage,
+        .dialog-line {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 0.93rem !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* Nota contextual dentro del diálogo */
+        .dialog-note {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            background: rgba(107,127,94,0.06);
+            border-radius: 6px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 0.8rem !important;
         }
 
         body.dark-mode .dialog-block {
@@ -1835,6 +1535,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/aceptamos-y-no-nos-resignamos.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -1850,9 +1551,18 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">Aceptamos y no nos resignamos</h1>
+            <span class="series-badge">Serie: Aceptamos y no nos resignamos · Artículo 1 de 3</span>
+            <div class="series-index">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. «Cuando me sienta mejor, lo haré»: ¿y si aceptar no fuera aguantar, sino dejar de esperar?</li>
+                    <li><a href="aceptamos-y-no-nos-resignamos-2.html">2. «No soy capaz», «no puedo dejar de pensarlo»: ¿qué hago ahora que esto está aquí?</a></li>
+                    <li><a href="aceptamos-y-no-nos-resignamos-3.html">3. «Sigo sintiéndolo igual»: ¿y si el cambio empezara por lo que haces?</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">«Cuando me sienta mejor, lo haré»: ¿y si aceptar no fuera aguantar, sino dejar de esperar?</h1>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">5 min de lectura</span>
+                <span class="reading-time">12 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1860,83 +1570,140 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p>Incorporar la aceptación en nuestro camino, en nuestra vida, implica no posponer la vivencia plena de nuestra existencia esperando a que las emociones desaparezcan. No nos paramos, no nos sentamos y dejamos pasar la luz del día hasta que cambie el tiempo y no veamos nubes en el cielo.</p>
+        <h2>Ese mensaje que vuelves a abrir</h2>
 
-        <p>Aceptamos la dificultad de nuestra historia vital condicionada por nuestra autoestima dependiente, el «qué dirán», por los pensamientos, sentimientos y emociones que nos envía cada día nuestra mente, mientras encontramos nuestro camino de ascenso —incluso escalada— en nuestra propia montaña, explorando nuestras posibles rutas.</p>
+        <div class="scenario-block">
+            <span class="scenario-label">✦ Escena cotidiana</span>
 
-        <blockquote>
-            El clima es así: nubes, lluvia, sol, frío, calor… Se trata de dar pasos hacia adelante en la dirección que elijamos, siempre conscientes de nuestros valores y propósitos, mirando a nuestra cima.
-        </blockquote>
+            <p>Imagina una escena sencilla. Estás en casa, recibes un mensaje, lo lees y notas algo en el cuerpo: quizá una presión en el pecho, un nudo en el estómago o una sensación difícil de nombrar. Si te detienes un instante —solo un instante— puedes notar cómo eso aparece antes incluso de que lo pienses. Después llegan las palabras: «esto no debería pasar», «no puedo con esto», «algo va mal». Y casi al mismo tiempo haces algo: miras otra vez el mensaje, respondes, lo dejas, te distraes o te quedas dándole vueltas.</p>
 
-        <p>Observamos lo que surge, lo que nuestra mente nos envía, y lo que nuestro cuerpo nos expresa en cada paso del camino, permitiendo que todas esas experiencias —en lugar de sentirlas como amenazas— sean parte integrante de nuestra vida sin intentar controlarlas, reducirlas o eliminarlas.</p>
+        </div>
 
-        <hr>
+        <p>Si vuelves a esa escena ahora mismo, aunque sea unos segundos, puedes observar algo importante: lo que aparece dentro y lo que haces después no son exactamente lo mismo. Hay un espacio entre los dos. A veces solo te das cuenta después: «He abierto el mensaje cinco veces y sigo sin contestar». También desde ahí puedes empezar a aprender. Lo que haces con ese espacio es de lo que trata este artículo.</p>
 
-        <h2>No como una avestruz</h2>
+        <p>Quizá has oído antes la palabra <strong>aceptación</strong>. En terapia, en libros, en alguna aplicación de meditación. Si es así, es probable que te hayan dicho que aceptar es no resistirse, soltar, observar sin juzgar. Aquí partimos de otro lugar: no de la aceptación como actitud o como filosofía, sino como algo que haces o no haces, con efectos que se pueden observar en lo que ocurre después. Por ejemplo, con ese mensaje. Tal vez te dé vergüenza contestar tan tarde. Aceptar esa vergüenza puede empezar por admitir «me da apuro» y darte tiempo para decidir qué quieres decir, aunque al escribir todavía te dé apuro.</p>
 
-        <p>En esencia, se trata de no taparnos los ojos ni escondernos como una avestruz, de no dejarnos llevar por el deseo de ocultarnos bajo tierra. En definitiva, de no escapar de nuestras emociones, de no evitar enfrentarnos a ellas, de no olvidar su presencia, de no mentirnos a nosotros mismos ni ocultar nuestra realidad.</p>
+        <p>Hay una distinción que organiza todo lo que sigue. No es entre sentirse bien y sentirse mal, sino entre dos criterios que dirigen lo que haces: el <strong>alivio inmediato</strong> y la <strong>dirección que te importa</strong>. Volver a cerrar el mensaje te alivia. Si estás trabajando y quieres contestar con calma al salir, puede ser una buena decisión. Si llevas varios días cerrándolo para ahorrarte ese apuro, ¿qué ocurre con la conversación que querías tener? Esa conversación apunta a algo que te importa. En psicología contextual, a esas direcciones que eliges para tu vida se las llama <strong>valores</strong>: no son metas que se tachan al cumplirlas, sino un rumbo que sigue teniendo sentido aunque no llegues al resultado. El alivio no es el enemigo. Es una forma de aprender. Y entender cómo funciona ese aprendizaje —por qué se instala, qué mantiene, qué estrecha— es más útil que cualquier consejo sobre cómo pensar de otra manera.</p>
 
-        <p>En lugar de eso, nos exponemos a nuestras emociones, nos permitimos sentir lo que sea que estemos experimentando y aprendemos que esos pensamientos y sentimientos difíciles no deben convertirse en obstáculos que nos impidan llevar a cabo aquellas cosas que son realmente importantes para nosotros.</p>
+        <p>Eso cambia la pregunta. No «¿cómo elimino esto?», que es la que organiza casi todas las estrategias que ya has probado, sino «¿qué hago ahora que esto está aquí?». A veces la respuesta será acercarte a alguien. Otras, poner un límite, descansar o cambiar una situación que te está haciendo daño.</p>
 
-        <hr>
+        <div class="infobox">
+            <div class="infobox-label">Concepto clave</div>
 
-        <h2>La autoestima como brújula en la escalada</h2>
+            <p>Aceptar no significa aguantar. Tampoco resignarse, ni convencerse de que todo está bien. Aceptar lo que sientes es poder reconocer «ahora mismo tengo miedo», dejar que ese miedo esté ahí mientras decides qué te conviene y moverte hacia lo que importa sin esperar a que desaparezca: con él dentro. Y si alguien te está tratando mal, puedes sentir miedo y buscar protección. No le debes a nadie quedarte a aguantarlo.</p>
 
-        <p>La autoestima, con nuestros valores, actúa como una brújula interna que nos guía —aunque no siempre nos demos cuenta— en la escalada hacia la cima de nuestra exclusiva montaña, de nuestra vida. Heredada de las experiencias vividas en familia, con amigos, compañeros, profesores, figuras de autoridad…, esta brújula puede ser tanto un faro que nos orienta como una cadena, como una mochila cuyo peso nos limita.</p>
+        </div>
 
-        <p>La autoestima dependiente, condicionada por la valoración externa, nos empuja a buscar la aprobación constante, nos despista de las distintas posibilidades y oportunidades de nuestro verdadero camino, alejándonos del pico de la autenticidad.</p>
+        <p>Por eso decimos que aceptamos y no nos resignamos. Resignarse es sentarse a esperar a que cambie el tiempo y no quede una nube en el cielo, mientras se va la luz del día. Aceptar es seguir subiendo tu propia montaña con el clima que haya —nubes, lluvia, sol, frío, calor—, por la ruta que eliges y mirando a la cima que te importa. Tampoco es esconder la cabeza como el avestruz: no taparte los ojos, no mentirte sobre lo que te pasa, no hacer como si no estuviera.</p>
 
-        <p>La autocompasión emerge, por una parte, como un piolet que nos permite escalar hacia una autoestima independiente, liberándonos de la necesidad de aprobación constante; y por otra, como un entrenamiento que nos permite fortalecer todos los músculos de nuestro cuerpo para llevar con nosotros una mochila con suficiente ligereza que no nos impida caminar por donde realmente queremos hacerlo.</p>
+        <p>Piensa en alguien que tiene miedo a hablar en público y que, aun así, quiere hacer una pregunta, sabiendo que la voz puede temblarle. No porque el miedo haya desaparecido. Con el miedo dentro. Eso no es una valentía sobrehumana: el miedo sigue, pero ha dejado de ser lo que decide si habla o no. Ha cambiado el criterio, no la emoción. Y no es lo mismo que si le obligaran a hablar bajo amenaza, aunque desde fuera veamos el mismo gesto: lo que cuenta es que pueda elegir si quiere tomar la palabra y para qué.</p>
 
-        <hr>
+        <h2>Cuanto más intento no pensarlo, más aparece</h2>
 
-        <h2>La aceptación como oxígeno</h2>
+        <p>Esto se entiende mejor cuando ocurre. La conversación que sigue sucede en mi consulta. Fíjate en lo que cambia, aunque el pensamiento siga ahí.</p>
 
-        <p>Se trata de aceptarnos tal y como somos, sin máscaras ni miedos al juicio externo. No existe una ruta única, sino un viaje personal donde cada paso nos acerca a la autenticidad, a la cima de nuestro ser, abrazando emociones difíciles. En este viaje, <strong>la aceptación es el oxígeno que llena nuestros pulmones</strong>.</p>
+        <div class="dialog-block">
+            <p class="dialog-m"><span class="speaker">M</span> No puedo parar de pensar. Cuanto más intento no pensar en ello, más aparece. Es como si mi cabeza no me dejara en paz.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> ¿Qué haces cuando aparece?</p>
+            <p class="dialog-m"><span class="speaker">M</span> Intento quitarlo. Me distraigo, medito, me digo que no tiene sentido, intento pensar en otra cosa… pero vuelve. Siempre vuelve.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> ¿Cuánto tiempo llevas haciendo eso?</p>
+            <p class="dialog-m"><span class="speaker">M</span> Años.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> ¿Y ha funcionado?</p>
+            <p class="dialog-m"><span class="speaker">M</span> No. O sí, un rato. Pero vuelve.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Durante un rato descansas. Y cuando el pensamiento vuelve, ¿qué te encuentras haciendo otra vez?</p>
+            <p class="dialog-m"><span class="speaker">M</span> ¿Qué otra cosa puedo hacer?</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Antes de responder eso, quiero que notemos algo. Ahora mismo, aquí, si ese pensamiento apareciera, ¿qué harías?</p>
+            <p class="dialog-m"><span class="speaker">M</span> Lo intentaría apartar… supongo.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Si te parece, esperamos un momento. No hace falta que lo busques. Si aparece, mira si puedes notar el momento exacto en que llega, antes de intentar cambiarlo. Tú decides si quieres probar.</p>
+            <p class="dialog-stage">(M se queda en silencio unos segundos.)</p>
+            <p class="dialog-m"><span class="speaker">M</span> Ya está aquí.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Bien. Sin hacer nada para quitarlo, fíjate en qué notas en el cuerpo justo ahora.</p>
+            <p class="dialog-m"><span class="speaker">M</span> Se me acelera todo… y me dan ganas de hacer algo para que se vaya.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Claro. Esa urgencia es parte del patrón. Mira si puedes notar la urgencia… sin seguirla durante unos segundos.</p>
+            <p class="dialog-stage">(Pausa.)</p>
+            <p class="dialog-m"><span class="speaker">M</span> Es raro… sigue ahí, pero… no estoy haciendo nada.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Exacto. No ha desaparecido. Pero no estás haciendo lo de siempre.</p>
+            <p class="dialog-m"><span class="speaker">M</span> ¿Y esto sirve de algo?</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Depende de qué entiendas por «servir». Si es que el pensamiento se vaya, no, al menos todavía no. Si es poder elegir lo que haces en el siguiente segundo, sí: seguías pensando en ello y has podido contarme lo que notabas. Acabas de hacer algo que llevabas años sin hacer. ¿Hay algo que te gustaría poder hacer en casa cuando te pasa esto?</p>
+        </div>
 
-        <p>Aceptar nuestras emociones, incluso las más desafiantes, nos permite comprenderlas y caminar con mayor flexibilidad. No se trata de resignarnos a ellas pasivamente ni de negarlas ni «engañarnos», sino de observarlas sin juzgarlas, permitiéndonos sentir el viento en contra que golpea nuestro rostro, liberando nuestro potencial infinito: vivir la vida que queremos vivir cada minuto, hora, día…</p>
+        <p>En ese momento ocurre algo que suele pasar desapercibido. El pensamiento sigue ahí. La sensación también. Pero la conducta ha cambiado. Ese cambio, aunque sea pequeño, no es de fachada: el pensamiento ha dejado de funcionar como una <strong>señal de parada</strong> y se ha convertido en algo que puede estar presente mientras M decide qué hace. El pensamiento es el mismo; lo que ha cambiado es su <strong>función</strong>: lo que ese pensamiento hace en la conducta de M en ese momento. Queda por ver en qué otras situaciones le servirá probarlo.</p>
 
-        <blockquote>
-            La investigación ha demostrado que la mentalidad de aceptación facilita afrontar los desafíos más formidables. Al reconocer que nuestras emociones no son un obstáculo, sino parte de la escalada, nos sentimos más libres para actuar en base a nuestros valores.
-        </blockquote>
+        <p>Lo que vive M no es raro. Es la forma más común en que se mantiene el malestar: no por el malestar en sí, sino por lo que hacemos con él. Cuanto más lo combatimos, más central se vuelve; cuanto más lo evitamos, más se organiza la vida a su alrededor. No porque la persona sea débil o lo esté haciendo mal, sino porque así funciona el aprendizaje humano cuando se aplica a lo que pensamos y sentimos. Y no todo intento de alivio es un problema: si distraerte te da un respiro en un día difícil, ese descanso tiene valor. Lo que merece mirarse es qué pasa cuando necesitas distraerte cada vez que aparece el pensamiento y vas dejando sin hacer cosas que echas de menos.</p>
 
-        <hr>
+        <div class="emotional-block">
 
-        <h2>La trampa del escape temporal</h2>
+            <p>Si te has reconocido en M —en esa urgencia de hacer algo para que desaparezca, en la sensación de que cuanto más lo intentas más está ahí—, no es un fallo tuyo. Es la lógica del patrón. Ver con honestidad que llevas años intentándolo y que no ha funcionado, sin culparte por ello, es lo que se llama <strong>desesperanza creativa</strong>. No es rendirse. Es dejar de insistir en lo que no funciona. Y un patrón, visto con precisión, puede cambiar.</p>
 
-        <p>Es natural luchar contra las emociones difíciles o intentar evitarlas, buscando refugio en las grietas de la montaña, o controlarlas intentando «mentalizarnos». Si bien estas estrategias pueden brindar un alivio temporal, nunca son soluciones a largo plazo. Priorizar la evitación y el escape nos aleja de una vida plena, enfocándonos en esquivar el malestar en lugar de vivir con plenitud, aceptando el regalo de la incomodidad.</p>
+        </div>
 
-        <p>La aceptación es un obsequio invaluable que todos tenemos accesible y que nos permite perseguir nuestros valores con mayor determinación, sin importar la opinión o crítica de los demás. Cuando aceptamos la incomodidad inherente a nuestra historia personal —como una pendiente empinada que nos exige esfuerzo— podemos enfocarnos en tomar acciones que nos acerquen a lo que realmente importa, transformando el dolor en valor. Percibiendo que aquello que nos amenaza, nos preocupa, nos duele puede ser la otra cara de aquello que anhelamos.</p>
+        <div class="practice-block">
 
-        <hr>
+            <p>Hay una diferencia entre notar que estás mal y describir qué estás notando exactamente. «Me siento fatal» lo ocupa todo. «Llevo un rato apretando los dientes, estoy enfadado y tengo ganas de responder de golpe» te deja ver qué está pasando. No porque las palabras precisas sean mágicas, sino porque describirlo con detalle te permite mirarlo en lugar de quedarte dentro de ello. Prueba, si te apetece, con tres capas: dónde lo notas en el cuerpo, qué palabra lo nombra mejor y qué pensamiento lo acompaña. Tal vez así veas qué necesitas antes de enviar el mensaje. Y si hoy solo te sale «me siento fatal», también puedes empezar por ahí. Este pequeño ejercicio es ya un primer paso de lo que llamamos <strong>defusión</strong>: notar que un pensamiento es un pensamiento, con una pequeña distancia entre pensarlo y obedecerlo.</p>
 
-        <h2>El dolor como parte de lo que más valoramos</h2>
+        </div>
 
-        <p>Las experiencias que más valoramos a menudo también son las que generan mayor dolor, como las tormentas que azotan la montaña. La autoestima compasiva nos permite aceptar este dolor —consiguiendo que no se transforme en sufrimiento— como parte integral de nuestra vida auténtica, permitiéndonos actuar en base a nuestros valores más profundos, navegando con un propósito, avanzando sin prisa, con la calma del amanecer de cada día.</p>
+        <h2>Cuando aplazar alivia hoy y complica mañana</h2>
 
-        <p>Las narrativas negativas de la autoestima dependiente pueden obstaculizar nuestro camino hacia la plenitud, como piedras que amenazan con hacernos tropezar, como hielo que al pisarlo nos hace perder el equilibrio. Sin embargo, no es necesario cambiar estas historias con frases «bonitas» antes de comenzar a escalar. La invitación es a empezar ahora, llevando nuestras dificultades con nosotros como parte del viaje. Solo al tomarlas con la mano con cariño, al escalar con atención en cada paso, podemos descubrir su verdadero impacto en nuestras vidas.</p>
+        <p>Cuando el malestar aparece, lo más natural es intentar reducirlo. Y muchas veces funciona: si evitas una conversación difícil, la tensión baja; si te distraes, los pensamientos se diluyen. El problema no está en que funcione. Está en lo que enseña.</p>
 
-        <hr>
+        <p>Si al posponer la conversación te sientes mejor, es comprensible que la próxima vez vuelvas a posponerla. Nadie lo decide: es aprendizaje. Lo que alivia tiende a repetirse, y lo que se repite acaba saliendo solo, antes de que puedas preguntarte si quieres hacerlo. A veces solo se hace visible al mirar la fecha del mensaje y descubrir que ya ha pasado una semana.</p>
 
-        <h2>Aceptar no es rendirse</h2>
+        <div class="infobox">
+            <div class="infobox-label">Para reflexionar</div>
 
-        <p>Aceptar nuestra autoestima dependiente no significa resignarse a ella. Es el primer paso para romper las barreras que nos impiden ser auténticos. La autocompasión nos permite escalar con una autoestima independiente y genuina donde la autenticidad, los valores personales y la aceptación sean los faros que iluminen nuestro camino en la desafiante —pero gratificante— escalada hacia nuestra montaña, hacia nuestra vida.</p>
+            <p>Sin que lo hayas decidido, una parte de tu día puede empezar a organizarse alrededor de una sola regla: hacer lo que me haga sentir menos mal ahora. ¿En qué áreas de tu vida ves esta regla? No hace falta cambiarla todavía. Solo verla.</p>
 
-        <p class="article-signature" style="font-style:italic; color: var(--text-light); margin-top: 2.5rem;">José Javier</p>
+        </div>
+
+        <p>Este patrón aparece de formas muy distintas: en quien no puede dejar de pensar y, cuanto más intenta parar, más vueltas le da; en quien se retira justo cuando más importa quedarse; en quien comprueba una y otra vez sabiendo que no le ayuda; en quien espera a tener ganas para actuar y ese momento no llega. Las etiquetas que se ponen a cada forma cambian. La lógica que comparten, no: hacer lo que reduce lo que se siente, a costa de lo que importa. A esa lógica se la llama <strong>evitación experiencial</strong>. Por eso en mi trabajo no parto de la etiqueta, sino de ese proceso.</p>
+
+        <p>Piensa en estas tres situaciones cotidianas.</p>
+
+        <div class="scenario-block">
+            <span class="scenario-label">✦ Escena cotidiana</span>
+
+            <p>Una persona lleva semanas sin llamar a un amigo que está pasando por algo difícil. Cada vez que piensa en hacerlo, nota algo parecido a la culpa —«debería haberle llamado antes»— y aplaza. El aplazamiento alivia la culpa un momento. Pero al día siguiente llamar cuesta un poco más. Cuando vuelve a pensarlo, sigue queriendo saber cómo está su amigo. Podría empezar por algo tan sencillo como: «He tardado en llamarte. ¿Te viene bien que hablemos esta tarde?».</p>
+
+            <p>Una persona evita revisar sus cuentas porque cada vez que lo intenta aparece una angustia que no sabe nombrar bien. Lo aplaza semanas. Meses. La angustia no desaparece: se convierte en una presión de fondo, siempre ahí y sin cara concreta, y mientras tanto sigue sin saber cuánto vence este mes. Abrir una factura con alguien de confianza puede permitirle conocer el importe y el plazo. Y si el dinero no alcanza, además de atender su angustia necesitará buscar opciones concretas: aceptar lo que siente no sustituye a cambiar lo que se puede cambiar.</p>
+
+            <p>Una persona tiene una conversación pendiente con su pareja sobre algo que le duele. Cada vez que se acerca el momento, nota activación en el cuerpo y piensa «no es el momento adecuado». Espera el momento adecuado. No llega. La distancia crece, y lo que quería proteger —la relación— se resiente precisamente por protegerla de la incomodidad. Si ambos suelen escucharse con respeto, puede proponer una hora: «Quiero hablar de lo de ayer. ¿Podemos hacerlo después de cenar?». Si otras veces ha habido amenazas, tiene sentido tomar en serio ese temor y buscar apoyo antes de decidir cómo protegerse.</p>
+
+        </div>
+
+        <p>En pareja, la aceptación tiene además otra cara. Hay diferencias que no van a desaparecer: uno necesita hablarlo enseguida y el otro necesita tiempo; uno se organiza con listas y el otro improvisa. Tú eres así, yo soy así. Aceptar esas diferencias no es renunciar a pedir cambios, sino dejar de convertir cada diferencia en la prueba de que el otro no te quiere. Muchas veces, cuando una pareja deja de pelearse con lo que no va a cambiar, aparece margen para cambiar lo que sí puede cambiar.</p>
+
+        <p>Poco a poco, empiezas a elegir no en función de lo que es importante, sino de lo que reduce el malestar en ese momento. Y ese desplazamiento es silencioso. No ocurre de golpe. Ocurre a través de pequeñas decisiones repetidas que van dejando la vida más estrecha.</p>
+
+        <div class="closing-block">
+
+            <p>Hay una imagen que describe bien lo que ocurre cuando esperas a sentirte bien para actuar. Estás en una habitación fría y decides esperar a que el ambiente se caliente antes de encender la calefacción. Parece razonable. Pero la calefacción eres tú: el calor no aparece antes de moverte, aparece porque te has movido. No es un argumento para ignorar el malestar. Es una descripción de cómo suele funcionar el cambio: muchas veces no cambia primero la emoción, sino lo que haces. Y lo que haces de otra manera te da experiencias que antes no tenías. Lo mismo ocurre con las ganas: no hace falta esperar a tenerlas para dar el primer paso; a menudo llegan después.</p>
+
+        </div>
+
+        <p><em>En la segunda parte: qué hacer cuando te dices «no soy capaz», cómo se acepta en una reunión, al comprobar, en el duelo o cuando necesitas la aprobación de otros, y por qué intentar no pensarlo te deja pendiente de ello.</em></p>
+
+        <p class="article-signature">José Javier</p>
 
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="que-ocurre-en-cada-sesion.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
-            </a>
-            <a href="sesgo-de-negatividad-narrativa-personal.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">El sesgo de negatividad y la historia que nos contamos</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: Aceptamos y no nos resignamos</span>
+            <span class="series-transition-progress">Artículo 1 de 3</span>
+        </div>
+        <div class="series-transition-cards">
+        <a href="humanidad-compartida-3.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">«Primero tengo que encontrarme bien»: ¿y si puedes dar un paso aunque la vergüenza siga ahí?</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="aceptamos-y-no-nos-resignamos-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">«No soy capaz», «no puedo dejar de pensarlo»: ¿qué hago ahora que esto está aquí?</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
 
@@ -1944,19 +1711,15 @@ body::after {
     <div class="share-bar">
         <span class="share-bar-label">Compartir</span>
         <div class="share-icons">
-            <!-- WhatsApp -->
             <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
-            <!-- Twitter/X -->
             <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Facebook -->
             <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- Copiar enlace -->
             <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </button>
@@ -1992,7 +1755,7 @@ body::after {
     <div class="article-cta">
         <div class="article-cta-box">
             <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
+            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
             <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
         </div>
     </div>
@@ -2000,19 +1763,19 @@ body::after {
     <!-- RELATED ARTICLES -->
     <section class="related">
         <div class="related-inner">
-            <h2>Sigue leyendo</h2>
+            <h2>Más artículos de la serie</h2>
             <div class="related-grid">
-                <a href="que-ocurre-en-cada-sesion.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>¿Qué ocurre en cada sesión de psicoterapia contextual?</h3>
+                <a href="aceptamos-y-no-nos-resignamos-2.html" class="related-card">
+                    <div class="related-card-category">Serie: Aceptamos y no nos resignamos</div>
+                    <h3>«No soy capaz», «no puedo dejar de pensarlo»: ¿qué hago ahora que esto está aquí?</h3>
                 </a>
-                <a href="autocompasion-autoestima-genuina.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>Autocompasión: para cuando la ansiedad, la culpa o el vacío pesan en tu día a día</h3>
+                <a href="aceptamos-y-no-nos-resignamos-3.html" class="related-card">
+                    <div class="related-card-category">Serie: Aceptamos y no nos resignamos</div>
+                    <h3>«Sigo sintiéndolo igual»: ¿y si el cambio empezara por lo que haces?</h3>
                 </a>
-                <a href="humanidad-compartida.html" class="related-card">
-                    <div class="related-card-category">Serie: Humanidad compartida</div>
-                    <h3>«Esto solo me pasa a mí»: ¿y si a los demás también les pasa, aunque no lo cuenten?</h3>
+                <a href="flexibilidad-psicologica-1.html" class="related-card">
+                    <div class="related-card-category">Serie: Flexibilidad psicológica</div>
+                    <h3>Cuando dejar de intentar sentirte mejor te permite empezar a vivir mejor</h3>
                 </a>
             </div>
         </div>
@@ -2303,6 +2066,13 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var article = document.querySelector('.article-body');
         if (!article || !('IntersectionObserver' in window)) return;
+        var isEN = document.documentElement.lang === 'en';
+        var i18n = {
+            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
+            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
+            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
+            bookmarkClose: isEN ? 'Close' : 'Cerrar'
+        };
         var slug = window.location.pathname;
         var storageKey = 'reading-pos-' + slug;
         var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -2334,10 +2104,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var banner = document.createElement('div');
             banner.className = 'reading-bookmark';
             banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
+            banner.setAttribute('aria-label', i18n.bookmarkAria);
+            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
+                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
+                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
