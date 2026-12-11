@@ -42,7 +42,7 @@ En ACT, un **valor** NO es una preferencia ("me gusta la música") ni una meta (
 Trampa frecuente: convertir "valores" en "cosas que te importan" genéricamente. Pierde la operatividad. Mejor: *"direcciones que tú eliges para tu vida y que siguen teniendo sentido aunque no obtengas el resultado"*.
 
 ### Acción comprometida
-Se mantiene. Explicación: la conducta concreta que haces en la dirección de tus valores, ahora, incluso cuando aparece malestar.
+Se mantiene. Explicación: la conducta concreta que haces en la dirección de tus valores, ahora, incluso cuando aparece malestar. No se presenta como un acto de voluntad aislado: es el resultado de un aprendizaje que va de la aceptación al cambio (precedente 30).
 
 ### Aceptación (en sentido ACT)
 Ojo: NO es "resignarse" ni "aguantar". En ACT, aceptación es **hacer sitio de forma activa** a la experiencia interna sin gastar energía en eliminarla, para poder dedicarla a lo que importa. Se mantiene el término y se explica la primera vez, contrastándolo con resignación y con tolerancia (que es aguantar esperando que pase).
@@ -58,6 +58,9 @@ Concepto ACT. Suele explicarse en el propio texto de José Javier con frases com
 
 ### Contacto con el momento presente
 Se mantiene. Es uno de los seis procesos nucleares de ACT.
+
+### Mindfulness (atención plena)
+Se mantiene. Si el texto lo usa, se ancla la primera vez como un conjunto de procesos (aceptación, defusión, contacto con el momento presente), no como una técnica de relajación ni como «dejar la mente en blanco». Formulación aprobada: *«En psicología contextual, el mindfulness —o atención plena— no es una técnica para relajarte: reúne procesos que ya has visto en esta serie, como la aceptación y la defusión, y otro más, estar presente con lo que hay, aquí y ahora, que se llama contacto con el momento presente»* (precedente 29).
 
 ### Desesperanza creativa
 Término técnico y poético al mismo tiempo. Se mantiene siempre. José Javier suele explicarlo en el propio texto.

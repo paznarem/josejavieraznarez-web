@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 27). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 31). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -186,3 +186,19 @@ Patrón reutilizable: los procesos se nombran en el cuerpo atribuidos a la psico
 ### 26. La nota de los modelos no incluye «mindfulness contextual» (Autocompasión, 9-12-2026)
 Original del autor: «…la psicoterapia analítica funcional (FAP) y el mindfulness contextual.» Corrección del autor: quitarlo, «porque ya está incluido en el hexaflex de ACT».
 Patrón reutilizable: en la nota final no se lista el mindfulness contextual aparte de ACT.
+
+### 27. Procesos nombrados con una frase llana, aceptados (Aceptamos y no nos resignamos, 11-12-2026)
+Propuestas: nombrar donde el texto ya los describe **valores** («a esas direcciones que eliges para tu vida se las llama valores: no son metas que se tachan al cumplirlas, sino un rumbo que sigue teniendo sentido aunque no llegues al resultado»), **función**, **desesperanza creativa** («No es rendirse. Es dejar de insistir en lo que no funciona»), **defusión** con su explicación, **evitación experiencial**, **marcos relacionales**, **fusión** («lo contrario de la defusión que veíamos en la primera parte») y **flexibilidad psicológica**; quitar la nota de los modelos de las partes 1 y 2 y «mindfulness contextual» de la nota final. Decisión del autor: de acuerdo con todas.
+Patrón reutilizable: el formato de una sola frase añadida (escena del texto → explicación llana → término en negrita), con la fuente «psicología contextual» como mucho una vez por parte, funciona. En series, el contrario de un término ya explicado se ancla remitiendo a la parte anterior.
+
+### 28. «Cosas» no es divulgativo, es impreciso (Aceptamos y no nos resignamos, 11-12-2026)
+Original del autor: «relacionamos cosas constantemente». Versión entregada: «relacionamos constantemente palabras, ideas y experiencias». Comentario del autor: «De acuerdo. Lo de "cosas" no es divulgativo, es impreciso.»
+Patrón reutilizable: refuerza el precedente 13 también cuando «cosas» aparece en el original del autor: se sustituye por lo que se relaciona o cumple la función (palabras, ideas, experiencias, estímulos, situaciones).
+
+### 29. Al nombrar el contacto con el momento presente, explicar también el mindfulness (Aceptamos y no nos resignamos, 11-12-2026)
+Original del autor: «El mindfulness que propongo no busca vaciar la mente, sino estar presente con lo que hay mientras haces lo que importa.» Versión entregada: + «A eso se le llama **contacto con el momento presente**.» Corrección del autor: «Introduce aquí también el concepto de mindfulness.» Versión corregida: + «En psicología contextual, el **mindfulness** —o atención plena— no es una técnica para relajarte: reúne procesos que ya has visto en esta serie, como la aceptación y la defusión, y otro más, estar presente con lo que hay, aquí y ahora, que se llama **contacto con el momento presente**.»
+Patrón reutilizable: si el texto usa «mindfulness», se ancla la primera vez como conjunto de procesos (aceptación, defusión, contacto con el momento presente…), no como técnica de relajación, remitiendo a los procesos ya explicados.
+
+### 30. La acción comprometida como resultado de un aprendizaje de la aceptación al cambio (Aceptamos y no nos resignamos, 11-12-2026)
+Versión entregada: «Un paso así, hacia tus valores y con la curva delante, es lo que se llama **acción comprometida**.» Corrección del autor: «Añade que esa acción es el resultado de un aprendizaje desde la aceptación hacia el cambio, o algo parecido.» Versión corregida: + «No llega cuando la curva desaparece: es el resultado de un aprendizaje que va de la aceptación al cambio.»
+Patrón reutilizable: al anclar «acción comprometida», no presentarla como un acto de voluntad aislado: es el resultado de un aprendizaje que va de la aceptación al cambio.

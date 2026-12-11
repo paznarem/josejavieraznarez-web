@@ -46,6 +46,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Objetivos de resultado | Outcome goals |
 | Persistencia consciente | Conscious persistence |
 | Aceptación radical | Radical acceptance |
+| Mindfulness / atención plena | Mindfulness |
 
 ## Conceptos clínicos:
 
