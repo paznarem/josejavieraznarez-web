@@ -78,6 +78,9 @@ Cuando un estímulo adquiere función de amenaza por aprendizaje, no por contact
 ### Contingencias de reforzamiento
 Concepto: una conducta se mantiene o se apaga según las consecuencias que tiene en su contexto. Anclaje posible: *"cuando una respuesta del bebé es atendida de forma consistente, esa respuesta tiende a consolidarse; cuando no es atendida, tiende a apagarse. Es un aprendizaje básico. A este mecanismo se le llama contingencia de reforzamiento: la relación entre lo que la persona hace y lo que ocurre después"*. Después se puede usar el término con naturalidad.
 
+### Refuerzo negativo
+Se mantiene si el texto describe el mecanismo (una conducta se repite porque quita algo molesto: callarse alivia la incomodidad, y por eso se repite). Anclaje aprobado: *«Cuando una conducta se repite porque quita algo molesto —aquí, la incomodidad—, se habla de refuerzo negativo: «negativo» no porque sea malo, sino porque retira algo»* (precedente 33). La aclaración de «negativo» no se quita: es el malentendido más habitual.
+
 ### Estímulo discriminativo
 Algo presente en el contexto que señala que cierta conducta va a tener cierta consecuencia. Anclaje posible: *"el niño aprende, por ejemplo, que cuando su cuidador está de buen humor es más fácil pedir ayuda con los deberes. El estado de ánimo del adulto funciona aquí como una señal que le indica que cierta conducta va a obtener cierta respuesta. En términos técnicos, esto se llama estímulo discriminativo"*. Luego se puede volver a usar.
 
