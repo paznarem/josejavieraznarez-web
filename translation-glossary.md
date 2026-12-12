@@ -71,6 +71,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Autoestima dependiente | Contingent self-esteem |
 | Exposición gradual | Graded exposure |
 | Exposición interoceptiva | Interoceptive exposure |
+| Sesgo de negatividad | Negativity bias |
+| Rumiación | Rumination |
+| Recontextualizar | Recontextualize |
+| Refuerzo negativo | Negative reinforcement |
 
 ## Términos de la web:
 
@@ -119,6 +123,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Humanidad compartida (insignias y navegación) | Common humanity |
 | No solo me pasa a mí: humanidad compartida (tarjeta de la serie) | It's not just me: common humanity |
 | Aceptamos y no nos resignamos | We accept, we don't resign ourselves |
+| El sesgo de negatividad y la historia que nos contamos | Negativity bias and the story we tell ourselves |
 
 ## No traducir nunca:
 

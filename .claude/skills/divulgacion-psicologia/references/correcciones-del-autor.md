@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 31). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 34). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -202,3 +202,15 @@ Patrón reutilizable: si el texto usa «mindfulness», se ancla la primera vez c
 ### 30. La acción comprometida como resultado de un aprendizaje de la aceptación al cambio (Aceptamos y no nos resignamos, 11-12-2026)
 Versión entregada: «Un paso así, hacia tus valores y con la curva delante, es lo que se llama **acción comprometida**.» Corrección del autor: «Añade que esa acción es el resultado de un aprendizaje desde la aceptación hacia el cambio, o algo parecido.» Versión corregida: + «No llega cuando la curva desaparece: es el resultado de un aprendizaje que va de la aceptación al cambio.»
 Patrón reutilizable: al anclar «acción comprometida», no presentarla como un acto de voluntad aislado: es el resultado de un aprendizaje que va de la aceptación al cambio.
+
+### 31. Cortes de serie de hasta unas 2.500 palabras, aceptados (El sesgo de negatividad, 12-12-2026)
+Propuesta: mantener las cuatro partes del texto del autor (entre 2.080 y 2.480 palabras), por encima de la referencia de 1.400–1.900, porque cada parte responde a una sola pregunta y partirlas dejaba piezas demasiado cortas. Decisión del autor: «Mantengo los 4 cortes».
+Patrón reutilizable: la longitud de referencia es orientativa; si cada parte responde a una sola pregunta y corta en una costura natural, se mantienen los cortes del autor.
+
+### 32. Procesos nombrados y términos recuperados de la versión publicada, aceptados (El sesgo de negatividad, 12-12-2026)
+Propuestas: nombrar donde el texto ya los describe **función**, **rumiación**, **marcos relacionales**, **recontextualizar**, **reglas verbales**, **evitación experiencial**, **yo como contexto**, **marcos deícticos**, **aceptación**, **mindfulness** con **contacto con el momento presente** (fórmula del precedente 29), **desesperanza creativa**, **acción comprometida** (precedente 30) y **flexibilidad psicológica**; y cinco ajustes: «Nuestra especie ha seleccionado» → «La evolución ha seleccionado en nuestra especie»; «Lo que acabamos de ver» → «Lo que veíamos en la primera parte» al empezar una parte; quitar una enumeración repetida en la entradilla de la parte 3; quitar una repetición casi literal de la parte 1 en la parte 4; fuera las líneas «Tiempo aproximado de lectura». Decisión del autor: «Todo lo demás adelante».
+Patrón reutilizable: cuando el texto nuevo sustituye a un artículo publicado, se comparan sus términos y se recuperan, anclados, los que el texto nuevo haya perdido (aquí: marcos relacionales, rumiación, recontextualización, aceptación, atención plena). Al empezar una parte, «lo que acabamos de ver» se cambia por una remisión a la parte anterior.
+
+### 33. Refuerzo negativo, con la aclaración de «negativo» (El sesgo de negatividad, 12-12-2026)
+Original del autor: «El alivio inmediato convierte una respuesta comprensible en un hábito muy costoso.» Propuesta (opcional): + «Cuando una conducta se repite porque quita algo molesto, se habla de **refuerzo negativo**.» Pregunta del autor: «no entiendo qué es el 9». Tras explicárselo, versión aprobada: + «Cuando una conducta se repite porque quita algo molesto —aquí, la incomodidad—, se habla de **refuerzo negativo**: «negativo» no porque sea malo, sino porque retira algo.»
+Patrón reutilizable: además de los procesos, se puede nombrar un término conductual cuando el texto describe su mecanismo. Si el nombre se presta a un malentendido habitual («negativo» = malo), el anclaje lo deshace en la misma frase. Al proponer algo opcional al autor, explicarlo con un ejemplo del propio texto.
