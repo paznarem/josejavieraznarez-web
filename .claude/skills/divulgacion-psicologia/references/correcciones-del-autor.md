@@ -89,7 +89,7 @@ El autor quiere que el lector incorpore vocabulario técnico nuevo. Pero eso no 
 
 El blog tiene doble audiencia (músicos + terapeutas). No eliminar las referencias al respaldo científico: mantener una mención mínima como "como muestran los estudios en este campo".
 
-*(Desde el 9-12-2026, esa referencia mínima no incluye nombres de terapias ni de autores en el cuerpo: van en la nota final. Ver precedentes 21 y 25.)*
+*(Desde el 9-12-2026, esa referencia mínima no incluye nombres de terapias ni de autores en el cuerpo: las terapias van en la nota final y los autores, desde el 13-12-2026, en ningún sitio. Ver precedentes 21, 25 y 34.)*
 
 ### 18. "especificidades funcionales" — mantener en partes clave
 
@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 34). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 39). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -165,7 +165,7 @@ Patrón reutilizable: en toda serie, la nota «Este artículo describe cómo tra
 
 ### 21. Sin autores en el cuerpo del artículo (Autocompasión, 9-12-2026)
 Propuesta: decir que la distinción entre autocompasión tierna y firme es de Kristin Neff. Corrección del autor: «No, no poner autores (los autores ya figuran al final).»
-Patrón reutilizable: los autores y los modelos se nombran solo en la nota final. En el cuerpo, los términos se anclan sin atribuirlos a nadie.
+Patrón reutilizable: los autores y los modelos se nombran solo en la nota final. En el cuerpo, los términos se anclan sin atribuirlos a nadie. *(Ampliado el 13-12-2026 por el precedente 34: los autores tampoco van en la nota final.)*
 
 ### 22. Marcos deícticos sí, la RFT no en ese punto (Autocompasión, 9-12-2026)
 Propuesta: en «empezaste a aprenderla de pequeño, cada vez que alguien te preguntó «¿qué te pasa?»», nombrar la RFT y los marcos deícticos. Decisión del autor: no nombrar ahí la RFT; los marcos deícticos, sí.
@@ -214,3 +214,23 @@ Patrón reutilizable: cuando el texto nuevo sustituye a un artículo publicado, 
 ### 33. Refuerzo negativo, con la aclaración de «negativo» (El sesgo de negatividad, 12-12-2026)
 Original del autor: «El alivio inmediato convierte una respuesta comprensible en un hábito muy costoso.» Propuesta (opcional): + «Cuando una conducta se repite porque quita algo molesto, se habla de **refuerzo negativo**.» Pregunta del autor: «no entiendo qué es el 9». Tras explicárselo, versión aprobada: + «Cuando una conducta se repite porque quita algo molesto —aquí, la incomodidad—, se habla de **refuerzo negativo**: «negativo» no porque sea malo, sino porque retira algo.»
 Patrón reutilizable: además de los procesos, se puede nombrar un término conductual cuando el texto describe su mecanismo. Si el nombre se presta a un malentendido habitual («negativo» = malo), el anclaje lo deshace en la misma frase. Al proponer algo opcional al autor, explicarlo con un ejemplo del propio texto.
+
+### 34. Sin autores en ningún sitio, tampoco en la nota final (La autoestima dependiente, 13-12-2026)
+Versión entregada: «…la terapia integral de pareja (TIP), la autocompasión de Kristin Neff y el programa de autocompasión consciente (MSC) de Neff y Germer, la terapia centrada en la compasión (CFT) de Paul Gilbert y la psicoterapia analítica funcional (FAP).» Corrección del autor: «Quitar toda referencia a autores. Porque siempre me dejaría a alguien importantísimo. Solo referencias a teorías, terapias, técnicas…» Versión corregida: «…la terapia integral de pareja (TIP), el programa de autocompasión consciente (MSC), la terapia centrada en la compasión (CFT) y la psicoterapia analítica funcional (FAP).» Pidió además corregirlo ya en las notas publicadas de «Aceptamos» y «Autocompasión».
+Patrón reutilizable: norma para siempre. Ningún autor en el artículo, ni en el cuerpo ni en la nota final; la nota lista solo teorías, terapias y programas.
+
+### 35. Validación, distinguida de la hipervalidación (La autoestima dependiente, 13-12-2026)
+Propuesta: poner en negrita «invalidación». Pregunta del autor: «¿Haría falta una diferencia entre invalidación y validación?». Versión aprobada, donde el texto ya la describe: «Reconocer que lo pasó mal —lo que se llama **validación**, que no es darle la razón— deja espacio para que cada uno tenga su opinión sobre lo ocurrido.» En la parte 4, «pueden dejarte validado o hundido» → «aprobado o hundido» («Exacto»). Y añadió: «El matiz de validación hay que diferenciarlo de hipervalidación, cuando la validación traspasa los límites, las normas. La validación no significa desaparición de límites, de consecuencias. Esto hay que tenerlo presente en cualquier artículo porque afecta a las relaciones, tanto de niños, adolescentes o adultos. Al igual que la reciprocidad.» Aplicado en la parte 4, donde el texto habla de no sostener un límite: «Validar lo que siente no es eso: cuando la validación borra los límites y las consecuencias, se habla de **hipervalidación**.»; y «**reciprocidad**» en negrita en la parte 3.
+Patrón reutilizable: norma para cualquier artículo. Si aparece la invalidación, se nombra también la validación; si aparece la validación, se distingue de la hipervalidación (validar no es dar la razón ni quitar límites ni consecuencias). La reciprocidad se tiene presente en todo lo que trate de relaciones. Si un término pasa a ser técnico en la serie, su uso corriente («validado» = aprobado) se cambia.
+
+### 36. Refuerzo positivo, junto al negativo (La autoestima dependiente, 13-12-2026)
+Propuesta aceptada: «…es el refuerzo negativo que veíamos en la primera parte.» Comentario del autor: «En algún momento hay que poner la diferencia con refuerzo positivo en alguna parte del artículo.» Versión aprobada, tras el anclaje del refuerzo negativo en la parte 1: «Si se repitiera porque añade algo agradable —un elogio, la aprobación de alguien—, se hablaría de **refuerzo positivo**.»
+Patrón reutilizable: cuando se nombra el refuerzo negativo, se nombra también el positivo en el mismo sitio, para que el contraste se explique una sola vez.
+
+### 37. Procesos nombrados y términos recuperados, aceptados (La autoestima dependiente, 13-12-2026)
+Propuestas aceptadas sin cambios: **autoestima contingente**, **función**, **reglas verbales**, **refuerzo negativo**, **yo como contenido**, **yo como proceso**, **yo como contexto**, **marcos relacionales**, **resiliencia**, **autoeficacia**, **fusión**, **evitación experiencial**, **contacto con el momento presente**, **rumiación**, **contingencias** y **conducta gobernada por reglas**, **defusión** («lo contrario de la fusión que veíamos en la segunda parte»), **aceptación**, **metas** y **valor**, **acción comprometida** y **flexibilidad psicológica**; y los ajustes de prosa («uno de los dos», «tareas», «haces lo que la aleja», la sintaxis de «la trato con más detalle»). A la pregunta de si recuperar «indefensión aprendida» y «autoaceptación» del artículo publicado: «Si se pueden introducir coherentemente y con cohesión, manteniendo la fluidez, en algún párrafo.» Aprobadas: «Y si, haga lo que haga, la crítica llega igual, puede aprender también que esforzarse no cambia nada y dejar de intentarlo: es lo que se llama **indefensión aprendida**.» (parte 1) y «Aceptar esa parte de ser humano, con tus aciertos y tus errores, es lo que se llama **autoaceptación**.» (parte 5).
+Patrón reutilizable: se confirma el precedente 32: los términos del artículo publicado que el texto nuevo pierde se recuperan, anclados, si encajan en un párrafo que ya trata esa idea. Los tres sentidos del yo (contenido, proceso, contexto) se nombran juntos cuando el texto los describe.
+
+### 38. Series independientes que se remiten entre sí (La autoestima dependiente, 13-12-2026)
+Pregunta: el trío antiguo «autoestima dependiente → autoestima genuina → Acompañar, validar, confiar». Decisión del autor: desaparece. «Autoestima dependiente», «autoestima genuina» y «comparación social» son ahora tres series independientes, cada una con sus partes, que se interrelacionan y se complementan, y lo dicen en algún momento del texto.
+Patrón reutilizable: cuando un artículo antiguo pasa a ser serie, la agrupación antigua en la que estaba se quita; las series relacionadas se enlazan desde el texto, no con una numeración común.
