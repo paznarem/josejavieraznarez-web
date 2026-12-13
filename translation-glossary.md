@@ -83,6 +83,11 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Rumiación | Rumination |
 | Recontextualizar | Recontextualize |
 | Refuerzo negativo | Negative reinforcement |
+| Refuerzo positivo | Positive reinforcement |
+| Indefensión aprendida | Learned helplessness |
+| Validación | Validation |
+| Hipervalidación | Hypervalidation |
+| Reciprocidad | Reciprocity |
 
 ## Términos de la web:
 

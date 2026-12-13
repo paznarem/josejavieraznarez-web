@@ -130,5 +130,5 @@ Lo que se ha aprendido al traducir. **Cada vez que Pablo o José Javier corrijan
 
 - **9-12-2026, serie «Autocompasión».** Los nombres de las series se traducen («Colecho» → «Co-sleeping», «Autocompasión» → «Self-compassion»); la línea antigua del glosario que decía lo contrario se ha corregido.
 - **9-12-2026.** «Malestar» es siempre «distress»; «contacto con el momento presente», «present-moment awareness» (glosario), aunque la literatura use también «contact with the present moment».
-- **9-12-2026.** En inglés se aplica el mismo criterio que en español: en el cuerpo, «contextual psychology» y los procesos, sin nombres de terapias ni autores; la nota final los lista todos.
+- **9-12-2026.** En inglés se aplica el mismo criterio que en español: en el cuerpo, «contextual psychology» y los procesos, sin nombres de terapias ni autores; la nota final lista las terapias, nunca autores (13-12-2026: «the Mindful Self-Compassion program (MSC), Compassion-Focused Therapy (CFT)»).
 - **9-12-2026.** La navegación de series en `en/blog/` también es manual: al añadir una serie, revisar el `series-transition` de la serie anterior y el `article-nav` del artículo siguiente, y quitar los TODO que dejen de hacer falta.

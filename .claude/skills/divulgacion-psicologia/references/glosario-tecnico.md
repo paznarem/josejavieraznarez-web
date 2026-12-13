@@ -13,7 +13,7 @@ Este orden es lo que convierte un concepto técnico en una herramienta de compre
 
 ## Siglas y marcos teóricos
 
-**Criterio vigente (José Javier, 9-12-2026; textos nuevos y readaptaciones):** en el cuerpo del artículo no se nombran las terapias (ACT, CFT, FAP, DBT, PBT…) ni los autores: la fuente es «psicología contextual», y los procesos se nombran sin atribuirlos a ninguna terapia. Las terapias, los marcos (RFT, EEMM…) y los autores van solo en la nota final. Ver `SKILL.md`, sección A, y los precedentes 21, 22 y 25. La tabla siguiente describe cómo se trataban las siglas en los artículos publicados antes de esa fecha, que no se cambian solo por esto; sirve también para entender los originales del autor, que a veces las traen en el cuerpo.
+**Criterio vigente (José Javier, 9-12-2026; textos nuevos y readaptaciones):** en el cuerpo del artículo no se nombran las terapias (ACT, CFT, FAP, DBT, PBT…) ni los autores: la fuente es «psicología contextual», y los procesos se nombran sin atribuirlos a ninguna terapia. Las terapias y los marcos (RFT, EEMM…) van solo en la nota final; los autores, en ningún sitio (precedente 34, 13-12-2026). Ver `SKILL.md`, sección A, y los precedentes 21, 22, 25 y 34. La tabla siguiente describe cómo se trataban las siglas en los artículos publicados antes de esa fecha, que no se cambian solo por esto; sirve también para entender los originales del autor, que a veces las traen en el cuerpo.
 
 Antes de ese criterio, las siglas principales se mantenían: la primera aparición llevaba el nombre completo y a partir de ahí se alternaba la sigla con la paráfrasis ("este enfoque", "la psicología contextual").
 
@@ -56,6 +56,9 @@ Ambos términos suelen aparecer. Se explican la primera vez y se mantienen. Form
 ### Yo como contexto / yo como observador
 Concepto ACT. Suele explicarse en el propio texto de José Javier con frases como *"la perspectiva desde la que ocurre todo"*. Se mantiene su formulación.
 
+### Yo como contenido / yo como proceso
+Los otros dos sentidos del yo, junto al yo como contexto. **Yo como contenido**: las etiquetas e historias con las que te identificas («soy el que se hunde»). **Yo como proceso**: notar lo que pasa mientras pasa («estoy notando vergüenza ahora mismo»). Se nombran cuando el texto describe esas maneras de relacionarse con uno mismo (precedente 37).
+
 ### Contacto con el momento presente
 Se mantiene. Es uno de los seis procesos nucleares de ACT.
 
@@ -80,6 +83,15 @@ Concepto: una conducta se mantiene o se apaga según las consecuencias que tiene
 
 ### Refuerzo negativo
 Se mantiene si el texto describe el mecanismo (una conducta se repite porque quita algo molesto: callarse alivia la incomodidad, y por eso se repite). Anclaje aprobado: *«Cuando una conducta se repite porque quita algo molesto —aquí, la incomodidad—, se habla de refuerzo negativo: «negativo» no porque sea malo, sino porque retira algo»* (precedente 33). La aclaración de «negativo» no se quita: es el malentendido más habitual.
+
+### Refuerzo positivo
+Se nombra junto al refuerzo negativo, en el mismo sitio, para que el contraste se explique una sola vez. Anclaje aprobado: *«Si se repitiera porque añade algo agradable —un elogio, la aprobación de alguien—, se hablaría de refuerzo positivo»* (precedente 36).
+
+### Indefensión aprendida
+Se mantiene. Anclaje aprobado, donde el texto habla de entornos en los que la crítica llega haga uno lo que haga: *«Y si, haga lo que haga, la crítica llega igual, puede aprender también que esforzarse no cambia nada y dejar de intentarlo: es lo que se llama indefensión aprendida»* (precedente 37).
+
+### Conducta gobernada por reglas / contingencias
+Se mantienen. Anclaje aprobado, donde el texto distingue aprender de las consecuencias y obedecer a lo que una regla predice: *«Lo primero responde a las contingencias, la relación entre lo que haces y lo que ocurre después; lo segundo es conducta gobernada por reglas»* (precedente 37).
 
 ### Estímulo discriminativo
 Algo presente en el contexto que señala que cierta conducta va a tener cierta consecuencia. Anclaje posible: *"el niño aprende, por ejemplo, que cuando su cuidador está de buen humor es más fácil pedir ayuda con los deberes. El estado de ánimo del adulto funciona aquí como una señal que le indica que cierta conducta va a obtener cierta respuesta. En términos técnicos, esto se llama estímulo discriminativo"*. Luego se puede volver a usar.
@@ -128,6 +140,12 @@ Se mantienen ambos. La distinción nomotético (reglas generales para todos) vs.
 
 ### Esencialismo / anti-esencialismo
 Relacionado con reificación pero distinto. Esencialismo es atribuir la conducta a entidades estables internas ("es un rasgo", "es un tipo de persona"). En CBS/PBT, la conducta se describe como **patrones funcionales contextuales**: patrones aprendidos que aparecen en determinados contextos y que pueden cambiar. **NUNCA usar "rasgo" como descriptor de conducta en los artículos de José Javier.** Si el original usa "rasgo" críticamente (para señalar que otros enfoques hablan de rasgos), se conserva la crítica. Pero la adaptación nunca introduce "rasgo" por su cuenta.
+
+### Validación / hipervalidación
+**Validación**: reconocer que lo que el otro siente tiene sentido, sin darle por eso la razón. **Hipervalidación**: cuando la validación borra los límites y las consecuencias. Norma de José Javier (13-12-2026): en cualquier artículo donde aparezca la validación, se distingue de la hipervalidación; afecta a las relaciones con niños, adolescentes y adultos. Anclajes aprobados: *«Reconocer que lo pasó mal —lo que se llama validación, que no es darle la razón— deja espacio…»*; *«Validar lo que siente no es eso: cuando la validación borra los límites y las consecuencias, se habla de hipervalidación»* (precedente 35). Si en la misma serie «validar» aparece en su sentido corriente de «aprobar», se cambia por «aprobar».
+
+### Reciprocidad
+Se mantiene y se tiene presente en cualquier artículo sobre relaciones (José Javier, 13-12-2026): no exige ayudarse por turnos, sino que, con el tiempo, las dos partes puedan pedir, escuchar y poner límites.
 
 ## Conceptos de crianza y apego
 
