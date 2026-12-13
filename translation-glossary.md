@@ -31,6 +31,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Aceptación | Acceptance (nunca 'resignation' ni 'tolerance') |
 | Yo como contexto / Yo observador | Self-as-context / The observing self |
 | Yo conceptualizado | Conceptualized self |
+| Yo como contenido | Self-as-content |
+| Yo como proceso | Self-as-process |
 | Contacto con el momento presente | Present-moment awareness |
 | Valores | Values (nunca 'morals' ni 'principles') |
 | Acción comprometida | Committed action |
@@ -41,6 +43,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Perspectiva deíctica | Deictic perspective |
 | Marcos deícticos | Deictic frames |
 | Reglas verbales | Verbal rules |
+| Conducta gobernada por reglas | Rule-governed behavior |
 | Eventos privados | Private events |
 | Metas de realización | Achievement goals |
 | Objetivos de resultado | Outcome goals |
@@ -69,6 +72,11 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Aislamiento (contrario de la humanidad compartida) | Isolation |
 | Autoaceptación | Self-acceptance |
 | Autoestima dependiente | Contingent self-esteem |
+| Autoestima contingente | Contingent self-esteem (mismo término; no repetirlo en inglés) |
+| Resiliencia | Resilience |
+| Autoeficacia | Self-efficacy |
+| Invalidación | Invalidation |
+| Meta (frente a valor) | Goal |
 | Exposición gradual | Graded exposure |
 | Exposición interoceptiva | Interoceptive exposure |
 | Sesgo de negatividad | Negativity bias |
@@ -124,6 +132,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | No solo me pasa a mí: humanidad compartida (tarjeta de la serie) | It's not just me: common humanity |
 | Aceptamos y no nos resignamos | We accept, we don't resign ourselves |
 | El sesgo de negatividad y la historia que nos contamos | Negativity bias and the story we tell ourselves |
+| La autoestima dependiente: cuando vivir se convierte en justificarse | Contingent self-esteem: when living turns into justifying yourself |
 
 ## No traducir nunca:
 
