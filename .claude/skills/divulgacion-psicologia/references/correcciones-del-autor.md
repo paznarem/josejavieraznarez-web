@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 39). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 41). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -234,3 +234,11 @@ Patrón reutilizable: se confirma el precedente 32: los términos del artículo 
 ### 38. Series independientes que se remiten entre sí (La autoestima dependiente, 13-12-2026)
 Pregunta: el trío antiguo «autoestima dependiente → autoestima genuina → Acompañar, validar, confiar». Decisión del autor: desaparece. «Autoestima dependiente», «autoestima genuina» y «comparación social» son ahora tres series independientes, cada una con sus partes, que se interrelacionan y se complementan, y lo dicen en algún momento del texto.
 Patrón reutilizable: cuando un artículo antiguo pasa a ser serie, la agrupación antigua en la que estaba se quita; las series relacionadas se enlazan desde el texto, no con una numeración común.
+
+### 39. Las pausas llevan el subtítulo del autor si ayuda a la reflexión (La autoestima genuina, 14-12-2026)
+Propuesta: las ocho pausas del texto («Antes de empezar», «Para aquí un momento», «Prueba esto», «Una prueba para esta semana»…) en el recuadro «Para reflexionar», perdiendo su subtítulo, o con el subtítulo del autor como rótulo. Decisión del autor: «Si el subtítulo ayuda a la reflexión, al aprendizaje, mantener.»
+Patrón reutilizable: cuando el autor da a una pausa un subtítulo propio que orienta la reflexión, ese subtítulo es el rótulo del recuadro; si la pausa no lo trae, el rótulo es «Para reflexionar».
+
+### 40. Procesos nombrados, términos recuperados y avisos, aceptados sin cambios (La autoestima genuina, 14-12-2026)
+Propuestas aceptadas tal cual (29): **función**, **contingencias**, **proceso** («no es algo que tengas o te falte, sino algo que haces y puedes practicar»), **marcos relacionales**, **fusión**, **reglas verbales**, **yo como contenido**, **refuerzo negativo** y **positivo**, **evitación experiencial**, **rumiación**, **contacto con el momento presente** con **mindfulness** (fórmula del precedente 29), **yo como proceso**, **marcos deícticos**, **yo como contexto** en contraste con el yo como contenido, **metas** y **valores**, **validar** con **hipervalidación**, **topografía** («la misma forma, lo que se llama topografía»), **acción comprometida** como aprendizaje de la aceptación al cambio, **reciprocidad** con su explicación, **invalidación** (propuesta opcional), **humanidad compartida** y **flexibilidad psicológica**; y los avisos objetivos: «el artículo» → «la serie» al remitir a otra serie, «del artículo anterior» → «de la serie sobre…», dos líneas seguidas del mismo hablante unidas, «tu hermana» (de la paciente) → «quien tengas delante» en una frase dirigida al lector y una coma para que «así como» no se lea como «además de».
+Patrón reutilizable: confirma los precedentes 32, 35 y 37. Si aparece la invalidación, se nombra aunque la validación esté anclada en otra parte de la serie, remitiendo a ella. Al remitir a una serie relacionada, se dice «la serie sobre…», no «el artículo» ni «el próximo artículo».
