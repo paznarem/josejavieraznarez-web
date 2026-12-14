@@ -73,6 +73,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Autoaceptación | Self-acceptance |
 | Autoestima dependiente | Contingent self-esteem |
 | Autoestima contingente | Contingent self-esteem (mismo término; no repetirlo en inglés) |
+| Autoestima genuina | Genuine self-esteem |
+| Topografía (forma de la conducta) | Topography |
+| Proceso (psicológico) | Process |
 | Resiliencia | Resilience |
 | Autoeficacia | Self-efficacy |
 | Invalidación | Invalidation |
@@ -96,6 +99,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Psicólogo contextual | Contextual psychologist |
 | Psicología contextual | Contextual psychology |
 | Para reflexionar (rótulo de las pausas) | For reflection |
+| Subtítulo propio de una pausa (rótulo del recuadro) | Se traduce el subtítulo («Para aquí un momento» → «Stop here a moment») |
 | ✦ Escena cotidiana (rótulo de las escenas) | ✦ Everyday scene |
 | Concepto clave (rótulo de recuadro) | Key concept |
 | Principio central (rótulo de recuadro) | Core principle |
@@ -138,6 +142,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Aceptamos y no nos resignamos | We accept, we don't resign ourselves |
 | El sesgo de negatividad y la historia que nos contamos | Negativity bias and the story we tell ourselves |
 | La autoestima dependiente: cuando vivir se convierte en justificarse | Contingent self-esteem: when living turns into justifying yourself |
+| La autoestima genuina: dejar de convertir cada situación en un examen | Genuine self-esteem: no longer turning every situation into a test |
 
 ## No traducir nunca:
 
