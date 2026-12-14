@@ -19,18 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>De una autoestima dependiente a una autoestima genuina — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="El camino desde una autoestima dependiente e incapacitante hacia una autoestima genuina y autocompasiva: autoaceptación, valores y libertad real.">
-    <!-- Canonical -->
+    <title>«Si tuviera más autoestima, ya lo habría hecho»: ¿y si no hiciera falta sentirte seguro para empezar? — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Primera parte de la serie sobre la autoestima genuina: por qué no hace falta sentirte seguro para empezar y qué cambia cuando dejas de esperar garantías.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina.html">
+    <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina.html">
+    <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina.html">
+    <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina.html">
 
-    <meta property="og:title" content="De una autoestima dependiente a una autoestima genuina — José Javier Aznárez">
-    <meta property="og:description" content="El camino desde una autoestima dependiente e incapacitante hacia una autoestima genuina y autocompasiva: autoaceptación, valores y libertad real.">
+    <meta property="og:title" content="«Si tuviera más autoestima, ya lo habría hecho»: ¿y si no hiciera falta sentirte seguro para empezar? — José Javier Aznárez">
+    <meta property="og:description" content="Primera parte de la serie sobre la autoestima genuina: por qué no hace falta sentirte seguro para empezar y qué cambia cuando dejas de esperar garantías.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://josejavieraznarez.com/og/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina.jpg">
-    <meta property="og:image:alt" content="De una autoestima dependiente e incapacitante a una autoestima genuina, libre de comparaciones con los demás">
+    <meta property="og:image:alt" content="«Si tuviera más autoestima, ya lo habría hecho»: ¿y si no hiciera falta sentirte seguro para empezar?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -38,8 +40,12 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "De una autoestima dependiente e incapacitante a una autoestima genuina, libre de comparaciones con los demás",
-      "description": "El camino desde una autoestima dependiente e incapacitante hacia una autoestima genuina y autocompasiva: autoaceptación, valores y libertad real.",
+      "headline": "«Si tuviera más autoestima, ya lo habría hecho»: ¿y si no hiciera falta sentirte seguro para empezar?",
+      "description": "Primera parte de la serie sobre la autoestima genuina: por qué no hace falta sentirte seguro para empezar y qué cambia cuando dejas de esperar garantías.",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "La autoestima genuina: dejar de convertir cada situación en un examen"
+      },
       "author": {
         "@type": "Person",
         "name": "José Javier Aznárez Barrio",
@@ -61,6 +67,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -79,13 +86,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -109,197 +110,33 @@
         }
 
 
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
-
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-            padding: 5px;
-        }
-
-        .hamburger span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            border-radius: 2px;
-        }
-
-        /* ==================== ARTICLE HEADER (crema, template oficial) ==================== */
-        .article-header {
-            padding: 8rem 2rem 4rem;
-            background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%);
-            text-align: center;
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .article-category {
-            display: inline-block;
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 1.2rem;
-            background: rgba(107,127,94,0.1);
-            padding: 0.4rem 1rem;
-            border-radius: 100px;
-        }
-
-        .series-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            background: rgba(107,127,94,0.12);
-            color: var(--sage-dark);
-            border: 1px solid rgba(107,127,94,0.25);
-            padding: 0.35rem 1rem;
-            border-radius: 100px;
-            font-size: 0.78rem;
-            font-weight: 500;
-            letter-spacing: 0.04em;
-            margin-bottom: 1rem;
-        }
-
-        .series-index { margin-bottom: 1rem; text-align: center; }
-        .series-index-toggle {
-            background: none; border: none; cursor: pointer;
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.82rem; font-weight: 500;
-            color: var(--sage-dark); padding: 0;
-            letter-spacing: 0.02em;
-            display: inline-flex; align-items: center; gap: 0.3rem;
-        }
-        .series-index-toggle:hover { text-decoration: underline; }
-        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
-        .series-index.open .series-index-arrow { transform: rotate(180deg); }
-        .series-index-list {
-            display: none; margin: 0.6rem 0 0 0;
-            padding: 0.75rem 1.2rem;
-            background: rgba(107,127,94,0.07);
-            border-radius: 8px; border: 1px solid rgba(107,127,94,0.15);
-            list-style: none; text-align: left;
-        }
-        .series-index.open .series-index-list { display: block; }
-        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
-        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
-        .series-index-list li a:hover { text-decoration: underline; }
-        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.8rem, 4vw, 2.8rem);
-            font-weight: 300;
-            line-height: 1.3;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: 1.2rem;
-        }
-
-        .article-meta {
-            font-size: 0.88rem;
-            color: var(--sage);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .article-meta a {
-            color: var(--sage);
-            text-decoration: none;
-        }
-
-        .back-to-blog {
-            max-width: 740px;
-            margin: 0 auto;
-            padding: 2rem 2rem 0;
-        }
-
-        .back-to-blog a {
-            font-size: 0.85rem;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
         .back-to-blog a:hover { color: var(--sage-dark); }
 
-        /* ==================== ARTICLE BODY (template oficial) ==================== */
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
+
         .article-body {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -316,213 +153,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
-
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.6rem;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.02em;
-            line-height: 1.3;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.25rem;
-            color: var(--sage-dark);
-            margin: 2.5rem 0 1rem;
-            letter-spacing: -0.01em;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body blockquote {
-            border-left: 3px solid var(--warm);
-            padding: 1rem 1.5rem;
-            margin: 2.5rem 0;
-            background: var(--cream);
-            border-radius: 0 8px 8px 0;
-        }
-
-        .article-body blockquote p {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-size: 1.15rem;
-            color: var(--text-primary);
-            margin-bottom: 0;
-        }
-
-        .article-body ul, .article-body ol {
-            padding-left: 1.5rem;
-            margin-bottom: 1.6rem;
-        }
-
-        .article-body li {
-            font-size: 1.05rem;
-            line-height: 1.85;
-            color: #2C2C2C;
-            margin-bottom: 0.8rem;
-        }
-
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
+        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
         .article-body strong { color: var(--text-primary); font-weight: 600; }
         .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
-        /* Serie navigation box */
-        .series-nav {
-            background: var(--cream);
-            border-radius: 12px;
-            padding: 1.5rem 2rem;
-            margin: 3rem 0;
-            border-left: 3px solid var(--sage);
-        }
-
-        .series-nav-label {
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--sage-dark);
-            margin-bottom: 0.8rem;
-        }
-
-        .series-nav ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
-        }
-
-        .series-nav li {
-            font-size: 0.95rem;
-            color: var(--text-secondary);
-            padding: 0.3rem 0;
-            margin: 0;
-        }
-
-        .series-nav li.current {
-            color: var(--text-primary);
-            font-weight: 500;
-        }
-
-        .series-nav li.current::before {
-            content: "→ ";
-            color: var(--sage);
-        }
-
-        .series-nav a {
-            color: var(--sage-dark);
-            text-decoration: none;
-            border-bottom: 1px solid var(--sage-light);
-            transition: color 0.2s;
-        }
-
-        .series-nav a:hover { color: var(--sage); }
-
-        /* ACT tools box */
-        .act-tools {
-            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
-            border-radius: 12px;
-            padding: 2rem 2rem 1rem;
-            margin: 2.5rem 0;
-        }
-
-        .act-tools-label {
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--sage-dark);
-            margin-bottom: 1.2rem;
-        }
-
-        .act-tools ol {
-            padding-left: 1.5rem;
-            margin-bottom: 0;
-        }
-
-        .act-tools li {
-            font-size: 1rem;
-            line-height: 1.8;
-            color: var(--text-secondary);
-            margin-bottom: 1rem;
-        }
-
-        .act-tools li strong {
-            color: var(--text-primary);
-            display: block;
-            font-size: 0.95rem;
-        }
-
-        .article-nav {
-            max-width: 740px;
-            margin: 0 auto;
-            padding: 3rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-
-        .article-nav-prev, .article-nav-next {
-            text-decoration: none;
-            color: var(--text-secondary);
-            max-width: 45%;
-            transition: color 0.3s;
-        }
-
-        .article-nav-prev:hover, .article-nav-next:hover { color: var(--sage-dark); }
-
-        .article-nav-next { text-align: right; margin-left: auto; }
-
-        .article-nav-label {
-            display: block;
-            font-size: 0.78rem;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            margin-bottom: 0.3rem;
-        }
-
-        .article-nav-title {
-            display: block;
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            line-height: 1.4;
-        }
-
-        .article-cta {
-            max-width: 740px;
-            margin: 0 auto;
-            padding: 3rem 2rem 5rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -530,246 +175,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.4rem;
-            color: var(--text-primary);
-            margin-bottom: 0.8rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            text-decoration: none;
-            padding: 0.85rem 1.8rem;
-            border-radius: 100px;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: transform 0.2s, box-shadow 0.2s;
-            box-shadow: 0 4px 15px rgba(37,211,102,0.3);
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 25px rgba(37,211,102,0.4);
-        }
-
-        .related {
-            background: var(--cream);
-            padding: 4rem 2rem;
-        }
-
-        .related-inner {
-            max-width: 960px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 300;
-            font-size: 1.8rem;
-            color: var(--text-primary);
-            margin-bottom: 2rem;
-            letter-spacing: -0.02em;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 12px;
-            padding: 1.5rem;
-            text-decoration: none;
-            color: var(--text-primary);
-            transition: transform 0.3s, box-shadow 0.3s;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
-        }
-
-        .related-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
-        }
-
-        .related-card-category {
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.6rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.05rem;
-            line-height: 1.4;
-            color: var(--text-primary);
-        }
-
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.6);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            color: rgba(255,255,255,0.85);
-        }
-
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
         .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
+        .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .footer-links a {
-            color: rgba(255,255,255,0.5);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        .footer-links a:hover { color: rgba(255,255,255,0.85); }
-
-        .footer-legal {
-            width: 100%;
-            text-align: center;
-            font-size: 0.75rem;
-            color: rgba(255,255,255,0.3);
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            line-height: 1.7;
-        }
-
-        /* ==================== FLOATING INSTAGRAM ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        /* ==================== FLOATING TIKTOK ==================== */
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
-
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            background: var(--whatsapp);
-            width: 56px;
-            height: 56px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
-        .whatsapp-float svg {
-            width: 30px;
-            height: 30px;
-            fill: white;
-        }
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
 
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -779,9 +235,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -812,157 +269,99 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== BLOQUES NARRATIVOS ==================== */
-        .article-intro {
-            font-size: 1.15rem;
-            line-height: 1.85;
-            color: var(--text-primary);
-            font-weight: 400;
-            margin-bottom: 2.5rem;
-            padding-bottom: 2rem;
-            border-bottom: 1px solid var(--cream-dark);
-        }
-
-        .emotional-block {
-            background: rgba(196,168,130,0.08);
-            border-left: 3px solid var(--warm);
-            border-radius: 0 8px 8px 0;
-            padding: 1.5rem 1.8rem;
-            margin: 2.5rem 0;
-        }
-
-        .emotional-block p:last-child { margin-bottom: 0; }
-
-        .reflection-block {
-            background: rgba(107,127,94,0.06);
-            border-left: 3px solid var(--sage-light);
-            border-radius: 0 8px 8px 0;
-            padding: 1.5rem 1.8rem;
-            margin: 2.5rem 0;
-            font-style: italic;
-        }
-
-        .reflection-block p:last-child { margin-bottom: 0; }
-
-        .closing-block {
-            background: linear-gradient(135deg, var(--cream) 0%, rgba(247,243,237,0.6) 100%);
-            border-left: 3px solid var(--sage);
-            border-radius: 0 8px 8px 0;
-            padding: 1.5rem 1.8rem;
-            margin: 2.5rem 0;
-        }
-
-        .closing-block p { margin-bottom: 0; }
-
-        .article-signature {
-            font-style: italic;
-            color: var(--sage);
-            margin-top: 2.5rem;
-        }
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -974,7 +373,109 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .practice-block {
+            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
+            border: 1px solid rgba(107,127,94,0.18);
+            border-radius: 12px;
+            padding: 2rem 2.2rem;
+            margin: 2.5rem 0;
+        }
+        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+        .practice-block p:last-child { margin-bottom: 0; }
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1203,6 +704,52 @@
 
         body.dark-mode .scenario-block p {
             color: #c0bdb7;
+        }
+
+
+        /* ==================== DIALOG ==================== */
+        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
+        .dialog-block {
+            background: var(--cream);
+            border-left: 3px solid var(--sage-light);
+            border-radius: 0 10px 10px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
+        .dialog-block p:last-child { margin-bottom: 0; }
+
+        .dialog-m { color: var(--text-secondary); }
+        .dialog-jj { color: var(--sage-dark); }
+
+        .speaker {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-right: 0.4rem;
+        }
+        .dialog-m .speaker { color: var(--terracotta); }
+        .dialog-jj .speaker { color: var(--sage-dark); }
+
+        /* Línea de acotación (itálica tenue) dentro del diálogo */
+        .dialog-stage,
+        .dialog-line {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 0.93rem !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* Nota contextual dentro del diálogo */
+        .dialog-note {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            background: rgba(107,127,94,0.06);
+            border-radius: 6px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 0.8rem !important;
         }
 
         body.dark-mode .dialog-block {
@@ -1988,6 +1535,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -2003,7 +1551,20 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">De una autoestima dependiente e incapacitante a una autoestima genuina, libre de comparaciones con los demás</h1>
+            <span class="series-badge">Serie: La autoestima genuina: dejar de convertir cada situación en un examen · Artículo 1 de 7</span>
+            <div class="series-index">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. «Si tuviera más autoestima, ya lo habría hecho»: ¿y si no hiciera falta sentirte seguro para empezar?</li>
+                    <li><a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-2.html">2. «Seguro que es una tontería»: ¿cómo hablar aunque dudes de lo que vas a decir?</a></li>
+                    <li><a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-3.html">3. «Me da vergüenza, me da miedo»: ¿qué puedo hacer si la incomodidad no se va?</a></li>
+                    <li><a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-4.html">4. «Yo siempre he sido así»: ¿cómo salir del repaso de lo que dije y de lo que fui?</a></li>
+                    <li><a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-5.html">5. «¿Valgo para esto?»: ¿qué me importa de lo que hago, además de que me lo reconozcan?</a></li>
+                    <li><a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-6.html">6. «No sé si estoy a la altura»: ¿qué paso puedo dar aunque todavía dude de mí?</a></li>
+                    <li><a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html">7. «Da igual»: ¿cómo sigo estando ahí cuando alguien no me entiende o cuando me equivoco?</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">«Si tuviera más autoestima, ya lo habría hecho»: ¿y si no hiciera falta sentirte seguro para empezar?</h1>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
                 <span class="reading-time">8 min de lectura</span>
             </p>
@@ -2013,111 +1574,106 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p class="article-intro">El proceso de enseñanza y aprendizaje que nos lleva desde una autoestima dependiente e incapacitante hacia una singular, genuina y autocompasiva comienza con la <strong>autoaceptación de nuestra historia vital</strong>. Esta implica reconocer que somos personas únicas y completas, suficientemente buenas, con errores —como todos los seres humanos—, susceptibles de mejora y capaces de vivir conscientemente en el presente, sintiendo y a su vez distanciándonos de los pensamientos y sentimientos negativos de minusvalía.</p>
+        <div class="infobox">
+            <div class="infobox-label">Antes de empezar</div>
 
-        <h2>La vida no es una batalla que ganar, sino un camino que recorrer</h2>
+            <p>Piensa en algo concreto que llevas días posponiendo. No tiene que ser importante. El primero que llegue.</p>
+
+            <p>¿Lo tienes? Ahora una sola pregunta: ¿qué estás esperando exactamente para hacerlo?</p>
+
+        </div>
+
+        <h2>¿Qué has dejado pendiente mientras decides si eres capaz?</h2>
+
+        <p>Quizá te digas «si tuviera más autoestima, ya lo habría hecho». Merece la pena mirar de cerca ese «lo habría hecho». ¿Habrías pedido ayuda, dicho que algo te dolió o reservado una tarde para algo que te gusta? Según la respuesta, el primer paso será distinto.</p>
+
+        <p>Puede que lo notes en el trabajo. O en tu pareja, donde una crítica pequeña activa algo mucho más grande de lo que parece. O con tus hijos, cuando te descubres diciendo justo aquello de lo que querías protegerles. O al dejar algo para más adelante: no por pereza, sino porque cuesta empezar lo que podría salir mal. Y también aparece en algo más silencioso: la sensación de estar viviendo un poco lejos de tu propia vida. Días en los que no ocurre nada grave, pero tampoco hay nada que tire de ti hacia adelante.</p>
+
+        <p>Si has leído <a href="la-autoestima-dependiente-una-conducta-aprendida.html">la serie sobre la autoestima dependiente</a>, ya conoces lo que cuesta decidir cuando necesitas que alguien te confirme que lo has hecho bien. Aquí damos un paso más. ¿Qué puedes hacer cuando esa confirmación no llega, alguien discrepa contigo o tú mismo dudas de tu decisión?</p>
+
+        <h2>Cuando cada decisión parece un examen</h2>
+
+        <p>La mayoría de las personas no vive su autoestima como una idea abstracta. La vive en momentos concretos en los que siente que podría quedar por debajo. Cuando alguien consigue algo que tú querías y aparece una incomodidad difícil de reconocer. Cuando llegas a un grupo nuevo y temes que, tarde o temprano, descubran que no eres lo que esperan. Cuando pedir ayuda se parece más a molestar que a apoyarte en alguien. O cuando te callas no porque no tengas nada que decir, sino porque no estás seguro de que merezca la pena decirlo.</p>
+
+        <p>En todas esas situaciones ocurre algo parecido: lo que haces empieza a organizarse alrededor de no sentirte por debajo. No es la duda lo que te frena. Es necesitar despejarla antes de actuar. Para qué sirve lo que haces en esos momentos —aquí, no quedar por debajo— es lo que en psicología contextual se llama su <strong>función</strong>.</p>
+
+        <div class="infobox">
+            <div class="infobox-label">Concepto clave</div>
+
+            <p>Por eso la <strong>autoestima genuina</strong> no consiste en sentirte seguro todo el tiempo, pensar bien de ti constantemente ni eliminar la inseguridad. La dependiente gira alrededor de una pregunta: «¿qué dice esto sobre mí?». La genuina desplaza el centro hacia otra: «¿cómo quiero responder aquí, aunque esta duda esté presente?».</p>
+
+        </div>
+
+        <p>Eso no elimina el miedo, la vergüenza ni la comparación. Lo que cambia es que ya no necesitas resolverlos del todo antes de participar en tu vida. Muchas veces el cambio empieza de formas poco espectaculares: hablar aunque notes inseguridad, pedir ayuda aunque aparezca vergüenza, hacer una llamada sin sentirte preparado, retomar algo importante aunque siga el miedo a hacerlo mal. La duda no desaparece. Deja de decidir por ti.</p>
+
+        <h2>Entender de dónde viene no siempre cambia el momento en que te frenas</h2>
+
+        <p>Quizá ya hayas revisado tu historia o entendido cómo ciertas experiencias influyeron en la imagen que tienes de ti. Y quizá hayas notado algo frustrante: aun comprendiendo mucho, en algunas situaciones reaccionas igual. Entender de dónde viene lo que sientes puede ser valioso. Pero lo que más pesa no es cuánto te valoras en general, sino qué haces en el instante en que te sientes evaluado, aunque sea solo por ti mismo. Ahí se decide si hablas o callas, si empiezas o aplazas, si te muestras o te escondes.</p>
+
+        <p>Piensa en una época en que mirabas la cara de alguien antes de decir lo que querías. Tal vez saber si era buen momento para hablar te ahorraba una reprimenda. Tiene sentido que aprendieras a fijarte. Hoy puedes mirar también a quién tienes delante: ¿qué ha pasado otras veces cuando le has dicho lo que piensas? Esa experiencia de ahora —la relación entre lo que haces y lo que ocurre después, lo que se llama <strong>contingencias</strong>— también cuenta.</p>
+
+        <p>Y eso cambia mucho las cosas. Si estás esperando a sentirte suficiente para actuar, probablemente no estás esperando autoestima. Estás esperando garantías.</p>
+
+        <h2>Vuelve un momento a lo que dejaste pendiente</h2>
+
+        <p>¿Qué te falta de verdad? Si vas a aceptar un encargo, quizá necesites saber el plazo o contar con ayuda. Y quizá ya tengas esos datos y sigas esperando sentir que lo harás sin fallar. Puedes pedir la información que falta y decidir con la incertidumbre que quede.</p>
+
+        <p>Muchas personas descubren aquí que esperan sentirse más seguras, más claras o más preparadas antes de moverse. Esa espera es justo lo que mantiene el problema. Mientras tanto, la pregunta de fondo sigue funcionando en tiempo real: en cómo interpretas una mirada, en cómo lees un silencio, en cómo te hablas cuando algo no sale bien. En esos momentos solemos pensar «necesito más autoestima». A menudo lo que ocurre es otra cosa: lo que haces queda atrapado en comprobar si sigues valiendo.</p>
+
+        <h2>Tu dignidad también cuenta el día en que no puedes</h2>
 
         <div class="emotional-block">
-            <p>La vida es una constante oportunidad de superación de retos que nos proyectan a nuestros propios valores. El estrés, la adversidad, la preocupación por no ser lo suficientemente bueno en algún aspecto de la vida, los éxitos, logros, errores y fracasos en el desempeño forman parte de cada día. No hay una forma saludable de inmunizarse contra la experiencia de pensamientos y sentimientos difíciles.</p>
-
-            <p>Los eventos nuevos, desafiantes y difíciles —en la familia, en el entorno social, en la vida académica y profesional— junto con nuestra historia vital que la mente nos recuerda, los pensamientos negativos y críticos, la preocupación, las sensaciones ansiosas de no ser suficientemente buenos, nuestras insuficiencias y nuestro dolor, son prácticamente inevitables.</p>
-
-            <p>Son experiencias aprendidas —pensamientos, sentimientos, sensaciones, emociones, recuerdos— que forman parte de nosotros, con las que hemos sobrevivido y que <strong>no se pueden derrotar ni eliminar</strong>. Una historia de autoestima que, al intentar luchar con ella, al querer controlarla, en ocasiones nos ha frenado, nos ha hecho procrastinar y perder oportunidades.</p>
+            <p>Es fácil convertir hasta un ejercicio de autoestima en otro examen: «si hoy tampoco me atrevo, será que sigo igual». Mereces el mismo respeto el día en que hablas y el día en que te quedas en blanco. Aprender algo de ese momento será más fácil si puedes mirarlo sin humillarte.</p>
         </div>
 
-        <blockquote>
-            <p>Cada uno de nosotros somos más que nuestra historia personal. A lo largo de nuestra vida todo pasa, y nosotros lo observamos… y siempre estamos ahí.</p>
-        </blockquote>
+        <p>Por dignidad no me refiero a orgullo ni a superioridad moral, sino a una forma de situarte ante ti mismo cuando te sientes evaluado. Hay dignidad cuando puedes hablar sin haber demostrado antes que vales, cuando un error no te obliga a hacerte pequeño. Y eso cambia cómo se mide el progreso. La pregunta deja de ser «¿ya me siento bien conmigo?» y pasa a ser otra más concreta: «¿he podido moverme hoy sin dejar mi vida en manos del miedo a no valer lo suficiente?».</p>
 
-        <h2>El comienzo del cambio: comprender nuestra historia</h2>
+        <h2>No se trata de sentir menos, sino de dejar de esperar a sentir distinto</h2>
 
-        <p>Comprender, aceptar y vivir de la mano de nuestra autoestima dependiente, y a su vez desafiarla y debilitarla con nuestra autoestima genuina y autocompasiva, implica un <strong>cambio radical en la forma en que nos relacionamos con nosotros mismos y con el mundo</strong>.</p>
+        <p>El cambio no empieza cuando entiendes perfectamente lo que te pasa, ni cuando logras tranquilizarte del todo. Empieza cuando la duda, el miedo o la sensación de no estar a la altura aparecen y, aun así, haces algo que no está organizado solo para evitarlos.</p>
 
-        <p>El comienzo del camino está en comprender de forma consciente nuestra compleja —y a veces difícil de ver y describir— historia vital y cómo influye en nuestro comportamiento. Está en desarrollar nuestra capacidad de identificar, aceptar y cuestionar los patrones de pensamiento perjudiciales, y aprender a construir una visión más equilibrada y realista de uno mismo, dando voz a todas nuestras identidades.</p>
+        <p>A veces son movimientos muy pequeños. Entrar. Responder. Pedir ayuda. Enviar el mensaje. Decir lo que piensas. Quedarte un poco más en vez de retirarte. No porque ya te sientas preparado, sino porque empiezas a descubrir que tu vida no tiene que esperar a que la duda desaparezca para avanzar.</p>
 
-        <p>La propuesta de centrar la "estima" sobre todo en nosotros mismos, alineándola con nuestras aspiraciones y estimaciones objetivas en nuestro desarrollo personal, profesional, social y espiritual, implica observarnos y compararnos íntimamente y con confianza <strong>con nosotros mismos</strong>. Somos individuos únicos, quienes mejor nos conocemos y comprendemos nuestra propia vida, la que deseamos vivir.</p>
+        <p>A veces el paso que eliges es decir «hoy no puedo asumirlo». Si te faltan tiempo, preparación o apoyos, atender a esos límites también es ejercer tu criterio.</p>
 
-        <h2>Sortear la barrera: de la aprobación externa al valor propio</h2>
+        <h2>¿Tengo que ser más sociable para sentirme a gusto conmigo?</h2>
 
-        <div class="reflection-block">
-            <p>Debilitar conscientemente el marco relacional de la autoestima dependiente de valoraciones externas se presenta como una oportunidad para vivir la vida que nos pertenece de manera única y fugaz. Nos requiere <strong>valentía y coraje</strong> para cambiar nuestra relación con las expectativas, juicios y comparaciones familiares, sociales, culturales y profesionales, y construir y potenciar la autoestima bondadosa basada en nuestro valor propio por ser humanos, porque existimos.</p>
+        <p>Puedes preferir una conversación tranquila a una fiesta y estar contento con tu elección. En cambio, si querías quedarte a la sobremesa y te fuiste al pensar «seguro que aburro», quizá eches de menos algo que sí te apetecía. Mira qué buscabas y cómo te trataron allí. Hablar más o quedarte más tiempo, por sí solo, dice poco de tu autoestima.</p>
 
-            <p>Sortear esa barrera en nuestro viaje vital significa liberarse poco a poco de la atadura de la aprobación externa y anclarnos en nuestro yo compasivo, fundamentalmente en los momentos difíciles, cuando nos sentimos amenazados, juzgados, cuando nos invade la impulsividad o nos llegan los pensamientos autocríticos.</p>
+        <p>La autoestima genuina no convierte a nadie en otra persona. No hace cómodas las situaciones sociales para quien no lo son ni elimina la timidez o la vergüenza. La vergüenza, además, tiene algo particular: no dice «he hecho algo mal», sino «hay algo mal en mí», y puede aparecer en personas muy calladas y en personas muy habladoras. Lo que cambia es que la timidez, la vergüenza o la incomodidad dejan de ser el veredicto que organiza todo lo que haces. Puedes ser tímido y hablar. Puedes sentir vergüenza y quedarte. Puedes necesitar estar a solas y también elegir estar con otros.</p>
 
-            <p>Aprender a mirarnos, a hablarnos, a darnos consejos, a animarnos a seguir acciones conforme a nuestros verdaderos valores, con calidez, como lo haríamos con las personas que más queremos cuando se encuentran en apuros, dándonos tranquilidad y seguridad.</p>
-        </div>
+        <h2>No todas las personas entran por la misma puerta</h2>
 
-        <blockquote>
-            <p>No se trata de elevar la autoestima dependiente diciéndonos cosas "positivas" o resaltando logros. Ella siempre estará con nosotros. Forma parte de nuestra historia vital pasada, con la que vivimos en el presente, que no podemos cambiar.</p>
-        </blockquote>
+        <p>Lo que sigue en esta serie no es una secuencia de pasos. Con algunas personas el cambio empieza por aprender a ver sus pensamientos sin que decidan por ellas. Con otras, por descubrir algo que les importa aunque nadie lo aplauda. Con otras, por poder quedarse con el malestar sin que lo dicte todo. No hay un orden correcto. Hay un punto de entrada que hoy te resulta más cercano. A cada una de esas maneras de responder se la llama <strong>proceso</strong>: no es algo que tengas o te falte, sino algo que haces y puedes practicar.</p>
 
-        <h2>La autoestima genuina: una brújula interna</h2>
+        <p>Puedes empezar por la parte que más se parezca a lo que estás viviendo. Encontrarás maneras de responder cuando te juzgas, de hacer sitio a la incomodidad, de volver a la conversación que tienes delante, de mirar una situación desde otra perspectiva, de elegir qué te importa y llevarlo a la práctica. La última parte reúne todo eso en las relaciones y en el trato que te das cuando te equivocas.</p>
 
-        <p>Al enfatizar la percepción interna de autovalía, autocuidado y autoaceptación, logramos que la autoestima sea, en la mayor parte de las ocasiones, genuinamente "auto", propia e individual, sin referencias a normas y reglas educativas, familiares, sociales, culturales o religiosas. Así conseguiremos un nuevo modo de relacionarnos con nosotros mismos en nuestros logros, nuestros fracasos y nuestros retrocesos.</p>
-
-        <p>La experiencia de un resultado de fracaso en el proceso de aprendizaje no nos conducirá a una visión negativa de nosotros mismos. Podemos sentir el placer de nuestra superación personal e incluso en el fracaso podemos hacer una evaluación correcta y objetiva en la línea de una mejora de nuestra competencia.</p>
-
-        <div class="reflection-block">
-            <p>Franquear esta barrera nos devuelve la libertad y la iniciativa para que nuestra conducta refleje nuestra singularidad y aspiraciones personales. Al compararnos sobre todo con nosotros mismos, dejamos de lado la competición con los demás y nos enfocamos en celebrar nuestras victorias y superar progresivamente, con curiosidad, creatividad e intencionalidad, nuestras propias limitaciones, valorando nuestro propio camino.</p>
-
-            <p>Esta nueva autoestima genuina surge de una profunda conexión con nuestro ser interior. Nos proporciona espacio, perspectiva, y se convierte en una <strong>brújula interna que nos guía hacia la autorrealización y la satisfacción personal</strong>. Nos permite vivir con autenticidad y libertad, sin la presión de ajustarnos a expectativas y modas sociales, liberándonos de la tiranía de los "debería" y "tendría que".</p>
-        </div>
-
-        <blockquote>
-            <p>El camino hacia nuestro autoempoderamiento mediante una autoestima genuina y compasiva es una carrera de fondo, una maratón. No es fácil, pero es un viaje que vale la pena emprender en la única vida que tenemos, sin importar edad ni condición.</p>
-        </blockquote>
-
-        <h2>Atención plena y comparación con uno mismo</h2>
-
-        <p>Estar atento en la vida cotidiana, en lugar de estar en bucle con lo que piensan los demás o con nuestras autocríticas, puede contribuir a una mayor claridad en las creencias sobre nosotros mismos: como personas dignas, con capacidad para aprender constantemente, de crecer con nuestro esfuerzo y dedicación, con nuestros propios valores.</p>
-
-        <p>La atención al momento presente, con una orientación sin juicios hacia la experiencia, nos facilita el aumento de información y comprensión sobre nuestros pensamientos, sentimientos y comportamientos. Puede reducirnos la reactividad, la impulsividad y la desregulación emocional ante la información negativa que nuestra mente nos envía relacionada con nosotros mismos.</p>
-
-        <p>Compararnos con nosotros mismos, reconocer nuestras fortalezas y áreas de crecimiento, es un cambio que nos permite mirarnos y vivir según nuestras propias métricas internas, celebrando con satisfacción nuestra vida con pequeños logros diarios, sin que nuestra mente nos compare constantemente con los demás.</p>
-
-        <h2>El camino desde la ACT y la Autocompasión</h2>
-
-        <p>Desde la Terapia de Aceptación y Compromiso (ACT) y las Terapias de Autocompasión, mediante la alianza terapéutica, a través de ejercicios y experiencias, encontramos responsablemente un camino personal progresivo de aprendizaje en varias direcciones:</p>
-
-        <div class="act-tools">
-            <div class="act-tools-label">Herramientas del proceso</div>
-            <ol>
-                <li><strong>Mindfulness</strong> Prestar atención a nuestro presente con una actitud abierta y sin juzgar, observando nuestros pensamientos, emociones y sensaciones sin intentar controlar, eliminar ni reaccionar automáticamente ante ellos, experimentándolos con voluntad y dejándolos volar.</li>
-                <li><strong>Defusión</strong> Aprender a identificar, comprender, desafiar y distanciarnos de nuestros pensamientos y emociones negativas e incapacitantes, reconociéndolos como eventos mentales pasajeros y no como hechos absolutos sobre nosotros, creando con perspectiva un espacio significativo para pensamientos más vitales, realistas y compasivos.</li>
-                <li><strong>Aceptación radical</strong> Reconocer, comprender y aceptar todas las experiencias —tanto las positivas como las negativas— como parte inevitable de nuestra vida, especialmente las emociones difíciles como la tristeza, la culpa, la envidia, la autocrítica, la ira o la vergüenza, sin juzgarnos por sentirlas.</li>
-                <li><strong>Valores</strong> Identificar y actuar de acuerdo con nuestros verdaderos valores personales, aquellos principios que guían nuestra vida y nos dan dirección, dedicando tiempo a actividades que nos acerquen a nuestros propios objetivos.</li>
-                <li><strong>Acción comprometida</strong> Motivarnos a actuar de acuerdo con nuestros valores incluso sabiendo que existe la posibilidad de ser criticados, valorados y comparados por los demás, tomando pasos concretos para conseguir progresivamente una vida más significativa y auténtica.</li>
-                <li><strong>Autocompasión</strong> Desarrollar la competencia de ser compasivos con nosotros mismos, siendo amables y comprensivos en los momentos difíciles y desafiantes, aprendiendo a aceptar con bondad nuestros pensamientos negativos, nuestros recuerdos difíciles y perdonándonos amablemente por nuestros errores.</li>
-            </ol>
-        </div>
-
-        <h2>La autocompasión: un faro, no un privilegio</h2>
-
-        <div class="emotional-block">
-            <p>La autocompasión nos permite vernos con ojos comprensivos y de afecto, aceptando nuestras imperfecciones, limitaciones actuales y reconociendo nuestra humanidad compartida. No se basa en la comparación ni en el juicio. No se trata de ser "mejor" que nadie, sino de aceptarnos con bondad y comprensión tal como somos, con nuestra capacidad de aprender y crecer personal y profesionalmente.</p>
-
-            <p>No somos seres especiales, ni superiores, ni inferiores, sino <strong>parte integral de una humanidad con la que estamos irremediablemente conectados</strong>. Esta conexión nos permite desarrollar una actitud de amabilidad y aceptación hacia nosotros mismos y hacia los demás, sin compararnos ni caer en la autocrítica.</p>
-        </div>
-
-        <div class="closing-block">
-            <p>La autocompasión nos ofrece una estabilidad emocional más robusta que la autoestima. No depende de la aprobación externa ni de la autoevaluación constante con promedios o normas. Es un faro interno que nos ilumina en los momentos de dificultad y dolor. Nos permite ser auténticos y vivir sin máscaras, generando una mayor confianza en nosotros mismos y un mayor sentido con la vida.</p>
-        </div>
+        <p><em>En la segunda parte: qué hacer cuando «seguro que es una tontería» decide antes que tú, y cómo entrar en una sala aunque pienses que no encajas.</em></p>
 
         <p class="article-signature">José Javier</p>
 
+
+
+
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="que-ocurre-en-cada-sesion.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
-            </a>
-            <a href="la-tirania-de-la-comparacion-social.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">La tiranía de la comparación social</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: La autoestima genuina: dejar de convertir cada situación en un examen</span>
+            <span class="series-transition-progress">Artículo 1 de 7</span>
+        </div>
+        <div class="series-transition-cards">
+        <a href="la-autoestima-dependiente-una-conducta-aprendida-5.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">«Cuando me sienta preparado, lo haré»: ¿qué haría hoy si no tuviera que demostrar lo que valgo?</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">«Seguro que es una tontería»: ¿cómo hablar aunque dudes de lo que vas a decir?</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
 
@@ -2125,19 +1681,15 @@ body::after {
     <div class="share-bar">
         <span class="share-bar-label">Compartir</span>
         <div class="share-icons">
-            <!-- WhatsApp -->
             <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
-            <!-- Twitter/X -->
             <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Facebook -->
             <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- Copiar enlace -->
             <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </button>
@@ -2173,7 +1725,7 @@ body::after {
     <div class="article-cta">
         <div class="article-cta-box">
             <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
+            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
             <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
         </div>
     </div>
@@ -2181,19 +1733,19 @@ body::after {
     <!-- RELATED ARTICLES -->
     <section class="related">
         <div class="related-inner">
-            <h2>Sigue leyendo</h2>
+            <h2>Más artículos de la serie</h2>
             <div class="related-grid">
-                <a href="la-autoestima-dependiente-una-conducta-aprendida.html" class="related-card">
-                    <div class="related-card-category">Serie: La autoestima dependiente: cuando vivir se convierte en justificarse</div>
-                    <h3>«¿Quedé bien?»: ¿por qué decido tan pendiente de lo que van a pensar?</h3>
+                <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-2.html" class="related-card">
+                    <div class="related-card-category">Serie: La autoestima genuina: dejar de convertir cada situación en un examen</div>
+                    <h3>«Seguro que es una tontería»: ¿cómo hablar aunque dudes de lo que vas a decir?</h3>
                 </a>
-                <a href="la-tirania-de-la-comparacion-social.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>La tiranía de la comparación social</h3>
+                <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-3.html" class="related-card">
+                    <div class="related-card-category">Serie: La autoestima genuina: dejar de convertir cada situación en un examen</div>
+                    <h3>«Me da vergüenza, me da miedo»: ¿qué puedo hacer si la incomodidad no se va?</h3>
                 </a>
-                <a href="acompanar-validar-confiar-crianza-identidad-fortaleza-emocional.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
-                    <h3>Acompañar, validar, confiar: la crianza que construye identidad y fortaleza emocional</h3>
+                <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-4.html" class="related-card">
+                    <div class="related-card-category">Serie: La autoestima genuina: dejar de convertir cada situación en un examen</div>
+                    <h3>«Yo siempre he sido así»: ¿cómo salir del repaso de lo que dije y de lo que fui?</h3>
                 </a>
             </div>
         </div>
@@ -2484,6 +2036,13 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var article = document.querySelector('.article-body');
         if (!article || !('IntersectionObserver' in window)) return;
+        var isEN = document.documentElement.lang === 'en';
+        var i18n = {
+            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
+            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
+            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
+            bookmarkClose: isEN ? 'Close' : 'Cerrar'
+        };
         var slug = window.location.pathname;
         var storageKey = 'reading-pos-' + slug;
         var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -2515,10 +2074,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var banner = document.createElement('div');
             banner.className = 'reading-bookmark';
             banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
+            banner.setAttribute('aria-label', i18n.bookmarkAria);
+            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
+                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
+                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
