@@ -19,18 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>La tiranía de la comparación social — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="La comparación social es inevitable, pero puede liberarte o atraparte. Descubre cómo construir una autoestima independiente y sana.">
-    <!-- Canonical -->
+    <title>«Siempre hay alguien con quien medirme»: ¿cómo uso la comparación como brújula y no como jaula? — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Primera parte de la serie sobre la comparación social: para qué nos comparamos, cómo aprendemos a valorarnos y cuándo la comparación deja de orientarte y empieza a darte órdenes.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/la-tirania-de-la-comparacion-social.html">
+    <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-tirania-de-la-comparacion-social.html">
+    <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/la-tirania-de-la-comparacion-social.html">
+    <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/la-tirania-de-la-comparacion-social.html">
 
-    <meta property="og:title" content="La tiranía de la comparación social — José Javier Aznárez">
-    <meta property="og:description" content="La comparación social es inevitable, pero puede liberarte o atraparte. Descubre cómo construir una autoestima independiente y sana.">
+    <meta property="og:title" content="«Siempre hay alguien con quien medirme»: ¿cómo uso la comparación como brújula y no como jaula? — José Javier Aznárez">
+    <meta property="og:description" content="Primera parte de la serie sobre la comparación social: para qué nos comparamos, cómo aprendemos a valorarnos y cuándo la comparación deja de orientarte y empieza a darte órdenes.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://josejavieraznarez.com/og/blog/la-tirania-de-la-comparacion-social.jpg">
-    <meta property="og:image:alt" content="La tiranía de la comparación social">
+    <meta property="og:image:alt" content="«Siempre hay alguien con quien medirme»: ¿cómo uso la comparación como brújula y no como jaula?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -38,8 +40,12 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "La tiranía de la comparación social",
-      "description": "La comparación social es inevitable, pero puede liberarte o atraparte. Descubre cómo construir una autoestima independiente y sana.",
+      "headline": "«Siempre hay alguien con quien medirme»: ¿cómo uso la comparación como brújula y no como jaula?",
+      "description": "Primera parte de la serie sobre la comparación social: para qué nos comparamos, cómo aprendemos a valorarnos y cuándo la comparación deja de orientarte y empieza a darte órdenes.",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "«¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera"
+      },
       "author": {
         "@type": "Person",
         "name": "José Javier Aznárez Barrio",
@@ -61,7 +67,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
-        /* ==================== VARIABLES (same as landing) ==================== */
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -80,13 +86,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-        
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -110,154 +110,33 @@
         }
 
 
-        /* ==================== NAV (identical to landing) ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
+        .back-to-blog a:hover { color: var(--sage-dark); }
 
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-        }
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
 
-        .hamburger span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            border-radius: 2px;
-        }
-
-        /* ==================== ARTICLE HEADER ==================== */
-        .article-header {
-            background: linear-gradient(135deg, var(--sage-dark) 0%, var(--sage) 60%, var(--sage-light) 100%);
-            padding: 8rem 2rem 4rem;
-            text-align: center;
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .article-category {
-            display: inline-block;
-            background: rgba(107,127,94,0.1);
-            color: var(--sage-dark);
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            padding: 0.35rem 1rem;
-            border-radius: 100px;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 300;
-            font-size: clamp(2rem, 5vw, 3.2rem);
-            color: var(--text-primary);
-            line-height: 1.2;
-            letter-spacing: -0.02em;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-meta {
-            color: var(--text-secondary);
-            font-size: 0.88rem;
-        }
-
-        .article-meta a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            border-bottom: 1px solid rgba(107,127,94,0.3);
-        }
-
-        /* ==================== BACK LINK ==================== */
-        .back-to-blog {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem 0;
-        }
-
-        .back-to-blog a {
-            color: var(--sage);
-            text-decoration: none;
-            font-size: 0.85rem;
-            transition: color 0.3s;
-        }
-
-        .back-to-blog a:hover { color: var(--sage); }
-
-        /* ==================== ARTICLE BODY ==================== */
         .article-body {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -274,123 +153,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
-
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.7rem;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.02em;
-            line-height: 1.3;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.25rem;
-            color: var(--sage-dark);
-            margin: 2rem 0 0.75rem;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body ul, .article-body ol {
-            margin: 1rem 0 1.5rem 1.5rem;
-            color: var(--text-secondary);
-            font-size: 1.05rem;
-            line-height: 1.85;
-        }
-
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
         .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
-
-        .article-body blockquote {
-            border-left: 3px solid var(--warm);
-            margin: 2.5rem 0;
-            padding: 1rem 1.5rem;
-            background: var(--cream);
-            border-radius: 0 8px 8px 0;
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-size: 1.1rem;
-            color: var(--text-primary);
-            line-height: 1.6;
-        }
-
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
         .article-body strong { color: var(--text-primary); font-weight: 600; }
         .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        /* ==================== ARTICLE NAV ==================== */
-        .article-nav {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 2rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-
-        .article-nav-prev, .article-nav-next {
-            text-decoration: none;
-            color: var(--text-secondary);
-            transition: color 0.3s;
-            max-width: 45%;
-        }
-
-        .article-nav-prev:hover, .article-nav-next:hover { color: var(--sage); }
-
-        .article-nav-label {
-            display: block;
-            font-size: 0.75rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--sage);
-            margin-bottom: 0.3rem;
-        }
-
-        .article-nav-title {
-            display: block;
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            line-height: 1.3;
-        }
-
-        .article-nav-next { text-align: right; margin-left: auto; }
-
-        /* ==================== CTA BOX ==================== */
-        .article-cta {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 3rem 2rem 5rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -398,248 +175,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.4rem;
-            color: var(--text-primary);
-            margin-bottom: 0.75rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            color: var(--text-secondary);
-            margin-bottom: 1.5rem;
-            font-size: 0.95rem;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: var(--whatsapp);
-            color: white;
-            text-decoration: none;
-            padding: 0.8rem 1.8rem;
-            border-radius: 100px;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: transform 0.2s, box-shadow 0.2s;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.3);
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 25px rgba(37,211,102,0.4);
-        }
-
-        /* ==================== RELATED ==================== */
-        .related {
-            background: var(--cream);
-            padding: 4rem 2rem;
-        }
-
-        .related-inner {
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 300;
-            font-size: 1.8rem;
-            color: var(--text-primary);
-            margin-bottom: 2rem;
-            letter-spacing: -0.02em;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 12px;
-            padding: 1.5rem;
-            text-decoration: none;
-            color: var(--text-primary);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .related-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
-        }
-
-        .related-card-category {
-            font-size: 0.72rem;
-            text-transform: uppercase;
-            letter-spacing: 0.1em;
-            color: var(--sage);
-            font-weight: 500;
-            margin-bottom: 0.75rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.05rem;
-            color: var(--text-primary);
-            line-height: 1.4;
-        }
-
-        /* ==================== FOOTER ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.7);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
-            color: var(--white);
-            margin-bottom: 1.5rem;
-        }
-
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            flex-wrap: wrap;
-            margin-bottom: 1.5rem;
-        }
-
-        .footer-links a {
-            color: rgba(255,255,255,0.6);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
-
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
+        .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
         .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .footer-legal {
-            font-size: 0.75rem;
-            color: rgba(255,255,255,0.4);
-            max-width: 700px;
-            margin: 0 auto;
-            line-height: 1.6;
-        }
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        /* ==================== FLOATING INSTAGRAM ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        /* ==================== FLOATING TIKTOK ==================== */
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
 
-        /* ==================== WHATSAPP FLOAT ==================== */
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            width: 58px;
-            height: 58px;
-            background: var(--whatsapp);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
-        .whatsapp-float svg {
-            width: 30px;
-            height: 30px;
-            fill: white;
-        }
-
-        /* ==================== RESPONSIVE ==================== */
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -649,9 +235,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -682,109 +269,111 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== ARTICLE SUBTITLE ==================== */
+        /* Subtítulo que va bajo el h1 del header */
+        .article-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 300;
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -796,7 +385,109 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .practice-block {
+            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
+            border: 1px solid rgba(107,127,94,0.18);
+            border-radius: 12px;
+            padding: 2rem 2.2rem;
+            margin: 2.5rem 0;
+        }
+        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+        .practice-block p:last-child { margin-bottom: 0; }
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1025,6 +716,52 @@
 
         body.dark-mode .scenario-block p {
             color: #c0bdb7;
+        }
+
+
+        /* ==================== DIALOG ==================== */
+        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
+        .dialog-block {
+            background: var(--cream);
+            border-left: 3px solid var(--sage-light);
+            border-radius: 0 10px 10px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
+        .dialog-block p:last-child { margin-bottom: 0; }
+
+        .dialog-m { color: var(--text-secondary); }
+        .dialog-jj { color: var(--sage-dark); }
+
+        .speaker {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-right: 0.4rem;
+        }
+        .dialog-m .speaker { color: var(--terracotta); }
+        .dialog-jj .speaker { color: var(--sage-dark); }
+
+        /* Línea de acotación (itálica tenue) dentro del diálogo */
+        .dialog-stage,
+        .dialog-line {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 0.93rem !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* Nota contextual dentro del diálogo */
+        .dialog-note {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            background: rgba(107,127,94,0.06);
+            border-radius: 6px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 0.8rem !important;
         }
 
         body.dark-mode .dialog-block {
@@ -1810,6 +1547,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/la-tirania-de-la-comparacion-social.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -1825,7 +1563,21 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">La tiranía de la comparación social</h1>
+            <span class="series-badge">Serie: «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera · Artículo 1 de 7</span>
+            <div class="series-index">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. «Siempre hay alguien con quien medirme»: ¿cómo uso la comparación como brújula y no como jaula?</li>
+                    <li><a href="la-tirania-de-la-comparacion-social-2.html">2. «Tampoco es para tanto»: ¿cómo dejo de sentir que valgo menos cuando a otra persona le va mejor?</a></li>
+                    <li><a href="la-tirania-de-la-comparacion-social-3.html">3. «Si ella sube, yo quedo por debajo»: ¿cómo dejo de creerme ese veredicto y de castigarme?</a></li>
+                    <li><a href="la-tirania-de-la-comparacion-social-4.html">4. «Mejor no voy»: ¿qué me pierdo mientras evito compararme?</a></li>
+                    <li><a href="la-tirania-de-la-comparacion-social-5.html">5. «No quiero parecer necesitado»: ¿cómo ocupo mi lugar sin sentir que molesto?</a></li>
+                    <li><a href="la-tirania-de-la-comparacion-social-6.html">6. «¿Qué pensarán si elijo esto?»: ¿qué elegiría si no tuviera que quedar por encima?</a></li>
+                    <li><a href="la-tirania-de-la-comparacion-social-7.html">7. «Lo mío es poca cosa»: ¿qué quiero hacer aunque alguien pueda juzgarme?</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">«Siempre hay alguien con quien medirme»: ¿cómo uso la comparación como brújula y no como jaula?</h1>
+            <p class="article-subtitle">Cuando compararte deja de orientarte y empieza a darte órdenes</p>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
                 <span class="reading-time">7 min de lectura</span>
             </p>
@@ -1835,104 +1587,70 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p>La comparación social y la autoestima —dependiente o independiente— son dos conceptos que se interconectan. Si bien son distintos, se influyen mutuamente y tienen un impacto significativo en nuestro bienestar.</p>
+        <div class="infobox">
+            <div class="infobox-label">Antes de seguir leyendo</div>
 
-        <h2>Una tendencia inevitable</h2>
+            <p>Piensa en alguien de tu entorno a quien le está yendo bien. Alguien que ha conseguido algo, que ha avanzado, que tiene algo que tú también querrías. ¿Lo tienes?</p>
 
-        <p>La comparación social es una tendencia natural a evaluarnos en relación con los demás. Es un fenómeno complejo que impacta nuestro autoconcepto y nuestra valía personal, y forma parte inevitable de nuestra búsqueda de significado y pertenencia en los contextos con los que nos relacionamos desde que nacemos.</p>
+            <p>Cuando te contó la noticia, ¿qué notaste? Tal vez te alegraste por esa persona y, de camino a casa, empezaste a pensar en lo lejos que estás tú de conseguir algo parecido.</p>
 
-        <p>Los seres humanos, libres y responsables, nos comparamos con otros para encontrar nuestro lugar en el mundo y validar nuestra identidad. Evaluamos nuestras opiniones y capacidades al compararnos con otros para reducir la incertidumbre y cumplir con nuestra necesidad humana de autoevaluación. Tendemos a compararnos con aquellos que son similares a nosotros en capacidades y opiniones, ya que esto nos proporciona una base de referencia más sólida en situaciones de incertidumbre.</p>
+            <p>¿Qué pasó después? Quizá le preguntaste cómo lo había conseguido. Quizá cambiaste de tema o encontraste una pega que hasta entonces no se te había ocurrido. La diferencia se aprecia en esos minutos: ¿qué te permitió hacer la comparación y qué conversación dejaste a medias?</p>
 
-        <p>La comparación social puede ocurrir de manera consciente o inconsciente, e influye —con distinta intensidad en cada persona— en nuestra percepción de nosotros mismos y en nuestro comportamiento.</p>
+        </div>
 
-        <h2>De la familia al mundo</h2>
+        <h2>La tiranía de la comparación social</h2>
 
-        <p>Conforme crecemos, la comparación social se centra en evaluarnos en relación con los demás: primero en la familia y en el colegio, con nuestras habilidades, fortalezas, debilidades, rasgos personales, logros y errores. Progresivamente nos comparamos en términos de logros educativos, posición social, salud, belleza, atributos físicos, posesiones materiales, carreras profesionales o logros de los hijos.</p>
+        <p>Hace tiempo publiqué en esta web un artículo titulado «La tiranía de la comparación social». Mantengo la palabra, con un matiz que recorre toda esta serie. La tiranía no está en compararse. Compararse es una tendencia natural e inevitable: lo hacemos desde que nacemos, en todos los contextos en los que vivimos, buscando significado y un lugar al que pertenecer. Lo tiránico aparece cuando aprendemos a obedecer lo que una comparación parece ordenarnos —«cállate», «no vayas», «demuéstrales», «quítale mérito»— sin comprobar si eso nos acerca a la vida que queremos vivir. De eso trata esta serie: de cómo se aprende esa obediencia y de cómo recuperar margen para elegir.</p>
 
-        <p>La autoestima, en cambio, es un progresivo aprendizaje que se refiere a la valoración global que tenemos de nosotros mismos. Se forma a partir de nuestras experiencias y la consecuente construcción de creencias, en función de las validaciones de nuestro contexto más próximo. Nos vemos y nos juzgamos a nosotros mismos por los medios que nos proporcionan otras personas: empezando por nuestra familia, nuestra cultura, nuestros amigos y nuestros profesores.</p>
+        <p>¿Para qué nos comparamos? Para saber dónde estamos. Somos personas libres y responsables, y aun así necesitamos referencias para valorar lo que pensamos y lo que sabemos hacer, para encontrar nuestro lugar y dar forma a quiénes somos. Sobre todo cuando no está claro. El primer día en un trabajo nuevo miras cómo contestan los demás al teléfono; antes de un examen le preguntas a un compañero cuánto ha estudiado. Compararte reduce la incertidumbre y te ayuda a evaluarte. Por eso solemos compararnos con quienes se parecen a nosotros en lo que saben hacer y en lo que piensan: los de nuestra edad, nuestra profesión, nuestro barrio. Que tu prima gane más que tú te pesa; que lo gane un futbolista, apenas. A veces te comparas a propósito y otras sin darte cuenta. Y no a todos nos influye con la misma intensidad, ni en cómo nos vemos ni en lo que hacemos.</p>
 
-        <h2>Autoestima independiente o dependiente</h2>
+        <p>Se aprende pronto, y en muchos sitios a la vez. En casa, claro: «tu hermano a tu edad ya se vestía solo». Pero también en la guardería, cuando a la salida se cuenta quién se ha comido todo y quién no ha querido dormir la siesta. En el parque, donde los adultos comparan casi sin darse cuenta quién ya anda, quién ya habla, quién presta la pala. En la fiesta de cumpleaños, cuando un niño se fija en qué ha regalado cada uno y en cuántos amigos fueron a la fiesta de otro y cuántos a la suya. En el entrenamiento, donde todos saben quién sale de titular y quién se queda en el banquillo. En el colegio: quién lee antes, quién corre más, quién saca mejores notas, quién se porta mejor, quién se equivoca delante de todos. Y en el grupo de amigos, donde se aprende de qué hay que reírse, qué ropa se lleva y quién decide a qué se juega. Nadie tiene que proponérselo. Basta con que alguien diga «mira qué bien lo hace Lucía», con que todos aplaudan al que marcó el gol o con que el grupo se ría de quien llegó con otras zapatillas. Así, poco a poco, aprendemos qué se nos da bien y qué nos cuesta, casi siempre medido al lado de otros.</p>
 
-        <p>Si el foco está principalmente en el apoyo íntimo hacia nosotros mismos, en el acompañamiento en nuestro crecimiento, en nuestros valores y objetivos, en nuestra autocompasión y autoaceptación, tendremos una menor dependencia de los demás. De este modo, la comparación potenciará una <strong>autoestima independiente</strong> de las críticas y juicios ajenos, y se convertirá en una oportunidad y una motivación para aprender y mejorar.</p>
+        <p>Después el campo se ensancha: los estudios, el trabajo y la posición social, el dinero y lo que se tiene, la salud, el aspecto y el cuerpo, la carrera profesional, los logros de los hijos. Cada etapa añade una vara de medir nueva, y cada lugar —una casa, un aula, un vestuario, una oficina, un grupo de WhatsApp— tiene la suya.</p>
 
-        <p>Si en cambio los medios nos enfocan hacia una validación externa —hacia lo que creemos que piensan los demás, conocidos y desconocidos—, nuestra autoestima se vuelve principalmente <strong>dependiente y contingente</strong>: una barrera para nuestro crecimiento.</p>
+        <p>Al mismo tiempo se va aprendiendo algo más: cómo te valoras. Lo que solemos llamar autoestima no es algo con lo que se nace ni un depósito que se llena o se vacía. Es una manera aprendida de mirarte y de tratarte, que se va formando poco a poco con lo que vives y con cómo responden a ello quienes te rodean: tu familia, tus amigos, tus profesores, la cultura en la que creces. Te ves y te juzgas, en buena parte, con las palabras y las miradas que otros te han ofrecido. Comparación y autoestima no son lo mismo, pero se influyen mucho.</p>
 
-        <blockquote>
-            La comparación social tiene dos caras: nos puede motivar para mejorar, pero también puede potenciar actitudes críticas, sesgadas, excesivamente competitivas o de superioridad.
-        </blockquote>
+        <p>Cuando has aprendido a valorarte sobre todo desde dentro —acompañándote en lo que aprendes, cuidando tus valores y lo que quieres conseguir, tratándote con autocompasión y aceptando tus fortalezas y tus límites—, dependes menos de las críticas y los juicios ajenos. Entonces puedes mirar a otro y llevarte algo para aprender y mejorar sin que su éxito te reste. En <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina.html">la serie de esta web sobre la autoestima genuina</a> llamo a esa manera de valorarte <strong>autoestima genuina</strong>. Cuando has aprendido a valorarte sobre todo desde fuera —desde lo que crees que piensan los demás, conocidos y desconocidos—, lo que vales sube y baja con cada comparación. Es lo que en <a href="la-autoestima-dependiente-una-conducta-aprendida.html">la serie sobre la autoestima dependiente</a> llamo <strong>autoestima dependiente</strong> —o <strong>contingente</strong>, porque depende de lo que ocurra fuera—, y se convierte en una barrera para crecer.</p>
 
-        <h2>La comparación como herramienta de crecimiento</h2>
+        <div class="emotional-block">
+            <p>Por eso la comparación tiene dos caras. Puedes usarla como una brújula. Ves cómo prepara una compañera sus clases y te llevas una idea. Ves cuánto tardó un amigo en terminar su primera media maratón y te pones una meta exigente pero alcanzable, con una idea más realista de lo que se puede lograr en ese tiempo. Observar a otros te puede inspirar, enseñarte maneras nuevas de hacer y de pensar, y mostrarte en qué podrías mejorar. O puedes acabar dentro de ella como en una jaula: criticando, fijándote solo en lo que confirma lo que ya temías, compitiendo sin descanso o necesitando sentirte por encima. La comparación es la misma; lo que cambia es lo que haces con ella.</p>
+        </div>
 
-        <p>La comparación social puede ser una herramienta poderosa para nuestro crecimiento personal, siempre que la usemos de manera saludable. Al enfocarnos en nuestras propias metas, reconocer nuestras fortalezas y aprender de los demás, podemos convertirla en una oportunidad para mejorar nuestras vidas.</p>
+        <p>La jaula se nota al relacionarte con otros. Te preocupas, te sientes expuesto, con vergüenza. La sangre te sube a la cara. Dices lo que no querías decir. O te pones por encima de lo que en realidad piensas de ti para compensar: exageras un logro, recuerdas a quién superaste. Quien ha aprendido a valorarse desde fuera conoce bien este juego, y rara vez sale de él sintiéndose bien. Si se compara con quien le va mejor, se encoge. Si se compara con quien le va peor, el alivio dura poco, porque enseguida necesita encontrar a otro por debajo. Cada experiencia es única, pero estos movimientos se repiten mucho.</p>
 
-        <p>Observar a otros puede inspirarnos para alcanzar nuestras propias metas, enseñarnos nuevas estrategias y formas de pensar, y ayudarnos a identificar áreas de mejora. También puede ayudarnos a establecer metas desafiantes pero alcanzables, al darnos una idea más realista de lo que es posible lograr en un período de tiempo determinado.</p>
+        <h2>Cuando entra en escena una tercera persona</h2>
 
-        <h2>Cuando la comparación se convierte en trampa</h2>
+        <p>En las series de esta web sobre la autoestima dependiente y la autoestima genuina hablo de vivir pendiente de la aprobación y de ir formando un criterio propio. Si te interesa profundizar en eso, están ahí. Este trata de algo más concreto: lo que ocurre cuando entra en escena una tercera persona. Alguien a quien admiras, alguien con quien compites o alguien que os compara en voz alta. Conviene distinguir tres cosas: lo que esa persona consigue, lo que otros dicen de ti y lo que tú concluyes al escucharlos.</p>
 
-        <p>Cuando nuestra autoestima depende principalmente de la validación ajena, la comparación deja de ser una brújula y se convierte en una jaula. Esta barrera se manifiesta al relacionarnos con otras personas: nos preocupamos, nos sentimos vulnerables, con vergüenza. La sangre nos invade el rostro, decimos lo que no queríamos decir, o nos supervaloramos para compensar.</p>
+        <p>No todas las personas que se comparan se sienten inferiores. Algunas se sienten amenazadas sin saber bien por qué. Otras necesitan rebajar al otro para respirar mejor. Otras evitan los lugares donde podrían quedar por debajo. Y otras se paralizan justo donde más les importaría actuar. Compararse, además, puede ayudar. Si un compañero consigue que una clase entienda algo que a ti te cuesta explicar, puedes fijarte en qué ejemplo utiliza y probarlo a tu manera. La dificultad empieza cuando pasas de «esto le ha salido mejor» a «a su lado no tengo nada que enseñar».</p>
 
-        <p>Aquellos de nosotros que convivimos con una autoestima dependiente estamos muy acostumbrados a este juego de la comparación, y rara vez terminamos sintiéndonos bien con nosotros mismos, tanto si nuestras comparaciones son hacia arriba como hacia abajo.</p>
+        <p>Y a veces el juicio no está solo en tu cabeza. Si alguien dice delante del grupo «deberías aprender de ella», hay un comentario real al que responder. Puedes pedir una indicación útil: «¿Qué parte de la explicación quieres que cambie?». También puedes pedir que te lo diga en privado. Una corrección y una humillación piden respuestas distintas.</p>
 
-        <h2>Las situaciones que nos confrontan</h2>
+        <p>También cuenta quién presencia la escena. Imagina que en la reunión te ponen de ejemplo delante de una compañera. Podrías responder «el grupo con el que trabajé era más pequeño. Si sirve, os cuento cómo preparé esa clase». Si la comparación se repite, puedes hablar con quien la hace. «Cuando utilizas mi clase para reprender a Marta, luego nos cuesta compartir materiales. ¿Podemos revisar las dos propuestas con los mismos criterios?». Conviene preguntar a Marta en privado qué apoyo le vendría bien. Tal vez prefiera tomar la palabra ella.</p>
 
-        <p>La experiencia de cada persona es única. Hay situaciones que nos confrontan de manera especial con nuestra necesidad de aprobación y pueden generar un malestar considerable:</p>
+        <p><em>En la segunda parte: qué ocurre cuando a alguien cercano le va bien y aparece la necesidad de quitarle mérito, o de quitártelo a ti.</em></p>
 
-        <ul>
-            <li><strong>Pedir un favor</strong> puede despertar el miedo al rechazo o la sensación de estar en deuda.</li>
-            <li><strong>Ser valorados o criticados</strong> por alguien importante convierte su mirada en la de un juez implacable.</li>
-            <li><strong>Realizar una prueba pública</strong> nos expone al juicio de los demás y el miedo al fracaso puede bloquearnos.</li>
-            <li><strong>Expresar nuestro enojo</strong> para reconducir una conducta nos genera miedo a perder el afecto del otro.</li>
-            <li><strong>Decir "no"</strong> a una petición contraria a lo que creemos correcto nos genera sentimientos de culpa.</li>
-            <li><strong>Expresar nuestra vulnerabilidad</strong> nos expone al rechazo y a la incomprensión.</li>
-            <li><strong>Recibir un elogio</strong> puede generar vergüenza por la atención recibida.</li>
-            <li><strong>Estar rodeados de personas muy capaces</strong> puede hacernos sentir inferiores o inseguros.</li>
-        </ul>
-
-        <h2>Las formas de la retirada</h2>
-
-        <p>Cuando la autoestima dependiente toma las riendas, la retirada se convierte en un mecanismo de defensa. Buscamos silenciar la voz interna crítica y protegernos del dolor emocional. Sin embargo, esta estrategia, si bien puede ofrecer un alivio temporal, a largo plazo tiene un alto precio en nuestro bienestar y desarrollo personal.</p>
-
-        <p>Algunas de las formas más habituales de retirada son la autocrítica despiadada, la idealización de los demás, el abandono del campo de batalla, la sumisión a la voluntad ajena, el silenciamiento de nuestra propia voz, la represión emocional, el autoengaño o la procrastinación. Todas ellas, aunque distintas en su forma, comparten el mismo resultado: nos alejan de nuestra vida real y limitan nuestro crecimiento.</p>
-
-        <blockquote>
-            La retirada no es una solución a largo plazo. A la larga nos conduce a una vida llena de inseguridades, miedo y arrepentimiento.
-        </blockquote>
-
-        <h2>Cuando intentamos derribar al otro</h2>
-
-        <p>Cuando la autoestima dependiente nos domina, la comparación no solo nos afecta a nosotros mismos. En un giro oscuro, podemos sentir la necesidad de derribar a la otra persona para sentirnos superiores. Esta actitud tampoco es una solución: solo alimenta la toxicidad y nos aleja de la verdadera conexión humana.</p>
-
-        <p>Lo hacemos a través de la crítica despiadada, el chismorreo, la frialdad distante, la omisión del elogio o la construcción de una fachada impecable que oculta nuestras verdaderas vulnerabilidades. Todas estas estrategias reflejan únicamente nuestras propias inseguridades.</p>
-
-        <h2>Liberarse de la tiranía</h2>
-
-        <p>Es importante recordarnos todos los días que esta comparación es solo un producto de nuestra mente. No refleja la realidad de forma ni objetiva ni precisa. Nuestra valía nunca se define por comparación con los demás: es nuestra, propia, diferente. Cada persona tenemos nuestras propias cualidades únicas que nos hacen especiales.</p>
-
-        <p>Para superar la trampa de una comparación social dañina, es fundamental desarrollar nuestra <strong>autoestima independiente</strong>, con la que nacemos. Esto implica reconocer de verdad, con intimidad y autocompasión, nuestras fortalezas y debilidades, aceptarnos tal y como somos, y dejar de compararnos con los demás, salvo para aprender y apoyar nuestro crecimiento en la línea de nuestros valores.</p>
-
-        <p>Enfocarse en nuestras propias metas y sueños, cultivar todos los días una actitud de agradecimiento, y rodearnos de personas que nos apoyen y validen en un clima de intimidad y confianza recíproca, también puede ayudarnos a enfocar nuestra comparación social y a fortalecer nuestra autoestima.</p>
-
-        <blockquote>
-            Nos comprometemos a estar sincera y amablemente agradecidos por ser humanos: por vivir, por anhelar, por ver, por tocar, por oler, por movernos.
-        </blockquote>
-
-        <p>La comparación social es una realidad inevitable, pero no tiene por qué definirnos. Si aprendemos a tomar conciencia de sus mecanismos y desarrollamos una autoestima sana, genuina e independiente, podemos liberarnos de su influencia negativa y construir una vida plena.</p>
-
-        <p class="article-signature" style="font-style:italic; color: var(--text-light); margin-top: 2.5rem;">José Javier</p>
+        <p class="article-signature">José Javier</p>
 
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="que-ocurre-en-cada-sesion.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
-            </a>
-            <a href="mi-humildad-barrera-autoestima.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">Mi humildad, ¿barrera para mi autoestima genuina y autocompasiva?</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera</span>
+            <span class="series-transition-progress">Artículo 1 de 7</span>
+        </div>
+        <div class="series-transition-cards">
+        <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">«Da igual»: ¿cómo sigo estando ahí cuando alguien no me entiende o cuando me equivoco?</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="la-tirania-de-la-comparacion-social-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">«Tampoco es para tanto»: ¿cómo dejo de sentir que valgo menos cuando a otra persona le va mejor?</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
 
@@ -1940,19 +1658,15 @@ body::after {
     <div class="share-bar">
         <span class="share-bar-label">Compartir</span>
         <div class="share-icons">
-            <!-- WhatsApp -->
             <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
-            <!-- Twitter/X -->
             <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Facebook -->
             <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- Copiar enlace -->
             <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </button>
@@ -1988,7 +1702,7 @@ body::after {
     <div class="article-cta">
         <div class="article-cta-box">
             <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
+            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
             <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
         </div>
     </div>
@@ -1996,19 +1710,19 @@ body::after {
     <!-- RELATED ARTICLES -->
     <section class="related">
         <div class="related-inner">
-            <h2>Sigue leyendo</h2>
+            <h2>Más artículos de la serie</h2>
             <div class="related-grid">
-                <a href="la-autoestima-dependiente-una-conducta-aprendida.html" class="related-card">
-                    <div class="related-card-category">Serie: La autoestima dependiente: cuando vivir se convierte en justificarse</div>
-                    <h3>«¿Quedé bien?»: ¿por qué decido tan pendiente de lo que van a pensar?</h3>
+                <a href="la-tirania-de-la-comparacion-social-2.html" class="related-card">
+                    <div class="related-card-category">Serie: «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera</div>
+                    <h3>«Tampoco es para tanto»: ¿cómo dejo de sentir que valgo menos cuando a otra persona le va mejor?</h3>
                 </a>
-                <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina.html" class="related-card">
-                    <div class="related-card-category">Serie: La autoestima genuina: dejar de convertir cada situación en un examen</div>
-                    <h3>«Si tuviera más autoestima, ya lo habría hecho»: ¿y si no hiciera falta sentirte seguro para empezar?</h3>
+                <a href="la-tirania-de-la-comparacion-social-3.html" class="related-card">
+                    <div class="related-card-category">Serie: «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera</div>
+                    <h3>«Si ella sube, yo quedo por debajo»: ¿cómo dejo de creerme ese veredicto y de castigarme?</h3>
                 </a>
-                <a href="la-clave-de-una-crianza-saludable.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
-                    <h3>La clave de una crianza saludable: el equilibrio compasivo entre dar y recibir</h3>
+                <a href="la-tirania-de-la-comparacion-social-4.html" class="related-card">
+                    <div class="related-card-category">Serie: «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera</div>
+                    <h3>«Mejor no voy»: ¿qué me pierdo mientras evito compararme?</h3>
                 </a>
             </div>
         </div>
@@ -2029,7 +1743,6 @@ body::after {
         </div>
     </footer>
 
-    <!-- FLOATING WHATSAPP -->
     <!-- FLOATING INSTAGRAM -->
     <a href="https://www.instagram.com/jjaznarez.psicologo/" class="instagram-float" target="_blank" aria-label="Seguir en Instagram">
         <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
@@ -2300,6 +2013,13 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var article = document.querySelector('.article-body');
         if (!article || !('IntersectionObserver' in window)) return;
+        var isEN = document.documentElement.lang === 'en';
+        var i18n = {
+            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
+            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
+            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
+            bookmarkClose: isEN ? 'Close' : 'Cerrar'
+        };
         var slug = window.location.pathname;
         var storageKey = 'reading-pos-' + slug;
         var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -2331,10 +2051,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var banner = document.createElement('div');
             banner.className = 'reading-bookmark';
             banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
+            banner.setAttribute('aria-label', i18n.bookmarkAria);
+            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
+                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
+                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
