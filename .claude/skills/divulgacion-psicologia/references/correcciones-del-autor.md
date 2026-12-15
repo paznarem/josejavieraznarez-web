@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 48). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 49). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -270,3 +270,7 @@ Patrón reutilizable: una parte de una serie se puede partir si cada mitad lleva
 ### 47. Procesos nombrados, términos recuperados y avisos, aceptados sin cambios (Comparación social, 15-12-2026)
 Propuestas aceptadas tal cual (33 de 36): remisiones a «la serie sobre…» (precedentes 38 y 40), **autoestima contingente** y **autoaceptación** recuperadas del artículo publicado, **función**, **refuerzo negativo** y **positivo**, **topografía**, **reglas verbales**, **validar** con **hipervalidación** y luego **invalidación**, **aceptación**, **fusión**, **rumiación**, «en psicología contextual se llama **defusión**» (en vez de «en mi trabajo llamo»), **autocompasión** en negrita donde se explica, **evitación experiencial**, **reciprocidad**, **yo como contexto** y **yo como contenido**, **marcos relacionales** con **marcos de comparación**, **valores** y **metas**, **humanidad compartida** y **flexibilidad psicológica**; y los avisos: «cosas» → lo que se relaciona («personas, logros y situaciones», «detalles», «lo que»), «uno mismo» → «contigo mismo», un músico que aparecía como ya presentado, una respuesta «No» a una pregunta de dos opciones, «la más independiente» en una pregunta al lector en general, una coma entre sujeto y verbo, y en la parte 5 publicada de «Autoestima dependiente» «el próximo artículo / el tercero» → «la serie sobre…».
 Patrón reutilizable: confirma los precedentes 32, 35, 37, 38 y 40.
+
+### 48. Dónde va una frase insertada: junto a lo que nombra, sin cortar una remisión (Comparación social, 15-12-2026)
+Versión publicada en la PR: la frase aprobada de la invalidación («“Exageras, son croquetas” resta importancia a lo que ella siente: […] se llama **invalidación**.») quedó entre «…sin hablar nunca de esas reglas.» y «Nadie es culpable de haberlas aprendido.», con lo que «haberlas» quedaba lejos de «reglas». Decisión del autor: «Muévelo». Va detrás de «…pero les permite hablar de las reglas y no solo del episodio.». En la misma revisión aprobó cambiar, en «Autoestima dependiente» 4, «el artículo dedicado a ella» por «la serie dedicada a ella» (precedente 40).
+Patrón reutilizable: antes de proponer dónde va una frase nueva, comprobar que no se mete entre dos frases que se remiten entre sí (un pronombre, «esto», «haberlas»…). Si se mete, se propone el sitio siguiente que no corte la remisión.
