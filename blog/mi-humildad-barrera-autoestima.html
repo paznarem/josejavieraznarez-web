@@ -19,18 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Mi humildad, ¿barrera para mi autoestima genuina y autocompasiva? — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="Descubre cuándo la humildad deja de ser una fortaleza y se convierte en una barrera para tu autoestima genuina y tu crecimiento personal.">
-    <!-- Canonical -->
+    <title>«Bah, si no hice nada»: ¿por qué me quito mérito aunque haya hecho un buen trabajo? — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Primera parte de la serie sobre la humildad y el orgullo: por qué te quitas mérito, cuándo la humildad te abre a aprender y cuándo te borra, y lo que te cuesta encogerte.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html">
+    <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html">
+    <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima.html">
+    <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html">
 
-    <meta property="og:title" content="Mi humildad, ¿barrera para mi autoestima genuina y autocompasiva? — José Javier Aznárez">
-    <meta property="og:description" content="Descubre cuándo la humildad deja de ser una fortaleza y se convierte en una barrera para tu autoestima genuina y tu crecimiento personal.">
+    <meta property="og:title" content="«Bah, si no hice nada»: ¿por qué me quito mérito aunque haya hecho un buen trabajo? — José Javier Aznárez">
+    <meta property="og:description" content="Primera parte de la serie sobre la humildad y el orgullo: por qué te quitas mérito, cuándo la humildad te abre a aprender y cuándo te borra, y lo que te cuesta encogerte.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://josejavieraznarez.com/og/blog/mi-humildad-barrera-autoestima.jpg">
-    <meta property="og:image:alt" content="Mi humildad, ¿barrera para mi autoestima genuina y autocompasiva?">
+    <meta property="og:image:alt" content="«Bah, si no hice nada»: ¿por qué me quito mérito aunque haya hecho un buen trabajo?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -38,8 +40,12 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Mi humildad, ¿barrera para mi autoestima genuina y autocompasiva?",
-      "description": "Descubre cuándo la humildad deja de ser una fortaleza y se convierte en una barrera para tu autoestima genuina y tu crecimiento personal.",
+      "headline": "«Bah, si no hice nada»: ¿por qué me quito mérito aunque haya hecho un buen trabajo?",
+      "description": "Primera parte de la serie sobre la humildad y el orgullo: por qué te quitas mérito, cuándo la humildad te abre a aprender y cuándo te borra, y lo que te cuesta encogerte.",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar"
+      },
       "author": {
         "@type": "Person",
         "name": "José Javier Aznárez Barrio",
@@ -61,7 +67,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
-        /* ==================== VARIABLES (same as landing) ==================== */
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -80,13 +86,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-        
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -110,151 +110,33 @@
         }
 
 
-        /* ==================== NAV (identical to landing) ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
+        .back-to-blog a:hover { color: var(--sage-dark); }
 
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-            padding: 4px;
-        }
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
 
-        .hamburger span {
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            border-radius: 2px;
-            transition: 0.3s;
-        }
-
-        /* ==================== ARTICLE HEADER ==================== */
-        .article-header {
-            padding: 8rem 2rem 4rem;
-            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
-            text-align: center;
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .article-category {
-            display: inline-block;
-            font-size: 0.78rem;
-            font-weight: 500;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 1.2rem;
-        }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.9rem, 4vw, 2.8rem);
-            font-weight: 400;
-            color: var(--text-primary);
-            line-height: 1.25;
-            letter-spacing: -0.02em;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-meta {
-            font-size: 0.88rem;
-            color: var(--sage);
-        }
-
-        .article-meta a {
-            color: var(--sage);
-            text-decoration: none;
-        }
-
-        /* ==================== BACK LINK ==================== */
-        .back-to-blog {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem 0;
-        }
-
-        .back-to-blog a {
-            font-size: 0.85rem;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .back-to-blog a:hover { color: var(--sage); }
-
-        /* ==================== ARTICLE BODY ==================== */
         .article-body {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -271,130 +153,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
-
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            line-height: 1.3;
-            letter-spacing: -0.02em;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.2rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin: 2rem 0 1rem;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body blockquote {
-            border-left: 3px solid var(--warm);
-            padding: 1rem 1.5rem;
-            margin: 2.5rem 0;
-            background: var(--cream);
-            border-radius: 0 8px 8px 0;
-        }
-
-        .article-body blockquote p {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.15rem;
-            font-style: italic;
-            color: var(--text-primary);
-            margin: 0;
-            line-height: 1.6;
-        }
-
-        .article-body ul, .article-body ol {
-            margin: 1.5rem 0 1.5rem 1.5rem;
-        }
-
-        .article-body li {
-            font-size: 1.02rem;
-            line-height: 1.8;
-            color: #2C2C2C;
-            margin-bottom: 0.5rem;
-            font-weight: 400;
-        }
-
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
+        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
         .article-body strong { color: var(--text-primary); font-weight: 600; }
         .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
-        /* ==================== ARTICLE NAV ==================== */
-        .article-nav {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 2rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-
-        .article-nav-prev, .article-nav-next {
-            text-decoration: none;
-            color: var(--text-secondary);
-            max-width: 45%;
-            transition: color 0.3s;
-        }
-
-        .article-nav-prev:hover, .article-nav-next:hover { color: var(--sage-dark); }
-
-        .article-nav-next { text-align: right; margin-left: auto; }
-
-        .article-nav-label {
-            display: block;
-            font-size: 0.78rem;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.3rem;
-        }
-
-        .article-nav-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            font-weight: 400;
-            line-height: 1.3;
-        }
-
-        /* ==================== CTA BOX ==================== */
-        .article-cta {
-            max-width: 780px;
-            margin: 0 auto;
-            padding: 3rem 2rem 5rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -402,248 +175,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.4rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-bottom: 0.8rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            font-size: 0.95rem;
-            color: var(--text-secondary);
-            max-width: 480px;
-            margin: 0 auto 1.8rem;
-            line-height: 1.7;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            text-decoration: none;
-            padding: 0.85rem 2rem;
-            border-radius: 100px;
-            font-size: 0.95rem;
-            font-weight: 500;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 25px rgba(37,211,102,0.35);
-        }
-
-        /* ==================== RELATED ==================== */
-        .related {
-            background: var(--cream);
-            padding: 4rem 2rem;
-        }
-
-        .related-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-bottom: 2rem;
-            letter-spacing: -0.02em;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 12px;
-            padding: 1.8rem;
-            text-decoration: none;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .related-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
-        }
-
-        .related-card-category {
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.8rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.05rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            line-height: 1.4;
-        }
-
-        /* ==================== FOOTER ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.7);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
-            color: var(--white);
-            margin-bottom: 1.2rem;
-        }
-
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            gap: 2rem;
-            flex-wrap: wrap;
-            margin-bottom: 1.5rem;
-        }
-
-        .footer-links a {
-            color: rgba(255,255,255,0.6);
-            text-decoration: none;
-            font-size: 0.83rem;
-            transition: color 0.3s;
-        }
-
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
+        .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
         .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .footer-legal {
-            font-size: 0.78rem;
-            line-height: 1.6;
-            max-width: 700px;
-            margin: 0 auto;
-            color: rgba(255,255,255,0.4);
-        }
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        /* ==================== FLOATING INSTAGRAM ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        /* ==================== FLOATING TIKTOK ==================== */
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
 
-        /* ==================== WHATSAPP FLOAT ==================== */
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            background: var(--whatsapp);
-            width: 58px;
-            height: 58px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
-        .whatsapp-float svg {
-            width: 30px;
-            height: 30px;
-            fill: white;
-        }
-
-        /* ==================== RESPONSIVE ==================== */
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -653,9 +235,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -686,109 +269,111 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== ARTICLE SUBTITLE ==================== */
+        /* Subtítulo que va bajo el h1 del header */
+        .article-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 300;
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -800,7 +385,109 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .practice-block {
+            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
+            border: 1px solid rgba(107,127,94,0.18);
+            border-radius: 12px;
+            padding: 2rem 2.2rem;
+            margin: 2.5rem 0;
+        }
+        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+        .practice-block p:last-child { margin-bottom: 0; }
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1029,6 +716,52 @@
 
         body.dark-mode .scenario-block p {
             color: #c0bdb7;
+        }
+
+
+        /* ==================== DIALOG ==================== */
+        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
+        .dialog-block {
+            background: var(--cream);
+            border-left: 3px solid var(--sage-light);
+            border-radius: 0 10px 10px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
+        .dialog-block p:last-child { margin-bottom: 0; }
+
+        .dialog-m { color: var(--text-secondary); }
+        .dialog-jj { color: var(--sage-dark); }
+
+        .speaker {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-right: 0.4rem;
+        }
+        .dialog-m .speaker { color: var(--terracotta); }
+        .dialog-jj .speaker { color: var(--sage-dark); }
+
+        /* Línea de acotación (itálica tenue) dentro del diálogo */
+        .dialog-stage,
+        .dialog-line {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 0.93rem !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* Nota contextual dentro del diálogo */
+        .dialog-note {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            background: rgba(107,127,94,0.06);
+            border-radius: 6px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 0.8rem !important;
         }
 
         body.dark-mode .dialog-block {
@@ -1814,6 +1547,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/mi-humildad-barrera-autoestima.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -1829,9 +1563,23 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">Mi humildad, ¿barrera para mi autoestima genuina y autocompasiva?</h1>
+            <span class="series-badge">Serie: Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar · Artículo 1 de 7</span>
+            <div class="series-index">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. «Bah, si no hice nada»: ¿por qué me quito mérito aunque haya hecho un buen trabajo?</li>
+                    <li><a href="mi-humildad-barrera-autoestima-2.html">2. «Fue cosa de todos»: ¿cómo acepto una felicitación o una oportunidad sin sentir que estoy presumiendo?</a></li>
+                    <li><a href="mi-humildad-barrera-autoestima-3.html">3. «Eso ya lo sabía»: ¿por qué una corrección me sienta como un ataque?</a></li>
+                    <li><a href="mi-humildad-barrera-autoestima-4.html">4. «Ya, pero…»: ¿por qué me cuesta tanto admitir que me he equivocado, aunque gane la discusión y me quede solo?</a></li>
+                    <li><a href="mi-humildad-barrera-autoestima-5.html">5. «Era broma»: ¿cómo me protejo cuando alguien que me importa me deja en evidencia?</a></li>
+                    <li><a href="mi-humildad-barrera-autoestima-6.html">6. «No voy a entrar ahí»: ¿qué digo en el momento, cuando me culpan, me niegan lo que pasó o me presionan?</a></li>
+                    <li><a href="mi-humildad-barrera-autoestima-7.html">7. «Le debo mucho»: ¿cuándo es mejor alejarme de alguien a quien aprecio, y qué hago si mi primer intento sale mal?</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">«Bah, si no hice nada»: ¿por qué me quito mérito aunque haya hecho un buen trabajo?</h1>
+            <p class="article-subtitle">Cuándo la humildad te abre a aprender y cuándo te borra, y lo que te cuesta encogerte</p>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">9 min de lectura</span>
+                <span class="reading-time">13 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1839,101 +1587,102 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p>El orgullo y la humildad son dos conceptos que a menudo percibimos como opuestos y que, en cambio, se interrelacionan cuando pensamos en cómo somos ante nosotros mismos y los demás, así como en cómo nos significamos en nuestra vida.</p>
+        <h2>Cuando te felicitan y ya estás quitándote mérito</h2>
 
-        <p>Incluso en distintos contextos, hemos aprendido distintos significados. Ser humilde puede que lo consideremos como una fortaleza o como una debilidad, y estar orgulloso del mismo modo, dependiendo de la situación, nuestra mente nos envía pensamientos, reglas y normas que nos hacen sentir como una debilidad o como una fortaleza. En realidad coexisten, se complementan e incluso se integran en el lenguaje: podemos estar orgullosos de ser, estar o comportarnos con humildad en una situación.</p>
+        <p>En <a href="la-tirania-de-la-comparacion-social.html">la serie sobre la comparación social</a> vimos qué ocurre cuando a alguien le va bien y empiezas a medir lo que vales. Ahora te felicitan a ti. Antes de que la otra persona termine la frase, ya estás contestando: «bah, si no hice nada». ¿Qué te cuesta decir sencillamente «gracias, estoy contento con cómo ha quedado»?</p>
 
-        <h2>El orgullo positivo y la autoestima genuina</h2>
+        <p>Esta serie tiene siete partes y un mismo hilo: la humildad y el orgullo cuando dejan de ayudarte y se convierten en barreras. Entonces te crean dificultades en el trabajo, en la familia y en la pareja, desdibujan lo que te importa, te dejan vacío aunque todo salga bien y hacen que los demás no te entiendan, y a veces tampoco tú. Las dos primeras partes miran la humildad: cuándo te abre y cuándo te borra, y cómo aceptar una felicitación o una oportunidad. La tercera y la cuarta miran el orgullo: el que te sostiene y el que no te deja admitir un error, y cómo reconocerlo, repararlo y discrepar sin atrincherarte. La quinta mira lo que ocurre entre dos, desde el baile de una pareja hasta el trato de quien te menosprecia, y cómo poner un límite. La sexta reúne qué decir en el momento difícil, y la séptima, cuándo tomar distancia y qué hacer si el primer intento sale mal. En cada parte entenderemos qué ocurre y veremos cómo responder.</p>
 
-        <p>Cuando hablamos de orgullo positivo, nos referimos a esa sensación interna, íntima y únicamente nuestra —que no necesitamos publicar ni exteriorizar— de satisfacción y reconocimiento por nuestros logros, éxitos y aciertos alcanzados, por nuestra progresión en nuestros objetivos al encaminarnos día a día hacia nuestros valores, sin caer en la soberbia, arrogancia o vanidad, y al mismo tiempo, valoramos y reconocemos los éxitos de los que nos rodean. Al sentir este orgullo, retroalimentamos nuestra autoestima genuina y saludable, que impulsa nuestro crecimiento personal y nuestro bienestar emocional.</p>
+        <h2>¿Qué estoy intentando proteger ahora mismo?</h2>
 
-        <blockquote>
-            <p>En nuestro orgullo impulsado por la autoestima genuina e independiente, se incluye el fundamento de la humildad.</p>
-        </blockquote>
+        <p>Hay una pregunta que sirve tanto si tiendes a quitarte mérito como si te cuesta reconocer que te has equivocado: «¿qué estoy intentando proteger ahora mismo?». Quizá quieras ser justo con quienes te ayudaron. Quizá quieras que nadie pueda acusarte de presumir. Desde fuera se oye la misma frase —«yo apenas hice nada»— y, sin embargo, tú sabes que hay días en que te deja en paz y días en que vuelves a casa con la sensación de haber desaparecido de tu propia historia.</p>
 
-        <p>En la práctica, nuestra humildad tiene su espacio en la emoción y el sentimiento del orgullo constructivo, sano y saludable; la podemos considerar como una parte consustancial. La humildad se centra en reconocer nuestras limitaciones y errores con aceptación y apertura, sin perder de perspectiva nuestras fortalezas y los éxitos en nuestra historia vital.</p>
+        <p>Solemos pensar en la humildad y el orgullo como opuestos y, sin embargo, se entrelazan en cómo te miras, en cómo te muestras ante los demás y en el lugar que ocupas en tu vida. Según dónde los aprendimos, ser humilde puede parecernos una fortaleza o una debilidad, y lo mismo sentirnos orgullosos; y según la situación aparecen reglas que nos lo hacen vivir de una manera o de otra. En realidad conviven, se completan y pueden ir en la misma frase: puedes estar orgulloso de haberte comportado con humildad. Piensa en alguien que hace bien su trabajo, lo sabe y pregunta con naturalidad cuando algo se le escapa: «esta parte la resolví yo; para la siguiente necesité ayuda». Está orgulloso de lo aprendido y sigue siendo humilde.</p>
 
-        <h2>Humildad, autocompasión y relación con los demás</h2>
+        <p>Por eso no voy a preguntar si la humildad o el orgullo son «buenos» o «malos». La pregunta útil es qué hacen en tu vida. La misma humildad puede acercarte a lo que te importa, cuando te abre a aprender, o alejarte de ello, cuando te apaga para que nadie te vea. La palabra no cambia. Cambia para qué te sirve. En psicología contextual, a ese «para qué» se le llama <strong>función</strong>, y a la forma que se ve desde fuera —la palabra, el gesto—, <strong>topografía</strong>.</p>
 
-        <p>La humildad también se relaciona con los demás porque integra tener una confianza en uno mismo —basada en la percepción íntima, amable y sincera de nuestras fortalezas y debilidades, así como de nuestros éxitos y fracasos— y reconocer la contribución de los demás en nuestros logros. Al sentirnos humildes, aceptamos con gratitud la ayuda y el apoyo de los demás.</p>
+        <p>Cuando la humildad o el orgullo se vuelven barreras, suelen hacerlo de la misma manera: se convierten en reglas que sigues aunque ya no te sirvan —«no destaques», «los demás primero», «no muestres debilidad», «nunca cedas»— y que deciden por encima de lo que pasa delante de ti y de lo que te importa. Casi siempre te ahorran sentir algo: vergüenza, miedo a quedar por debajo, miedo a molestar. A esas frases aprendidas que organizan lo que haces, a veces sin que te des cuenta, se las llama <strong>reglas verbales</strong>; cuando deciden por encima de lo que está pasando, se habla de <strong>conducta gobernada por reglas</strong>. La salida no está en elegir un extremo, sino en sostener las dos cosas a la vez: reconocer lo que vales y ocupar tu sitio y, al mismo tiempo, aceptar tus límites y aprender de los demás. Piensa en una regla tuya de este tipo: ¿qué te evita sentir?, ¿qué te impide hacer hoy?</p>
 
-        <p>Nuestra humildad se potencia con la <strong>autocompasión</strong>, que se enfoca en tratarnos a nosotros mismos con cuidado, afecto, bondad y comprensión —practicando el perdón y sin rumias—, y especialmente cuando estamos sufriendo en situaciones difíciles y dolorosas, consustanciales con vivir, que incluyen los contextos de fracasos.</p>
+        <h2>Un orgullo que no necesita público</h2>
 
-        <p>Nuestra humildad está relacionada con nuestra autopercepción y la disposición a aprender y crecer en el mundo que nos ha tocado vivir, al contrario de nuestra modestia, que se centra en la percepción externa: cómo presentamos a los demás nuestras fortalezas y debilidades, así como nuestros fracasos y éxitos.</p>
+        <p>Hay un orgullo íntimo, que no necesitas publicar: la satisfacción de reconocer lo que has ido logrando, lo que has aprendido, el camino recorrido hacia lo que te importa. Es un orgullo sin soberbia, sin arrogancia y sin vanidad, que también sabe alegrarse de los logros de quienes te rodean, y que alimenta lo que en <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina.html">la serie sobre ella</a> llamo <strong>autoestima genuina</strong>: la que no depende de que nadie te dé el visto bueno. Piensa en algo que te haya costado aprender. Puede que nadie se diera cuenta el día que por fin te salió. O puede que alguien lo viera y su alegría aumentara la tuya. Es comprensible disfrutar de ese reconocimiento. Querer reconocimiento es humano; cuanto más te esfuerzas en no desearlo, más pendiente acabas de él. ¿Qué parte del logro te importa, además del aplauso?</p>
 
-        <p>En este contexto, la humildad nos ayuda a mantenernos abiertos a nuevas experiencias y puntos de vista, reconociendo que siempre hay algo nuevo por aprender y mejorar. Esto nos permite valorar tanto nuestros logros como nuestros fracasos siempre en función de nuestra mejora y no en función de resultados, apreciando nuestros esfuerzos y estando dispuestos a aceptar críticas constructivas, amables, compasivas y contextualizadas, y aprender de ellas sin resignación.</p>
+        <p>Ese orgullo no solo convive con la humildad: la lleva dentro, como parte de sí mismo. La humildad no consiste en negarte, sino en reconocer tus límites y tus errores con aceptación y apertura, sin perder de vista tus fortalezas ni lo que has conseguido a lo largo de tu vida. Se apoya en una confianza en ti que nace de una mirada íntima, amable y sincera sobre ti, con tus aciertos y tus fracasos. Y mira también hacia los demás: reconoce lo que otros pusieron en tus logros y acepta con gratitud la ayuda que recibiste. Esa humildad no nace de hacerte pequeño, sino de reconocer que todos somos imperfectos por igual, lo que se llama <strong><a href="humanidad-compartida.html">humanidad compartida</a></strong>. Cuando dejas de necesitar ser especial, y también de esconderte por no serlo, aparece una sencillez que no te pide desaparecer.</p>
+
+        <h2>Aprender de otro sin que nadie quede por debajo</h2>
+
+        <p>Pedir que te enseñen algo también es una forma de humildad. Preparas una pieza con otro músico. Tú sostienes bien el ritmo y a él le sale con soltura un pasaje que te cuesta. Puedes ofrecerle ensayar juntos y preguntarle dónde respira. Nadie tiene que quedar por debajo para que ambos aprendáis.</p>
+
+        <p>Hay otra posibilidad que cuesta más ver. Si enseguida te ofreces a ayudar con el ritmo, quizá nunca llegues a pedir ayuda con tu pasaje. La generosidad es real, y también puede servirte para seguir siendo quien sabe. Prueba en un ensayo: deja que el compañero termine de enseñarte su respiración antes de ofrecerle tú nada a cambio. ¿Qué se te hace difícil de recibir durante esos minutos? ¿Qué habéis podido aprender juntos?</p>
+
+        <p>A veces lo más difícil llega al volver a casa: «con todos los años que llevo, ya tendría que saber hacerlo». ¿Qué le dirías a ese mismo compañero si fuera él quien te hubiera pedido ayuda? La humildad que te sirve va acompañada de ese trato: reconocer lo que no sabes sin castigarte por no saberlo. Esa <strong>autocompasión</strong> hace más fuerte la humildad: tratarte con cuidado, afecto y comprensión, sobre todo cuando las cosas se ponen difíciles o algo sale mal, perdonarte y no quedarte dándole vueltas una y otra vez. A ese dar vueltas a lo que salió mal se le llama <strong>rumiación</strong>.</p>
+
+        <p>Así entendida, la humildad te mantiene abierto a otros puntos de vista y a lo que todavía puedes aprender. Te permite mirar tus logros y tus errores en función de lo que mejoras, no solo del resultado, apreciar tu esfuerzo y escuchar una crítica respetuosa, amable y concreta para aprender de ella sin resignarte.</p>
+
+        <p>El orgullo que se vuelve barrera y la humildad que te borra se parecen más de lo que parece: los dos miden, como unas lentes que agrandan tus aciertos y hacen insoportables tus fallos, o que encogen lo que sabes y agrandan lo que saben los demás. Ninguna enseña tu tamaño real. Tu compañero y tú no sois más ni menos: sois distintos, e iguales en lo que cada uno merece. En la música se ve enseguida: el orgullo quiere tocarlo todo a máximo volumen; la humildad que te borra no se atreve a tocar su parte por miedo a desafinar. Tocar juntos pide tocar tu parte entera cuando es tu turno y escuchar cuando te toca acompañar. En el próximo ensayo, en el trabajo o en una comida, fíjate en un momento de cada tipo: ¿qué haces en cada uno?</p>
+
+        <h2>Discreción, modestia, sumisión y autoanulación</h2>
+
+        <p>Desde fuera, callarte un logro puede parecer siempre lo mismo. Se distingue por lo que hace en tu vida y por cómo te deja después.</p>
+
+        <ul>
+            <li><strong>Discreción elegida.</strong> Te guardas una alegría porque prefieres compartirla con pocas personas. Si alguien te preguntara, la contarías sin apuro.</li>
+            <li><strong>Modestia.</strong> Decides cuánto mostrar a los demás: no ostentas tus logros ni lo que tienes, aunque estés orgulloso de cómo te va. La modestia sincera —no la falsa modestia— es una forma aprendida de relacionarte. A veces, en un momento inseguro de tu vida, también nace del miedo: a que te envidien, a que te ataquen o a que alguien a quien quieres se sienta mal al compararse contigo.</li>
+            <li><strong>Sumisión.</strong> Cedes tu sitio ante otra persona para que no se enfade, no te ataque o no deje de apreciarte. Lo que haces depende de su reacción, no de lo que te importa.</li>
+            <li><strong>Autoanulación.</strong> Dejas de verte. Ya no es que no lo cuentes: no reconoces lo que aportas ni lo que necesitas, ni siquiera a solas.</li>
+        </ul>
+
+        <div class="infobox">
+            <p>La modestia se aprecia en cuánto muestras a los demás; la humildad, en cómo te miras tú: si puedes reconocer tanto lo que aportas como lo que te queda por aprender. La humildad mira también a los demás con consideración, y nace de una autoestima genuina, de un orgullo sano y de una mirada íntima y realista sobre ti. Por eso una persona puede ser muy modesta y poco humilde, o al revés. Las dos primeras pueden ser elecciones. Las dos últimas suelen ser la humildad convertida en barrera.</p>
+        </div>
+
+        <p>Para distinguirlas, recuerda qué querías hacer. Si estabas a gusto guardándotelo, quizá elegiste intimidad. Si querías contarlo y lo callaste por temor a parecer arrogante, tal vez haya alguien con quien te gustaría compartirlo. Y después de callar, ¿te quedaste en paz o con la sensación de haber desaparecido?</p>
 
         <h2>Cuando la humildad se convierte en una barrera</h2>
 
-        <p>Nuestra mente puede, en ocasiones, ante determinadas situaciones, guiarnos hacia acciones que nos sitúan en una humildad <em>extrema</em>: ser demasiado humildes, actuar desde una excesiva humildad. Nuestra mente aprendió en distintos marcos relacionales, contextos y con diferentes personas a reaccionar de este modo para obtener consecuencias agradables o evitar las desagradables. Y lo aprendió porque nuestras conductas fueron reforzadas o no castigadas en el pasado.</p>
+        <p>A veces quitas importancia a lo que has hecho para evitar una situación incómoda. Quizá en casa, en el colegio o en un equipo anterior se burlaban de quien hablaba con satisfacción de su trabajo. Conviene mirar si hoy sigue ocurriendo y con quién puedes hablar con más libertad.</p>
 
-        <p>Ahora, en una situación presente, nuestra mente puede invitarnos también a "sobrevivir" siendo y estando <em>muy humildes</em>, extremadamente humildes. Esta actitud convierte nuestra humildad en una limitante, en un monstruo que nos acompaña y nos dirige, que nos lleva a evitar la incertidumbre y a escapar a la posibilidad de equivocarnos.</p>
+        <p>A veces basta una frase oída muchas veces: «a nadie le gustan los que se echan flores». Años después anuncian tu nombre y, aunque nadie haya hecho un solo comentario, se te calientan las mejillas. «Reconocerlo» ha quedado tan cerca de «presumir», y «presumir» de «quedarme fuera», que agradecer una felicitación puede sentirse arriesgado. No es un rasgo con el que naciste. Aprendiste a relacionar ser humilde con ser bueno, querido, aceptado; y destacar, con ser egoísta, peligroso o castigado. Lo aprendiste con distintas personas y en distintos lugares porque, en su momento, encogerte te trajo consecuencias buenas o te libró de otras malas: te reforzaron por hacerlo o, al menos, no te castigaron. A esa relación entre lo que haces y lo que ocurre después se la llama <strong>contingencia</strong>. Cuando una conducta se repite porque añade algo agradable —un elogio, que te acepten—, se habla de <strong>refuerzo positivo</strong>; cuando se repite porque quita algo molesto —una burla, un mal rato—, de <strong>refuerzo negativo</strong>: «negativo» no porque sea malo, sino porque retira algo. Cuando esa red de relaciones está tejida, un elogio que para otra persona es una alegría sencilla, para ti es una alarma. A esas conexiones que aprendemos entre palabras, ideas y experiencias se las llama <strong>marcos relacionales</strong>.</p>
 
-        <p>No nos deja vivir como realmente nos gustaría, ni ser ante nosotros y los demás como lo desearíamos, a pesar de que una "vocecita" en nuestro interior nos dice que podríamos —nuestro yo observador.</p>
+        <p>Quizá en aquel grupo sí se pagaba caro destacar. ¿Qué ocurre con la gente que tienes delante hoy? ¿Cómo trata tu equipo a otras personas cuando reconocen su aportación? Hay familias, equipos y empresas en los que «aquí nadie destaca» es una norma que nadie dice en voz alta. ¿Qué normas así hay en los grupos a los que perteneces hoy?</p>
 
-        <p>Esto sucede cuando no reconocemos nuestras mejoras, no encontramos suficientemente valiosos nuestros aciertos, subestimamos constantemente nuestras competencias en nuestros desempeños, incluso en los más exitosos, y nos centramos en los "debería" y los "tendría que" y en nuestras debilidades, nuestras "imperfecciones".</p>
+        <p>Esta humildad excesiva se nota en cosas concretas: no reconoces tus mejoras, tus aciertos nunca te parecen suficientes, subestimas lo que sabes hacer incluso cuando sale muy bien y vives entre «debería» y «tendría que», pendiente de tus imperfecciones. No puedes saborear un reconocimiento ni la admiración de otros, ni siquiera a solas, porque siempre encuentras un «pero». Y aparece una paradoja: te sientes por debajo de los demás y, a la vez, te exiges siempre un poco más, por miedo a un fracaso que casi nunca llega. Es una barrera porque no puedes situar lo que has logrado en el camino de lo que te importa, ni reconocer con ello lo que vales. Te lleva a evitar la incertidumbre y a huir de cualquier ocasión de equivocarte. A organizar lo que haces para no sentir la incertidumbre o el miedo a fallar se le llama <strong>evitación experiencial</strong>. No te deja vivir como te gustaría ni ser, ante ti y ante los demás, quien desearías. Y a veces una vocecita te dice que podrías hacer otra cosa: es esa parte de ti que puede mirarte desde fuera de la costumbre de encogerte. A esa mirada desde la que puedes observarte, sin ser lo que observas, se la llama <strong>yo como contexto</strong>.</p>
 
-        <blockquote>
-            <p>Es una barrera porque no somos capaces de situar en el camino de nuestros valores los logros alcanzados y, consecuentemente, nuestra valía personal.</p>
-        </blockquote>
+        <h2>Cuando ya no sabes qué quieres</h2>
 
-        <p>Nos sentimos inferiores a los demás y nuestra mente nos lanza a autoexigirnos siempre un poco más, por una amenaza en la mayor parte irreal, sin trascendencia, como es el miedo al fracaso. Incluso somos incapaces de aceptar en nuestra intimidad el reconocimiento y la admiración de los demás, y como consecuencia "saborear" nuestros merecidos "aplausos", porque siempre encontramos algún "pero".</p>
+        <p>Con el tiempo, esa humildad que te borra no solo te quita reconocimiento. Si llevas años preguntándote qué molestará menos, qué parecerá menos presuntuoso o qué esperan de ti, puede que un día no sepas contestar a algo más sencillo: ¿qué quiero yo? Lo que te importa se desdibuja cuando cada decisión se toma mirando la cara de los demás. Las direcciones que eliges para tu vida, eso que te importa aunque nadie lo vea, se llaman <strong>valores</strong>: no son <strong>metas</strong> que se tachan al cumplirlas, sino un rumbo.</p>
 
-        <p>Si consideramos constantemente que no tenemos que valorarnos, o sentirnos con satisfacción por nuestras acciones, reforzamos los aprendizajes de la infancia y adolescencia para no valorarnos de una manera consecuente. Sobre la base de esta manera de comportarnos está el aprendizaje de una <strong>autoestima dependiente</strong>, que siempre nos conduce a transitar en la vida, en nuestra cotidianidad, con una inseguridad en nosotros mismos, dudando constantemente, dependiendo de otras personas para que nos den su "plácet", su visto bueno.</p>
+        <p>La humildad que te borra se parece a una capa de invisibilidad: nadie te ataca, pero nadie sabe que estás ahí ni puede darte cariño; o a quien cuida de todos y se olvida de comer y de descansar. Suele ir con una voz crítica que no te pide hacerlo mejor, sino que no se te note, y todo lo nuevo pasa por el mismo filtro: si te felicitan, «fue suerte»; si te eligen, «no había nadie más».</p>
 
-        <h2>Notarlo ya es una buena noticia</h2>
+        <p>Aparece entonces un vacío difícil de explicar. Las cosas salen bien, te felicitan, cumples con todos… y no lo sientes tuyo. Y llega la incomprensión. Los demás no saben lo que te ilusiona, porque nunca lo dices; te ofrecen lo que no querías y se sorprenden cuando, después de años de «como tú veas», aparece un resentimiento que nadie vio venir. A veces quien no se entiende eres tú.</p>
 
-        <p>Si nuestra mente aprendió que para estar protegidos, apoyados y seguros tenemos que menospreciarnos a nosotros mismos o renunciar a reconocer nuestros propios logros y habilidades, y hemos automatizado esta manera de ser y estar en nuestro mundo, y <em>ahora lo notamos</em> y nos sentimos frustrados, insatisfechos e incluso resentidos, es una buena noticia.</p>
+        <div class="practice-block">
+            <p>Prueba algo pequeño esta semana. Ante una elección sin importancia —dónde cenar, qué película ver, qué tarea coger primero—, antes de preguntar a los demás, nota qué te apetece y dilo. No tienes que imponerlo; basta con que exista en la conversación. ¿Qué notas al decirlo? ¿Qué hacen los demás con lo que has dicho?</p>
+        </div>
 
-        <p>Estamos notando la falsa y excesiva humildad, tomando perspectiva en nuestro yo observador, en el cielo viendo cómo pasan los nubarrones. Hemos empezado a observar nuestros pensamientos y emociones sin identificarnos completamente con ellos, reconociendo que son solo una parte de nuestra historia y que, con toda seguridad, nuestra mente ha olvidado muchísimos episodios de éxito, porque está preparada para sobrevivir y se centra en recordar peligros y amenazas.</p>
+        <p><em>En la segunda parte pasaremos a responder: qué decir cuando te felicitan, cómo aceptar una oportunidad y qué hacer con la vergüenza que viene contigo.</em></p>
 
-        <p>Esto nos ayuda a reconocer que nuestros pensamientos de humildad excesiva sobre nosotros no son necesariamente la verdad absoluta. Que nuestra imagen no es rígida, que tiene muchas posibilidades, que la vida está más allá de nuestra mente y de nuestros pensamientos.</p>
-
-        <h2>Abrazar el monstruo y caminar con él</h2>
-
-        <p>Ahora podemos sentir que merece la pena intentar abrazar esta falsa humildad aprendida, nuestro monstruo, y darle la mano, llevarla en nuestro bolsillo, sin intentar eliminarla, ni cambiarla ni controlarla, mientras que comenzamos progresivamente, muy poco a poco, con flexibilidad, a expresar necesidades, deseos y opiniones en situaciones sociales —comenzando por las cotidianas—, de forma clara y firme —aunque nos suenen divergentes en el contexto—, con asertividad y sin esperar siempre la valoración de los demás, confiando en nosotros, en nuestras fortalezas, en nuestra capacidad de mejora con nuestras debilidades e imperfecciones, sin renunciar a nuestros valores, a lo que anhelamos, a nuestros derechos.</p>
-
-        <p>Conforme logremos permitirnos y abracemos todas nuestras experiencias internas —ya sean pensamientos, emociones o sensaciones físicas— que nos conducen a nuestra humildad incapacitante y limitante, sin intentar cambiarlas o controlarlas, nuestros errores nos harán creativos, nos despertarán, nos liberarán, aprenderemos de ellos.</p>
-
-        <p>Nuestros fracasos nos motivarán a continuar progresando, a experimentar distintos caminos, nos ayudarán a cambiar de perspectiva cuando sea necesario. Sentiremos nuestros tropiezos —porque son nuestros pies los que caminan—; nuestros traspiés nos ayudarán a ver el mundo desde otro punto de vista, nos abrirán a nuevas ideas y experiencias. Comprenderemos que somos únicos e irrepetibles, que no somos menos ni más que nadie, que podemos tomar riesgos.</p>
-
-        <blockquote>
-            <p>Caminar en la vida con errores y fracasos es lo habitual en todos nosotros. Reconocerlo con humildad no significa renunciar a nuestro valor personal, ni a tomar riesgos, sino que siempre podemos aprender en cualquier situación.</p>
-        </blockquote>
-
-        <h2>Nuestros éxitos como brújula, no como meta</h2>
-
-        <p>Observar nuestros errores con la perspectiva de la mejora, y entender nuestra mejora como nuestros pasos a la vida que queremos vivir, nos hace ser capaces de discriminar la utilidad y, en consecuencia, ser más receptivos a los comentarios y perspectivas de los demás, reconociendo que no tienen todas las respuestas ni todas las habilidades.</p>
-
-        <p>Hemos llegado a donde estamos con numerosos aciertos, con nuestras fortalezas y debilidades. Nuestra mente dirige a nuestra memoria para potenciar el recuerdo de aspectos negativos, difíciles y dolorosos de nuestra vida. Nosotros somos libres y suficientes para rememorar nuestros logros desde nuestra infancia.</p>
-
-        <p>Nuestros éxitos nos confirman que caminamos en la vida, que hemos progresado, que hemos mejorado, y que seguimos vivos y podemos explorar nuevas áreas de interés o aspirar a logros, nuevas oportunidades, desafíos y metas más ambiciosos conforme a nuestros valores —en lugar de actuar desde la necesidad de validación externa—. Estamos abiertos a nuestra creatividad, a momentos de fracasos, de tropezones, mirando a nuestro alrededor con respeto y deseo de que los que nos rodean sigan su camino y sus valores, que no tienen por qué ser los nuestros.</p>
-
-        <p>También estamos dispuestos a aprender y retroalimentarnos de los demás porque nosotros no tenemos todas las respuestas ni todas las habilidades, ni somos infalibles. Además, podemos enseñar a los que nos demanden ayuda y apoyo desde nuestra valía y nuestro potencial.</p>
-
-        <h2>Humildad, modestia y autoestima genuina: tres conceptos distintos</h2>
-
-        <p>Desde el punto de vista desarrollado en este apartado, psicológicamente la <strong>modestia</strong> no tiene una correlación directa con la <strong>humildad</strong>. La humildad es el reconocimiento de las propias limitaciones y debilidades, sin negar las fortalezas. Implica una actitud abierta hacia el aprendizaje y la mejora, y se asocia a la consideración hacia los demás. Proviene de una autoestima genuina sana, un orgullo constructivo y una visión propia, íntima y realista de uno mismo.</p>
-
-        <p>La modestia sincera —no la falsa modestia— es una manera de ser y estar en el mundo, una opción conductual de relación con los demás que hemos aprendido en nuestra infancia y adolescencia, que nos lleva a no ostentar nuestras propias cualidades, logros o posesiones.</p>
-
-        <p>Aunque estemos orgullosos —de forma positiva y constructiva— de cómo nos va en la vida, somos discretos. En ocasiones, nuestra modestia está influenciada por nuestra inseguridad en un momento de nuestra vida: no queremos sobresalir demasiado para no ser envidiados por los demás, para no ser atacados, o en algún momento para no hacer sufrir a los que queremos, pensando que van a sentirse mal comparándose con nosotros y con nuestros éxitos.</p>
-
-        <p class="article-signature" style="font-style:italic; color: var(--text-light); margin-top: 2.5rem;">José Javier</p>
+        <p class="article-signature">José Javier</p>
 
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="que-ocurre-en-cada-sesion.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
-            </a>
-            <a href="mi-orgullo-aprendido-la-danza-con-el-fuego.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">Mi orgullo aprendido, la danza con el fuego</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar</span>
+            <span class="series-transition-progress">Artículo 1 de 7</span>
+        </div>
+        <div class="series-transition-cards">
+        <a href="la-tirania-de-la-comparacion-social-7.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">«Lo mío es poca cosa»: ¿qué quiero hacer aunque alguien pueda juzgarme?</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="mi-humildad-barrera-autoestima-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">«Fue cosa de todos»: ¿cómo acepto una felicitación o una oportunidad sin sentir que estoy presumiendo?</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
 
@@ -1941,19 +1690,15 @@ body::after {
     <div class="share-bar">
         <span class="share-bar-label">Compartir</span>
         <div class="share-icons">
-            <!-- WhatsApp -->
             <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
-            <!-- Twitter/X -->
             <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Facebook -->
             <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- Copiar enlace -->
             <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </button>
@@ -1989,7 +1734,7 @@ body::after {
     <div class="article-cta">
         <div class="article-cta-box">
             <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
+            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
             <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
         </div>
     </div>
@@ -1997,19 +1742,19 @@ body::after {
     <!-- RELATED ARTICLES -->
     <section class="related">
         <div class="related-inner">
-            <h2>Sigue leyendo</h2>
+            <h2>Más artículos de la serie</h2>
             <div class="related-grid">
-                <a href="la-tirania-de-la-comparacion-social.html" class="related-card">
-                    <div class="related-card-category">Serie: «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera</div>
-                    <h3>«Siempre hay alguien con quien medirme»: ¿cómo uso la comparación como brújula y no como jaula?</h3>
+                <a href="mi-humildad-barrera-autoestima-2.html" class="related-card">
+                    <div class="related-card-category">Serie: Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar</div>
+                    <h3>«Fue cosa de todos»: ¿cómo acepto una felicitación o una oportunidad sin sentir que estoy presumiendo?</h3>
                 </a>
-                <a href="mi-orgullo-aprendido-la-danza-con-el-fuego.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>Mi orgullo aprendido, la danza con el fuego</h3>
+                <a href="mi-humildad-barrera-autoestima-3.html" class="related-card">
+                    <div class="related-card-category">Serie: Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar</div>
+                    <h3>«Eso ya lo sabía»: ¿por qué una corrección me sienta como un ataque?</h3>
                 </a>
-                <a href="la-clave-de-una-crianza-saludable.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
-                    <h3>La clave de una crianza saludable: el equilibrio compasivo entre dar y recibir</h3>
+                <a href="mi-humildad-barrera-autoestima-4.html" class="related-card">
+                    <div class="related-card-category">Serie: Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar</div>
+                    <h3>«Ya, pero…»: ¿por qué me cuesta tanto admitir que me he equivocado, aunque gane la discusión y me quede solo?</h3>
                 </a>
             </div>
         </div>
@@ -2030,7 +1775,6 @@ body::after {
         </div>
     </footer>
 
-    <!-- FLOATING WHATSAPP -->
     <!-- FLOATING INSTAGRAM -->
     <a href="https://www.instagram.com/jjaznarez.psicologo/" class="instagram-float" target="_blank" aria-label="Seguir en Instagram">
         <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
@@ -2301,6 +2045,13 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var article = document.querySelector('.article-body');
         if (!article || !('IntersectionObserver' in window)) return;
+        var isEN = document.documentElement.lang === 'en';
+        var i18n = {
+            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
+            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
+            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
+            bookmarkClose: isEN ? 'Close' : 'Cerrar'
+        };
         var slug = window.location.pathname;
         var storageKey = 'reading-pos-' + slug;
         var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -2332,10 +2083,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var banner = document.createElement('div');
             banner.className = 'reading-bookmark';
             banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
+            banner.setAttribute('aria-label', i18n.bookmarkAria);
+            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
+                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
+                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {

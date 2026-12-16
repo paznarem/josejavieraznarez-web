@@ -108,7 +108,7 @@ def collect_html_files() -> list[pathlib.Path]:
     files = []
     for directory in INCLUDE_DIRS:
         for html in sorted(directory.glob("*.html")):
-            if not is_excluded(html) and not is_noindex(html):
+            if not is_excluded(html) and not is_noindex(html) and not is_redirect(html):
                 files.append(html)
     return files
 
@@ -126,6 +126,11 @@ def canonical_of(path: pathlib.Path) -> str | None:
 
 def hreflangs_of(path: pathlib.Path) -> dict[str, str]:
     return dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', read_head(path)))
+
+
+def is_redirect(path: pathlib.Path) -> bool:
+    """Páginas que solo redirigen (meta refresh): su destino ya está en el sitemap."""
+    return re.search(r'<meta http-equiv="refresh"', read_head(path), re.I) is not None
 
 
 def is_noindex(path: pathlib.Path) -> bool:
