@@ -96,6 +96,18 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Unión empática | Empathic joining |
 | Distanciamiento unificado | Unified detachment |
 | Meditación contextual | Contextual meditation |
+| Humildad / orgullo / modestia | Humility / pride / modesty |
+| Contracomplacencia (seguimiento de reglas) | Counterpliance |
+| Polarización (pareja) | Polarization |
+| Acción opuesta | Opposite action |
+| Generalización | Generalization |
+| Refuerzo intermitente | Intermittent reinforcement |
+| Contingencia | Contingency |
+| Asertividad | Assertiveness |
+| Conductas narcisistas | Narcissistic behaviors (nunca 'narcissist' como etiqueta de la persona) |
+| Luz de gas | Gaslighting |
+| La humildad que te borra | The humility that erases you |
+| Autoanulación | Self-effacement |
 | Activación conductual contextual (BA) | Contextual Behavioral Activation (BA) |
 | Terapia integral de pareja (TIP/IBCT), en la nota final | Integrative Behavioral Couple Therapy (IBCT) |
 
@@ -150,6 +162,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | El sesgo de negatividad y la historia que nos contamos | Negativity bias and the story we tell ourselves |
 | La autoestima dependiente: cuando vivir se convierte en justificarse | Contingent self-esteem: when living turns into justifying yourself |
 | La autoestima genuina: dejar de convertir cada situación en un examen | Genuine self-esteem: no longer turning every situation into a test |
+| Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar | Neither less nor more than anyone: humility, modesty and pride to take your place |
 | «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera | "What will they think of me?": comparison and social judgment when what people will say becomes a barrier |
 
 ## No traducir nunca:

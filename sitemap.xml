@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/" />
@@ -310,7 +310,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html" />
@@ -389,7 +389,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/index.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/index.html" />
@@ -416,7 +416,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/la-autoestima-dependiente-una-conducta-aprendida-4.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-autoestima-dependiente-una-conducta-aprendida-4.html" />
@@ -425,7 +425,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/la-autoestima-dependiente-una-conducta-aprendida-5.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-autoestima-dependiente-una-conducta-aprendida-5.html" />
@@ -513,7 +513,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/la-tirania-de-la-comparacion-social.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-tirania-de-la-comparacion-social.html" />
@@ -535,18 +535,67 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html" />
   </url>
   <url>
+    <loc>https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-2.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-2.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-2.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-2.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-3.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-3.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-3.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-3.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-4.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-4.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-4.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-4.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-5.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-5.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-5.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-5.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-6.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-6.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-6.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-6.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-7.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-7.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-7.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-7.html" />
+  </url>
+  <url>
     <loc>https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html" />
-  </url>
-  <url>
-    <loc>https://josejavieraznarez.com/blog/mi-orgullo-aprendido-la-danza-con-el-fuego.html</loc>
-    <lastmod>2026-12-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-orgullo-aprendido-la-danza-con-el-fuego.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html" />
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera.html</loc>
@@ -557,7 +606,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/que-ocurre-en-cada-sesion.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/que-ocurre-en-cada-sesion.html" />
@@ -960,7 +1009,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html" />
@@ -1032,7 +1081,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/en/blog/index.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/index.html" />
@@ -1059,7 +1108,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/en/blog/la-autoestima-dependiente-una-conducta-aprendida-4.html</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-autoestima-dependiente-una-conducta-aprendida-4.html" />
@@ -1068,7 +1117,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/en/blog/la-autoestima-dependiente-una-conducta-aprendida-5.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-autoestima-dependiente-una-conducta-aprendida-5.html" />
@@ -1157,8 +1206,71 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/la-tirania-de-la-comparacion-social.html" />
   </url>
   <url>
+    <loc>https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-2.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-2.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-2.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-2.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-3.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-3.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-3.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-3.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-4.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-4.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-4.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-4.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-5.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-5.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-5.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-5.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-6.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-6.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-6.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-6.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-7.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-7.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima-7.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-7.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html" />
+  </url>
+  <url>
     <loc>https://josejavieraznarez.com/en/blog/que-ocurre-en-cada-sesion.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/que-ocurre-en-cada-sesion.html" />

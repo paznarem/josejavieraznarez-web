@@ -147,6 +147,18 @@ Relacionado con reificación pero distinto. Esencialismo es atribuir la conducta
 ### Rastreo, complacencia e intensificación (tracking, pliance, augmenting)
 Las tres maneras de seguir reglas. **Rastreo**: seguir una regla porque has comprobado lo que pasa. **Complacencia**: seguirla por la aprobación de otros (el «qué dirán» por dentro). **Intensificación**: reglas que no dicen qué hacer, sino que cambian cuánto pesa lo que está en juego. Se nombran con un ejemplo cotidiano cada una y el término inglés entre paréntesis (precedente 43).
 
+### Contracomplacencia (counterpliance)
+Hacer justo lo contrario de una regla para que no parezca que cedes: también ahí decide la regla, solo que al revés. Se nombra junto a la complacencia, con su término inglés entre paréntesis (precedente 50).
+
+### Polarización
+Proceso de pareja: el círculo en el que cada uno empuja al otro un poco más hacia su extremo («cuanto más decide uno, menos opina el otro»). Va con la unión empática y el distanciamiento unificado (precedente 50).
+
+### Acción opuesta
+Habilidad: hacer con el cuerpo lo contrario de lo que pide una emoción que no encaja con lo que ha pasado (mirar a la persona y no encoger los hombros al recibir un elogio). Se nombra cuando el texto la describe (precedente 50).
+
+### Generalización / refuerzo intermitente
+Términos conductuales que se nombran cuando el texto describe su mecanismo (precedente 33). **Generalización**: una respuesta aprendida ante una amenaza real salta también ante situaciones que solo se le parecen (la alarma que suena con una vela). **Refuerzo intermitente**: lo agradable llega solo a veces y sin saber cuándo (alternar halago y desprecio engancha). Precedente 50.
+
 ### Marcos de comparación
 Los marcos relacionales de mejor o peor, más o menos. Se nombran junto a los marcos relacionales cuando el texto describe la comparación (precedente 47).
 
