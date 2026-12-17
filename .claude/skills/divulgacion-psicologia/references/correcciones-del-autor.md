@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 57). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 58). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -306,3 +306,8 @@ Patrón reutilizable: en una serie, comprobar que cada «la parte anterior» se�
 ### 56. Avisos de seguridad y nombre de la serie (Nuestra procrastinación, 17-12-2026)
 Aceptado: la última línea de «Cuándo pedir ayuda» pasa a «Si en algún momento sientes que no puedes más o piensas en hacerte daño, llama al 024; si hay peligro inmediato, al 112.» (fórmula de la serie del sesgo de negatividad), y donde el texto habla de amenazas o violencia de alguien con quien convives se añade el 016, con la frase de la serie de la humildad. El nombre de la serie, que no lo llevaba, recibe subtítulo como las demás: «Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello».
 Patrón reutilizable: donde el texto remite a ayuda urgente, el 024 va junto al 112; si habla de violencia en la pareja o en casa, el 016. El nombre de una serie lleva subtítulo con la dirección del cambio.
+
+### 57. Un personaje no se llama como el autor (Nuestra procrastinación, 17-12-2026)
+Original del autor: «Javier llevaba tres semanas yendo a su clase de fotografía…». Pregunta: si hablaba de sí mismo. Respuesta: no; «si lo ves confuso, cámbialo a Juan u otro nombre». Versión corregida: «Andrés» (Juan ya era otra persona en la parte 7).
+Patrón reutilizable: un personaje de un ejemplo no lleva el nombre del autor (José Javier, Javier), para que no parezca que habla de sí mismo. Al elegir el nombre nuevo, comprobar que no lo lleva ya otra persona de la serie (precedente 51).
+
