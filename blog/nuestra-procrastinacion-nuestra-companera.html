@@ -19,18 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Nuestra procrastinación, nuestra compañera — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="La procrastinación no es un defecto de carácter, sino una respuesta aprendida al malestar. Descubre cómo la aceptación radical puede transformarla.">
-    <!-- Canonical -->
+    <title>«Lo dejo para mañana»: ¿por qué aplazo justo lo que más me importa? — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Primera parte de la serie sobre la procrastinación: por qué aplazamos justo lo que más nos importa y qué aprendimos a proteger al apartarnos.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera.html">
+    <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera.html">
+    <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera.html">
+    <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera.html">
 
-    <meta property="og:title" content="Nuestra procrastinación, nuestra compañera — José Javier Aznárez">
-    <meta property="og:description" content="La procrastinación no es un defecto de carácter, sino una respuesta aprendida al malestar. Descubre cómo la aceptación radical puede transformarla.">
+    <meta property="og:title" content="«Lo dejo para mañana»: ¿por qué aplazo justo lo que más me importa? — José Javier Aznárez">
+    <meta property="og:description" content="Primera parte de la serie sobre la procrastinación: por qué aplazamos justo lo que más nos importa y qué aprendimos a proteger al apartarnos.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://josejavieraznarez.com/og/blog/nuestra-procrastinacion-nuestra-companera.jpg">
-    <meta property="og:image:alt" content="Nuestra procrastinación, nuestra compañera">
+    <meta property="og:image:alt" content="«Lo dejo para mañana»: ¿por qué aplazo justo lo que más me importa?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -38,8 +40,12 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Nuestra procrastinación, nuestra compañera",
-      "description": "La procrastinación no es un defecto de carácter, sino una respuesta aprendida al malestar. Descubre cómo la aceptación radical puede transformarla.",
+      "headline": "«Lo dejo para mañana»: ¿por qué aplazo justo lo que más me importa?",
+      "description": "Primera parte de la serie sobre la procrastinación: por qué aplazamos justo lo que más nos importa y qué aprendimos a proteger al apartarnos.",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello"
+      },
       "author": {
         "@type": "Person",
         "name": "José Javier Aznárez Barrio",
@@ -61,7 +67,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
-        /* ==================== VARIABLES (same as landing) ==================== */
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -80,13 +86,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-        
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -110,158 +110,33 @@
         }
 
 
-        /* ==================== NAV (identical to landing) ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
+        .back-to-blog a:hover { color: var(--sage-dark); }
 
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-            padding: 4px;
-        }
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
 
-        .hamburger span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            border-radius: 2px;
-            transition: 0.3s;
-        }
-
-        /* ==================== ARTICLE HEADER ==================== */
-        .article-header {
-            padding-top: 5rem;
-            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
-            text-align: center;
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 4rem 2rem 3rem;
-        }
-
-        .article-category {
-            display: inline-block;
-            background: var(--sage);
-            color: var(--white);
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            padding: 0.35rem 1rem;
-            border-radius: 100px;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(2rem, 5vw, 3.2rem);
-            font-weight: 400;
-            line-height: 1.2;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-meta {
-            font-size: 0.9rem;
-            color: var(--sage);
-        }
-
-        .article-meta a {
-            color: var(--sage);
-            text-decoration: none;
-        }
-
-        .article-meta a:hover { text-decoration: underline; }
-
-        /* ==================== BACK LINK ==================== */
-        .back-to-blog {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem 0;
-        }
-
-        .back-to-blog a {
-            font-size: 0.85rem;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .back-to-blog a:hover { color: var(--sage); }
-
-        /* ==================== ARTICLE BODY ==================== */
         .article-body {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -278,124 +153,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
-
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.7rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.02em;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.25rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin: 2rem 0 0.8rem;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body blockquote {
-            border-left: 3px solid var(--sage);
-            margin: 2.5rem 0;
-            padding: 1rem 0 1rem 2rem;
-            font-family: 'Playfair Display', serif;
-            font-size: 1.2rem;
-            font-style: italic;
-            color: var(--sage-dark);
-            line-height: 1.6;
-        }
-
-        .article-body ul, .article-body ol {
-            margin: 1.2rem 0 1.6rem 1.5rem;
-            color: var(--text-secondary);
-        }
-
-        .article-body li {
-            font-size: 1.02rem;
-            line-height: 1.8;
-            color: #2C2C2C;
-            margin-bottom: 0.5rem;
-            font-weight: 400;
-        }
-
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
+        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
         .article-body strong { color: var(--text-primary); font-weight: 600; }
         .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
-        /* ==================== ARTICLE NAV ==================== */
-        .article-nav {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 2rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-
-        .article-nav-prev, .article-nav-next {
-            display: flex;
-            flex-direction: column;
-            gap: 0.3rem;
-            text-decoration: none;
-            max-width: 45%;
-            transition: opacity 0.3s;
-        }
-
-        .article-nav-prev:hover, .article-nav-next:hover { opacity: 0.7; }
-
-        .article-nav-next { text-align: right; margin-left: auto; }
-
-        .article-nav-label {
-            font-size: 0.78rem;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        .article-nav-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            color: var(--sage-dark);
-            line-height: 1.3;
-        }
-
-        /* ==================== CTA BOX ==================== */
-        .article-cta {
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 3rem 2rem 4rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -403,251 +175,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-bottom: 0.8rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            color: var(--text-secondary);
-            margin-bottom: 1.8rem;
-            max-width: 480px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            text-decoration: none;
-            padding: 0.8rem 1.8rem;
-            border-radius: 100px;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: transform 0.2s, box-shadow 0.2s;
-            box-shadow: 0 4px 15px rgba(37,211,102,0.3);
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 20px rgba(37,211,102,0.4);
-        }
-
-        /* ==================== RELATED ==================== */
-        .related {
-            background: var(--cream);
-            padding: 4rem 2rem;
-        }
-
-        .related-inner {
-            max-width: 900px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-bottom: 2rem;
-            text-align: center;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 12px;
-            padding: 1.5rem;
-            text-decoration: none;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .related-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
-        }
-
-        .related-card-category {
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.07em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.6rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            line-height: 1.4;
-        }
-
-        /* ==================== FOOTER ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.7);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            gap: 1.2rem;
-            text-align: center;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
-            color: var(--white);
-            font-weight: 400;
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .footer-links a {
-            color: rgba(255,255,255,0.6);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
-
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
+        .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
         .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .footer-legal {
-            font-size: 0.75rem;
-            max-width: 680px;
-            line-height: 1.6;
-            color: rgba(255,255,255,0.4);
-        }
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        /* ==================== FLOATING INSTAGRAM ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        /* ==================== FLOATING TIKTOK ==================== */
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
 
-        /* ==================== WHATSAPP FLOAT ==================== */
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            width: 56px;
-            height: 56px;
-            background: var(--whatsapp);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
-        .whatsapp-float svg {
-            width: 30px;
-            height: 30px;
-            fill: white;
-        }
-
-        /* ==================== RESPONSIVE ==================== */
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -657,9 +235,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -690,109 +269,111 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== ARTICLE SUBTITLE ==================== */
+        /* Subtítulo que va bajo el h1 del header */
+        .article-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 300;
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -804,7 +385,109 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .practice-block {
+            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
+            border: 1px solid rgba(107,127,94,0.18);
+            border-radius: 12px;
+            padding: 2rem 2.2rem;
+            margin: 2.5rem 0;
+        }
+        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+        .practice-block p:last-child { margin-bottom: 0; }
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1033,6 +716,52 @@
 
         body.dark-mode .scenario-block p {
             color: #c0bdb7;
+        }
+
+
+        /* ==================== DIALOG ==================== */
+        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
+        .dialog-block {
+            background: var(--cream);
+            border-left: 3px solid var(--sage-light);
+            border-radius: 0 10px 10px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
+        .dialog-block p:last-child { margin-bottom: 0; }
+
+        .dialog-m { color: var(--text-secondary); }
+        .dialog-jj { color: var(--sage-dark); }
+
+        .speaker {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-right: 0.4rem;
+        }
+        .dialog-m .speaker { color: var(--terracotta); }
+        .dialog-jj .speaker { color: var(--sage-dark); }
+
+        /* Línea de acotación (itálica tenue) dentro del diálogo */
+        .dialog-stage,
+        .dialog-line {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 0.93rem !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* Nota contextual dentro del diálogo */
+        .dialog-note {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            background: rgba(107,127,94,0.06);
+            border-radius: 6px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 0.8rem !important;
         }
 
         body.dark-mode .dialog-block {
@@ -1818,6 +1547,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/nuestra-procrastinacion-nuestra-companera.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -1833,9 +1563,24 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">Nuestra procrastinación, nuestra compañera</h1>
+            <span class="series-badge">Serie: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello · Artículo 1 de 8</span>
+            <div class="series-index">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. «Lo dejo para mañana»: ¿por qué aplazo justo lo que más me importa?</li>
+                    <li><a href="nuestra-procrastinacion-nuestra-companera-2.html">2. «Ya me pondré cuando esté mejor»: ¿qué me alivia al aplazar y qué me cuesta después?</a></li>
+                    <li><a href="nuestra-procrastinacion-nuestra-companera-3.html">3. «No paro en todo el día y no avanzo»: ¿por qué hay tantas formas de aplazar?</a></li>
+                    <li><a href="nuestra-procrastinacion-nuestra-companera-4.html">4. «No es pereza»: ¿y si lo que me hace aplazar las cosas no es falta de voluntad?</a></li>
+                    <li><a href="nuestra-procrastinacion-nuestra-companera-5.html">5. «Lo voy a hacer mal»: ¿cómo vuelvo a la tarea con el malestar a cuestas?</a></li>
+                    <li><a href="nuestra-procrastinacion-nuestra-companera-6.html">6. «Cuando tenga ganas, me pongo»: ¿cómo empiezo sin esperar a dejar de tener miedo?</a></li>
+                    <li><a href="nuestra-procrastinacion-nuestra-companera-7.html">7. «Ya se lo diré»: ¿por qué aplazo lo que implica a otros y cómo ayudo a quien lo deja todo para el último momento?</a></li>
+                    <li><a href="nuestra-procrastinacion-nuestra-companera-8.html">8. «¿Y si no lo logro?»: ¿cómo corro el maratón de mi vida con dudas, cansancio y rozaduras?</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">«Lo dejo para mañana»: ¿por qué aplazo justo lo que más me importa?</h1>
+            <p class="article-subtitle">Aplazar es una respuesta que todos tenemos, aprendida en su día para protegernos. Para cambiarla, empieza por entender qué te pasa en el momento en que te apartas.</p>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">5 min de lectura</span>
+                <span class="reading-time">17 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1843,71 +1588,155 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p>La procrastinación es una respuesta normal que todos tenemos, en algún momento, a la incomodidad. Más allá de ser un simple problema de gestión del tiempo, la procrastinación es una <strong>conducta de evitación aprendida</strong> a lo largo de nuestra vida para sobrevivir, un refugio al que hemos aprendido poco a poco a acudir para escapar de pensamientos, emociones y sentimientos negativos de inferioridad, de inseguridad, de vulnerabilidad, que nos generan malestar.</p>
+        <div class="infobox">
+            <div class="infobox-label">Antes de empezar</div>
 
-        <p>Con la procrastinación, que nos acecha silenciosamente en muchos momentos de nuestra vida cotidiana, escapamos para no hacer, no ser, no estar en un determinado contexto o hacemos, actuamos, obsesiva y compulsivamente para no hacer lo que podríamos hacer.</p>
+            <p>Si has abierto esto con algo aplazado encima, con la sensación de que deberías estar haciendo otra cosa, o habiendo cerrado ya esta página alguna vez: es el momento justo.</p>
 
-        <h2>El origen: nuestra autoestima dependiente</h2>
+            <p>No tienes que leer todo de una vez. No tienes que entender cada parte ni aplicar nada hoy.</p>
 
-        <p>En la base de la procrastinación encontramos nuestra <strong>autoestima dependiente, aprendida y contingente</strong> de la aprobación de los demás. Buscamos evitar el fracaso, la crítica y el juicio, postergando aquellas tareas que nos confrontan con nuestras inseguridades y nos hacen vulnerables, todo aquello que nos preocupa y nos amenaza.</p>
+            <p>Solo esto: si en algún momento algo de lo que lees te resulta familiar, quédate ahí. No para analizarlo. Para reconocerte. Una sola frase que suene verdadera ya es suficiente.</p>
 
-        <p>La procrastinación se convierte en nuestro mecanismo de defensa para protegernos del miedo y amenaza al fracaso. Nos permite mantener el control y evitar la posibilidad de fallar. Postergar las tareas nos aleja del riesgo de cometer errores y de no alcanzar la perfección que deseamos para que los demás nos consideren valiosos.</p>
+            <p>Quizá tengas pendiente algo muy concreto. Mientras lees, puedes tenerlo a mano: el mensaje, el documento, la fecha de aquella conversación. Te propongo volver a esa misma situación al final y ver si entiendes mejor qué la hace difícil y qué necesitas para retomarla.</p>
 
-        <blockquote>
-            Creemos que la procrastinación nos protege de la autocrítica y del juicio negativo de los demás. En realidad, solo nos anestesia temporalmente.
-        </blockquote>
+            <p>Lo que sigue no es una guía de productividad. Es una manera de entender qué ocurre de verdad cuando aplazas algo que te importa. Y a veces, entenderlo ya mueve algo.</p>
 
-        <p>Postergar las tareas nos crea una falsa sensación de alivio al evitar sentirnos incapaces o incompetentes ante la mirada juzgadora de los demás. Pero esta tranquilidad es temporal y tiene un coste muy alto.</p>
+        </div>
 
-        <h2>Las consecuencias a largo plazo</h2>
+        <p>Antes de llamarlo procrastinación, mira si hoy tenía sentido esperar. Si anoche cuidaste de alguien y apenas dormiste, descansar cambia las condiciones para trabajar. Si falta un dato, pedirlo ya es ocuparte de la tarea. Y si dijiste que sí a tres encargos incompatibles, quizá lo pendiente sea renegociar uno.</p>
 
-        <p>Si bien la procrastinación puede ofrecer una tranquilidad temporal, a largo plazo nos genera consecuencias negativas que no nos permiten vivir la vida que, en nuestro interior más íntimo y sincero sabemos, anhelamos vivir.</p>
+        <p>¿Y cuándo hablaríamos de procrastinar? Piensa en algo que te proponías hacer, que tenías un margen razonable para hacer y que fuiste dejando aun previendo que la demora podía perjudicarte. Puede sucederte una tarde. Si te ocurre a menudo, interesa averiguar en qué circunstancias se repite. A veces también necesitas aprender a calcular tiempos, ordenar prioridades o reservar un rato que de verdad esté disponible.</p>
 
-        <p>La acumulación de tareas pendientes aumenta el estrés y la ansiedad, así como nuestros sentimientos de culpa y vergüenza por no cumplir con nuestras responsabilidades. En la realidad del día a día nos supone la pérdida de oportunidades: postergar las tareas nos limita y nos impide alcanzar nuestras metas.</p>
+        <p>Hay otra experiencia distinta: tenías tiempo, sabías por dónde empezar y querías hacerlo. Abriste el documento, notaste vergüenza al imaginar quién lo leería y te pusiste a ordenar la mesa. Mientras ordenabas, la vergüenza aflojó. Al volver, el documento seguía en blanco y tenías media hora menos. A ese tipo de episodio vamos a acercarnos.</p>
 
-        <p>Y es la pescadilla que se muerde la cola, porque deteriora nuestra autoestima genuina y alimenta todavía más nuestra autoestima dependiente aprendida en nuestra infancia y adolescencia. En este momento, no son nuestros padres ni nuestros profesores los que nos guían. Somos nosotros los responsables de elegir y decidir, de actuar con nuestras propias manos y pies. La procrastinación reincidente y cotidiana erosiona la confianza en nuestras capacidades y nuestra autoestima genuina se diluye.</p>
+        <p>Ese alivio inmediato, aunque sea breve, merece que nos detengamos en él.</p>
 
-        <h2>La trampa de la evitación</h2>
+        <div class="scenario-block">
+            <p>Una mujer de cuarenta y tres años abre el ordenador para empezar un proyecto que le importa. Lleva semanas pensándolo. Lee el título del documento. En pocos segundos aparece la presión en el pecho, una tensión en la mandíbula, el corazón un poco más rápido. Y detrás, casi a la vez, las frases: «voy tarde», «si sale mal quedará claro que no soy suficientemente buena», «esto debería resultarme más fácil». Cierra el documento. Abre redes «cinco minutos». Dos horas después sigue sin empezar.</p>
+        </div>
 
-        <p>Para lidiar con la adversidad que presentan los pensamientos y sentimientos difíciles, muchas personas luchamos inconscientemente con ellos procrastinando para hacerlos desaparecer o simplemente tratando de evitarlos. Estas estrategias pueden tener algunos beneficios a corto plazo, aunque <strong>no suelen funcionar bien a largo plazo</strong>.</p>
+        <p>¿Qué cambió en esos segundos? Tal vez cerrar el proyecto le ahorró por un rato la posibilidad de hacerlo mal. Tal vez al abrirlo descubrió que faltaban instrucciones. Para saberlo habría que preguntarle qué encontró, qué hizo a continuación y si aquello le ayudó a volver.</p>
 
-        <p>Si priorizamos no actuar, no hacer lo que deseamos hacer, renunciar a lo que verdaderamente queremos, evitando nuestras historias personales, terminamos construyendo nuestras vidas en torno a no sentirnos mal, en lugar de vivir bien.</p>
+        <div class="emotional-block">
+            <p>Si algo de eso te ha sonado familiar, no hace falta seguir ahora. Puedes quedarte aquí un momento.</p>
+        </div>
 
-        <h2>La alternativa: aceptación radical</h2>
+        <h2>Nombrar una conducta no es comprenderla</h2>
 
-        <p>¡Tenemos una alternativa! La <strong>aceptación radical</strong> (desde la raíz). A través de ella, podemos aprender a reconocer y aceptar las emociones y pensamientos que nos llevan a procrastinar, sin juzgarlos ni intentar cambiarlos.</p>
+        <p>Empecemos por algo que se olvida con facilidad: aplazar es una respuesta humana a la incomodidad. Todos lo hemos hecho alguna vez, y casi siempre con algo que nos importaba. No es un defecto de unos pocos. Es una manera de responder que todos hemos aprendido y que algunas personas, en algunas épocas de su vida, llegan a usar casi para todo.</p>
 
-        <p>Las investigaciones han descubierto que adoptar una actitud de aceptación, de exposición mirando a nuestros deseos en lugar de procrastinar, puede ser una estrategia más eficaz. Debido a que las cosas que más nos importan a menudo son también las que causan más dolor, evitar el malestar también tiende a significar evitar aquellos aspectos de la vida que más nos importan.</p>
+        <p>Pocas experiencias generan hoy tanta culpa silenciosa como sentir que uno «no consigue ponerse en acción». Personas inteligentes, sensibles, responsables y comprometidas pasan semanas evitando tareas importantes mientras ven con desesperación cómo avanza el tiempo. Retrasan decisiones, dejan trabajos sin terminar, abren y cierran documentos durante horas, consumen contenido sobre productividad de forma compulsiva, elaboran planes, calendarios, listas, esquemas y sistemas de organización cada vez más sofisticados, y viven con la sensación constante de «debería estar haciendo algo».</p>
 
-        <p>Superar nuestra barrera de la procrastinación no se trata solo de gestionar el tiempo, sino de <strong>transformar la relación con nosotros mismos</strong>, con nuestra autoestima. Al dejar de lado la evitación y aceptar nuestras emociones, podemos construir una autoestima más sólida y resiliente, capaz de afrontar los desafíos de la vida sin necesidad de recurrir a la procrastinación.</p>
+        <p>A veces, de hecho, no parece que estén evitando. Parecen ocupadas. Piensan la tarea, la descomponen, la reorganizan, buscan el mejor momento, diseñan una secuencia, revisan prioridades, cambian de aplicación, empiezan otro método, vuelven a ordenar el escritorio, calculan cuánto tardarán, imaginan cómo deberían hacerlo bien.</p>
 
-        <h2>Aprender a aceptar actuando</h2>
+        <p>Y todo ese movimiento no las acerca realmente a la acción. Las mantiene en una zona intermedia: lo bastante cerca de la tarea como para sentir que no la han abandonado, pero lo bastante lejos como para no exponerse todavía al contacto directo con la dificultad, la incertidumbre, el juicio o la posibilidad de hacerlo de forma imperfecta.</p>
 
-        <p>Aprender a aceptar actuando, en lugar de procrastinar o huir, se mejora con la práctica. Si dedicamos progresivamente menos energía a controlar lo que pensamos y más a vivir el presente con amabilidad y consideración a nosotros mismos, tendremos más energía para invertir en vivir la vida que deseamos. Es normal que al principio nos cueste aceptar nuestras emociones y actuar.</p>
+        <p>A veces aplazar es no hacer. Otras veces es no estar, o no dejarse ver en un lugar donde alguien podría juzgarte. Y otras es justo lo contrario: hacer mucho, sin parar, casi a la desesperada, para no hacer lo único que de verdad pedía la situación.</p>
 
-        <blockquote>
-            Si podemos aceptar que la incomodidad es solo parte del cuadro de una vida bien vivida y que nosotros somos los pintores, podremos actuar de acuerdo con lo que realmente nos importa.
-        </blockquote>
+        <p>Desde fuera puede parecer desorganización. Desde dentro suele vivirse como preparación responsable. Y ahí está una de las trampas centrales de la procrastinación: el tiempo dedicado a planificar puede funcionar como una conducta de evitación altamente refinada. Produce alivio inmediato, reduce momentáneamente la ansiedad y ofrece una sensación provisional de control. Pero, si no desemboca en una acción concreta, observable y vinculada a lo importante, termina formando parte del mismo bucle que la persona intenta resolver.</p>
 
-        <p>Las historias personales negativas generalizadas del pasado pueden ser un obstáculo para vivir bien en el presente, especialmente si nos dejamos atrapar por la idea de que la historia necesita cambiar antes de que podamos empezar a vivir.</p>
+        <p>Muchas personas llegan al acompañamiento psicológico con una conclusión que parece clara: «soy un vago», «soy un procrastinador», «me falta disciplina», «nunca consigo funcionar como los demás».</p>
 
-        <p>¡Podemos empezar a vivir ahora mismo y llevar a nuestro monstruo de la autoestima dependiente a dar un paseo, a correr nuestra maratón, en lugar de intentar controlarlo o evitarlo!</p>
+        <p>Y ahí aparece un problema importante: ninguna de esas frases explica lo que está ocurriendo. Nombrar una conducta no es lo mismo que comprenderla. Decir que alguien no empieza una tarea «porque procrastina» es una explicación circular: la etiqueta ocupa el lugar de la pregunta. Lo mismo pasa con «pereza», que solemos usar como si describiera un defecto fijo de la persona, algo de su voluntad o su carácter. Pero esa explicación se rompe en cuanto miras la conducta de cerca.</p>
 
-        <p class="article-signature" style="font-style:italic; color: var(--text-light); margin-top: 2.5rem;">José Javier</p>
+        <p>La misma persona incapaz de empezar un informe puede pasarse cuatro horas seguidas investigando detalles secundarios de ese mismo informe. Puede evitar un correo durante semanas mientras piensa en él todos los días. Puede sentirse completamente bloqueada ante una tarea y sostener, a la vez, un esfuerzo enorme en otros rincones de su vida. La «pereza» no explica eso.</p>
+
+        <p>Porque aquí aparece una paradoja difícil de ignorar. No estamos hablando de personas que hayan olvidado la tarea. Estamos hablando de personas que conviven con ella. La llevan a la cama. La llevan a la ducha. La llevan de paseo. Piensan en ella. Se preocupan por ella. Se prometen empezar mañana. Y aun así no consiguen acercarse.</p>
+
+        <p>Entonces quizá la pregunta importante no sea por qué algunas personas no hacen ciertas tareas. Quizá la pregunta sea qué ocurre exactamente cuando intentan acercarse a ellas. Porque el punto decisivo no siempre está en la meta final, sino en ese primer tramo: el momento exacto en que la persona empieza a aproximarse, siente algo difícil y cambia de dirección.</p>
+
+        <h2>El cambio de pregunta</h2>
+
+        <div class="practice-block">
+            <p>Elige un día de esta semana. ¿Qué pasó justo antes de apartarte? ¿Qué hiciste en su lugar? ¿Qué ganaste en ese momento? ¿Qué encontraste al volver? Incluye los datos menos vistosos: la hora, las interrupciones, lo que sabías hacer y la ayuda que estaba disponible. Esas preguntas buscan para qué te sirvió apartarte. En psicología contextual, a ese «para qué» se le llama <strong>función</strong>, y a mirar así lo que pasó antes, lo que hiciste y lo que vino después, <strong>análisis funcional</strong>.</p>
+        </div>
+
+        <p>Mirarlo así significa algo importante: lo que haces al aplazar una tarea no te define. En ocasiones se ha ido formando un patrón de respuestas cada vez más rígidas: maneras de reaccionar al malestar que en su momento funcionaron y que el aprendizaje fue consolidando. Y el <strong>repertorio</strong> aprendido —las respuestas que tienes a mano cuando la situación aprieta— puede ampliarse. La <strong>flexibilidad psicológica</strong> no consiste en dejar de sentir miedo, duda o vergüenza, sino en desarrollar una capacidad cada vez mayor para responder de maneras más amplias, sensibles y útiles a lo que la situación pide.</p>
+
+        <p>Si procrastinar sirve para aliviar algo, entonces la pregunta ya no es por qué procrastinamos. La pregunta es qué estamos intentando proteger. Y ahí es donde las historias empiezan a divergir. Porque no todos tememos lo mismo cuando nos acercamos a una tarea importante. Por eso no todos nos detenemos en el mismo lugar del camino. Algunas personas se bloquean al empezar; otras, cuando tienen que entregar; otras, cuando alguien va a mirar lo que han hecho; otras, cuando la tarea deja de ser privada y se vuelve visible. Entender esas diferencias importa. Porque salir de la procrastinación no consiste en encontrar una técnica universal, sino en comprender qué está ocurriendo exactamente en el tramo del camino donde te has quedado detenido.</p>
+
+        <h2>Cuando aprendiste que entregar un trabajo era exponerte a un juicio</h2>
+
+        <p>Posponer así tiene una historia. Muchos aprendimos —en casa, en la escuela, con los amigos, con nuestra pareja, en nuestro trabajo, en nuestras aficiones deportivas o artísticas— a medir cuánto valemos por la aprobación de los demás. Cuando el valor propio depende de gustar, de acertar, de no fallar delante de nadie, las tareas que nos exponen a ser juzgados se vuelven amenazantes. Y entonces las apartamos.</p>
+
+        <p>Visto así, aplazar fue durante mucho tiempo algo más que perder el tiempo: un refugio. Una manera de evitar que aprendimos, a veces muy pronto, para sobrevivir a sentirnos inferiores, inseguros o vulnerables delante de otros. Si en tu casa o en tu clase equivocarte tenía un precio alto, no hacer todavía era una forma razonable de no pagarlo.</p>
+
+        <p>Esto se ve sobre todo cuando el rendimiento se ha vuelto la medida de quién eres. El niño que recibe afecto sobre todo cuando destaca. La adolescente cuyo reconocimiento depende de hacerlo todo perfecto. El joven que aprende que equivocarse trae vergüenza. La persona que solo se siente válida cuando produce. En esos contextos, actuar deja de ser solo actuar: cada acción te expone a un examen sobre tu propio valor. Y cuanto más depende tu valor de acertar, más peligrosa se vuelve la posibilidad de equivocarte. Muchas tareas quedan convertidas en amenazas. No físicas: relacionales, psicológicas.</p>
+
+        <p>A esa manera de valorarte según lo que otros aprueban la llamo <strong>autoestima dependiente</strong>, o <strong>contingente</strong>: tu valor queda pendiente de la nota, del gesto, del «muy bien». No es un rasgo con el que se nace. Se aprende, sobre todo en la infancia y en la adolescencia, y se mantiene porque durante un tiempo sirvió. <a href="la-autoestima-dependiente-una-conducta-aprendida.html">La serie sobre la autoestima dependiente</a> la mira más despacio.</p>
+
+        <p>Lo contrario de ese patrón no es sentirte bien contigo mismo todo el tiempo, ni encontrar una seguridad interior que no tambalee. A eso podríamos llamarle <strong>autoestima genuina</strong>: no una emoción estable ni una certeza sobre el propio valor, sino una manera distinta de relacionarse con uno mismo, menos organizada alrededor de la aprobación y el rendimiento, y más alrededor de poder actuar hacia lo que importa incluso cuando aparecen la duda, el miedo o la inseguridad. No porque desaparezcan, sino porque eres tú quien decide, con ellos presentes. También tiene <a href="de-una-autoestima-dependiente-a-una-autoestima-genuina.html">su propia serie</a> en esta web.</p>
+
+        <p>Pero mientras tanto, al posponer esas tareas intentamos protegernos del miedo a fracasar, a la crítica, al juicio. Tratamos de mantener el control y de alejar la posibilidad de equivocarnos: si no lo hago, todavía no he fallado. Dejar la tarea para después nos aleja del riesgo de cometer errores y de no alcanzar esa perfección con la que creemos que los demás nos considerarán valiosos. Funciona momentáneamente para reducir el contacto con pensamientos, emociones y sensaciones asociadas al fracaso, la evaluación, la incertidumbre o la posibilidad de equivocarse. Y cuanto más alivio inmediato produce ese alejamiento, más probable es que el patrón vuelva a aparecer la próxima vez. A organizar lo que haces para no sentir esos pensamientos y emociones se le llama <strong>evitación experiencial</strong>.</p>
+
+        <p>«Entregar» puede haberse quedado unido a «se van a reír». Años después, un botón que dice «enviar» basta para que recuerdes una corrección delante de toda la clase. Esas conexiones que aprendemos entre palabras, ideas y experiencias, y que hacen que una sola palabra traiga consigo todo un recuerdo, se llaman <strong>marcos relacionales</strong>. Mira también quién va a leerlo hoy. ¿Sigue habiendo burlas? ¿Es alguien con quien puedes pedir una revisión privada? Tu historia ayuda a entender el impulso; lo que ocurre ahora ayuda a decidir qué hacer. Y hoy ya no son tus padres ni tus profesores quienes te guían o te corrigen. Sin culpar a nadie de cómo aprendiste, elegir qué haces ahora te corresponde a ti, con tus propias manos y tus propios pies.</p>
+
+        <p>A veces lo que sostiene la espera hoy es algo más sencillo que su origen. Puede que empezaras posponiendo por miedo a la crítica y que ahora te frene el volumen de trabajo acumulado. En ese caso quizá te ayude más acordar una primera entrega parcial que seguir buscando cuándo empezó el miedo.</p>
+
+        <p>Me ayuda ponerle cara a todo esto. Imagina que esa manera de protegerte tiene forma de monstruo y viaja contigo desde hace años. Visto de lejos asusta: cuando le haces caso, te alejas de lo que quieres, llegas tarde, te avergüenzas. Visto de cerca, es la forma que tomó lo que aprendiste a hacer cuando equivocarte salía caro: apartarte a tiempo de un examen sobre tu valía, cuando todavía no tenías otras maneras de responder. En su momento te ayudó a sobrevivir. Hoy, en muchas situaciones, es una barrera. Ver las dos cosas a la vez le cambia la cara. No tienes que vencerlo: puedes comprender qué protegía y decidir tú, con él al lado, qué haces ahora. Volveremos a él.</p>
+
+        <h2>¿Y si lo aplazo precisamente porque me importa?</h2>
+
+        <p>Aquí está uno de los puntos centrales, y el más contraintuitivo. Solemos pensar que si alguien evita algo es porque no le importa lo suficiente. Psicológicamente ocurre justo lo contrario, muchas veces: aplazamos con especial fuerza aquello que valoramos de verdad, lo que toca nuestra identidad, lo que nos expone, lo que tiene consecuencias, lo que pone en juego una historia importante sobre nosotros mismos.</p>
+
+        <p>Por eso alguien puede pasarse meses evitando precisamente el proyecto que más desea hacer. No porque no quiera hacerlo, sino porque la tarea se ha cargado de un significado que la vuelve muy aversiva.</p>
+
+        <div class="infobox">
+            <p>Lo que más nos importa suele ser también lo que más duele cuando sale mal. Por eso, cuando organizamos los días para no sentir ese dolor, acabamos apartándonos también de lo que más nos importa.</p>
+        </div>
+
+        <div class="dialog-block">
+            <p class="dialog-m"><span class="speaker">C</span> De joven pintaba. Bastante en serio. Lo dejé cuando empecé a trabajar y nunca volví. Tengo los materiales en una caja desde hace doce años.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> ¿Has pensado en retomarlo?</p>
+            <p class="dialog-m"><span class="speaker">C</span> Muchas veces. Pero cada vez que me acerco a la caja me invade algo y lo dejo. No sé ni cómo llamarlo.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Cuando te acercas a la caja, ¿qué imaginas que pasaría si volvieras a pintar hoy?</p>
+            <p class="dialog-m"><span class="speaker">C</span> (larga pausa) Que habría perdido también eso. Que lo que creía que era mío resultaría que no era para tanto.</p>
+            <p class="dialog-jj"><span class="speaker">JJ</span> Mientras los materiales están guardados, conservas el recuerdo de cómo pintabas. ¿Qué te apetecería recuperar de aquellas tardes? Tal vez probar dos colores, aunque hoy no quieras terminar un cuadro ni enseñárselo a nadie.</p>
+        </div>
+
+        <h2>Cuando lo urgente siempre llega antes</h2>
+
+        <p>Si vaciaras la mochila de todo lo que pesa, caminarías ligero, pero llegarías sin nada de lo que querías llevar. Con lo importante suele ocurrir algo así: pesa porque importa. Eso no convierte cualquier inquietud en una prueba de que algo merece la pena ni de que toque hacerlo hoy. La inquietud es un dato más, y se lee junto a lo que valoras y a cómo estás.</p>
+
+        <p>Hay además una razón muy sencilla para que lo tuyo nunca encuentre hueco. Fíjate en qué compite por tu tarde. El correo, la gestión, el recado: se acaban hoy, dejan una satisfacción rápida, llevan una fecha que te ha puesto otro y no ponen en juego quién eres. Tu proyecto no se acaba en un día, da sus frutos mucho después, no te lo reclama nadie y sí dice algo de ti. Puesto así, no es raro que la tarde se la lleve lo urgente. No gana porque te importe más. Gana porque te devuelve algo antes y te arriesga menos.</p>
+
+        <p>Por eso suele servir más reservar un rato pequeño y fijo para lo tuyo que esperar a tener la agenda despejada. Media hora el martes, antes de abrir el correo, aunque los asuntos urgentes sigan esperando. El miércoles puedes mirar tres cosas: si diste el paso, cómo quedó la inquietud y si te acercó a lo que valoras.</p>
+
+        <div class="scenario-block">
+            <p>Tampoco lo aplazado es siempre una tarea. A sus diecisiete años, Alba prepara todo el repertorio del concurso menos la canción que de verdad quiere cantar. Mercedes tiene sesenta y seis; ha inscrito a sus nietos en natación, en inglés y en música, y el coro al que ella sueña con ir desde hace años sigue esperando. Y hay un hombre de cincuenta y dos que organiza cada cena de su cuadrilla mientras deja sin hacer la llamada al amigo con el que tiene algo pendiente. A veces lo que se queda para mañana es un paso hacia una vida que da miedo justamente porque nos importa.</p>
+        </div>
+
+        <h2>Cuándo pedir ayuda</h2>
+
+        <p>Aplazar de vez en cuando forma parte de la vida. Conviene pedir ayuda si llevas tiempo dejando para después cosas importantes y la culpa o la vergüenza ocupan buena parte de tus días, o si notas que organizas cada vez más tus días alrededor de lo que aplazas. Puedes empezar por tu centro de salud, donde valorarán también lo que esté pasando en tu cuerpo y en tu ánimo, y por un profesional de la psicología. En mi trabajo de acompañamiento psicológico miramos juntos dónde te detienes, qué protege ese gesto y qué pasos caben en tu vida.</p>
+
+        <p>Si en algún momento sientes que no puedes más o piensas en hacerte daño, llama al 024; si hay peligro inmediato, al 112.</p>
+
+        <h2>Lo que viene</h2>
+
+        <p>La próxima parte se acerca al momento de apartarte: qué alivio consigues, por qué se repite y qué cuenta va quedando pendiente.</p>
+
+        <p class="article-signature">José Javier</p>
 
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="que-ocurre-en-cada-sesion.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
-            </a>
-            <a href="la-tristeza-y-la-inactividad.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">La tristeza y la inactividad</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello</span>
+            <span class="series-transition-progress">Artículo 1 de 8</span>
+        </div>
+        <div class="series-transition-cards">
+        <a href="mi-humildad-barrera-autoestima-7.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">«Le debo mucho»: ¿cuándo es mejor alejarme de alguien a quien aprecio, y qué hago si mi primer intento sale mal?</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="nuestra-procrastinacion-nuestra-companera-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">«Ya me pondré cuando esté mejor»: ¿qué me alivia al aplazar y qué me cuesta después?</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
 
@@ -1915,19 +1744,15 @@ body::after {
     <div class="share-bar">
         <span class="share-bar-label">Compartir</span>
         <div class="share-icons">
-            <!-- WhatsApp -->
             <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
-            <!-- Twitter/X -->
             <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Facebook -->
             <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- Copiar enlace -->
             <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </button>
@@ -1963,7 +1788,7 @@ body::after {
     <div class="article-cta">
         <div class="article-cta-box">
             <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
+            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
             <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
         </div>
     </div>
@@ -1971,19 +1796,19 @@ body::after {
     <!-- RELATED ARTICLES -->
     <section class="related">
         <div class="related-inner">
-            <h2>Sigue leyendo</h2>
+            <h2>Más artículos de la serie</h2>
             <div class="related-grid">
-                <a href="mi-humildad-barrera-autoestima-3.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>«Eso ya lo sabía»: ¿por qué una corrección me sienta como un ataque?</h3>
+                <a href="nuestra-procrastinacion-nuestra-companera.html" class="related-card">
+                    <div class="related-card-category">Serie: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello</div>
+                    <h3>«Lo dejo para mañana»: ¿por qué aplazo justo lo que más me importa?</h3>
                 </a>
-                <a href="la-tristeza-y-la-inactividad.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>La tristeza y la inactividad</h3>
+                <a href="nuestra-procrastinacion-nuestra-companera-2.html" class="related-card">
+                    <div class="related-card-category">Serie: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello</div>
+                    <h3>«Ya me pondré cuando esté mejor»: ¿qué me alivia al aplazar y qué me cuesta después?</h3>
                 </a>
-                <a href="sin-traumas-1.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
-                    <h3>¿Una crianza sin traumas generacionales o una crianza sin transmisión rígida de patrones? (serie de 4)</h3>
+                <a href="nuestra-procrastinacion-nuestra-companera-3.html" class="related-card">
+                    <div class="related-card-category">Serie: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello</div>
+                    <h3>«No paro en todo el día y no avanzo»: ¿por qué hay tantas formas de aplazar?</h3>
                 </a>
             </div>
         </div>
@@ -2004,7 +1829,6 @@ body::after {
         </div>
     </footer>
 
-    <!-- FLOATING WHATSAPP -->
     <!-- FLOATING INSTAGRAM -->
     <a href="https://www.instagram.com/jjaznarez.psicologo/" class="instagram-float" target="_blank" aria-label="Seguir en Instagram">
         <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
@@ -2275,6 +2099,13 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var article = document.querySelector('.article-body');
         if (!article || !('IntersectionObserver' in window)) return;
+        var isEN = document.documentElement.lang === 'en';
+        var i18n = {
+            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
+            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
+            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
+            bookmarkClose: isEN ? 'Close' : 'Cerrar'
+        };
         var slug = window.location.pathname;
         var storageKey = 'reading-pos-' + slug;
         var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -2306,10 +2137,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var banner = document.createElement('div');
             banner.className = 'reading-bookmark';
             banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
+            banner.setAttribute('aria-label', i18n.bookmarkAria);
+            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
+                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
+                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {

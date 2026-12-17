@@ -112,7 +112,7 @@ Muy técnico pero conservable con buen anclaje. Ejemplo: *"un niño que nunca ha
 Se mantiene el nombre. El autor suele darlo por conocido y el ejemplo de Pavlov es suficiente anclaje si hace falta.
 
 ### Exposición (en sentido clínico)
-Se mantiene el nombre. Anclaje mínimo: *"exponerse de forma gradual a lo que la persona evita, para que la respuesta automática de alarma se vaya desactivando"*.
+Se mantiene el nombre. Si el texto describe acercarse poco a poco y por partes, se nombra como **exposición** gradual (precedente 52). Anclaje mínimo: *"exponerse de forma gradual a lo que la persona evita, para que la respuesta automática de alarma se vaya desactivando"*.
 
 ### Co-regulación
 Se mantiene. Anclaje: *"cuando un bebé llora, no puede calmarse solo. Se calma porque el adulto que lo sostiene le presta, momentáneamente, su propia calma: su respiración, su voz, su cuerpo regulado. Con el tiempo, el niño va aprendiendo a hacer eso por sí mismo. Pero primero lo aprende con otro. A ese aprendizaje lo llamamos co-regulación"*.
@@ -158,6 +158,21 @@ Habilidad: hacer con el cuerpo lo contrario de lo que pide una emoción que no e
 
 ### Generalización / refuerzo intermitente
 Términos conductuales que se nombran cuando el texto describe su mecanismo (precedente 33). **Generalización**: una respuesta aprendida ante una amenaza real salta también ante situaciones que solo se le parecen (la alarma que suena con una vela). **Refuerzo intermitente**: lo agradable llega solo a veces y sin saber cuándo (alternar halago y desprecio engancha). Precedente 50.
+
+### Análisis funcional
+Mirar lo que pasó antes, lo que la persona hizo y lo que vino después para averiguar para qué le sirve esa conducta. Se nombra junto a la **función** cuando el texto propone ese ejercicio (precedente 52). Formulación aprobada: *«a ese “para qué” se le llama función, y a mirar así lo que pasó antes, lo que hiciste y lo que vino después, análisis funcional»*.
+
+### Función ejecutiva
+No confundir con la **función** de una conducta. Son las habilidades con las que se empieza, se organiza y se sostiene una tarea; se ancla así la primera vez (precedente 52).
+
+### Activación conductual / agrado y dominio
+**Activación conductual**: actuar primero, en pasos pequeños, sin esperar a que llegue el ánimo. **Registro de agrado y dominio**: anotar cuánto se disfruta lo que se hace y cuánto se siente que se puede con ello. Se nombran en el cuerpo como proceso y técnica, aunque la activación conductual contextual (BA) esté también en la nota final (precedente 53).
+
+### Conducta clínicamente relevante
+Cuando el patrón del que se habla aparece en la propia conversación con el terapeuta y se puede notar y ensayar otra respuesta ahí mismo. Se nombra cuando un diálogo lo muestra (precedente 52).
+
+### Moldeamiento
+Reconocer cada paso que se acerca a lo que la persona todavía no hace sola. Se nombra cuando el texto lo describe, sobre todo en crianza (precedente 52).
 
 ### Marcos de comparación
 Los marcos relacionales de mejor o peor, más o menos. Se nombran junto a los marcos relacionales cuando el texto describe la comparación (precedente 47).
