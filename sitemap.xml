@@ -29,7 +29,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/" />
@@ -382,7 +382,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/index.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/index.html" />
@@ -445,7 +445,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/la-metafora-del-rosal.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-metafora-del-rosal.html" />
@@ -515,14 +515,14 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad.html" />
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html" />
@@ -574,7 +574,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-7.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima-7.html" />
@@ -655,7 +655,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera.html" />
@@ -664,7 +664,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/que-ocurre-en-cada-sesion.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/que-ocurre-en-cada-sesion.html" />
@@ -673,7 +673,7 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/sanar-la-traicion.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/sanar-la-traicion.html" />
@@ -1325,6 +1325,78 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-humildad-barrera-autoestima.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-humildad-barrera-autoestima.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-2.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-2.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-2.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-2.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-3.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-3.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-3.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-3.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-4.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-4.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-4.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-4.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-5.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-5.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-5.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-5.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-6.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-6.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-6.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-6.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-7.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-7.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-7.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-7.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-8.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-8.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera-8.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera-8.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/nuestra-procrastinacion-nuestra-companera.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/nuestra-procrastinacion-nuestra-companera.html" />
   </url>
   <url>
     <loc>https://josejavieraznarez.com/en/blog/que-ocurre-en-cada-sesion.html</loc>

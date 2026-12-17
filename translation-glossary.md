@@ -110,6 +110,16 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Autoanulación | Self-effacement |
 | Activación conductual contextual (BA) | Contextual Behavioral Activation (BA) |
 | Terapia integral de pareja (TIP/IBCT), en la nota final | Integrative Behavioral Couple Therapy (IBCT) |
+| Función ejecutiva | Executive function |
+| Nomotético / idiográfico | Nomothetic / idiographic |
+| Disposición (aceptación) | Willingness |
+| Activación conductual (proceso, en el cuerpo) | Behavioral activation |
+| Registro de agrado y dominio | Pleasure and mastery record |
+| Conducta clínicamente relevante | Clinically relevant behavior |
+| Moldeamiento | Shaping |
+| Pérdida del presente (etiqueta del autor) | Loss of the present |
+| Inacción (etiqueta del autor) | Inaction |
+| Procrastinar / aplazar | Procrastinate / put off |
 
 ## Términos de la web:
 
@@ -163,6 +173,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | La autoestima dependiente: cuando vivir se convierte en justificarse | Contingent self-esteem: when living turns into justifying yourself |
 | La autoestima genuina: dejar de convertir cada situación en un examen | Genuine self-esteem: no longer turning every situation into a test |
 | Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar | Neither less nor more than anyone: humility, modesty and pride to take your place |
+| Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello | Our procrastination, our companion: why you put off what matters to you and how to come back to it |
 | «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera | "What will they think of me?": comparison and social judgment when what people will say becomes a barrier |
 
 ## No traducir nunca:
