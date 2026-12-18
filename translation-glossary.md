@@ -120,6 +120,25 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Pérdida del presente (etiqueta del autor) | Loss of the present |
 | Inacción (etiqueta del autor) | Inaction |
 | Procrastinar / aplazar | Procrastinate / put off |
+| Pena / tristeza / malestar (distintos) | Sorrow / sadness / distress |
+| Desgana (falta de ganas) | Listlessness |
+| Ganas (de hacer algo) | Motivation / "feel like it" |
+| Ocasiones (de hacer, de estar con otros) | Chances |
+| Oleada (de tristeza) | Wave (of sadness) |
+| Botiquín (de primeros auxilios) | First-aid kit |
+| Habituación | Habituation |
+| Extinción | Extinction |
+| Hiperreflexividad | Hyperreflexivity |
+| Dignidad | Dignity |
+| Acompañar (a alguien) | Support (someone) |
+| Relevo (que se hace cargo) | Someone to take over |
+| Gestoría | Accounting and paperwork firm |
+| Matrona | Midwife |
+| Sofocos (menopausia) | Hot flashes |
+| Opositor/a | Civil-service exam candidate |
+| Prejubilado | In early retirement |
+| Encargado de obra | Construction site foreman |
+| Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
 ## Términos de la web:
 
@@ -175,6 +194,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar | Neither less nor more than anyone: humility, modesty and pride to take your place |
 | Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello | Our procrastination, our companion: why you put off what matters to you and how to come back to it |
 | «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera | "What will they think of me?": comparison and social judgment when what people will say becomes a barrier |
+| Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida | Lately everything is hard: sadness, distress, tiredness, listlessness and small steps to take part in your life again |
+| Botiquín para una oleada de tristeza: qué hacer cuando la tristeza te desborda | First-aid kit for a wave of sadness: what to do when sadness overwhelms you |
 
 ## No traducir nunca:
 

@@ -311,3 +311,31 @@ Patrón reutilizable: donde el texto remite a ayuda urgente, el 024 va junto al 
 Original del autor: «Javier llevaba tres semanas yendo a su clase de fotografía…». Pregunta: si hablaba de sí mismo. Respuesta: no; «si lo ves confuso, cámbialo a Juan u otro nombre». Versión corregida: «Andrés» (Juan ya era otra persona en la parte 7).
 Patrón reutilizable: un personaje de un ejemplo no lleva el nombre del autor (José Javier, Javier), para que no parezca que habla de sí mismo. Al elegir el nombre nuevo, comprobar que no lo lleva ya otra persona de la serie (precedente 51).
 
+
+### 58. Botiquín sin términos técnicos; los avisos de seguridad sí (Tristeza, 18-12-2026)
+Propuesta del adaptador: nombrar procesos también en el botiquín (condicionamiento, polarización…). Corrección del autor: el botiquín, que se lee en los minutos de una oleada, va sin términos; se quitan los cambios que los nombraban (46 a 50, 52, 53, 55, 56, 57 y 61), y del 51 queda solo el arreglo de «cosas»: «Así aprendemos: un olor, una canción o un lugar quedan unidos a lo que vivimos sin que nadie nos lo enseñe.» Los avisos de seguridad (024, 112, 016, ANAR) se quedan.
+Patrón reutilizable: los textos pensados para el momento de crisis (botiquín, tarjetas de consulta inmediata) no llevan términos técnicos, solo lenguaje llano; el aparato técnico va en la serie larga, y lo que el botiquín no puede nombrar se lleva allí.
+
+### 59. Nota final y enlaces de una serie de crisis con tarjeta (Tristeza, 18-12-2026)
+Decisión del autor: la nota final de los modelos del botiquín va al final de la parte 3 (la última lectura) y la tarjeta queda limpia, sin nota. «¿Te está pasando ahora? Abrir la tarjeta» sigue al principio de las partes 1 a 3, y el botiquín se enlaza desde las partes 1 y 14 de la otra serie.
+Patrón reutilizable: si una serie termina en una tarjeta de consulta rápida, la nota final va en la última lectura, no en la tarjeta (precedente 20); la tarjeta se alcanza desde el principio de cada lectura y la serie larga remite al botiquín.
+
+### 60. Términos conductuales: siempre con el matiz contextual, en lenguaje llano (Tristeza, 18-12-2026)
+Comentario del autor sobre las propuestas de habituación, extinción, generalización y repertorio: que lleven el matiz contextual (el sitio, las personas, las palabras), en lenguaje muy llano. Ejemplos aceptados: «No depende solo de lo que haces, sino de dónde, con quién y de cómo lo nombras»; «Lo que se apaga no es tu manera de ser, sino lo que haces en un sitio concreto»; «Con las palabras llega aún más lejos: basta llamar “reunión” a un plan nuevo para que cargue con lo que pasó en la otra».
+Patrón reutilizable (norma, «guárdalo como norma»): los términos conductuales (habituación, extinción, generalización, repertorio, condicionamiento, reglas) llevan siempre el matiz contextual, para que no parezcan de la TCC. Pasa a la regla de `SKILL.md` (A).
+
+### 61. Los ejemplos van con el tema de la serie: tristeza, vacío, desgana, cansancio (Tristeza, 18-12-2026)
+Los comentarios del autor a los cambios 7 y 9 hablaban de respuestas al miedo; el adaptador los llevó a la tristeza y preguntó. Respuesta del autor: los ejemplos van con la tristeza, el vacío, la desgana y el cansancio (el miedo será otro artículo). Versión: «Cuando estás triste, sin ganas o agotado, la atención tiende a volver a lo que falta o a lo que pesa, y eso es algo que haces, no algo que eres.»
+Patrón reutilizable: los ejemplos de un proceso van con la emoción o el problema de la serie; si el texto del autor habla de otro (miedo en una serie de tristeza), se pregunta antes de mantenerlo.
+
+### 62. «Gastar» y «pagar» solo en su sentido cotidiano (Tristeza, 18-12-2026)
+Propuesta del adaptador: «llega ya gastado» (habituación, cambio 5) y «pagado» (cambio 30). Corrección del autor: «Gastado, pagado son símiles muy forzados». Versiones: «…y si lo llamas “lo de siempre”, ya no esperas nada de él»; la reciprocidad sin lenguaje de cuentas («no hace falta devolver cada favor enseguida»).
+Patrón reutilizable: no se usan verbos de dinero (gastar, pagar, cobrar, invertir) como metáfora de un proceso psicológico; se dicen en su sentido cotidiano o se reformula.
+
+### 63. Dignidad: definida, y con lo que la menoscaba (Tristeza, 18-12-2026)
+Primera versión del adaptador: «tu dignidad, que no depende de cómo estés ni del nombre que le pongan a lo que te pasa». Versión aceptada, con la definición y lo que la menoscaba: «tu **dignidad**, el valor que tienes por ser persona y el respeto que mereces sin tener que ganártelo. […] No desaparece, pero se ve menguada cuando la tristeza, la desgana, el vacío o el cansancio te llevan a dejarla a un lado: dejar de cuidarte, aceptar un trato que no aceptarías para nadie a quien quieres, hablarte con desprecio o callar lo que necesitas para no molestar.»
+Patrón reutilizable: al nombrar la dignidad se define y se muestran sus formas de olvidarla, con las emociones de la serie.
+
+### 64. Reciprocidad, polarización y unión empática en una serie de tristeza (Tristeza, 18-12-2026)
+Reciprocidad: «cuidar y dejarte cuidar en las dos direcciones […] no hace falta devolver cada favor enseguida; lo que importa es que los dos podáis pedir, ofrecer y también decir que no», unida a la asertividad de la parte anterior. Polarización: «A menudo hay tristeza por debajo: la de pensar que puedes perder el vínculo con tu pareja y con todo lo que lo rodea […], y la de cuando esa pérdida llega de verdad»; lo que afloja el círculo es mostrar lo que hay debajo (unión empática) sin dejar de cuidar tu sitio.
+Patrón reutilizable: la emoción «por debajo» de la polarización es la de la serie (miedo en una serie de ansiedad, tristeza en una de tristeza); la reciprocidad se une a la asertividad, que la cuida en cada conversación.

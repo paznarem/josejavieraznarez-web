@@ -19,18 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>La tristeza y la inactividad — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="La tristeza y la inactividad pueden convertirse en barreras para vivir plenamente. Descubre cómo ACT y la Activación Conductual te ayudan a avanzar.">
-    <!-- Canonical -->
+    <title>«Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio? — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Primera parte de la serie sobre la tristeza que se queda: cuándo deja de ser una señal con sentido y empieza a estrechar tu vida, y una primera respuesta pequeña para hoy.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad.html">
+    <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad.html">
+    <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/la-tristeza-y-la-inactividad.html">
+    <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad.html">
 
-    <meta property="og:title" content="La tristeza y la inactividad — José Javier Aznárez">
-    <meta property="og:description" content="La tristeza y la inactividad pueden convertirse en barreras para vivir plenamente. Descubre cómo ACT y la Activación Conductual te ayudan a avanzar.">
+    <meta property="og:title" content="«Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio? — José Javier Aznárez">
+    <meta property="og:description" content="Primera parte de la serie sobre la tristeza que se queda: cuándo deja de ser una señal con sentido y empieza a estrechar tu vida, y una primera respuesta pequeña para hoy.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://josejavieraznarez.com/og/blog/la-tristeza-y-la-inactividad.jpg">
-    <meta property="og:image:alt" content="La tristeza y la inactividad">
+    <meta property="og:image:alt" content="«Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -38,8 +40,12 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "La tristeza y la inactividad",
-      "description": "La tristeza y la inactividad pueden convertirse en barreras para vivir plenamente. Descubre cómo ACT y la Activación Conductual te ayudan a avanzar.",
+      "headline": "«Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio?",
+      "description": "Primera parte de la serie sobre la tristeza que se queda: cuándo deja de ser una señal con sentido y empieza a estrechar tu vida, y una primera respuesta pequeña para hoy.",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida"
+      },
       "author": {
         "@type": "Person",
         "name": "José Javier Aznárez Barrio",
@@ -61,7 +67,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
-        /* ==================== VARIABLES (same as landing) ==================== */
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -80,13 +86,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-        
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -110,154 +110,33 @@
         }
 
 
-        /* ==================== NAV (identical to landing) ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
+        .back-to-blog a:hover { color: var(--sage-dark); }
 
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-            padding: 4px;
-        }
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
 
-        .hamburger span {
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            border-radius: 2px;
-            transition: all 0.3s;
-        }
-
-        /* ==================== ARTICLE HEADER ==================== */
-        .article-header {
-            padding: 8rem 2rem 4rem;
-            background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%);
-            border-bottom: 1px solid var(--cream-dark);
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .article-category {
-            display: inline-block;
-            font-size: 0.78rem;
-            font-weight: 500;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--sage);
-            background: rgba(107, 127, 94, 0.1);
-            padding: 0.3rem 0.9rem;
-            border-radius: 100px;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(2rem, 5vw, 3rem);
-            font-weight: 400;
-            line-height: 1.2;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: 1.2rem;
-        }
-
-        .article-meta {
-            font-size: 0.9rem;
-            color: var(--sage);
-        }
-
-        .article-meta a {
-            color: var(--sage);
-            text-decoration: none;
-        }
-
-        /* ==================== BACK LINK ==================== */
-        .back-to-blog {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem 0;
-        }
-
-        .back-to-blog a {
-            font-size: 0.85rem;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .back-to-blog a:hover { color: var(--sage); }
-
-        /* ==================== ARTICLE BODY ==================== */
         .article-body {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -274,125 +153,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
-
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.02em;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.25rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin: 2rem 0 0.8rem;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body blockquote {
-            border-left: 3px solid var(--warm);
-            padding: 1rem 1.5rem;
-            margin: 2rem 0;
-            background: var(--cream);
-            border-radius: 0 8px 8px 0;
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-size: 1.1rem;
-            color: var(--text-primary);
-        }
-
-        .article-body ul, .article-body ol {
-            padding-left: 1.5rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-body li {
-            font-size: 1.02rem;
-            line-height: 1.8;
-            color: #2C2C2C;
-            margin-bottom: 0.5rem;
-            font-weight: 400;
-        }
-
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
+        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
         .article-body strong { color: var(--text-primary); font-weight: 600; }
         .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
-        /* ==================== ARTICLE NAVIGATION ==================== */
-        .article-nav {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-
-        .article-nav-prev, .article-nav-next {
-            display: flex;
-            flex-direction: column;
-            gap: 0.3rem;
-            text-decoration: none;
-            max-width: 45%;
-        }
-
-        .article-nav-next { text-align: right; margin-left: auto; }
-
-        .article-nav-label {
-            font-size: 0.78rem;
-            text-transform: uppercase;
-            letter-spacing: 0.06em;
-            color: var(--sage);
-        }
-
-        .article-nav-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            color: var(--sage-dark);
-            transition: color 0.3s;
-        }
-
-        .article-nav-prev:hover .article-nav-title,
-        .article-nav-next:hover .article-nav-title { color: var(--sage); }
-
-        /* ==================== CTA BOX ==================== */
-        .article-cta {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2rem 5rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -400,249 +175,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            margin-bottom: 0.8rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            font-size: 0.95rem;
-            opacity: 0.85;
-            margin-bottom: 1.5rem;
-            line-height: 1.6;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            text-decoration: none;
-            padding: 0.75rem 1.8rem;
-            border-radius: 100px;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: transform 0.2s, box-shadow 0.2s;
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(37,211,102,0.35);
-        }
-
-        /* ==================== RELATED ARTICLES ==================== */
-        .related {
-            background: var(--cream);
-            padding: 5rem 2rem;
-        }
-
-        .related-inner {
-            max-width: 1000px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.8rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-bottom: 2.5rem;
-            letter-spacing: -0.02em;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 12px;
-            padding: 1.8rem;
-            text-decoration: none;
-            transition: transform 0.3s, box-shadow 0.3s;
-            border: 1px solid transparent;
-        }
-
-        .related-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.08);
-            border-color: var(--cream-dark);
-        }
-
-        .related-card-category {
-            font-size: 0.75rem;
-            font-weight: 500;
-            text-transform: uppercase;
-            letter-spacing: 0.07em;
-            color: var(--sage);
-            margin-bottom: 0.8rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.05rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            line-height: 1.4;
-        }
-
-        /* ==================== FOOTER ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.7);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1000px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 1.2rem;
-            align-items: center;
-            text-align: center;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
-            color: var(--white);
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 2rem;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .footer-links a {
-            color: rgba(255,255,255,0.6);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
-
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
+        .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
         .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .footer-legal {
-            font-size: 0.78rem;
-            line-height: 1.6;
-            max-width: 700px;
-            opacity: 0.55;
-        }
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        /* ==================== FLOATING WHATSAPP ==================== */
-        /* ==================== FLOATING INSTAGRAM ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        /* ==================== FLOATING TIKTOK ==================== */
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
 
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            width: 56px;
-            height: 56px;
-            background: var(--whatsapp);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
-        .whatsapp-float svg {
-            width: 30px;
-            height: 30px;
-            fill: white;
-        }
-
-        /* ==================== RESPONSIVE ==================== */
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -652,9 +235,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -685,109 +269,113 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== ARTICLE SUBTITLE ==================== */
+        /* Subtítulo que va bajo el h1 del header */
+        .article-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 300;
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index:target .series-index-list { display: block; }
+        .series-index:target .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -799,7 +387,109 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .practice-block {
+            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
+            border: 1px solid rgba(107,127,94,0.18);
+            border-radius: 12px;
+            padding: 2rem 2.2rem;
+            margin: 2.5rem 0;
+        }
+        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+        .practice-block p:last-child { margin-bottom: 0; }
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1028,6 +718,52 @@
 
         body.dark-mode .scenario-block p {
             color: #c0bdb7;
+        }
+
+
+        /* ==================== DIALOG ==================== */
+        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
+        .dialog-block {
+            background: var(--cream);
+            border-left: 3px solid var(--sage-light);
+            border-radius: 0 10px 10px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
+        .dialog-block p:last-child { margin-bottom: 0; }
+
+        .dialog-m { color: var(--text-secondary); }
+        .dialog-jj { color: var(--sage-dark); }
+
+        .speaker {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-right: 0.4rem;
+        }
+        .dialog-m .speaker { color: var(--terracotta); }
+        .dialog-jj .speaker { color: var(--sage-dark); }
+
+        /* Línea de acotación (itálica tenue) dentro del diálogo */
+        .dialog-stage,
+        .dialog-line {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 0.93rem !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* Nota contextual dentro del diálogo */
+        .dialog-note {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            background: rgba(107,127,94,0.06);
+            border-radius: 6px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 0.8rem !important;
         }
 
         body.dark-mode .dialog-block {
@@ -1813,6 +1549,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/la-tristeza-y-la-inactividad.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -1828,9 +1565,30 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">La tristeza y la inactividad</h1>
+            <span class="series-badge">Serie: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida · Artículo 1 de 14</span>
+            <div class="series-index" id="indice-serie">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. «Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio?</li>
+                    <li><a href="la-tristeza-y-la-inactividad-2.html">2. «Estoy mal, pero no sé qué me pasa»: ¿qué cambia cuando miras por separado la pena, las ganas y el disfrute?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-3.html">3. «Cumplo con todo, pero por dentro estoy vacío»: ¿qué se ha ido quedando fuera de mis días?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-4.html">4. «Antes lo hacía sin pensar y ahora me cuesta»: ¿cómo se va estrechando la vida cuando la tristeza se queda?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-5.html">5. «Cancelo, me quedo en el sofá y ya no propongo nada»: ¿cómo dejo de perder ocasiones sin obligarme a todo?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-6.html">6. «Para qué, si yo soy así»: ¿qué hago con lo que me digo cuando estoy triste?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-7.html">7. «No quiero que me vean así»: ¿cómo dejo que me acompañen sin tener que explicarlo todo?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-8.html">8. «Cuando me apetezca, vuelvo»: ¿cómo empiezo si las ganas no llegan?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-9.html">9. «Me apunto a todo, no disfruto nada y, si voy, vuelvo peor»: ¿cómo vuelvo a tener ocasiones a mi medida?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-10.html">10. «Duermo mal, hay horas en que no puedo y ya tomo medicación»: ¿qué hago con el cuerpo, la hora y la medicación?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-11.html">11. «Quiero estar con los míos, pero me aparto»: ¿cómo recupero sitio con mis amigos, mi pareja y mis hijos?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-12.html">12. «Debería estar bien y no lo estoy»: ¿cómo pido compañía después de un bebé, en la edad mayor o cuando no tengo con quién hablar?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-13.html">13. «Tengo miedo de volver atrás»: ¿cómo sostengo lo que he recuperado y noto a tiempo que vuelve a costarme?</a></li>
+                    <li><a href="la-tristeza-y-la-inactividad-14.html">14. «Esto ya me supera»: ¿cómo pido ayuda, y qué hago mientras sigo con pocas ganas?</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">«Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio?</h1>
+            <p class="article-subtitle">Cuando cada retirada comprensible deja un poco menos de vida</p>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">3 min de lectura</span>
+                <span class="reading-time">14 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1838,59 +1596,105 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p>La tristeza y la inactividad, en algunas ocasiones, son una barrera para vivir la vida que deseamos. Son experiencias habituales y comunes en contextos de inseguridad, vulnerabilidad y desapego, que pueden convertirse, progresivamente y sin darnos cuenta, en obstáculos para alcanzar una vida plena y satisfactoria.</p>
+        <p class="article-intro">Esta es la primera parte de una serie de catorce. Aquí vas a comprender qué es la tristeza cuando cumple su función, cómo puede ir estrechando la vida poco a poco y por qué no todo lo que pesa está dentro de ti. Y vas a encontrar una primera respuesta muy pequeña, para hoy.</p>
 
-        <p>La mayoría de los seres humanos, en algún momento de nuestras vidas, nos vemos afectados por patrones de pensamiento y emoción que limitan nuestra capacidad para dar sentido a nuestra existencia. Es fundamental distinguir entre la tristeza y la inactividad como <strong>respuestas naturales a situaciones difíciles</strong>, y la tristeza constante durante la mayor parte del día y la inactividad paralizante.</p>
+        <div class="infobox">
+            <div class="infobox-label">Lo primero, por si hoy cuesta leer</div>
 
-        <blockquote>
-            La tristeza no siempre es un problema que resolver. A veces es una señal de que algo importante merece atención.
-        </blockquote>
+            <p>Si la tristeza pesa tanto que leer se te hace una montaña, quédate hoy solo con esto y deja el resto para cuando puedas. Elige una cosa pequeña que antes te aportara algo —llamar a alguien, bajar a la calle, ducharte, preparar una comida— y hazla hoy, a una hora concreta, tengas ganas o no. Apúntala, o díselo a alguien. No la haces para dejar de estar triste, sino porque hacerla ya es empezar a abrir una puerta. El porqué puede esperar; la cosa pequeña, no. Y si hoy no puedes con más, esto es suficiente: lo demás seguirá aquí cuando puedas.</p>
 
-        <h2>Cuando la tristeza se convierte en obstáculo</h2>
+            <p>Si estás leyendo esto con un nudo en la garganta y alguien espera que sigas hablando, puedes decir «dame un momento» o pasarle la palabra. Si estás a solas, puedes sentarte donde estés a gusto y escribir a alguien: «¿Puedes llamarme cuando leas esto?». También puedes preferir intimidad. No tienes que explicar qué ha pasado para poder pedir lo que necesitas. En el <a href="botiquin-oleada-tristeza.html">Botiquín para una oleada de tristeza</a> hay tres lecturas y una tarjeta de consulta inmediata para esos momentos en que la tristeza sube de golpe y te desborda.</p>
+        </div>
 
-        <p>La tristeza y la inactividad pueden convertirse en obstáculos para vivir una vida plena, manifestándose en formas como la <strong>desgana, el aislamiento, la procrastinación, la hiperreflexibilidad, la inflexibilidad emocional</strong> y la rumiación sobre el pasado y el futuro. Estos patrones de pensamiento y emoción limitan nuestra capacidad para avanzar y nos atrapan en ciclos que dificultan el bienestar.</p>
+        <h2>Si estás acompañando a alguien</h2>
 
-        <h2>Una mirada desde la psicología contextual</h2>
+        <p>Prueba a preguntar: «¿Quieres que me quede?». Dale tiempo para responder. Si quiere seguir contando algo, escucha aunque llore. Si te pide un rato a solas, podéis acordar cuándo volverás. Y si tú eras quien lloraba y no pudiste pedir nada, quizá después puedas decir: «La próxima vez me ayudaría que siguieras sentado conmigo».</p>
 
-        <p>Desde la perspectiva contextual de la <strong>Teoría de los Marcos Relacionales (RFT)</strong>, la tristeza y la inactividad crónicas están relacionadas con la internalización de reglas y creencias rígidas que generan pensamientos negativos y emociones dolorosas. Estos pensamientos, a su vez, refuerzan la inactividad y dificultan la búsqueda de soluciones.</p>
+        <h2>Cómo está pensada esta serie</h2>
 
-        <p>La rumiación, por ejemplo, alimenta la desgana y la procrastinación, mientras que la hiperreflexibilidad y la inflexibilidad emocional intensifican el aislamiento y la inactividad.</p>
+        <p>Son artículos para cuando hay algo de aire para leer y pensar despacio, y para quien acompaña a alguien que está pasando por esto. Cuando la tristeza pesa mucho, leer y entender se puede parecer demasiado a darle vueltas. Por eso no hace falta estar a la altura del texto para empezar: a veces se empieza por la acción y se lee después, o no se lee. Si notas que la lectura se está convirtiendo en otra vuelta —«qué bien lo explica, cuánto me reconozco»—, para y haz una de las cosas pequeñas que se proponen. Dejar el texto a medias por ir a hacer algo, aquí, es leerlo bien.</p>
 
-        <h2>Herramientas para avanzar</h2>
+        <p>Puedes empezar por la pregunta que más se parezca a lo que te pasa hoy. Si cumples con todo y por dentro te sientes vacío, quizá te reconozcas en la <a href="la-tristeza-y-la-inactividad-3.html">parte 3</a>. Si echas de menos a tus amigos y acabas cancelando los planes, puedes ir a la <a href="la-tristeza-y-la-inactividad-5.html">parte 5</a>. Si ya has probado a salir y vuelves peor, en la <a href="la-tristeza-y-la-inactividad-9.html">parte 9</a> encontrarás cómo revisar ese intento.</p>
 
-        <p>La <strong>Terapia de Aceptación y Compromiso (ACT)</strong> y la terapia de <strong>Activación Conductual</strong> ofrecen herramientas para aceptar emociones difíciles y desafiar estos patrones desadaptativos que nos alejan de la vida que queremos vivir, promoviendo acciones significativas y una mayor flexibilidad emocional. Esto permite continuar con nuestra vida <em>a pesar del malestar</em>.</p>
+        <p>Si prefieres seguir el recorrido, empezaremos por observar qué ha cambiado en tus días y cómo se van cerrando algunas opciones. Nos detendremos en lo que te dices, en cómo te tratas y en cómo volver a tener ocasiones de hacer algo que echas de menos, incluso antes de que vuelvan las ganas.</p>
 
-        <p>Al aprender a aceptar las emociones difíciles, a identificar, experimentar y desafiar —defusionándonos de los pensamientos negativos, de las emociones y de las sensaciones— y a comprometerse con acciones significativas, es posible superar la tristeza y la inactividad cuando ambas suponen una barrera.</p>
+        <p>También miraremos qué ocurre en tu cuerpo, qué diferencia hay entre unas horas del día y otras y qué lugar ocupa la medicación. Veremos cómo recuperar tu sitio con otras personas en distintas etapas de la vida, cómo sostener lo que has recuperado y cuándo necesitas más ayuda.</p>
 
-        <hr>
+        <p>En cada parte vas a comprender algo y a encontrar una respuesta concreta para probar. Puedes volver al <a href="#indice-serie">índice</a> para elegir otra pregunta o acudir al <a href="botiquin-oleada-tristeza.html">Botiquín para una oleada de tristeza</a> si lo que necesitas es saber qué hacer en el momento en que te desbordas.</p>
 
-        <h2>¿Qué beneficios puedes obtener?</h2>
+        <h2>Para empezar</h2>
 
-        <ul>
-            <li>Aprenderás a <strong>regular tus emociones</strong> de manera más saludable.</li>
-            <li>Aprenderás a <strong>adaptarte y desempeñarte mejor</strong> ante los cambios y desafíos de tu vida.</li>
-            <li>Aprenderás a identificar y guiar tus decisiones y elecciones por lo que es <strong>realmente importante para ti</strong>.</li>
-            <li>Aprenderás a <strong>motivarte</strong> y te sentirás más impulsado a alcanzar tus metas.</li>
-            <li>Aprenderás a conectar de manera más profunda, más sincera y <strong>menos dependiente</strong> con los demás.</li>
-            <li>Aprenderás a <strong>romper los ciclos de rumiación</strong> y a centrarte en el presente.</li>
-            <li>Aprenderás a ser amable contigo mismo, a valorarte por tu crecimiento en lugar de depender de la opinión, el juicio de los demás o de las modas mediáticas del momento.</li>
-        </ul>
+        <p>La tristeza es una de las respuestas más humanas que existen, y una de las más malentendidas. La tratamos como un problema desde el primer minuto —algo que hay que quitar, animar, distraer—, cuando en su origen es una respuesta, casi siempre con sentido, y no un defecto ni una avería.</p>
 
-        <p class="article-signature" style="font-style:italic; color: var(--text-light); margin-top: 2.5rem;">José Javier</p>
+        <p>Quizá has dejado de quedar con gente a la que echas de menos. O quizá sigues trabajando, cuidando y contestando mensajes, y hace semanas que nadie te pregunta cómo estás. Conviene mirar qué ha cambiado en tus días, también aquello que desde fuera apenas se ve. No todo el mundo lo vive como «más tristeza»: también puedes reconocerlo como desgana, como que las cosas han dejado de saber a algo o como un vivir por vivir que no se parece a estar triste. Si al leer «tristeza» sientes que esto no va contigo, puede que estés ante otra de las formas que esto toma, que también tiene salida; no hay una manera correcta de sentirlo. En <a href="la-tristeza-y-la-inactividad-3.html">la tercera parte</a> hay un apartado para cuando sigues haciendo casi todo lo de siempre y el cambio pasa inadvertido.</p>
+
+        <h2>Una palabra: «depresión». De qué hablamos aquí, y de qué no</h2>
+
+        <p>Quizá alguien te ha dicho que lo tuyo es «depresión», o lo has leído en un informe. En estas páginas no hablo de una enfermedad que se tiene, ni de un trastorno, ni de algo que te define. «Depresión» es una etiqueta que resume, vista desde fuera, un conjunto de respuestas cuando se mantienen en el tiempo: estar triste, quedarte sin ganas, retirarte, dejar actividades, dar vueltas, callar. Son conductas en sentido amplio: lo que haces y dejas de hacer, y también lo que sientes, piensas, recuerdas y notas en el cuerpo. Ninguna aparece porque sí. Cada una se aprendió en un contexto, cumple una <strong>función</strong> —aliviar, proteger, ahorrar un esfuerzo, evitar un dolor— y se mantiene por lo que consigue en el momento, aunque a la larga te deje menos vida. Por eso aquí no se pregunta «¿qué tengo?», sino «¿qué hago, cuándo, para qué y qué me ocurre después?». A esa manera de mirar la llamamos <strong>análisis funcional</strong>: es como hoy entiende la investigación sobre procesos de cambio la tristeza que se queda, y es lo que permite que esas respuestas, poco a poco, puedan cambiar.</p>
+
+        <p>En mi trabajo de acompañamiento psicológico no diagnostico ni trato trastornos. Acompaño un cambio en la manera de responder, para que puedas ir viviendo la vida que tú consideras valiosa, aunque la tristeza siga apareciendo a ratos.</p>
+
+        <p>Esto no te hace culpable de nada. Sería injusto concluir que tú has causado lo que te ocurre por haber cancelado planes o por haberte quedado en casa. Mirar qué te cuesta, qué apoyos tienes y qué circunstancias pesan ayuda a entender tu día a día. Tampoco discute la atención médica: si te atiende un médico o tomas una medicación, esa decisión es sanitaria, tiene su sitio y se habla con quien la prescribe. Aliviar un malestar muy intenso y recuperar movimiento hacia lo que importa no se estorban; suelen ir mejor juntos. Cuando más adelante diga que no se trata de quitar la tristeza, hablo de no pelearse con lo que ya se siente mientras se actúa, no de renunciar a aliviarla por otras vías. Si algo de lo que lees parece chocar con lo que te han dicho tu médico o tu psicólogo, háblalo con ellos.</p>
+
+        <h2>La tristeza es una respuesta, no una cosa que tenemos</h2>
+
+        <p>Podemos entristecernos al despedirnos de alguien y también al darnos cuenta de que una relación, un proyecto o la vida que imaginábamos han cambiado. A veces pesa el cuerpo —el pecho, la energía que baja, el ritmo que se lentifica— antes de que encontremos palabras para explicarlo. La tristeza no es algo que nos pasa ni que tengamos dentro como un objeto: es una respuesta de toda la persona ante la pérdida, la falta, la distancia o la sensación de que algo que importaba ya no está o no llega. Responder así —parar, conservar energía, reorganizarse antes de volver— ha tenido sentido a lo largo de nuestra historia, y por eso forma parte de lo que hacemos.</p>
+
+        <p>Cuando pierdes a alguien, quizá necesites que te escuchen hablar de esa persona. Otro día puedes agradecer una tarde de compañía sin hablar de la pérdida. Y también puedes sentirte triste sin saber a qué atribuirlo. Piensa en una comida familiar. Al oír una canción que escuchabas con tu padre, te emocionas. En ese instante quizá solo quieras que tu hermana se quede a tu lado. Otro día tal vez quieras decidir si volveréis a poner esa canción en las comidas de familia. Y si llevas meses rechazando comidas a las que sí te gustaría ir, quizá quieras probar a volver a una, con alguien que sepa que puedes marcharte antes. La misma ausencia puede plantearte preguntas distintas.</p>
+
+        <h2>Estar triste señala algo; no dicta sentencia</h2>
+
+        <p>Que la tristeza tenga sentido no significa que sea verdad todo lo que te dices mientras estás triste. A veces, junto a ella, aparece una frase rotunda: «ya no le importo a nadie». Puede doler especialmente al volver a una casa vacía. ¿Qué sueles hacer cuando te lo dices? Quizá guardas el mensaje que ibas a mandar. Estar triste puede señalarte que algo te importa; no da fe de que «no valgas», de que «nada vaya a cambiar» ni de que «no tenga sentido intentarlo». Esas frases vienen con la tristeza, pero son palabras que pasan, no veredictos sobre ti. Reconocer esa frase a tiempo puede darte margen para enviar el mensaje, aunque la duda siga ahí.</p>
+
+        <p>Por eso conviene decir algo que casi nunca se dice: la tristeza no siempre es un problema que resolver. La primera retirada puede ser sabia. A veces necesitamos bajar el ritmo, hablar menos, quedarnos cerca de nosotros mismos y recomponer fuerzas. Eliminarla a toda prisa —animarse a la fuerza, taparla con actividad, negar que está— sería como apagar la alarma sin mirar qué la ha disparado. El problema empieza cuando la retirada deja de estar al servicio de volver a la vida y empieza a sustituirla.</p>
+
+        <h2>Cuándo deja de ser señal y se vuelve barrera</h2>
+
+        <p>A veces ese cambio no se nota primero en los pensamientos, sino en el cuerpo. El despertador suena y cuesta levantarse. Ducharse parece más difícil de lo habitual. La comida pierde sabor. Responder un mensaje exige una energía que no aparece. Muchas personas creen que el problema empieza cuando comienzan a pensar peor. Con frecuencia empieza antes: cuando moverse hacia la vida cuesta mucho más que antes.</p>
+
+        <p>Hay un recorrido que conviene aprender a reconocer: tristeza, retirada, menos cosas que haces, una vida más estrecha y menos maneras de responder. Esas maneras de responder no aparecen solas: como veíamos con la palabra «depresión», cada una se aprendió porque en su momento sirvió de algo —alivió, protegió, trajo algo bueno— y, a fuerza de repetirse, se ha vuelto casi automática. A las que tienes a mano se las llama <strong>repertorio</strong>. Cuando se estrecha, quedan menos opciones a tu alcance. Y como todo lo aprendido, se puede ampliar, aprendiendo otras respuestas y otras reglas más flexibles. En <a href="la-tristeza-y-la-inactividad-4.html">la cuarta parte</a> veremos qué lo mantiene estrecho: lo que se repite porque alivia y algunas frases que hoy funcionan como normas rígidas. No ocurre de golpe ni tiene una frontera clara. Empieza casi siempre con algo comprensible: parar, cancelar, no responder, quedarse más en casa. Primero nos retiramos un poco, y puede tener sentido. Después dejamos de hacer algunas cosas. Más tarde dejamos de acercarnos a ciertos lugares, personas o tareas. Y empiezan a desaparecer pequeñas fuentes de contacto: conversaciones, movimiento, proyectos, juego, descanso real, vínculos.</p>
+
+        <p>Y eso importa más de lo que parece. Lo primero que suele desaparecer no es la tristeza, sino las experiencias que ayudaban a compensarla: una conversación agradable, una tarea terminada, un paseo, una comida compartida. Al principio parece solo cansancio. Después, falta de ganas. Más tarde, que nada merece la pena. Y llega un punto en que la vida no solo duele más: ofrece menos caminos. Ahí la tristeza deja de ser una señal y empieza a convertirse en un sitio. No porque la persona quiera quedarse ahí, sino porque cada retirada comprensible deja un poco menos de opciones disponibles.</p>
+
+        <p>Imagina una casa grande en la que, al principio, solo cierras una habitación porque necesitas silencio. Después cierras otra porque te exige demasiado. Luego otra porque te recuerda algo doloroso. Más tarde dejas de entrar en el salón, en la cocina, en el cuarto donde antes creabas, estudiabas o llamabas. Un día descubres que vives en una sola habitación, no porque alguien te haya encerrado, sino porque fuiste cerrando puertas para sufrir menos. La tristeza sostenida funciona muchas veces así: no empieza como una prisión, sino como una serie de cierres pequeños que en su momento parecían proteger. A ir organizando lo que haces para no sentir el dolor que hay detrás de cada puerta se le llama <strong>evitación experiencial</strong>.</p>
+
+        <h2>No todo está dentro de ti</h2>
+
+        <p>No toda tristeza nace de una pérdida evidente, y tampoco nace siempre dentro de la persona. Hay tristezas que aparecen con el desempleo, la soledad, la precariedad, la enfermedad, la sobrecarga de cuidados, los conflictos familiares o la falta prolongada de apoyo. A veces el problema no es solo cómo responde una persona a su situación: también es la situación a la que lleva demasiado tiempo teniendo que responder.</p>
+
+        <p>A veces aparece en el hueco, cuando nada nos reclama: la mañana vacía, el rato sin tarea, el silencio cuando los demás no están. Quien ha organizado su vida en torno a sentirse vivo solo cuando algo lo activa —un proyecto, una urgencia, alguien que lo necesita— puede vivir ese vacío como un bajón difícil de nombrar. Y dentro de la soledad hay otra distinción. No es lo mismo la de quien llega a la jubilación y descubre que no tiene vínculos propios porque toda su vida giró en torno al trabajo y la familia —ahí la tarea es construir casi desde cero— que la de quien tenía esa red y la pierde por una ruptura, una distancia o una muerte, que pide ser reconocida antes de moverse hacia algo nuevo. Si echas de menos a una persona concreta, ampliar tu círculo puede darte compañía y aun así seguirás echándola de menos. Si lo que falta es tiempo propio porque cuidas de alguien cada tarde, quizá el primer cambio dependa de acordar un relevo.</p>
+
+        <h2>Lo que puedes hacer hoy</h2>
+
+        <div class="practice-block">
+            <p>Para reconocer un cambio, compara dos momentos concretos. ¿Qué había en tus tardes hace unos meses que ahora falta? ¿Qué te ha permitido sostenerte desde entonces? Puede que quieras recuperar una cosa y conservar otra tal como está. No hace falta resolver nada todavía: mirar con precisión ya es empezar a abrir una puerta.</p>
+        </div>
+
+        <h2>Lo que viene</h2>
+
+        <p>En la <a href="la-tristeza-y-la-inactividad-2.html">siguiente parte</a> bajamos a lo concreto: qué puede haber dentro de «estoy mal», qué hacer con la tristeza cuando te reprochas sentirla y qué ocurre cuando lo que antes te gustaba ya casi no te dice nada.</p>
+
+        <p class="article-signature">José Javier</p>
 
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="que-ocurre-en-cada-sesion.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
-            </a>
-            <a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">Mi familia no es, no ha sido y no será perfecta</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida</span>
+            <span class="series-transition-progress">Artículo 1 de 14</span>
+        </div>
+        <div class="series-transition-cards">
+        <a href="nuestra-procrastinacion-nuestra-companera-8.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">«¿Y si no lo logro?»: ¿cómo corro el maratón de mi vida con dudas, cansancio y rozaduras?</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="la-tristeza-y-la-inactividad-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">«Estoy mal, pero no sé qué me pasa»: ¿qué cambia cuando miras por separado la pena, las ganas y el disfrute?</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
 
@@ -1898,19 +1702,15 @@ body::after {
     <div class="share-bar">
         <span class="share-bar-label">Compartir</span>
         <div class="share-icons">
-            <!-- WhatsApp -->
             <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
-            <!-- Twitter/X -->
             <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Facebook -->
             <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- Copiar enlace -->
             <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </button>
@@ -1946,7 +1746,7 @@ body::after {
     <div class="article-cta">
         <div class="article-cta-box">
             <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
+            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
             <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
         </div>
     </div>
@@ -1954,19 +1754,19 @@ body::after {
     <!-- RELATED ARTICLES -->
     <section class="related">
         <div class="related-inner">
-            <h2>Sigue leyendo</h2>
+            <h2>Más artículos de la serie</h2>
             <div class="related-grid">
-                <a href="nuestra-procrastinacion-nuestra-companera.html" class="related-card">
-                    <div class="related-card-category">Serie: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello</div>
-                    <h3>«Lo dejo para mañana»: ¿por qué aplazo justo lo que más me importa?</h3>
+                <a href="la-tristeza-y-la-inactividad-2.html" class="related-card">
+                    <div class="related-card-category">Serie: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida</div>
+                    <h3>«Estoy mal, pero no sé qué me pasa»: ¿qué cambia cuando miras por separado la pena, las ganas y el disfrute?</h3>
                 </a>
-                <a href="nuestra-procrastinacion-nuestra-companera-8.html" class="related-card">
-                    <div class="related-card-category">Serie: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello</div>
-                    <h3>«¿Y si no lo logro?»: ¿cómo corro el maratón de mi vida con dudas, cansancio y rozaduras?</h3>
+                <a href="la-tristeza-y-la-inactividad-3.html" class="related-card">
+                    <div class="related-card-category">Serie: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida</div>
+                    <h3>«Cumplo con todo, pero por dentro estoy vacío»: ¿qué se ha ido quedando fuera de mis días?</h3>
                 </a>
-                <a href="sin-traumas-1.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
-                    <h3>¿Una crianza sin traumas generacionales o una crianza sin transmisión rígida de patrones? (serie de 4)</h3>
+                <a href="la-tristeza-y-la-inactividad-4.html" class="related-card">
+                    <div class="related-card-category">Serie: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida</div>
+                    <h3>«Antes lo hacía sin pensar y ahora me cuesta»: ¿cómo se va estrechando la vida cuando la tristeza se queda?</h3>
                 </a>
             </div>
         </div>
@@ -2257,6 +2057,13 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var article = document.querySelector('.article-body');
         if (!article || !('IntersectionObserver' in window)) return;
+        var isEN = document.documentElement.lang === 'en';
+        var i18n = {
+            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
+            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
+            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
+            bookmarkClose: isEN ? 'Close' : 'Cerrar'
+        };
         var slug = window.location.pathname;
         var storageKey = 'reading-pos-' + slug;
         var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -2288,10 +2095,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var banner = document.createElement('div');
             banner.className = 'reading-bookmark';
             banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
+            banner.setAttribute('aria-label', i18n.bookmarkAria);
+            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
+                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
+                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
