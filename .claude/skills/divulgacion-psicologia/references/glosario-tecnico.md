@@ -180,6 +180,9 @@ Los marcos relacionales de mejor o peor, más o menos. Se nombran junto a los ma
 ### Unión empática / distanciamiento unificado
 Procesos de pareja. **Unión empática**: mostrar lo que duele por debajo del reproche para que el otro pueda acercarse en vez de defenderse. **Distanciamiento unificado**: mirar juntos lo que os pasa como algo que tenéis delante los dos, no como algo que os enfrenta. La unión empática se usará en las series de pareja (precedente 45).
 
+### Habituación / extinción / dignidad (serie de tristeza)
+Con el matiz contextual y en lenguaje llano (norma del 18-12-2026, precedente 60). **Habituación**: perder intensidad por repetirse; depende del sitio, de con quién y de cómo lo nombras. **Extinción**: lo que haces se apaga cuando en un sitio no recibe respuesta, pero no se borra y en otro sitio puede volver. **Dignidad**: el valor que tienes por ser persona y el respeto que mereces sin tener que ganártelo (precedente 63).
+
 ### Reciprocidad
 Se mantiene y se tiene presente en cualquier artículo sobre relaciones (José Javier, 13-12-2026): no exige ayudarse por turnos, sino que, con el tiempo, las dos partes puedan pedir, escuchar y poner límites.
 
