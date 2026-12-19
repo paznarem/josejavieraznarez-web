@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 58). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 79). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -339,3 +339,60 @@ Patrón reutilizable: al nombrar la dignidad se define y se muestran sus formas 
 ### 64. Reciprocidad, polarización y unión empática en una serie de tristeza (Tristeza, 18-12-2026)
 Reciprocidad: «cuidar y dejarte cuidar en las dos direcciones […] no hace falta devolver cada favor enseguida; lo que importa es que los dos podáis pedir, ofrecer y también decir que no», unida a la asertividad de la parte anterior. Polarización: «A menudo hay tristeza por debajo: la de pensar que puedes perder el vínculo con tu pareja y con todo lo que lo rodea […], y la de cuando esa pérdida llega de verdad»; lo que afloja el círculo es mostrar lo que hay debajo (unión empática) sin dejar de cuidar tu sitio.
 Patrón reutilizable: la emoción «por debajo» de la polarización es la de la serie (miedo en una serie de ansiedad, tristeza en una de tristeza); la reciprocidad se une a la asertividad, que la cuida en cada conversación.
+
+### 65. Activación: con lo que se dice en el día a día y con lo que se puede aprender (Estrés y ansiedad, 19-12-2026)
+Versión entregada: «A ese conjunto de respuestas ante algo que importa […] lo llamaremos **activación**.» Corrección del autor: relacionarla con lo que se dice coloquialmente («me está entrando una ansiedad», «me estoy estresando y no puedo parar») y valorar la capacidad de aprender a comprenderla, reconocerla y redirigirla. Versión aprobada: + «Es lo que en el día a día decimos con «me está entrando una ansiedad» o «me estoy estresando y no puedo parar». Dicho así, parece algo que te invade. Mirado como activación, es algo que haces, y las personas podemos aprender a entenderla, a reconocerla cuando empieza y a llevarla hacia lo que nos importa.»
+Patrón reutilizable: al anclar un término que sustituye a una expresión corriente, se cita la expresión tal como la dice la gente y se muestra qué cambia al mirarla como conducta: algo que haces y que se puede aprender.
+
+### 66. Desesperanza creativa, desde la validación de lo que se intentó (Estrés y ansiedad, 19-12-2026)
+Versión entregada (fórmula de la tristeza): «Darte cuenta de que esa lucha no funciona se llama **desesperanza creativa**: no es rendirse…». Corrección del autor: añadir que buscar soluciones es la respuesta normal, que a veces eso es luchar contra lo que sientes, y que la desesperanza creativa inicia un movimiento distinto desde la validación de las respuestas anteriores y el reconocimiento de su escaso efecto. Versión aprobada: «Buscar soluciones a lo que te pesa es lo normal: lo hacemos con cualquier problema. Con lo que sientes, a veces esa búsqueda se convierte en una lucha contra ello. Darte cuenta de que esa lucha no funciona se llama **desesperanza creativa**. No es rendirse: empieza reconociendo que lo que intentaste tenía sentido, aunque haya servido de poco, y desde ahí abre la puerta a probar otra cosa.»
+Patrón reutilizable: amplía el precedente 27. La desesperanza creativa se ancla con tres piezas: buscar soluciones es normal, a veces es luchar contra lo que se siente, y el cambio empieza validando lo intentado.
+
+### 67. «Análisis funcional conductual-contextual» (Estrés y ansiedad, 19-12-2026)
+Original del autor: «análisis funcional». Corrección del autor: «análisis funcional conductual-contextual».
+Patrón reutilizable: cuando el texto nombra el análisis funcional como método del enfoque, se dice entero: **análisis funcional conductual-contextual**, para distinguirlo del de otros enfoques.
+
+### 68. Validar no es aceptar lo que falta al respeto (Estrés y ansiedad, 19-12-2026)
+Versión entregada: «…se llama **validación**: no es darle la razón en todo ni decirle qué hacer.» Corrección del autor: añadir que tampoco es aceptar respuestas inadecuadas o que afectan al respeto o a la dignidad, en cohesión con la frase. Versión aprobada: «…ni aceptar cualquier respuesta. Validas lo que siente, no un grito ni un trato que falte al respeto o a la dignidad de nadie.»
+Patrón reutilizable: amplía el precedente 35. Al anclar la validación se dice qué se valida (lo que siente) y qué no (la conducta que falta al respeto o a la dignidad), además de que no es dar la razón.
+
+### 69. Asertividad, unida a la autocompasión firme o proactiva (Estrés y ansiedad, 19-12-2026)
+Versión entregada: «Pedir así, con claridad y respeto, sin encogerte ni imponerte, se llama **asertividad**.» Corrección del autor: relacionarla con la autocompasión firme/proactiva. Versión aprobada: + «Es la autocompasión firme —o proactiva— de la primera parte, puesta en una conversación: cuidarte también es pedir lo que necesitas.»
+Patrón reutilizable: si la autocompasión firme ya está en la serie, la asertividad se ancla como esa misma autocompasión llevada a una conversación.
+
+### 70. Flexibilidad e inflexibilidad psicológicas, dos dimensiones (Estrés y ansiedad, 19-12-2026)
+Comentario del autor al nombrar la flexibilidad psicológica: «En algún momento habrá que hablar de la inflexibilidad. En las investigaciones de los últimos cinco años se trabajan los dos parámetros, flexibilidad e inflexibilidad, desde el paraguas de ACT/RFT/PBT/EEMM como interdependencia pero con independencia. Y habrá que incorporarlo a los artículos de esta web, en el lugar oportuno.» Versión aprobada, en la parte 20 (cómo comprobar si avanzas): «Lo contrario, la **inflexibilidad psicológica**, no es solo que falte flexibilidad: es responder siempre igual —evitar, comprobar, darle vueltas, obedecer a lo que temes—, pase lo que pase alrededor. Hoy se miran como dos cosas relacionadas pero distintas: puedes ganar maneras nuevas de responder mientras las de siempre siguen apareciendo, o aflojar las de siempre sin tener aún las nuevas. Por eso conviene mirar las dos.» A la pregunta de si es norma para las demás series: «Sí».
+Patrón reutilizable: norma. Donde un texto hable de cómo comprobar el cambio (o donde encaje mejor), se nombran la flexibilidad y la inflexibilidad psicológicas como dos dimensiones relacionadas pero independientes. Las series publicadas se ajustan al readaptarlas.
+
+### 71. Rastreo y complacencia: la traducción idónea, sin valor positivo ni negativo (Estrés y ansiedad, 19-12-2026)
+Comentario del autor a «**rastreo** (tracking) […] **complacencia** (pliance)»: «Muy bien, porque esta traducción de pliance y tracking es la más idónea y su cariz no es positivo ni negativo de por sí. Depende de la rigidez o flexibilidad de las reglas verbales de conducta y de los patrones de comportamiento adquiridos.»
+Patrón reutilizable: confirma el precedente 43. Al anclarlos, no se presentan el rastreo como bueno ni la complacencia como mala: lo que importa es si la regla se sigue de forma rígida o flexible.
+
+### 72. Los valores como horizonte (Estrés y ansiedad, 19-12-2026)
+Versión entregada: «A esas direcciones que eliges se las llama **valores**. No se tachan al cumplirlas, como las **metas**…». Comentario del autor: «Asimilar valores a horizonte». Versión aprobada: «…Funcionan como un horizonte: no se alcanzan ni se tachan al cumplirlas, como las **metas** […], y siguen orientando aunque el resultado no llegue.» Y la acción comprometida: «Mira hacia ese horizonte, la vida que quieres vivir…».
+Patrón reutilizable: amplía el precedente 44. Los valores se anclan como un horizonte, y la acción comprometida mira hacia ese mismo horizonte.
+
+### 73. Generalización, transferencia de funciones, relaciones derivadas y conducta operante, siempre divulgativos (Estrés y ansiedad, 19-12-2026)
+Comentarios del autor: relacionar la generalización con la transferencia y las reglas de derivación de RFT, y el condicionamiento con la generalización, la transferencia y la conducta operante, «si lo consideras adecuado en cuanto jerarquía, cohesión, coherencia, sin convertir los añadidos en una lectura sin fluidez, farragosa. Lo primordial es lo divulgativo: quien lo lee no es un psiquiatra ni psicólogo, sino una persona con problemas». Versiones aprobadas: parte 11, «…se le llama **generalización**. No depende solo de la actividad, sino de dónde, con quién y de cómo la nombras. Con las palabras llega aún más lejos […]. A ese paso, a través de las palabras, de lo que algo significa para ti de una situación a otra se le llama **transferencia de funciones**. Y muchas de esas relaciones nadie te las enseñó: salen de otras que ya habías aprendido, y por eso se llaman **relaciones derivadas**.»; parte 15, el condicionamiento remite a la generalización y a las palabras («si en casa lo llaman “el día malo”…»), y aparte: «A lo que se aprende por lo que pasa después se le llama **conducta operante**. Aquí no se aprende el dolor, que es real, sino lo que lo rodea…».
+Patrón reutilizable: amplía el precedente 60. La generalización se une a lo que añaden las palabras (transferencia de funciones, relaciones derivadas), cada término con su ejemplo de la escena. La conducta operante se distingue del condicionamiento por las consecuencias y, si hay un malestar real, se aclara que lo que se aprende es lo que lo rodea, no el malestar. Si los añadidos restan fluidez, se recorta: lo primero es que lo entienda una persona sin formación.
+
+### 74. Vergüenza, con la mirada de la compasión y sin nombrar las terapias (Estrés y ansiedad, 19-12-2026)
+Comentario del autor a «En psicología contextual se da mucha importancia a la vergüenza»: la CFT y el MSC se centran en la vergüenza desde el prisma contextual; remitir a la serie «Timidez, introversión y vergüenza», que se publicará en pocos días, y apuntar alguna idea relacionando vergüenza con ansiedad y estrés. Versión aprobada: + «Suele ir de la mano de la ansiedad y el estrés: por fuera, el miedo a que los demás te vean como insuficiente o a quedarte fuera; por dentro, la dureza con la que te hablas cuando crees que has fallado. Por eso la autocompasión ayuda tanto con ella. […] La miramos con más calma en la serie «Timidez, introversión y vergüenza».»
+Patrón reutilizable: las ideas de una terapia de la nota final entran en el cuerpo como idea, sin nombrar la terapia (precedentes 25 y 50). La vergüenza se presenta con sus dos caras, el miedo al juicio de fuera y la dureza de dentro, y la autocompasión como respuesta.
+
+### 75. Ajustes de los padres: con presencia, responsabilidad y compromiso (Estrés y ansiedad, 19-12-2026)
+Versión entregada: «Y ajustarlos con apoyo, sin retirar el cariño, ayuda…». Corrección del autor: «con apoyo, presencia, responsabilidad, compromiso». Versión aprobada: «Y ajustarlos con apoyo, presencia, responsabilidad y compromiso, sin retirar el cariño, ayuda tanto como el trabajo directo con el hijo.»
+Patrón reutilizable: cuando un texto de crianza habla de cómo ajustan los padres su ayuda, se nombran la presencia, la responsabilidad y el compromiso junto al apoyo y el cariño.
+
+### 76. Botiquín sin términos, confirmado (Estrés y ansiedad, 19-12-2026)
+Pregunta: el texto del autor traía nueve términos en el botiquín, contra la norma del 18-12. Decisión del autor: «Quitamos los términos, porque el botiquín exige inmediatez, acciones que respondan a una emergencia, a una urgencia, cuando la persona está en crisis.» Se quitaron el nombre y la fuente y se dejó la explicación llana (cambios 55 a 63).
+Patrón reutilizable: confirma el precedente 58 también cuando los términos vienen del original del autor.
+
+### 77. Series que aún no están publicadas (Estrés y ansiedad, 19-12-2026)
+Pregunta: el texto remitía a cinco series que aún no estaban en la web. Decisión del autor: citarlas, sin enlace, y poner los enlaces cuando estén todas ordenadas. La rumiación tendrá su serie propia: no se remite a otra mientras tanto («Quita la remisión a la autoestima genuina»). La del duelo se llamará, en principio, «Hay dolores que no podemos evitar».
+Patrón reutilizable: una serie anunciada se cita por su nombre aunque no esté publicada, sin enlace; los enlaces se añaden cuando se ordenen las series. No se sustituye por la serie publicada más parecida.
+
+### 78. Cambios aceptados sin modificaciones (Estrés y ansiedad, 19-12-2026)
+Aceptados tal cual: la fuente «psicología contextual» en las 17 menciones de la serie; **función** y **topografía**, **invalidación**, **aceptación**, **reglas verbales** con el contexto, **refuerzo positivo** y **negativo** con el contexto, **flexibilidad psicológica**, **marcos relacionales**, **acción comprometida**, **defusión**, **fusión** y **yo como contenido**, **yo como contexto**, **rumiación**, **humanidad compartida**, **contacto con el momento presente** con **mindfulness** y **meditación contextual**, **atención flexible**, **evitación experiencial**, **acción opuesta**, **reciprocidad**, **polarización** con el miedo debajo, **distanciamiento unificado**, **contingencias**, **hipervalidación**, **comprobar los hechos**, **variar, seleccionar y retener** y **duelo anticipado**; «pagar» y «precio» como metáfora fuera, «coste» se queda; «uno» por «tú»; el 024, el 016 con su frase y la Fundación ANAR con su teléfono; avisos de coherencia («veintiún artículos», «el coro del artículo», «la frase en tres partes», «el último artículo de la serie»); títulos con la dirección como pregunta y subtítulos; nombre de la serie «Estrés y ansiedad: ¿y si el problema no fuera sentirlos?».
+Patrón reutilizable: confirma los precedentes 25, 32, 35, 37, 47, 50, 56 y 60 a 62.
+
