@@ -138,6 +138,25 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Opositor/a | Civil-service exam candidate |
 | Prejubilado | In early retirement |
 | Encargado de obra | Construction site foreman |
+| Crisis (de ansiedad) | Anxiety attack en el cuerpo del texto («una crisis» → «an attack»); «anxiety crisis» solo en el nombre de la serie del botiquín |
+| Lectura (de un botiquín) | Reading |
+| Tarjetas (de consulta inmediata) | Cards (quick-reference cards) |
+| Duelo anticipado | Anticipatory grief |
+| Comprobar los hechos | Checking the facts |
+| Variar, seleccionar y retener | Variation, selection and retention |
+| Atención flexible | Flexible attention |
+| Condicionamiento | Conditioning |
+| Conducta operante | Operant behavior |
+| Transferencia de funciones / relaciones derivadas | Transfer of function / derived relations |
+| Metas | Goals |
+| Pasar factura | Take its toll |
+| Oposición (examen de empleo público) | Civil-service exam |
+| Escuela infantil | Preschool |
+| «Soy de ansiedad» | "I'm an anxious person" |
+| Selectividad (prueba de acceso a la universidad) | University entrance exams |
+| Tercera convocatoria | Third attempt |
+| Carné (de conducir) | Driving license / driving test |
+| Glorieta | Roundabout |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
 ## Términos de la web:
@@ -196,6 +215,14 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera | "What will they think of me?": comparison and social judgment when what people will say becomes a barrier |
 | Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida | Lately everything is hard: sadness, distress, tiredness, listlessness and small steps to take part in your life again |
 | Botiquín para una oleada de tristeza: qué hacer cuando la tristeza te desborda | First-aid kit for a wave of sadness: what to do when sadness overwhelms you |
+| Estrés y ansiedad: ¿y si el problema no fuera sentirlos? | Stress and anxiety: what if the problem were not feeling them? |
+| Botiquín para una crisis de ansiedad: qué hacer en un ataque de ansiedad cuando no consigues pararlo | First-aid kit for an anxiety crisis: what to do in an anxiety attack when you can't make it stop |
+| El miedo y lo que hacemos con él (serie sin versión inglesa aún) | Fear and what we do with it |
+| Timidez, introversión y vergüenza: se parecen, pero no son lo mismo (serie sin versión inglesa aún) | Shyness, introversion and shame: they look alike, but they are not the same |
+| Hay dolores que no podemos evitar (serie sin versión inglesa aún) | Some pains we cannot avoid |
+| Rabietas (serie sin versión inglesa aún) | Tantrums |
+| Empatía sin desaparecer (serie sin versión inglesa aún) | Empathy without disappearing |
+| La metáfora del rosal: tu vida en constante crecimiento (artículo sin versión inglesa aún) | The rosebush metaphor: your life in constant growth |
 
 ## No traducir nunca:
 
