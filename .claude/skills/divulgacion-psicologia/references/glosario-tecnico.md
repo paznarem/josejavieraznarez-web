@@ -26,10 +26,10 @@ Antes de ese criterio, las siglas principales se mantenían: la primera aparici�
 | **EEMM** | Modelo Evolutivo Extendido | Se mantiene si aparece en el artículo (sobre todo en los que hablan de crianza y colecho). Explicación: "un marco que entiende el comportamiento humano teniendo en cuenta que ha sido moldeado a la vez por la evolución biológica, por la historia cultural y por la historia personal de cada uno". |
 | **CCF** | Crianza Contextual Funcional | SE MANTIENE siempre. Es el nombre del enfoque propio del autor para la serie de crianza. |
 | **MPA** | Music Performance Anxiety / Ansiedad de Rendimiento Musical | Se usa el nombre en español la primera vez. La sigla en inglés (MPA) puede aparecer entre paréntesis si el autor la usa, pero no es imprescindible. |
-| **TCC** | Terapia Cognitivo-Conductual | Se mantiene. Conocida fuera de la psicología. El autor a menudo la menciona para contrastar con su enfoque. |
+| **TCC** | Terapia Cognitivo-Conductual | No se nombra en el cuerpo, tampoco para contrastar (precedente 90, 20-12-2026): la diferencia se describe sin nombrarla. El autor la nombra en sus comentarios para explicar su intención. |
 | **DSM / CIE** | Manuales diagnósticos internacionales | Se mantienen tal cual. No requieren explicación. |
 
-**Regla práctica (vigente):** si el original trae en el cuerpo el nombre de una terapia (ACT, CFT…), en la adaptación se pasa a "psicología contextual" (o se nombra el proceso sin atribuirlo) y la terapia queda para la nota final. Si el autor contrasta su enfoque con otro distinto (TCC, constelaciones, terapias dinámicas), ese contraste se conserva: es diferenciación, no atribución. En la duda, se propone en el diagnóstico y lo decide José Javier.
+**Regla práctica (vigente):** si el original trae en el cuerpo el nombre de una terapia (ACT, CFT…), en la adaptación se pasa a "psicología contextual" (o se nombra el proceso sin atribuirlo) y la terapia queda para la nota final. Si el autor contrasta su enfoque con otro distinto (TCC, constelaciones, terapias dinámicas), la diferencia se conserva describiendo cómo se trabaja aquí, sin nombrar la otra terapia ni polemizar (precedente 90, 20-12-2026; antes se conservaba con el nombre). En la duda, se propone en el diagnóstico y lo decide José Javier.
 
 ## Conceptos nucleares de ACT (se mantienen, no se sustituyen)
 
@@ -42,7 +42,7 @@ En ACT, un **valor** NO es una preferencia ("me gusta la música") ni una meta (
 Trampa frecuente: convertir "valores" en "cosas que te importan" genéricamente. Pierde la operatividad. Mejor: *"direcciones que tú eliges para tu vida y que siguen teniendo sentido aunque no obtengas el resultado"*.
 
 ### Acción comprometida
-Se mantiene. Explicación: la conducta concreta que haces en la dirección de tus valores, ahora, incluso cuando aparece malestar. No se presenta como un acto de voluntad aislado: es el resultado de un aprendizaje que va de la aceptación al cambio (precedente 30). Y tiene un horizonte: los valores, la vida que la persona quiere vivir, una vida valiosa elegida en libertad (precedente 44).
+Se mantiene. Explicación: la conducta concreta que haces en la dirección de tus valores, ahora, incluso cuando aparece malestar. No se presenta como un acto de voluntad aislado: es el resultado de un aprendizaje que va de la aceptación al cambio (precedente 30). Y tiene un horizonte: los valores, la vida que la persona quiere vivir, una vida valiosa elegida en libertad (precedente 44). Parte de la libertad y la dignidad de la persona y de su capacidad de aprender toda la vida, frente a mirar el malestar como una avería que se apaga con una pastilla o una técnica; si se nombra la medicación, se remite a quien la prescribe (precedente 82).
 
 ### Aceptación (en sentido ACT)
 Ojo: NO es "resignarse" ni "aguantar". En ACT, aceptación es **hacer sitio de forma activa** a la experiencia interna sin gastar energía en eliminarla, para poder dedicarla a lo que importa. Se mantiene el término y se explica la primera vez, contrastándolo con resignación y con tolerancia (que es aguantar esperando que pase).
@@ -112,7 +112,7 @@ Muy técnico pero conservable con buen anclaje. Ejemplo: *"un niño que nunca ha
 Se mantiene el nombre. El autor suele darlo por conocido y el ejemplo de Pavlov es suficiente anclaje si hace falta. Siempre con el contexto (el sitio, las personas, cómo se nombra; precedente 60). **Conducta operante**: lo que se aprende por lo que pasa después; si hay un malestar real, se aclara que no se aprende el malestar sino lo que lo rodea (precedente 73). Cuando el autor nombra el método, **análisis funcional conductual-contextual** (precedente 67).
 
 ### Exposición (en sentido clínico)
-Se mantiene el nombre. Si el texto describe acercarse poco a poco y por partes, se nombra como **exposición** gradual (precedente 52). Anclaje mínimo: *"exponerse de forma gradual a lo que la persona evita, para que la respuesta automática de alarma se vaya desactivando"*.
+Se mantiene el nombre. Si el texto describe acercarse poco a poco y por partes, se nombra como **exposición** gradual (precedente 52). Anclaje mínimo: *"exponerse de forma gradual a lo que la persona evita, para que la respuesta automática de alarma se vaya desactivando"*. **Matiz contextual obligatorio** (precedente 81): se hace por algo que importa (valores), eligiendo lo que acerca a lo que se quiere, notando y dejando estar lo que aparece, y midiendo por lo que se recupera, no por cuánto baja el miedo. No se nombran otros enfoques ni cómo la usan (precedente 90).
 
 ### Co-regulación
 Se mantiene. Anclaje: *"cuando un bebé llora, no puede calmarse solo. Se calma porque el adulto que lo sostiene le presta, momentáneamente, su propia calma: su respiración, su voz, su cuerpo regulado. Con el tiempo, el niño va aprendiendo a hacer eso por sí mismo. Pero primero lo aprende con otro. A ese aprendizaje lo llamamos co-regulación"*.
@@ -172,7 +172,7 @@ No confundir con la **función** de una conducta. Son las habilidades con las qu
 Cuando el patrón del que se habla aparece en la propia conversación con el terapeuta y se puede notar y ensayar otra respuesta ahí mismo. Se nombra cuando un diálogo lo muestra (precedente 52).
 
 ### Moldeamiento
-Reconocer cada paso que se acerca a lo que la persona todavía no hace sola. Se nombra cuando el texto lo describe, sobre todo en crianza (precedente 52).
+Reconocer cada paso que se acerca a lo que la persona todavía no hace sola. Se nombra cuando el texto lo describe, sobre todo en crianza (precedente 52). No es adiestrar una conducta: es acompañar el paso de responder siempre igual a tener más respuestas (de la inflexibilidad a la flexibilidad), incluidas las conductas privadas y creativas: dibujar, escribir, la música, la espiritualidad (precedente 81).
 
 ### Marcos de comparación
 Los marcos relacionales de mejor o peor, más o menos. Se nombran junto a los marcos relacionales cuando el texto describe la comparación (precedente 47).
@@ -182,6 +182,12 @@ Procesos de pareja. **Unión empática**: mostrar lo que duele por debajo del re
 
 ### Habituación / extinción / dignidad (serie de tristeza)
 Con el matiz contextual y en lenguaje llano (norma del 18-12-2026, precedente 60). **Habituación**: perder intensidad por repetirse; depende del sitio, de con quién y de cómo lo nombras. **Extinción**: lo que haces se apaga cuando en un sitio no recibe respuesta, pero no se borra y en otro sitio puede volver. **Dignidad**: el valor que tienes por ser persona y el respeto que mereces sin tener que ganártelo (precedente 63).
+
+### Asertividad
+Pedir con claridad y respeto, sin encogerse ni imponerse; es la autocompasión firme puesta en una conversación (precedente 69). No es una herramienta suelta: donde el miedo tiene una función aprendida (una regla rígida que no se desaprende), la asertividad ayuda a aprender otra regla, flexible, que compite con ella en esa relación, y necesita un sitio donde se pueda usar (precedente 81).
+
+### Extinción (matiz contextual)
+Una respuesta se apaga donde ya no pasa nada, pero no se borra: lo nuevo compite con lo de antes y depende del sitio, las personas y las palabras; por eso puede volver en otro contexto sin que sea empezar de cero. Se distingue de contarla como borrar el miedo a base de repetir hasta que baja (precedente 81).
 
 ### Reciprocidad
 Se mantiene y se tiene presente en cualquier artículo sobre relaciones (José Javier, 13-12-2026): no exige ayudarse por turnos, sino que, con el tiempo, las dos partes puedan pedir, escuchar y poner límites.
