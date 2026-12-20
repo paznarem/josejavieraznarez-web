@@ -141,6 +141,15 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Crisis (de ansiedad) | Anxiety attack en el cuerpo del texto («una crisis» → «an attack»); «anxiety crisis» solo en el nombre de la serie del botiquín |
 | Lectura (de un botiquín) | Reading |
 | Tarjetas (de consulta inmediata) | Cards (quick-reference cards) |
+| Los dos minutos / el instante (momento en que se decide cancelar) | The two minutes / the instant |
+| Echarse atrás (por miedo) | To back out |
+| El trozo (versión pequeña de un plan) | The piece |
+| Plantón | No-show |
+| Hacer el gesto siguiente | To do the next gesture |
+| Variación, selección y retención | Variation, selection and retention |
+| Flexibilidad / inflexibilidad psicológica (dos dimensiones relacionadas pero distintas) | Psychological flexibility / psychological inflexibility |
+| Reparar (reconocer, corregir, reparar, restaurar) | Recognize, correct, repair, restore |
+| Para terminar (cierre de una lectura) | To finish |
 | Duelo anticipado | Anticipatory grief |
 | Comprobar los hechos | Checking the facts |
 | Variar, seleccionar y retener | Variation, selection and retention |
@@ -217,7 +226,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Botiquín para una oleada de tristeza: qué hacer cuando la tristeza te desborda | First-aid kit for a wave of sadness: what to do when sadness overwhelms you |
 | Estrés y ansiedad: ¿y si el problema no fuera sentirlos? | Stress and anxiety: what if the problem were not feeling them? |
 | Botiquín para una crisis de ansiedad: qué hacer en un ataque de ansiedad cuando no consigues pararlo | First-aid kit for an anxiety crisis: what to do in an anxiety attack when you can't make it stop |
-| El miedo y lo que hacemos con él (serie sin versión inglesa aún) | Fear and what we do with it |
+| Tengo miedo y no sé qué hacer con él: cómo reconocer lo que temes, entender qué haces cuando aparece y volver a elegir | I'm afraid and I don't know what to do about it: how to recognize what you fear, understand what you do when it appears and choose again |
+| Tengo miedo y no sé qué hacer con él (nombre corto, en insignias y menciones) | I'm afraid and I don't know what to do about it |
+| Botiquín para cuando aparece el miedo: qué necesito ahora, en el momento y en los días de después | First-aid kit for when fear appears: what I need now, in the moment and in the days after |
 | Timidez, introversión y vergüenza: se parecen, pero no son lo mismo (serie sin versión inglesa aún) | Shyness, introversion and shame: they look alike, but they are not the same |
 | Hay dolores que no podemos evitar (serie sin versión inglesa aún) | Some pains we cannot avoid |
 | Rabietas (serie sin versión inglesa aún) | Tantrums |
