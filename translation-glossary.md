@@ -253,10 +253,26 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Cuando me enfado (nombre corto, en menciones) | When I get angry |
 | Botiquín de la ira: qué hacer cuando noto que voy a estallar o cuando alguien me intimida con su enfado | First-aid kit for anger: what to do when I feel I'm about to explode or when someone's anger intimidates me |
 | No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC? (serie sin versión aún) | I can't stop checking, doubting, looking again. OCD? |
-| Hay dolores que no podemos evitar (serie sin versión inglesa aún) | Some pains we cannot avoid |
+| Hay dolores que no podemos evitar: cómo vivir con una pérdida, un duelo o un daño que no se puede deshacer | Some pains we cannot avoid: how to live with a loss, a grief or a harm that can't be undone |
+| Hay dolores que no podemos evitar (nombre corto, en menciones) | Some pains we cannot avoid |
 | Rabietas (serie sin versión inglesa aún) | Tantrums |
 | Empatía sin desaparecer (serie sin versión inglesa aún) | Empathy without disappearing |
 | La metáfora del rosal: tu vida en constante crecimiento (artículo sin versión inglesa aún) | The rosebush metaphor: your life in constant growth |
+
+## Duelo y pérdida (serie «Hay dolores que no podemos evitar»)
+
+| Español | Inglés |
+|---|---|
+| Sesgo retrospectivo | Hindsight bias |
+| Vínculos continuos | Continuing bonds |
+| Pérdidas secundarias | Secondary losses |
+| Pérdida ambigua | Ambiguous loss |
+| Duelo desautorizado | Disenfranchised grief |
+| Oscilación (duelo) | Oscillation |
+| Contrafáctico | Counterfactual |
+| Análisis en cadena | Chain analysis |
+| Autovalidación | Self-validation |
+| Variar, seleccionar y retener | Vary, select and retain |
 
 ## No traducir nunca:
 
