@@ -97,7 +97,7 @@ def telefonos(s):
         t = texto_md(s.texto(f))
         if malestar:
             malos += [f'{s.idioma} {f}: falta el {n}' for n in ('112', '024') if not re.search(rf'\b{n}\b', t)]
-        if re.search(r'\b016\b', t) and re.search(r'factura|phone bill|bill\b', t) and not re.search(r'registro de llamadas|dejar rastro|call log|leave a trace', t):
+        if re.search(r'\b016\b', t) and re.search(r'factura|phone bill|bill\b', t) and not re.search(r'registro de llamadas|registro del teléfono|dejar rastro|call log|leave a trace', t):
             malos.append(f'{s.idioma} {f}: el 016 «no deja rastro en la factura», sin el aviso del registro de llamadas')
         if s.idioma == 'en' and re.search(r'\b(112|016|024)\b', t) and 'Spain' not in t:
             malos.append(f'en {f}: teléfonos sin decir que son de España')

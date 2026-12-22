@@ -68,13 +68,15 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Series aún sin publicar:** se citan por su nombre, sin enlace, y no se cambian por la más parecida (77). La de la comprobación se llama «No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC?» (89). Las series relacionadas se enlazan desde el texto, no con una numeración común (38).
 - **Nota final de los modelos:** una vez, al final de la última parte, antes de la firma (20). Si la serie acaba en tarjetas, va en la última lectura y la tarjeta queda limpia (59). Sin autores ni «mindfulness contextual» (21, 26, 34). Texto vigente: `SKILL.md`, A (41).
 - **Pausas:** recuadro «Para reflexionar», o el subtítulo del autor si ayuda a la reflexión (19, 39). Si los ejercicios van dentro de párrafos largos, se propone cuál va en recuadro; no se reescriben (104).
+- **Glosario por parte:** se quita; los términos se anclan en el cuerpo, en la primera parte donde aparecen (105). Un ejercicio copiado igual en varias partes se deja una vez (106).
+- **Al partir o juntar partes:** el resumen del principio habla solo de la anterior, «Lo que viene» solo de la siguiente, y el cierre recoge lo que hay en esa parte (108). Con más de veinte partes, el índice lleva grupos con nombre (109).
 - **Firma:** «José Javier». Las credenciales irán en el futuro recuadro de autor (87).
 
 ## 5. Botiquines y textos para quien está en crisis o en peligro
 
 - **Sin términos técnicos ni fuente, aunque los traiga el original** (58, 76 — norma). Lo mismo en la parte de una serie larga dirigida a quien vive con miedo a otra persona; la excepción es «control coercitivo», que le sirve para pedir orientación (101).
 - «¿Te está pasando ahora? Abrir las tarjetas» al principio de cada lectura del botiquín; la serie larga remite al botiquín (59).
-- Los teléfonos y el rastro que deja cada indicación: `SKILL.md`, C, regla 8 (56, 96, 100, 102, 103).
+- Los teléfonos y el rastro que deja cada indicación: `SKILL.md`, C, regla 8 (56, 96, 100, 102, 103). Si una frase del lector la puede escribir quien piensa en morir («que acabe el día»), el 024 va detrás de ella, además de al final (107).
 
 ## 6. Coherencia: lo que más se ha tenido que corregir
 
