@@ -9,3 +9,6 @@
 # Borradores de artículos (textos adaptados pendientes de aprobación y
 # originales de José Javier). El repo es público: no se suben hasta publicarse.
 borradores/
+
+# Python
+__pycache__/

@@ -17,9 +17,10 @@ Todo va por rama y PR, con los commits en español. Cada comprobación se hace u
 
 **Artículo suelto:** parte de la versión española ya maquetada (`blog/<archivo>.html`): mismo `<style>`, mismos scripts y misma estructura. Se traduce el texto y se ajustan rutas; no se rehace la maqueta.
 
-**Serie:** el inglés se escribe en Markdown, en `borradores/<serie>/en/`, con los mismos bloques que el español, y se maqueta con el mismo script.
-- Títulos, subtítulos y metadescripciones, en un solo `meta.json`, escritos antes que los textos: los índices los necesitan.
-- La paridad (bloques, negritas, cursivas, enlaces, listas) se comprueba **sobre el Markdown, antes** de generar el HTML.
+**Serie:** el inglés se escribe en Markdown, en `borradores/<serie>/en/`, con los mismos bloques que el español, y se maqueta con `python3 herramientas/maquetar-serie.py borradores/<serie> en` (formato en `herramientas/README-series.md`).
+- Títulos, subtítulos y metadescripciones, en `en/meta.json`, escritos antes que los textos.
+- **Antes** de maquetar, `python3 herramientas/comprobar-serie.py borradores/<serie> --textos`: compara bloques, negritas, cursivas y enlaces de los dos idiomas.
+- Los pasos 4, 5 y 6 los hace el script, salvo el selector «EN» de la página española, que ya viene de la página base. Las frases añadidas en otros artículos se traducen a mano.
 
 ## Paso 2 — Qué se traduce (todo lo visible y los metadatos)
 
@@ -149,6 +150,6 @@ Lo que ha fallado alguna vez, ya convertido en regla. **Cuando Pablo o José Jav
 - Inglés americano («recognize», «measures»).
 
 **Estructura**
-- Las escenas y los recuadros son los mismos que en español, por índice de bloque.
-- La navegación de series es manual también en `en/blog/`: la última parte de la serie anterior y el artículo siguiente.
+- Las escenas, los recuadros y los diálogos son los mismos que en español, con las mismas marcas (`:::escena`, `:::recuadro`…) y en el mismo orden.
+- Si una diferencia es de la traducción (dos términos españoles que en inglés son uno), se apunta en `diferencias_aceptadas` de `serie.json`, con su motivo.
 - Al publicar una serie, se quitan los TODO de los artículos ingleses que apuntaban a la versión española.

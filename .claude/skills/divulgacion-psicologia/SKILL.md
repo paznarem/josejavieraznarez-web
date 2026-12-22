@@ -150,7 +150,11 @@ Cómo se lee su respuesta:
 
 **Paso 4 — Control de publicación** (G) y **precedentes** (J).
 
-**Paso 5 — Parar y avisar.** Lo que sigue (maquetar y traducir) es de otro modelo, según «Qué modelo usar» de `guia-del-proyecto.md`. **Para siempre aquí, aunque Pablo haya dicho «publícalo»**, y dile en una línea a qué modelo y esfuerzo cambiar. Antes de parar, deja en `borradores/<serie>/MAQUETAR.md` lo que el siguiente modelo no debe tener que decidir: archivos de entrada y su formato, direcciones, categoría, página base, orden en la cadena de series, qué párrafos son escenas y cuáles van en recuadro, enlaces desde y hacia páginas publicadas, y artículo que se sustituye, si lo hay. Dile también que siga en la misma conversación, porque los textos aprobados solo están ahí.
+**Paso 5 — Parar y avisar.** Lo que sigue (maquetar y traducir) es de otro modelo, según «Qué modelo usar» de `guia-del-proyecto.md`. **Para siempre aquí, aunque Pablo haya dicho «publícalo»**, y dile en una línea a qué modelo y esfuerzo cambiar. Antes de parar, deja hecho lo que el siguiente modelo no debe tener que decidir:
+- Los textos, `es/meta.json` y `serie.json` con el formato de `herramientas/README-series.md`, con las escenas, los recuadros y los diálogos ya marcados. Compruébalo con `python3 herramientas/comprobar-serie.py borradores/<serie> --textos --solo-es`.
+- En `borradores/<serie>/MAQUETAR.md`, lo que no cabe ahí: la frase que remite a la serie desde otros artículos y en cuáles, el artículo que se sustituye, si lo hay, y las decisiones de José Javier que afecten a la maqueta.
+
+ Dile también que siga en la misma conversación, porque los textos aprobados solo están ahí.
 
 ### Salida en varios archivos (series)
 Si el texto es largo o un borrador con varios temas y se piden **varios archivos**, la división se propone en la ronda (paso 2) y no se hace hasta que él la apruebe.
