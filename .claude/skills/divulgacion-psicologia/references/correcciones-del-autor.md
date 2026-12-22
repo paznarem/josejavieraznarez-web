@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 97). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 98). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -467,3 +467,7 @@ Patrón reutilizable: buscar en los originales restos de las diapositivas (flech
 ### 96. El 016 y el registro de llamadas (Darle vueltas, 22-12-2026)
 Original del autor: «no deja rastro en la factura del teléfono». Versión aprobada: «no deja rastro en la factura (en el móvil puede quedar en el registro de llamadas, de donde se puede borrar)».
 Patrón reutilizable: siempre que se diga que el 016 no deja rastro en la factura, se añade el aviso del registro de llamadas del móvil.
+
+### 97. Una parte partida en dos, con lo que le falta escrito por el adaptador (Darle vueltas, 22-12-2026)
+Propuesta: partir la última parte (unas 3.800 palabras) en «qué hago cuando vuelve» y «cómo hago lo que me importa mientras siguen». La segunda mitad necesitaba entradilla, escena del principio, «Si eres tú quien acompaña», ejemplos de «Lo mismo en otros lugares de tu vida» y parte de «Prueba esto» y «Cuándo pedir ayuda». El adaptador los escribió y los entregó aparte, señalados como texto nuevo, con escenas cotidianas en las que las vueltas siguen y la persona hace algo que le importa («Un martes vuelve, con el disgusto. Planta seis lechugas»). Respuesta del autor: «sí a todo».
+Patrón reutilizable: amplía el precedente 46. Al partir una parte, cada mitad lleva todos los apartados fijos de la serie; lo que falta se escribe con la forma de las demás, sin contenido clínico, y se entrega aparte para que el autor vea qué no es suyo.
