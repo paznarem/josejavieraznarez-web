@@ -151,7 +151,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, co
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 79). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 97). Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -447,3 +447,23 @@ Patrón reutilizable (norma): en el cuerpo no se nombran otras terapias ni enfoq
 ### 91. Segunda ronda aceptada y decisiones (Miedo, 20-12-2026)
 Aceptados sin cambios: los títulos replanteados, la presentación de la serie, las 21 entradillas y las ampliaciones de aceptación, valores, autocompasión, condicionamiento, generalización, exposición (sin la frase de otros enfoques), reglas verbales, transferencia de funciones, complacencia, rastreo e intensificación, marcos relacionales, fusión, defusión, la remisión a la serie de la comprobación, reciprocidad, acción comprometida con la medicación, moldeamiento, asertividad, activación conductual, extinción, variar, seleccionar y retener, y flexibilidad. También las decisiones delegadas (firma corta y credenciales en el futuro recuadro de autor; edades; complacencia en la lectura 3). La lectura 1 se queda entera, con unas 3.000 palabras. Sí a remitir a esta serie desde las demás donde hablen del miedo, en una PR aparte.
 Patrón reutilizable: confirma los precedentes 79 a 86.
+
+### 92. Primera ronda aceptada entera, opcionales incluidos (Darle vueltas, 22-12-2026)
+Propuesta: 74 cambios, 8 opcionales, con los ejemplos en otros ámbitos ya incluidos en la primera ronda. Respuesta del autor: «sí a todo, incluso los opcionales». Aceptados tal cual: **rumiación**, **análisis funcional conductual-contextual** y **función**, **refuerzo negativo** y **positivo**, **fusión** y **defusión**, **valores** como horizonte, **autocompasión**, **reglas verbales**, **desesperanza creativa**, **rastreo**, **complacencia** e **intensificación**, **evitación experiencial**, **generalización**, **aceptación** frente a resignación, **validación** e **hipervalidación**, **marcos relacionales**, **yo como contenido**, **contexto** y **proceso**, **culpa** y **vergüenza**, **relaciones derivadas** y **transferencia de funciones**, **humanidad compartida**, **comprobar los hechos**, **polarización** y **distanciamiento unificado**, **marcos deícticos**, **asertividad**, **contacto con el momento presente** con **mindfulness** y **meditación contextual**, **reciprocidad**, **topografía**, **nomotético** e **idiográfico**, **extinción**, **repertorio**, **acción comprometida**, **flexibilidad** e **inflexibilidad psicológicas**, **activación conductual**, **variar, seleccionar y retener** y **unión empática**.
+Patrón reutilizable: confirma los precedentes 79 a 91. Llevar ya en la primera ronda los ejemplos en otros ámbitos (precedente 80) y el matiz contextual (81) ahorra la segunda.
+
+### 93. Una escena no puede acabar de dos maneras (Darle vueltas, 22-12-2026)
+Original del autor: la escena de apertura contaba la noche entera (él no llama, ella cena en silencio, él mira el móvil a las tres y cuarenta) y el «Así lo hizo…» contaba esa misma noche con otro final. Versión aprobada: el «Así lo hizo» pasa a otra noche («La noche siguiente volvió la frase…», «otra noche, unas semanas después…», «dos noches después»).
+Patrón reutilizable: al diagnosticar, comparar cada «Así lo hizo…» con su escena de apertura: hora, día y lo que ya se dijo que pasó. Si chocan, el segundo se mueve a otra ocasión.
+
+### 94. Estímulo discriminativo, en lenguaje llano (Darle vueltas, 22-12-2026)
+Original del autor: «algunos sitios se han convertido, por repetición, en la señal de empezar: el coche, la cama, el banco del parque». Versión aprobada: + «A una señal así, que has ido aprendiendo sin darte cuenta, se le llama **estímulo discriminativo**. No es solo el sitio: cuentan también con quién estás y cómo lo llamas. […] Y en ese mismo sitio puedes aprender otra respuesta».
+Patrón reutilizable: cuando el texto habla de un sitio, una hora o una persona que se ha vuelto la señal de empezar una conducta, se nombra el estímulo discriminativo (no el condicionamiento), con el matiz contextual (precedente 60) y una respuesta nueva posible.
+
+### 95. Avisos de coherencia aceptados (Darle vueltas, 22-12-2026)
+Aceptados: años que no cuadran entre los recuerdos y la edad del personaje («cuarenta años» → «casi treinta años»); una referencia a algo que solo está en la publicación de Instagram («las flechas»); «da igual el paso», que se leía al revés → «da el paso igualmente»; la mujer del coro, sin pelea en la segunda parte y con discusión en la última; frases con «Puedes no…» que se atascan → «No hace falta que…»; el lector en femenino solo en una parte → sin género; 40 edades cambiadas (precedente 86). «Cómo está pensada esta serie» se une a la presentación, porque en la web las dos van en la primera parte.
+Patrón reutilizable: buscar en los originales restos de las diapositivas (flechas, columnas, colores). Las dos escenas que cuentan la misma historia en partes distintas se unen en una sola persona, con la misma edad.
+
+### 96. El 016 y el registro de llamadas (Darle vueltas, 22-12-2026)
+Original del autor: «no deja rastro en la factura del teléfono». Versión aprobada: «no deja rastro en la factura (en el móvil puede quedar en el registro de llamadas, de donde se puede borrar)».
+Patrón reutilizable: siempre que se diga que el 016 no deja rastro en la factura, se añade el aviso del registro de llamadas del móvil.

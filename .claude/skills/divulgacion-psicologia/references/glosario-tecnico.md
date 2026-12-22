@@ -94,7 +94,10 @@ Se mantiene. Anclaje aprobado, donde el texto habla de entornos en los que la cr
 Se mantienen. Anclaje aprobado, donde el texto distingue aprender de las consecuencias y obedecer a lo que una regla predice: *«Lo primero responde a las contingencias, la relación entre lo que haces y lo que ocurre después; lo segundo es conducta gobernada por reglas»* (precedente 37).
 
 ### Estímulo discriminativo
-Algo presente en el contexto que señala que cierta conducta va a tener cierta consecuencia. Anclaje posible: *"el niño aprende, por ejemplo, que cuando su cuidador está de buen humor es más fácil pedir ayuda con los deberes. El estado de ánimo del adulto funciona aquí como una señal que le indica que cierta conducta va a obtener cierta respuesta. En términos técnicos, esto se llama estímulo discriminativo"*. Luego se puede volver a usar.
+Algo presente en el contexto que señala que cierta conducta va a tener cierta consecuencia. Anclaje posible: *"el niño aprende, por ejemplo, que cuando su cuidador está de buen humor es más fácil pedir ayuda con los deberes. El estado de ánimo del adulto funciona aquí como una señal que le indica que cierta conducta va a obtener cierta respuesta. En términos técnicos, esto se llama estímulo discriminativo"*. Luego se puede volver a usar. Anclaje aprobado para un sitio que se ha vuelto la señal de empezar a darle vueltas, en el precedente 94.
+
+### Rumiación
+Darle vueltas: responder una y otra vez, con palabras, a algo que pasó o que puede pasar, sin que esas respuestas cambien nada fuera. Se presenta como algo que la persona hace, no como un defecto ni algo que le pasa. Tiene serie propia («No puedo dejar de darle vueltas a todo»): en las demás se nombra y se remite a ella (precedente 92).
 
 ### Función / topografía
 Distinción clave y uno de los pilares del enfoque del autor. **No se elimina, es un concepto central.** Anclaje posible: *"dos niños pueden llorar de forma muy parecida por fuera. Uno llora porque está triste, otro porque está cansado, otro para evitar una tarea. El llanto (la forma que tiene la conducta, o topografía) es el mismo; lo que hace ese llanto en la vida del niño (su función) es completamente distinto. Este enfoque se fija siempre en la función, no en la forma"*. A partir de ahí el contraste **proceso/categoría** y **función/topografía** es operativo para el lector.
