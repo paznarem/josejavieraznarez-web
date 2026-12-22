@@ -1,0 +1,110 @@
+# Maquetar y comprobar una serie
+
+Dos scripts. El primero crea las páginas de una serie a partir de los textos aprobados; el segundo comprueba que todo está bien, sin cambiar nada.
+
+```bash
+python3 herramientas/comprobar-serie.py borradores/<serie> --textos   # antes de maquetar: ES y EN iguales, teléfonos
+python3 herramientas/maquetar-serie.py  borradores/<serie> es
+python3 herramientas/maquetar-serie.py  borradores/<serie> en
+node update-nav.js
+python3 herramientas/imagenes-compartir.py blog/<…>.html en/blog/<…>.html
+python3 generate_sitemap.py
+python3 herramientas/comprobar-serie.py borradores/<serie>            # todo, también los botones en el móvil
+```
+
+`maquetar-serie.py` se puede repetir: rehace las páginas enteras. **Una errata se corrige en el Markdown y se vuelve a maquetar**, no en el HTML. Si algo del texto no se sabe maquetar, se para sin escribir nada y dice qué es.
+
+## Los archivos
+
+```
+borradores/<serie>/          (no se sube al repo)
+├── serie.json
+├── es/  meta.json  y un .md por parte, con el nombre de su dirección
+└── en/  lo mismo
+```
+
+**`serie.json`**
+
+```json
+{
+  "pagina_base": "botiquin-de-la-ira-3",
+  "anterior": "botiquin-de-la-ira-3",
+  "siguiente": "que-ocurre-en-cada-sesion",
+  "categoria": {"es": "Vida cotidiana", "en": "Everyday life"},
+  "malestar": true
+}
+```
+
+- `pagina_base`: la última parte de la serie publicada más recientemente. De ella sale todo lo que no es el texto.
+- `anterior` y `siguiente`: las páginas vecinas en la cadena. El script les pone el enlace a la serie nueva.
+- `malestar`: `true` si todas las partes deben llevar el 112 y el 024; `false` si no.
+- Opcional, `indice_despues_de`: una parte de la serie tras la que va la tarjeta en el índice, si no es `anterior`.
+- Opcional, `diferencias_aceptadas`: `{"<dirección>": "motivo"}`, si una parte tiene a propósito distinta estructura en inglés.
+
+**`meta.json`**, uno por idioma
+
+```json
+{
+  "series": [
+    {"nombre": "Nombre completo de la serie", "base": "direccion-de-la-parte-1", "n": 12, "desc": "Texto de la tarjeta del índice"}
+  ],
+  "paginas": {
+    "direccion-de-la-parte-1": {"titulo": "…", "subtitulo": "…", "descripcion": "hasta 160 caracteres"},
+    "direccion-de-la-parte-1-2": {"titulo": "…", "subtitulo": "…", "descripcion": "…"}
+  }
+}
+```
+
+Si una serie y su botiquín se publican juntos, van los dos en `series`, en su orden.
+
+## El formato del texto
+
+```markdown
+# Título, igual que en meta.json
+
+*Subtítulo, igual que en meta.json*
+
+Primer párrafo: va solo como entradilla.
+
+## Apartado {#ancla-opcional}
+
+Un párrafo con **término**, *cursiva* y [un enlace](otra-pagina.html#ancla).
+
+:::escena ✦ Escena cotidiana
+Un párrafo que cuenta una escena. El rótulo es opcional.
+:::
+
+:::recuadro#ancla-opcional Prueba esto
+Uno o varios bloques: párrafos, listas…
+:::
+
+:::dialogo
+M: No puedo parar de pensar.
+JJ: ¿Qué haces cuando aparece?
+(Se queda en silencio.)
+:::
+
+| Antes | Ahora |
+|---|---|
+| … | … |
+
+José Javier
+```
+
+- También: `:::practica` (ejercicio), `:::sintesis`, `:::cierre`, listas con `- ` o `1. `, y `### `.
+- `:::entradilla`: si la entradilla no es el primer párrafo, se marca así la que sea.
+- Dos líneas seguidas sin línea en blanco se ven en dos renglones del mismo párrafo.
+- La última línea es la firma.
+- Los enlaces van siempre a la dirección española (`otra-pagina.html`), también en el texto inglés: si esa página no tiene versión inglesa, el script la enlaza en español y deja el `TODO`.
+- El inglés lleva los mismos bloques, en el mismo orden.
+
+## Lo que no hacen
+
+- **Páginas vecinas aparte de `anterior` y `siguiente`:** la frase que remite a la serie nueva desde otros artículos se añade a mano, en ES y EN.
+- **Tarjetas sueltas y redirecciones** de los artículos que la serie sustituye. El script avisa si sigue la tarjeta.
+- **«Anterior» en `blog/que-ocurre-en-cada-sesion.html`:** la página española no tiene ese enlace; sale como aviso.
+- Que el inglés suene natural y que los teléfonos y recursos estén al día: lo mira una persona.
+
+## Cómo se probó (22-12-2026)
+
+Se rehízo «Cuando me enfado» y «Botiquín de la ira» (30 páginas, ES y EN) a partir de sus textos: salieron idénticas, byte a byte, a las publicadas. También las series del miedo (44 páginas, con tablas y tarjetas) y de la comparación social (14, con diálogos): el texto salió igual. Se provocaron 16 fallos y el comprobador los detectó todos.

@@ -14,7 +14,7 @@ Antes de tocar nada:
 - **Parar si** quedan «Control de publicación», «Informe de cambios» o algún `[BLOQUE PARA JOSÉ JAVIER]`. Los dos primeros se quitan; el bloque lo tiene que rellenar José Javier.
 - **No se corrige el contenido.** Si ves una errata, una frase rota o algo que parece un error de fondo, se apunta para el informe final y se pregunta. La única excepción son artefactos de exportación evidentes (`\!`, `\<`, `\=`, palabras pegadas): se limpian y se dice.
 - **Rama** desde `main` actualizado: `git checkout main && git pull && git checkout -b <rama>`.
-- **`MAQUETAR.md`**: si la adaptación lo ha dejado junto a los textos, léelo primero: ahí están las direcciones, la página base, la cadena, las escenas y los enlaces.
+- **`MAQUETAR.md`**: si la adaptación lo ha dejado junto a los textos, léelo primero: ahí están los enlaces desde otros artículos, lo que se sustituye y las decisiones que afectan a la maqueta. Las direcciones, la página base y la cadena están en `serie.json`.
 - **Slug** (artículo nuevo): minúsculas, sin tildes ni eñes, palabras separadas por guiones, corto.
 - **Series:** la parte 1 lleva la dirección limpia, `<serie>.html`, y las demás `<serie>-2.html`, `<serie>-3.html`… Las series antiguas numeradas desde el 1 (`colecho-1.html`) conservan las suyas.
 
@@ -70,7 +70,9 @@ Copia `blog-template.html` a `blog/<slug>.html` y rellena:
 
 ## Paso 2C — Serie
 
-Cada parte es un artículo (2A o 2B) y además lleva, como la serie más reciente:
+**Se maqueta con `herramientas/maquetar-serie.py`**, a partir de `serie.json`, los `meta.json` y los Markdown. Lee antes `herramientas/README-series.md`: formato de los textos, orden de los pasos y lo que el script no hace. Una errata se corrige en el Markdown y se vuelve a maquetar; no en el HTML.
+
+Lo que tiene que quedar en cada parte (el script lo hace; aquí está para saber qué mirar):
 - `series-badge`: `Serie: <Nombre> · Artículo N de M`.
 - `series-index`: el desplegable con todas las partes y la actual marcada (`series-index-current`).
 - Al final, el bloque `article-nav series-transition` (anterior y siguiente).
@@ -79,7 +81,7 @@ Cada parte es un artículo (2A o 2B) y además lleva, como la serie más recient
 - **Si sustituye a un artículo publicado,** la parte 1 conserva su URL y las demás son `<esa URL>-2`, `-3`… **Si sustituye a varios,** las URL de los demás pasan a ser páginas de redirección (`meta refresh` y canónica, como las de `psicoeducaciónblog/`) a la parte donde empieza su tema; las redirecciones antiguas que apuntaban a ellas van directas, sin cadenas, y se borra su imagen al compartir (Pablo, 16-12-2026).
 - **Botiquín con tarjetas:** «¿Te está pasando ahora? Abrir las tarjetas» al principio de cada lectura; las tarjetas, juntas en la última página, con una lista de saltos arriba y sin nota final.
 - La nota de los modelos («Este artículo describe cómo trabajo…») va solo al final de la **última** parte, antes de la firma. Si la serie acaba en tarjetas, al final de la última lectura.
-- `update-nav.js` no toca las partes de las series (no son `blog-card` en el índice): su `series-transition` se escribe a mano, y también la del vecino que apunta a la serie (la última parte de la serie anterior o el artículo siguiente).
+- `update-nav.js` no toca las partes de las series. Su navegación y la de las dos vecinas las pone `maquetar-serie.py`, según `anterior` y `siguiente` de `serie.json`.
 
 ---
 
@@ -136,6 +138,10 @@ python3 generate_sitemap.py                               # sitemap.xml
 - Revisa el diff de lo que han cambiado: `update-nav.js` reescribe enlaces en otros artículos; es normal, pero que no haya nada raro.
 
 ## Paso 6 — Comprobación antes del commit
+
+**Series:** `python3 herramientas/comprobar-serie.py borradores/<serie>`. Tiene que acabar con «Fallos (0)». Cubre casi toda la lista de abajo, también los botones en el móvil. Quedan para mirar a mano: las frases añadidas en otros artículos, las redirecciones y las tarjetas de lo sustituido, el valor antiguo de un título o una URL, y una captura de la parte 1 y de las tarjetas. Lo que el script pone en «No comprobado» va tal cual al informe final.
+
+**Artículos sueltos:** la lista entera.
 
 Contenido
 - [ ] El cuerpo es exactamente el texto aprobado: ni frases añadidas ni quitadas (compara el texto visible del cuerpo con el Markdown).
@@ -197,11 +203,10 @@ Siempre estos puntos, aunque la respuesta sea «nada»:
 
 Lo que ha fallado alguna vez, ya convertido en regla. **Cuando Pablo o José Javier corrijan algo de la maqueta, se corrige el paso del procedimiento que toque o se añade aquí una línea**, en la misma PR: la regla, no la historia de la serie. Si sustituye a otra, se cambia la antigua. Si es una norma de contenido, va además a `divulgacion-psicologia` (sección J). El relato de cada serie hasta el 22-12-2026 está en `historial-aprendizajes.md`.
 
-**Al generar con un script**
-- El script lee el Markdown aprobado y se comprueba **contra el Markdown**: mismo texto, bloque a bloque. Solo pueden sobrar los rótulos de los recuadros, la firma y la lista de saltos de las tarjetas.
-- Nunca un `replace` global del nombre de un archivo: `…-barrera-2` es prefijo de `…-barrera-21` y rompe enlaces. Se usa una expresión con `(?![\w-])`.
-- Una sustitución de `series-transition` se tragó una vez la barra de compartir y su script. Por eso se compara la página entera con su base, no solo el cuerpo.
-- Las escenas (`scenario-block`) se declaran por el comienzo del párrafo en español y se aplican al inglés por índice de bloque. No se detectan por «N años».
+**Los scripts de series**
+- No se escribe un maquetador nuevo para cada serie. Si `maquetar-serie.py` no sabe hacer algo que el texto pide, se amplía en la misma PR, con su línea en `README-series.md`, y se vuelve a comprobar una serie publicada: tiene que salir igual.
+- Un fallo que se escape al comprobador se añade al comprobador.
+- Si se toca el HTML con otro script: nunca un `replace` global del nombre de un archivo, porque `…-barrera-2` es prefijo de `…-barrera-21`. Se usa una expresión con `(?![\w-])`.
 
 **Bloques**
 - Pausas para el lector: `infobox` con el rótulo «Para reflexionar» o, si el autor le da un subtítulo que ayuda («Prueba esto», «Para aquí un momento»), con ese subtítulo. Sin `h2`.
@@ -211,7 +216,7 @@ Lo que ha fallado alguna vez, ya convertido en regla. **Cuando Pablo o José Jav
 - El `h1` es «título: pregunta», y el subtítulo va debajo como `<p class="article-subtitle">`.
 
 **Vecinos y restos**
-- La cadena entre series se escribe a mano en los dos idiomas: última parte de la serie anterior, primera y última de la nueva, y el artículo siguiente. Si se sustituye una pieza de una agrupación antigua, también el `series-index` de las demás.
+- La cadena entre series la pone el script en los dos idiomas; un aviso de que una vecina no tiene «Anterior» o «Siguiente» se le cuenta a Pablo. Si se sustituye una pieza de una agrupación antigua, también el `series-index` de las demás.
 - Al cambiar un título, buscar el antiguo en los relacionados, en los dos índices del blog y en las dos portadas (`index.html`, `en/index.html`, tarjeta «Más leído»).
 - Las menciones sin enlace a una serie que ahora se publica pasan a llevar enlace, con su nombre exacto.
 - Si dos frases aprobadas no encajan por el sitio donde cae una inserción, se avisa en la PR; no se mueve.
