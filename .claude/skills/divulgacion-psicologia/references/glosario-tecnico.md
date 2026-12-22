@@ -13,17 +13,15 @@ Este orden es lo que convierte un concepto técnico en una herramienta de compre
 
 ## Siglas y marcos teóricos
 
-**Criterio vigente (José Javier, 9-12-2026; textos nuevos y readaptaciones):** en el cuerpo del artículo no se nombran las terapias (ACT, CFT, FAP, DBT, PBT…) ni los autores: la fuente es «psicología contextual», y los procesos se nombran sin atribuirlos a ninguna terapia. Las terapias y los marcos (RFT, EEMM…) van solo en la nota final; los autores, en ningún sitio (precedente 34, 13-12-2026). Ver `SKILL.md`, sección A, y los precedentes 21, 22, 25 y 34. La tabla siguiente describe cómo se trataban las siglas en los artículos publicados antes de esa fecha, que no se cambian solo por esto; sirve también para entender los originales del autor, que a veces las traen en el cuerpo.
+**Criterio vigente (José Javier, 9-12-2026; textos nuevos y readaptaciones):** en el cuerpo del artículo no se nombran las terapias (ACT, CFT, FAP, DBT, PBT…) ni los autores: la fuente es «psicología contextual», y los procesos se nombran sin atribuirlos a ninguna terapia. Las terapias y los marcos (RFT, EEMM…) van solo en la nota final; los autores, en ningún sitio (precedente 34, 13-12-2026). Ver `SKILL.md`, sección A, y los precedentes 21, 22, 25 y 34. Los artículos publicados antes de esa fecha no se cambian solo por esto. La tabla sirve para entender los originales del autor, que a veces traen las siglas en el cuerpo, y para la nota final.
 
-Antes de ese criterio, las siglas principales se mantenían: la primera aparición llevaba el nombre completo y a partir de ahí se alternaba la sigla con la paráfrasis ("este enfoque", "la psicología contextual").
-
-| Sigla | Nombre completo | Tratamiento |
+| Sigla | Nombre completo | Qué se hace en el cuerpo del artículo |
 |---|---|---|
-| **ACT** | Terapia de Aceptación y Compromiso | SE MANTIENE. Primera vez: nombre completo + sigla entre paréntesis. Luego cualquiera de las dos. Es el marco que organiza la mayoría de los artículos del autor; si aparece en el texto, aparece en la versión adaptada. |
-| **CBS** | Ciencia Conductual Contextual | SE MANTIENE cuando el autor la cita como marco de origen. Explicación breve útil la primera vez: "un enfoque dentro de la psicología científica que estudia el comportamiento humano siempre en relación con el contexto en que ocurre". |
-| **RFT** | Teoría de los Marcos Relacionales | SE MANTIENE cuando aparece. Es la base teórica de ACT y de cómo el autor entiende el lenguaje y el aprendizaje. Requiere anclaje previo: antes de nombrarla, una escena que muestre cómo una palabra puede evocar una emoción entera, cómo una idea se conecta con otras ideas sin que lo elijamos, etc. Explicación breve: "teoría que estudia cómo aprendemos a conectar palabras, ideas y experiencias entre sí, y cómo esas conexiones nos afectan aunque no las hayamos vivido directamente". |
-| **PBT** | Terapia Basada en Procesos | SE MANTIENE cuando el autor la cita. Explicación útil: "un enfoque que, en lugar de aplicar un protocolo general según el diagnóstico, interviene sobre los procesos psicológicos concretos que mantienen el problema en esta persona y en este momento". |
-| **EEMM** | Modelo Evolutivo Extendido | Se mantiene si aparece en el artículo (sobre todo en los que hablan de crianza y colecho). Explicación: "un marco que entiende el comportamiento humano teniendo en cuenta que ha sido moldeado a la vez por la evolución biológica, por la historia cultural y por la historia personal de cada uno". |
+| **ACT** | Terapia de Aceptación y Compromiso | No se nombra: «psicología contextual», o el proceso sin atribuir. Solo en la nota final. |
+| **CBS** | Ciencia Conductual Contextual | No se nombra por defecto: «psicología contextual». Si el argumento del autor depende de ella, se propone en la ronda, con «según los principios de la CBS» (precedente 2) y una explicación breve: "un enfoque dentro de la psicología científica que estudia el comportamiento humano siempre en relación con el contexto en que ocurre". |
+| **RFT** | Teoría de los Marcos Relacionales | No se nombra: se nombran sus procesos (marcos relacionales, marcos deícticos, transferencia de funciones, relaciones derivadas) con su anclaje. Solo en la nota final. |
+| **PBT** | Terapia Basada en Procesos | No se nombra. La idea sí cabe: "en lugar de aplicar un protocolo general según el diagnóstico, mirar los procesos concretos que mantienen el problema en esta persona y en este momento". Solo en la nota final. |
+| **EEMM** | Modelo metateórico evolutivo extendido | No se nombra. Solo en la nota final. |
 | **CCF** | Crianza Contextual Funcional | SE MANTIENE siempre. Es el nombre del enfoque propio del autor para la serie de crianza. |
 | **MPA** | Music Performance Anxiety / Ansiedad de Rendimiento Musical | Se usa el nombre en español la primera vez. La sigla en inglés (MPA) puede aparecer entre paréntesis si el autor la usa, pero no es imprescindible. |
 | **TCC** | Terapia Cognitivo-Conductual | No se nombra en el cuerpo, tampoco para contrastar (precedente 90, 20-12-2026): la diferencia se describe sin nombrarla. El autor la nombra en sus comentarios para explicar su intención. |
@@ -45,7 +43,7 @@ Trampa frecuente: convertir "valores" en "cosas que te importan" genéricamente.
 Se mantiene. Explicación: la conducta concreta que haces en la dirección de tus valores, ahora, incluso cuando aparece malestar. No se presenta como un acto de voluntad aislado: es el resultado de un aprendizaje que va de la aceptación al cambio (precedente 30). Y tiene un horizonte: los valores, la vida que la persona quiere vivir, una vida valiosa elegida en libertad (precedente 44). Parte de la libertad y la dignidad de la persona y de su capacidad de aprender toda la vida, frente a mirar el malestar como una avería que se apaga con una pastilla o una técnica; si se nombra la medicación, se remite a quien la prescribe (precedente 82).
 
 ### Aceptación (en sentido ACT)
-Ojo: NO es "resignarse" ni "aguantar". En ACT, aceptación es **hacer sitio de forma activa** a la experiencia interna sin gastar energía en eliminarla, para poder dedicarla a lo que importa. Se mantiene el término y se explica la primera vez, contrastándolo con resignación y con tolerancia (que es aguantar esperando que pase).
+Ojo: NO es "resignarse" ni "aguantar". En ACT, aceptación es **hacer sitio de forma activa** a la experiencia interna, sin luchar por eliminarla, para poder dedicarse a lo que importa. Se mantiene el término y se explica la primera vez, contrastándolo con resignación y con tolerancia (que es aguantar esperando que pase).
 
 ### Defusión / fusión cognitiva
 **Fusión**: cuando los pensamientos actúan sobre nosotros como órdenes automáticas, como si fueran la realidad.

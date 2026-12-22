@@ -1,5 +1,7 @@
 # Correcciones del autor — lecciones aprendidas
 
+> **Historial.** No se lee entero antes de adaptar: para eso está `reglas-vigentes.md`, que resume por temas lo que sigue en vigor. Aquí se busca un precedente por su número cuando hace falta la frase aprobada o el contexto. Si un precedente antiguo choca con `reglas-vigentes.md` o con `SKILL.md`, mandan ellos.
+
 Este archivo recoge correcciones reales que el autor (José Javier) ha hecho sobre versiones adaptadas de sus artículos. Son precedentes: cuando la skill encuentre una situación similar, debe aplicar el mismo criterio.
 
 ## Reglas extraídas de las correcciones
@@ -145,13 +147,13 @@ Estas correcciones vienen del hijo del autor, que lee los textos como lo haría 
 
 ## Cómo usar este archivo
 
-Cuando la skill esté adaptando un artículo y dude sobre una reformulación, consultar este archivo para ver si hay un precedente del autor que aplique. Si lo hay, seguir el criterio del autor. Si no lo hay, aplicar el patrón general como guía.
+Cuando la skill esté adaptando un artículo y dude sobre una reformulación, buscar primero en `reglas-vigentes.md` y abrir aquí el precedente que cite. Si lo hay, seguir el criterio del autor. Si no lo hay, aplicar el patrón general como guía.
 
 **Importante**: estas correcciones son ajustes puntuales, no un freno general a la adaptación. El objetivo sigue siendo un texto accesible para el lector modelo. Cada corrección se aplica en el punto concreto donde es relevante, sin endurecer la prosa general del artículo.
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 105). Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 105). Cada precedente nuevo lleva además su línea en `reglas-vigentes.md`. Una ronda aceptada sin cambios no se guarda. Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)

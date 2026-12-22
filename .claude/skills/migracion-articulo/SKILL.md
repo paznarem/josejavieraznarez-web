@@ -12,10 +12,11 @@ Etapa 2 del pipeline (`FLUJO-DE-TRABAJO.md`): **contenido → presentación → 
 Resumen:
 1. **Comprobar la entrada.** Markdown limpio y aprobado: sin «Control de publicación», sin «Informe de cambios» y sin ningún `[BLOQUE PARA JOSÉ JAVIER]`. Si queda alguno, parar y avisar.
 2. **Rama.** Nunca en `main`: `nuevo-<slug>`, `readaptacion-<slug>` o la que diga Pablo.
-3. **Maquetar** con `blog-template.html` como fuente de verdad: artículo existente (se cambia solo el cuerpo), artículo nuevo (se crea desde la plantilla) o serie.
+3. **Maquetar.** Artículo existente (se cambia solo el cuerpo), artículo nuevo (desde `blog-template.html`) o serie (desde la última parte de la serie más reciente).
 4. **Herramientas del repo:** `node update-nav.js`, `python3 herramientas/imagenes-compartir.py <archivos>` y `python3 generate_sitemap.py`.
-5. **Verificar** con la lista del procedimiento.
+5. **Verificar** una vez con la lista del procedimiento, botones del móvil incluidos.
 6. **Encadenar `traduccion-articulo`**, salvo que Pablo diga que todavía no.
-7. **PR** con la descripción en español (la abre la traducción si va encadenada). Nunca se sube nada directo a `main`.
+7. **PR** con la descripción en español (la abre la traducción si va encadenada). Nunca se sube nada directo a `main`. A Pablo se le da siempre el enlace.
+8. **Después de fusionar**, comprobar el despliegue y abrir la web en directo con Firecrawl.
 
 El modo oscuro lo hace `js/tema.js`. **No copies scripts de modo oscuro de artículos antiguos ni de prompts antiguos**: rompen el menú Automático/Claro/Oscuro.

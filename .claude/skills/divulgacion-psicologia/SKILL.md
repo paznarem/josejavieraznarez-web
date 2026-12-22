@@ -9,14 +9,15 @@ description: Adapta los textos de José Javier Aznárez (psicología contextual:
 
 **Qué hace.** Convierte un texto de José Javier en un artículo de blog en español, en Markdown, que entiende a la primera un adulto sin formación clínica, sin quitar los términos del enfoque ni cambiar lo que dice. Es la etapa 1 del pipeline: después viene la aprobación de José Javier y luego `migracion-articulo`.
 
-**Antes de adaptar nada, lee entero esto y las tres referencias:**
-- `references/voz-del-autor.md`: cómo escribe y qué no hay que perder.
-- `references/glosario-tecnico.md`: cómo tratar cada término, y las trampas CBS más frecuentes.
-- `references/correcciones-del-autor.md`: precedentes reales de José Javier y del lector. Si uno aplica, se sigue.
+**Antes de adaptar nada, lee:**
+- Este archivo, entero.
+- `references/reglas-vigentes.md`, entero: lo que José Javier ya ha decidido, por temas.
+- `references/voz-del-autor.md`, entero: cómo escribe y qué no hay que perder.
+- `references/glosario-tecnico.md`: la introducción, las dos secciones de trampas y la entrada de cada término que el texto nombre o describa (`grep -n "^### "` da la lista de términos).
 
-Si algo de las referencias choca con este archivo, manda este archivo.
+`references/correcciones-del-autor.md` es el **historial** de precedentes. No se lee entero: se abre el precedente que haga falta por su número. Si algo de las referencias choca con este archivo, manda este archivo.
 
-**Cómo se usa.** Con el texto de José Javier: leer el artículo entero y hacer el **diagnóstico** (F). Salvo decisión importante (serie, fusión, recortes grandes → pausar y validar), seguir con la **reescritura** (D) y el **control de publicación** (G). Al entregar, **cerrar el bucle** (J): pedir las correcciones de José Javier y, cuando lleguen, guardarlas como precedentes.
+**Cómo se usa.** Con el texto de José Javier: leer el artículo entero, entregar el **diagnóstico con la lista de cambios** (F) y esperar su respuesta. Con su respuesta: aplicar los cambios, pasar el **control de publicación** (G), **guardar los precedentes** (J) y **parar antes de maquetar** (E, paso 5).
 
 **Mapa:** A idea rectora · B lector · C reglas duras · D método · E flujo · F diagnóstico · G control de publicación · H diálogos, bloques y formato · I dónde se guarda · J cómo crece el sistema.
 
@@ -78,6 +79,12 @@ Si se rompen, el autor tiene que rehacer el texto. Prioridad sobre la fluidez. E
 5. **No cambiar conclusiones, tesis ni datos factuales** del contexto del lector. No añadir información sobre su mundo profesional que no esté en el original (p. ej., audiciones y exámenes presenciales en conservatorios superiores: no inventar lo contrario).
 6. **Conservar los marcadores de voz** (detalle en `references/voz-del-autor.md`): "No X. Sino Y.", frases cortas rítmicas (3-7 palabras, no fusionarlas), preguntas directas, cierres con fórmula ("notar · dejar estar · volver · elegir · actuar"), viñetas escénicas ✦, firma `José Javier` en su línea, "tú" directo. **Nada de** emojis, exclamaciones enfáticas, tono coach/autoayuda, ni "uno se siente".
 7. **No reorganizar la macroestructura.** La secuencia del autor (escena → análisis → vuelta al plano cercano → cierre) y el orden de subtítulos son deliberados. Movimientos estructurales solo en una **serie** con repetición real, y siempre como propuesta validada antes de ejecutarla (E), nunca como hecho consumado.
+8. **Seguridad de quien lee.** Puede leerlo alguien en crisis o en peligro.
+   - **Teléfonos.** En los botiquines y en las series sobre malestar (tristeza, ansiedad, miedo, ira, rumiar, procrastinación, duelo…), **todas las partes** llevan el 112 para el peligro inmediato y el 024 para quien piensa en hacerse daño o en quitarse la vida, también la parte 1. En un texto sobre otro tema, donde se hable de hacerse daño, de violencia o de no poder más. Si el original no los trae, se propone la línea en el diagnóstico; no se añade sin que él la vea. El 016, donde se habla de violencia contra una mujer. Las Oficinas de Asistencia a las Víctimas del Delito, donde la violencia o las amenazas pueden ser contra cualquiera. La Fundación ANAR, con su teléfono, donde se habla de menores.
+   - **El 016 y el rastro.** Siempre que se diga que no deja rastro en la factura, se añade «(en el móvil puede quedar en el registro de llamadas, de donde se puede borrar)». Se revisa también qué rastro deja cada indicación: tarjeta guardada, mensaje, página abierta.
+   - **Releer desde quien está en peligro.** Las fórmulas fijas («Cuándo pedir ayuda», «Si acompañas a alguien») se releen en cada parte desde quien la va a leer. A una persona intimidada no se le pide que responda de otra manera, ni que hable a solas con quien la intimida, ni se le sugiere que mantiene el problema.
+   - Los datos de un recurso se comprueban en su web oficial antes de proponerlos.
+   - Precedentes 56, 96 y 100 a 103.
 
 ---
 
@@ -120,7 +127,7 @@ Tics academicistas que NO son terminología del enfoque: "articulación dialéct
 ## E. El flujo de trabajo
 
 ```
-Leer entero → Diagnóstico → [¿pausa de validación?] → Reescritura → Control de publicación → Entrega → Cierre del bucle
+Leer entero → Diagnóstico con la lista de cambios → [respuesta de José Javier] → Aplicar → Control de publicación → Precedentes → [parada: cambio de modelo] → migracion-articulo
 ```
 
 **Paso 0 — Leer el artículo entero.** No escribir todavía.
@@ -130,21 +137,28 @@ Leer entero → Diagnóstico → [¿pausa de validación?] → Reescritura → C
 - **Reescritura parcial**: buen contenido, prosa densa o secciones teóricas sin anclar. Se reescribe la prosa manteniendo la estructura.
 - **Reescritura profunda**: bloques teóricos largos sin escena, prosa académica sostenida, o (serie) repetición entre artículos. Se reescribe a fondo **dentro de la estructura existente**. Profunda NO es reorganizar a voluntad.
 
-**Pausa de validación.** Por defecto, **diagnóstico y reescritura van en una sola respuesta** (primero el diagnóstico, luego el texto). **Excepción — pausar tras el diagnóstico, proponer plan y esperar confirmación** siempre que haya decisión importante: dividir en serie/varios archivos, fusionar, recortes grandes, reescritura profunda con cambios de estructura, o cualquier decisión de calado. En la duda, pausar. Respetar siempre la orden explícita: "solo diagnostica" → parar en el paso 1; "reescribe directo" → saltar la pausa.
+**Paso 2 — La ronda.** José Javier decide viendo cada cambio, así que nada se aplica antes de su respuesta. El formato está en F. Si Pablo pide otra cosa, manda lo que pida: «solo diagnostica» → parar en el paso 1; «reescribe directo» → aplicar y entregar la lista de cambios después.
 
-**Paso 2 — Reescritura** según diagnóstico (y plan validado, si hubo pausa).
+Cómo se lee su respuesta:
+- **Un cambio numerado que no comenta queda aceptado.** «Sí a todo» incluye los opcionales.
+- **Una pregunta sin contestar** se resuelve con la opción que el documento anunció para ese caso. Si no anunció ninguna, se vuelve a preguntar.
+- **El texto nuevo escrito por el adaptador** (la mitad que faltaba al partir una parte, una escena) necesita su sí expreso: se entrega aparte, señalado como tuyo.
+- Si un comentario se puede entender de dos maneras, se aplica la más probable y se dice cuál en la respuesta.
+- **Segunda ronda**, solo si pide rehacer algo: un documento corto, solo con lo rehecho y lo nuevo.
 
-**Paso 3 — Control de publicación** (G). Obligatorio antes de entregar.
+**Paso 3 — Aplicar** los cambios aprobados con un script que compruebe que cada frase original aparece una sola vez antes de sustituirla, y que al final solo faltan del original las frases que él aceptó cambiar.
 
-**Paso 4 — Cierre del bucle** (J). Tras entregar, pedir las correcciones del autor.
+**Paso 4 — Control de publicación** (G) y **precedentes** (J).
+
+**Paso 5 — Parar y avisar.** Lo que sigue (maquetar y traducir) es de otro modelo, según «Qué modelo usar» de `guia-del-proyecto.md`. **Para siempre aquí, aunque Pablo haya dicho «publícalo»**, y dile en una línea a qué modelo y esfuerzo cambiar. Antes de parar, deja en `borradores/<serie>/MAQUETAR.md` lo que el siguiente modelo no debe tener que decidir: archivos de entrada y su formato, direcciones, categoría, página base, orden en la cadena de series, qué párrafos son escenas y cuáles van en recuadro, enlaces desde y hacia páginas publicadas, y artículo que se sustituye, si lo hay. Dile también que siga en la misma conversación, porque los textos aprobados solo están ahí.
 
 ### Salida en varios archivos (series)
-Si el texto es largo o un borrador con varios temas y se piden **varios archivos**, dividir es decisión importante → **pausa de validación**.
+Si el texto es largo o un borrador con varios temas y se piden **varios archivos**, la división se propone en la ronda (paso 2) y no se hace hasta que él la apruebe.
 1. **Propuesta de división** antes de reescribir: cuántos archivos, qué cubre cada uno, dónde van los cortes, título tentativo y cómo encaja la serie (qué va primero, qué hilo las une, qué no repetir). Esperar visto bueno.
 2. **Tras validar**, cada pieza como artículo independiente, con el método completo (D) y el control (G). Lo repetido se dice una vez y en las demás se remite.
-3. **Entrega**: cada artículo en su `.md` con nombre claro (`<serie>-01-<titulo>.md`), según I.
+3. **Entrega a la maqueta**: un `.md` por parte en `borradores/<serie>/es/`, con el nombre de su dirección en la web, y un `meta.json` con títulos, subtítulos y metadescripciones.
 
-**Referencia de la web para proponer cortes** (dato, no regla): las partes de las series publicadas tienen entre 1.400 y 1.900 palabras (unos 7–10 minutos de lectura); los artículos sueltos, entre 1.500 y 5.000. Cortar es reorganizar, nunca resumir: si para que quepa hay que quitar contenido, eso se propone y lo decide José Javier.
+**Referencia de la web para proponer cortes** (dato, no regla): las partes de las series publicadas tienen casi siempre entre 1.300 y 2.900 palabras, y la última puede llegar a 4.000; los artículos sueltos, entre 1.500 y 5.000. Si cada parte responde a una sola pregunta, se respetan los cortes del autor. Cortar es reorganizar, nunca resumir: si para que quepa hay que quitar contenido, eso se propone y lo decide José Javier.
 
 La diferenciación (A) y la voz se mantienen en **todas** las piezas.
 
@@ -163,9 +177,30 @@ Informe breve y concreto:
 - **Lo que funciona bien** y se deja intacto. Tan importante como los problemas: evita reescritura innecesaria.
 - **Diálogos**: para cada uno, ¿el paciente resiste y duda, o dice justo lo que el terapeuta necesita? ¿Puntos suspensivos-revelación repetidos? ¿Las formulaciones clínicas las dice el terapeuta (correcto) o las verbaliza el paciente como suyas (artificial)?
 - **Decisiones de intervención**, una por problema: anclar con escena / desnominalizar / partir / coser / condensar / reparar fraseo del diálogo / marcar bloque para el autor / dejar igual.
+- **Repaso de coherencia**, siempre, antes de entregar (en las últimas series ha salido algo en todas):
+  - Edad y sexo de cada escena: ninguna se repite en la serie ni en su botiquín, salvo que sea la misma persona. Ningún nombre designa a dos personas, y ningún personaje se llama como el autor.
+  - Una misma escena contada en dos sitios (la apertura y el «Así lo hizo…», la parte 2 y la última): mismo día, misma hora, mismo final, misma edad. Un hijo no pasa a ser hija.
+  - Los años cuadran con la edad del personaje.
+  - Cada «la parte anterior», «al comienzo de esta lectura», «los tres pasos» señala a algo que está ahí y con ese número.
+  - Restos de la publicación de Instagram: flechas, columnas, colores, «desliza».
+  - Cada título de apartado se entiende con su propio texto, y lo que promete se cumple.
+  - Lo que va detrás de dos puntos es de la clase que se anuncia.
+  - La frase que se propone insertar no se mete entre dos que se remiten entre sí («esto», «haberlas»).
+  - Seguridad (C, regla 8): teléfonos donde tocan, parte por parte, y fórmulas releídas desde quien está en peligro.
 - **Avisos objetivos** (no de estilo): incoherencias factuales, pies de serie, numeraciones, artefactos de export `.docx` (`\!`, `\<`, `\=`, palabras pegadas). Distinguir siempre corrección factual de cambio de estilo.
-- **Si es serie**: ¿repite contenido? ¿algo encaja mejor en otra pieza? ¿promete algo que no desarrolla? (Movimientos entre artículos → pausa.)
+- **Si es serie**: ¿repite contenido? ¿algo encaja mejor en otra pieza? ¿promete algo que no desarrolla? ¿junta dos barreras de personas distintas en una parte? (Los movimientos y los cortes se proponen en la ronda.)
 - **Si es la nueva versión de un artículo ya publicado**: qué cambia respecto a lo publicado (`blog/<archivo>.html`) y si la URL se conserva o hace falta redirigir.
+
+### El documento de la ronda
+
+Se entrega como documento (Claude Docs), siempre con esta forma, que José Javier ya conoce:
+1. **Resumen** en unas líneas: qué es el texto, cuántos cambios hay, cuántos son opcionales, y qué conviene que mire con más calma. Primero, lo que afecte a la seguridad de quien lee.
+2. **Preguntas** numeradas (P1, P2…), con la opción que se aplicará si no contesta.
+3. **Cambios numerados**, agrupados por parte. Cada uno lleva un título corto, la frase original literal, la frase nueva literal y dónde va. Los **opcionales** van marcados. Ningún cambio se resume ni se agrupa en «varios ajustes»: solo puede juzgar lo que ve.
+4. **Títulos, subtítulos y entradillas** propuestos, todos juntos.
+5. **Texto nuevo escrito por el adaptador**, aparte y señalado.
+
+Las frases originales se comprueban con un script contra el archivo recibido antes de entregar. El documento es privado: dilo, para que Pablo lo comparta.
 
 ---
 
@@ -183,9 +218,12 @@ Para cada frase/párrafo:
 - **Voz** — "No X. Sino Y." donde estaba; frases cortas intactas; nada de emojis/exclamaciones/coach/"uno"; ✦, cierres rítmicos, nota del autor y firma presentes.
 - **Fidelidad** — ninguna tesis nueva; **ningún contenido clínico inventado**; nada relevante eliminado sin nota en el diagnóstico; conclusiones y datos del contexto sin cambiar.
 - **Enfoque en el cuerpo** (A) — procesos nombrados donde el texto los describe; fuente «psicología contextual»; ningún nombre de terapia fuera de la nota final y ningún autor en ningún sitio; validación distinguida de hipervalidación si aparece; cada concepto explicado una sola vez (en series, solo en la primera parte donde aparece); nota final solo al final del artículo o de la última parte.
-- **Cruce con precedentes** (`references/correcciones-del-autor.md`, incluidos los nuevos) — ¿aplica alguno aquí? (p. ej. "leer"→"entender"; "desde la CBS"→"según los principios de la CBS"; veto a "rasgo"; "cosas"≠"estímulos"; términos musicales; "la interpretación en una audición" ≠ "una audición"). Aplicarlo.
+- **Cruce con las reglas vigentes** (`references/reglas-vigentes.md`): parejas de términos (2), palabras vetadas (3), títulos y remisiones (4), botiquines (5).
+- **Seguridad** (C, regla 8): 112 y 024 en todas las partes que los piden; 016 con el aviso del registro; fórmulas de ayuda releídas desde quien está en peligro.
 
-Tras la pasada, al final del artículo y separado por `---`, añadir un bloque corto **"Control de publicación"**: confirma la verificación, lista los precedentes aplicados y señala cualquier `[BLOQUE PARA JOSÉ JAVIER]`. Unas líneas, no la lista frase a frase.
+Es **una** pasada. Lo que se puede contar o buscar (teléfonos, palabras vetadas, edades, frases del original que faltan) se comprueba con un script. Lo que ya ha salido bien no se vuelve a comprobar, salvo que el texto haya cambiado después.
+
+El resultado va en el mensaje a Pablo, en unas líneas: qué se ha comprobado, qué no, y qué queda por decidir. **No se escribe dentro del Markdown.**
 
 ---
 
@@ -209,7 +247,7 @@ Va justo después: (primera frase después del bloque)
 ### Formato de salida
 Markdown limpio: `##`/`###` para subtítulos; **negrita** solo en el término técnico la 1ª vez; *cursiva* solo donde el autor la usaría; párrafos separados por línea en blanco; sin inventar listas donde escribe en prosa; conservar ✦ y la nota final del autor; firma `José Javier` al final.
 
-Después del artículo, separado por `---`: primero el **Control de publicación** (G); después, si aporta, un **Informe de cambios** breve por motivo (vocabulario académico / sintaxis / anclaje de términos / diálogos reparados / contenido condensado o eliminado y por qué / bloques / lo que NO se tocó). Si solo se quiere el texto, dejar solo el control. Ninguno de los dos bloques se publica: `migracion-articulo` los quita.
+El Markdown lleva solo el artículo. El control de publicación y la explicación de los cambios van en el mensaje o en el documento de la ronda.
 
 ---
 
@@ -231,6 +269,8 @@ Las referencias aprenden con cada artículo. **Al terminar cada entrega, Claude 
 
 Aprenden de todo lo que José Javier decide, no solo de las frases que corrige: también cuando acepta, rechaza o matiza una propuesta del diagnóstico (un recorte, un término, un título, dónde va la nota final). Y aprenden de las correcciones de Pablo como lector modelo.
 
+**Qué no se guarda.** Una ronda aceptada sin cambios no genera precedente: no se copian listas de términos aceptados. Se guarda lo que él corrige, matiza, rechaza o decide, y lo que enseña algo que no estaba en las reglas.
+
 **Cuando lleguen las correcciones o las decisiones**, Claude:
 1. Las convierte en uno o varios **precedentes numerados** y los añade al final de `references/correcciones-del-autor.md` (sección «Nuevos precedentes»), siguiendo la numeración, en este formato:
    ```
@@ -239,8 +279,8 @@ Aprenden de todo lo que José Javier decide, no solo de las frases que corrige: 
    Patrón reutilizable: (la regla general que se extrae, si la hay).
    ```
 2. Si la corrección afecta a un término concreto, **actualiza también `references/glosario-tecnico.md`**; si afecta a la voz, `references/voz-del-autor.md`. Que no queden contradicciones entre los archivos.
-3. **Si José Javier la da como norma** («como norma», «para siempre», «en los siguientes artículos», «esto habrá que hacerlo…»), no basta con el precedente: se convierte en regla en este archivo (A, D, E o G, donde corresponda) y en los criterios editoriales de `guia-del-proyecto.md` del proyecto, y se revisan las otras referencias por si la contradicen. Si la norma toca la maqueta o la traducción, va también a la sección «Aprendizajes» de `migracion-articulo` o `traduccion-articulo`.
-4. Antes de dar por cerrada una adaptación, relee los «Nuevos precedentes» para comprobar que el texto entregado ya los cumple.
+3. **Si José Javier la da como norma** («como norma», «para siempre», «en los siguientes artículos», «esto habrá que hacerlo…»), no basta con el precedente: se convierte en regla en este archivo (A, D, E o G, donde corresponda) y en los criterios editoriales de `guia-del-proyecto.md` del proyecto, y se revisan las otras referencias por si la contradicen. Si la norma toca la maqueta o la traducción, va también al procedimiento de `migracion-articulo` o `traduccion-articulo`.
+4. **Añade o corrige la línea correspondiente en `references/reglas-vigentes.md`**, con el número del precedente. Es lo que se lee antes de adaptar: un precedente que no está ahí no se aplica. Si la regla nueva sustituye a otra, se cambia la línea antigua; no se añade una segunda.
 5. Lo sube en una rama y una PR con descripción en español (puede ir en la misma PR que el artículo). Nunca directo a `main`. Si no hay acceso al repo en ese momento, entrega el texto exacto que hay que añadir.
 
 No hay archivos con fecha que guardar fuera del repo: la última versión es siempre la de `main`. (El antiguo `adaptacion-maestro-AAAA-MM-DD.md` queda sustituido por esta skill.)
@@ -252,7 +292,7 @@ No hay archivos con fecha que guardar fuera del repo: la última versión es sie
 - **"Más accesible todavía"**: revisar si se puede sin violar reglas duras (C).
 - **"Más corto"**: preguntar qué recortar; no resumir por cuenta propia.
 - **"Hazlo tuyo / más ameno"**: rechazar — se preserva la voz del autor.
-- **"Añade ejemplos"**: uno o dos, conservadores, ilustrativos y no clínicos.
+- **"Añade ejemplos"**: de uno a cinco, cortos, en otros ámbitos de la vida del lector y no clínicos (A, «Cada concepto, una palanca»).
 - **"Solo diagnostica"**: parar en el paso 1.
 - **"Fusiona estos dos"**: diagnosticar ambos, identificar lo repetido, proponer estructura, **pausar y validar**, reescribir.
 - **"Hazme varios archivos / una serie"**: activar "Salida en varios archivos" (E) — proponer división, **pausar y validar**, producir cada pieza con su control.

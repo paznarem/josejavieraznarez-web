@@ -11,10 +11,10 @@ Etapa 3 del pipeline (`FLUJO-DE-TRABAJO.md`): **contenido → presentación → 
 
 Resumen:
 1. Misma rama que la migración (nunca `main`).
-2. Copiar la página española a `en/blog/` y traducir todo lo visible y los metadatos. La terminología técnica (CBS, ACT, RFT…) se mantiene y sale del glosario.
+2. Artículo suelto: copiar la página española a `en/blog/` y traducir todo lo visible y los metadatos. Serie: escribir el inglés en Markdown con los mismos bloques y maquetarlo con el mismo script. La terminología técnica (CBS, ACT, RFT…) se mantiene y sale del glosario.
 3. Ajustes técnicos: `lang="en"`, rutas, canónica y hreflang en las dos versiones, cuenta inglesa de Instagram, selectores ES/EN.
 4. Tarjeta en el índice inglés (`en/blog/index.html`), imagen al compartir y sitemap.
-5. Verificar, commit en español y abrir la PR con la descripción en español.
+5. Verificar una vez, commit en español y abrir la PR con la descripción en español. A Pablo se le da siempre el enlace.
 6. Añadir a `translation-glossary.md` los términos nuevos que hayas decidido.
 
 Como en la migración: **el modo oscuro lo hace `js/tema.js`**. No copies scripts de modo oscuro de prompts o artículos antiguos.

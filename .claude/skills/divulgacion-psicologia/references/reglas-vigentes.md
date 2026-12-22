@@ -1,0 +1,92 @@
+# Reglas vigentes — lo que José Javier ya ha decidido
+
+Resumen por temas de los precedentes de `correcciones-del-autor.md`. **Este archivo se lee entero antes de adaptar; el historial, no**: se abre solo el precedente concreto cuando hace falta la frase aprobada o el contexto (`grep -n -A4 "^### 42\." references/correcciones-del-autor.md`).
+
+El número entre paréntesis es el precedente. **(norma)** quiere decir que rige en todos los textos. Las normas grandes están en `SKILL.md`, sección A; aquí solo se citan. Cómo se explica cada término está en `glosario-tecnico.md`.
+
+---
+
+## 1. Nombrar procesos
+
+- Si el texto describe un proceso sin nombrarlo, se nombra ahí, en una sola frase añadida: escena del texto → explicación llana → término en negrita (23, 27). También términos conductuales y procesos de las terapias de la nota final, sin nombrar la terapia: acción opuesta, polarización, unión empática, distanciamiento unificado, activación conductual… (33, 45, 50, 53).
+- Se nombra en la **primera** parte donde se describe, aunque otra posterior lo etiquete de nuevo. Si el autor lo explica más adelante, se nombra y se remite a esa parte (52).
+- Una explicación repetida, aunque venga del original, se propone quitar: se deja la primera y se remite a ella (24, 54).
+- La fuente «psicología contextual», como mucho una vez por parte; si ya ha salido, «en este enfoque» o sin atribuir (25, 27, 42).
+- Un proceso se puede nombrar sin cargar el pasaje con la teoría de la que viene: marcos deícticos sí, RFT no (22).
+- Si el texto sustituye a uno o varios artículos publicados, se comparan sus términos y se recuperan, anclados, los que se hayan perdido (32, 37, 49).
+- Si el nombre de un término se presta a un malentendido, el anclaje lo deshace en la misma frase («negativo» no es malo) (33). Si sustituye a una expresión corriente, se cita la expresión como la dice la gente (65).
+- Si un término pasa a ser técnico en la serie, su uso corriente se cambia («validado» = aprobado) (35).
+- **Llevar ya en la primera ronda** los ejemplos en otros ámbitos (80) y el matiz contextual de cada técnica (81): ahorra la segunda (92).
+
+## 2. Parejas y fórmulas que van juntas
+
+| Si aparece… | …va también | Prec. |
+|---|---|---|
+| Refuerzo negativo | Refuerzo positivo, en el mismo sitio | 36 |
+| Invalidación | Validación | 35, 40 |
+| Validación | Hipervalidación. Validar no es dar la razón ni aceptar un grito o un trato sin respeto: se valida lo que siente, no la conducta | 35, 68 (norma) |
+| Contacto con el momento presente | Mindfulness como conjunto de procesos, no como relajación, y meditación contextual | 29, 42 |
+| Acción comprometida | Aprendizaje que va de la aceptación al cambio; horizonte (los valores, una vida elegida en libertad); libertad y dignidad frente a tratar el malestar como una avería. Si se nombra la medicación, se remite a quien la receta | 30, 44, 82 |
+| Valores | Como horizonte, distinguidos de las metas. «Lo que te importa» se puede seguir usando después | 49, 72 |
+| Aceptación | Frente a la resignación, con ejemplos de las dos en paralelo | 83 |
+| Desesperanza creativa | Tres piezas: buscar soluciones es normal; a veces es luchar contra lo que se siente; se empieza validando lo intentado | 66 |
+| Seguir reglas | Rastreo (tracking), complacencia (pliance), intensificación (augmenting), contracomplacencia (counterpliance): solo las que el texto describe, cada una con su ejemplo. Ninguna es buena ni mala: importa si la regla es rígida o flexible | 43, 50, 71 |
+| Yo como contenido, proceso y contexto | Juntos cuando el texto los describe | 37 |
+| Flexibilidad psicológica | Inflexibilidad, como dimensión independiente, donde se hable de comprobar el cambio | 70 (norma) |
+| Análisis funcional | Entero: «análisis funcional conductual-contextual» | 67 |
+| Un sitio, hora o persona que se ha vuelto la señal de empezar | Estímulo discriminativo (no condicionamiento), y que ahí se puede aprender otra respuesta | 94 |
+| Generalización | Lo que añaden las palabras: transferencia de funciones y relaciones derivadas, con la escena | 60, 73 |
+| Conducta operante | Se distingue por las consecuencias. Si hay un malestar real, se aclara que se aprende lo que lo rodea, no el malestar | 73 |
+| Asertividad | La autocompasión firme llevada a una conversación, si ya está en la serie | 69 |
+| Reciprocidad | Los dos pueden pedir, ofrecer y decir que no; unida a la asertividad. Sin lenguaje de cuentas | 35, 62, 64 |
+| Polarización | Debajo, la emoción de la serie; la afloja la unión empática | 64 |
+| Dignidad | Definida, y con lo que lleva a olvidarla | 63 |
+| Vergüenza | Sus dos caras (el juicio de fuera, la dureza de dentro) y la autocompasión como respuesta | 74 |
+| Ajustes de los padres | Apoyo, presencia, responsabilidad y compromiso, sin retirar el cariño | 75 |
+
+## 3. Palabras
+
+- «Entender», no «leer», como metáfora (1). «Según los principios de la CBS», no «desde la CBS» (2). «Qué y cómo organiza», no solo «qué» (3).
+- Nunca «rasgo» para una conducta (12). Nunca «cosas» por estímulos o por lo que se relaciona, aunque esté en el original (13, 28).
+- «Pensamiento» lleva puente conductual («una respuesta verbal que funciona como una orden») (14). Estímulo aversivo condicionado: «una señal que el cuerpo aprende como amenaza dentro de esa red de significados» (15).
+- Término difícil: se acompaña con un sinónimo entre comas o rayas, no se quita (4, 16). «Especificidad» y «en el aquí y ahora» se mantienen: tienen función técnica (6, 18).
+- El sujeto exacto: «la interpretación en una audición», no «una audición» (7). Terminología de músico: «fraseo», «articulación», «calidad del sonido» (8). No se inventan ejemplos musicales (5).
+- «Deja de ser X y se convierte en Y», sin definir X en negativo (10). Primero la variable, luego lo que cambia en la conducta (9).
+- «Gastar», «pagar», «precio», «invertir», solo en su sentido cotidiano, nunca como metáfora; «coste» sí (62, 78, 88 — norma). «Lo pago con quien tengo delante» se queda cuando es la frase del lector (104).
+- «Tú», no «uno» (78, 88). El lector, sin género (95).
+- «Lo que mucha gente llama…» para expresiones que el lector busca: «carga mental», «la ley del hielo» (104).
+- Una etiqueta diagnóstica coloquial («tengo TOC») ni se confirma ni se niega: se describe la conducta y para qué sirve (85).
+- Una mención mínima al respaldo científico, sin autores ni terapias (17). No se añaden datos sobre el mundo profesional del lector (11).
+- El miedo es algo con lo que se aprende a vivir, no algo que eliminar (84). Debajo del enfado se dice con «a veces» (98).
+
+## 4. Series: partes, títulos y remisiones
+
+- **Longitud:** orientativa. Las series recientes tienen partes de 1.300 a 2.900 palabras, y la última puede llegar a 4.000. Se respetan los cortes del autor si cada parte responde a una sola pregunta (31, 91).
+- **Partir una parte:** se propone si es muy larga o si reúne dos barreras en las que se reconocen personas distintas, sobre todo si una puede estar en peligro (99). Cada mitad lleva título de barrera, subtítulo, pregunta con la dirección del cambio y todos los apartados fijos de la serie; se renumeran entradas y anuncios (46, 97). Lo que falte lo escribe el adaptador, sin contenido clínico, y **se entrega aparte, señalado como texto nuevo** (97).
+- **Títulos** con las palabras del lector que busca en Google; subtítulo y entradilla con lo que aprende a hacer («Aquí aprenderás a…») (79 — norma). El nombre de la serie lleva subtítulo con la dirección del cambio (56).
+- **Remisiones:** a otra serie, «la serie sobre…», nunca «el artículo» ni «el próximo artículo» (38, 40). Al empezar una parte, «lo que veíamos en la primera parte», no «lo que acabamos de ver» (32). Comprobar que «la parte anterior» es la correcta (55).
+- **Series aún sin publicar:** se citan por su nombre, sin enlace, y no se cambian por la más parecida (77). La de la comprobación se llama «No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC?» (89). Las series relacionadas se enlazan desde el texto, no con una numeración común (38).
+- **Nota final de los modelos:** una vez, al final de la última parte, antes de la firma (20). Si la serie acaba en tarjetas, va en la última lectura y la tarjeta queda limpia (59). Sin autores ni «mindfulness contextual» (21, 26, 34). Texto vigente: `SKILL.md`, A (41).
+- **Pausas:** recuadro «Para reflexionar», o el subtítulo del autor si ayuda a la reflexión (19, 39). Si los ejercicios van dentro de párrafos largos, se propone cuál va en recuadro; no se reescriben (104).
+- **Firma:** «José Javier». Las credenciales irán en el futuro recuadro de autor (87).
+
+## 5. Botiquines y textos para quien está en crisis o en peligro
+
+- **Sin términos técnicos ni fuente, aunque los traiga el original** (58, 76 — norma). Lo mismo en la parte de una serie larga dirigida a quien vive con miedo a otra persona; la excepción es «control coercitivo», que le sirve para pedir orientación (101).
+- «¿Te está pasando ahora? Abrir las tarjetas» al principio de cada lectura del botiquín; la serie larga remite al botiquín (59).
+- Los teléfonos y el rastro que deja cada indicación: `SKILL.md`, C, regla 8 (56, 96, 100, 102, 103).
+
+## 6. Coherencia: lo que más se ha tenido que corregir
+
+La lista para repasar antes de entregar el diagnóstico está en `SKILL.md`, F. Precedentes con ejemplos: 48, 51, 55, 57, 86, 93, 95, 104.
+
+## 7. Frases que el lector no entiende
+
+Calibrado con las correcciones de Pablo como lector modelo; las frases están en el historial, sección «Correcciones del lector real». Lo que falla casi siempre: cadenas de sustantivos abstractos («la conservación del acceso al repertorio bajo presión»), jerga del enfoque sin ejemplo («variables de tarea», «nodos críticos») y un «esto» que no se sabe a qué se refiere. Y al revés: no se explica lo que el ejemplo ya deja claro.
+
+## 8. Preguntar al autor
+
+- Una propuesta opcional se explica con un ejemplo del propio texto (33).
+- Lo que deja a criterio se decide por lo que aporta al lector y se cuenta en una línea (87).
+- Lo que explica sobre otros enfoques sirve para entender su intención, no para copiarlo en el texto (90).
+- Si un comentario suyo habla de otra emoción que la de la serie, se pregunta antes de llevarlo al texto (61). Los ejemplos van con la emoción de la serie.

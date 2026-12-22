@@ -1,6 +1,6 @@
-# Procedimiento de traducción al inglés — v3 (9-12-2026)
+# Procedimiento de traducción al inglés — v4 (22-12-2026)
 
-Sustituye al «Prompt de traducción v2 (post-auditoría UX)». Lo que cambia respecto a la v2: el modo oscuro ya no se copia en cada página (lo hace `js/tema.js`); se añaden canónica, hreflang, imagen al compartir y sitemap; los commits van en español; y nada se sube a `main`: se abre una PR.
+Todo va por rama y PR, con los commits en español. Cada comprobación se hace una vez, al final: lo que ya ha salido bien no se repite, salvo que el archivo haya cambiado después.
 
 ---
 
@@ -9,13 +9,17 @@ Sustituye al «Prompt de traducción v2 (post-auditoría UX)». Lo que cambia re
 - Estás en la rama de la migración (o en una nueva desde `main` actualizado, si solo se traduce). Nunca en `main`.
 - Archivos de referencia:
   - `translation-glossary.md`: **terminología obligatoria**. Si un término aparece ahí, usa exactamente esa traducción.
-  - Un artículo inglés existente como modelo de rutas, menú y selector: `en/blog/colecho-1.html` (de serie) o `en/blog/que-ocurre-en-cada-sesion.html` (suelto).
+  - Un artículo inglés existente como modelo de rutas, menú y selector: la última parte de la serie inglesa más reciente, o `en/blog/que-ocurre-en-cada-sesion.html` si es un artículo suelto.
   - `blog-template.html`, fuente de verdad para CSS, scripts y estructura.
 - Si `en/blog/<archivo>.html` ya existe (artículo reescrito), se actualiza: cambia el cuerpo y lo que haya cambiado en español; el resto se conserva.
 
 ## Paso 1 — Crear la página
 
-Parte de la versión española ya maquetada (`blog/<archivo>.html`): mismo `<style>`, mismos scripts y misma estructura. Se traduce el texto y se ajustan rutas; no se rehace la maqueta.
+**Artículo suelto:** parte de la versión española ya maquetada (`blog/<archivo>.html`): mismo `<style>`, mismos scripts y misma estructura. Se traduce el texto y se ajustan rutas; no se rehace la maqueta.
+
+**Serie:** el inglés se escribe en Markdown, en `borradores/<serie>/en/`, con los mismos bloques que el español, y se maqueta con el mismo script.
+- Títulos, subtítulos y metadescripciones, en un solo `meta.json`, escritos antes que los textos: los índices los necesitan.
+- La paridad (bloques, negritas, cursivas, enlaces, listas) se comprueba **sobre el Markdown, antes** de generar el HTML.
 
 ## Paso 2 — Qué se traduce (todo lo visible y los metadatos)
 
@@ -40,8 +44,8 @@ Los textos que generan los scripts (marcador de lectura, tiempo de lectura, men�
 
 - Inglés natural, claro y directo; no una traducción palabra por palabra.
 - Mismo registro clínico-divulgativo y misma voz: frases cortas, «Not X. But Y.», preguntas directas, condicionales («can», «tends to») intactos.
-- **Términos técnicos: siempre del glosario.** Si un término no está, usa la traducción estándar de la literatura de CBS/ACT en inglés, apúntalo para el informe y añádelo al glosario (Paso 7).
-- Nunca se simplifica la terminología técnica (CBS, ACT, RFT, PBT, *psychological flexibility*, *defusion*…): se mantiene visible, igual que en español.
+- **Términos técnicos: siempre del glosario.** Si un término no está, usa la traducción estándar de la literatura de CBS/ACT en inglés, apúntalo para el informe y añádelo al glosario (Paso 8).
+- Nunca se simplifica la terminología técnica (*psychological flexibility*, *defusion*, *relational frames*…): se mantiene visible donde lo está en español, y las siglas (ACT, RFT, PBT…) solo donde el español las trae.
 
 ## Paso 4 — Ajustes técnicos
 
@@ -96,6 +100,8 @@ Si el título inglés ha cambiado en una página que ya tenía imagen, pásale e
 - [ ] Cada enlace a un artículo sin versión inglesa lleva el comentario TODO.
 - [ ] `js/tema.js`, `css/comun.css` y `js/comun.js` enlazados; ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')"` → nada).
 - [ ] Términos técnicos según el glosario.
+- [ ] Mismo número de `scenario-block`, `infobox`, `practice-block`, `h2`, `h3`, listas, tablas, `strong`, `em`, enlaces y anclas que la página española.
+- [ ] Teléfonos con «in Spain» y la alternativa para quien está fuera.
 - [ ] Tarjeta o entrada de serie en `en/blog/index.html`, con el enlace funcionando.
 - [ ] Imagen al compartir en `og/en/blog/` y sitemap actualizado.
 
@@ -114,30 +120,35 @@ Con las líneas de coautoría que correspondan a la sesión.
 
 Después, `git push` de la rama (nunca a `main`) y **PR con la descripción en español**: qué artículo, qué se ha creado o cambiado en cada idioma, enlaces que apuntan a la versión española (TODO), términos nuevos del glosario y lo que haya que decidir. Si va encadenada a la migración, la PR cubre las dos etapas.
 
-Cuando Pablo fusione: comprobar que GitHub Pages ha publicado y que las dos versiones en directo muestran el cambio.
+**El mensaje a Pablo lleva siempre el enlace completo de la PR.** Después de fusionar, se sigue el Paso 9 de la migración (despliegue y web en directo con Firecrawl), con una página en cada idioma.
 
 ## Informe final (para Pablo, breve)
 
+Si va encadenada a la migración, un solo informe con los puntos de aquella, más estos:
 - Enlaces que apuntan a la versión española (con TODO), uno por línea.
 - Términos que no estaban en el glosario y la traducción elegida.
 - Cualquier texto que no se haya podido traducir o que dependa de una decisión.
+- Que el inglés no lo ha revisado nadie, mientras sea así.
 
 ---
 
-## Aprendizajes
+## Reglas aprendidas
 
-Lo que se ha aprendido al traducir. **Cada vez que Pablo o José Javier corrijan una traducción, se añade aquí una línea** (fecha, artículo, qué pasó y qué hacer) y, si es un término, también a `translation-glossary.md`, en la misma PR.
+Lo que ha fallado alguna vez, ya convertido en regla. **Cuando Pablo o José Javier corrijan una traducción, se corrige el paso que toque o se añade aquí una línea**, en la misma PR: la regla, no la historia de la serie. Si es un término, va a `translation-glossary.md`. El relato de cada serie hasta el 22-12-2026 está en `historial-aprendizajes.md`.
 
-- **9-12-2026, serie «Autocompasión».** Los nombres de las series se traducen («Colecho» → «Co-sleeping», «Autocompasión» → «Self-compassion»); la línea antigua del glosario que decía lo contrario se ha corregido.
-- **9-12-2026.** «Malestar» es siempre «distress»; «contacto con el momento presente», «present-moment awareness» (glosario), aunque la literatura use también «contact with the present moment».
-- **9-12-2026.** En inglés se aplica el mismo criterio que en español: en el cuerpo, «contextual psychology» y los procesos, sin nombres de terapias ni autores; la nota final lista las terapias, nunca autores (13-12-2026: «the Mindful Self-Compassion program (MSC), Compassion-Focused Therapy (CFT)»).
-- **9-12-2026.** La navegación de series en `en/blog/` también es manual: al añadir una serie, revisar el `series-transition` de la serie anterior y el `article-nav` del artículo siguiente, y quitar los TODO que dejen de hacer falta.
-- **15-12-2026, serie «"What will they think of me?"».** Las comillas españolas «» pasan a comillas rectas dobles "…" en inglés, también en títulos y en el nombre de la serie. «Compases» → «measures» (inglés americano). La serie sustituye a un artículo al que apuntaban con TODO varios artículos ingleses: al publicarla, quitar esos TODO y apuntar a la versión inglesa; y el `article-nav` del artículo inglés siguiente («¿Qué ocurre…?») pasa a la última parte.
-- **16-12-2026, serie «Neither less nor more than anyone».** Teléfonos de ayuda españoles (112, 016): se mantienen y se añade «in Spain» para el lector de fuera, sin inventar equivalentes de otros países. Un refrán español sin equivalente claro se traduce literal con «As the Spanish saying goes». «Conductas narcisistas» es siempre «narcissistic behaviors», nunca «a narcissist» como etiqueta de la persona.
-- **17-12-2026, serie «Our procrastination, our companion».** Para traducir una serie larga con un script: escribir el inglés en Markdown con los mismos bloques que el español (mismo número de párrafos, mismos hablantes y listas) y comprobarlo antes de maquetar; los recuadros y bloques se deciden con el texto español. En títulos y texto visible, las comillas rectas van sin escapar; en atributos (`content`, `alt`), como `&quot;`. La línea de ayuda: «if you are in Spain, call 024; if there is immediate danger, 112. Elsewhere, contact your local emergency number.»
+**Contenido**
+- En el cuerpo, «contextual psychology» y los procesos, sin nombres de terapias ni autores. La nota final lista las terapias, nunca autores.
+- Los nombres de las series se traducen. Antes de enlazar una serie o un artículo ya publicado, se copia el título exacto de su `h1` inglés. Una serie sin publicar lleva el nombre inglés del glosario.
+- **Teléfonos españoles** (112, 024, 016, ANAR): se mantienen, con «in Spain» y «elsewhere, your local emergency number». No se inventan equivalentes de otros países. El aviso del registro de llamadas del 016 se traduce siempre.
+- «Conductas narcisistas» es «narcissistic behaviors»; nunca una etiqueta de la persona.
+- Un refrán sin equivalente claro se traduce literal, con «As the Spanish saying goes».
+- Si la traducción cambia las letras de una clave (P/T → P/R), se cambian en todo el texto.
 
-- **18-12-2026, series «Lately everything is hard» y «First-aid kit for a wave of sadness».** Los bloques de escena (`scenario-block`) deben ser **los mismos que en español**, índice a índice: la regla que los detecta por «N años» no sirve en inglés («A woman of thirty-five») y el inglés se quedó sin ellos. Se copian los índices de bloque del español al maquetar y se comprueba con un script que cuenta, por parte, `scenario-block`, `infobox`, `practice-block`, `h2`, `h3`, listas, enlaces, `strong`, `em` y anclas en las dos páginas (la comprobación de estructura sobre el Markdown no lo detecta). Los enlaces a artículos sin versión inglesa se generan solos con `../../blog/…` y el TODO. Nombres de las series y términos nuevos, en el glosario: desgana = listlessness, ocasiones = chances, oleada = wave, botiquín = first-aid kit, gestoría = «accounting and paperwork firm». Teléfonos 024, 112, 016 y ANAR se mantienen con «if you are in Spain» y «elsewhere, your local emergency number». Fallo previo en `main`, no corregido aquí: el `headline` del JSON-LD de las páginas inglesas de procrastinación arrastra texto de otra serie; el constructor de estas páginas regenera el JSON-LD con `json.dumps`.
+**Tipografía**
+- «» pasa a comillas dobles rectas, también en títulos. En texto visible van sin escapar; en atributos (`content`, `alt`), como `&quot;`. El JSON-LD se genera con `json.dumps`, no heredando el de la página base.
+- Inglés americano («recognize», «measures»).
 
-- **19-12-2026, series «Stress and anxiety: what if the problem were not feeling them?» (21) y «First-aid kit for an anxiety crisis» (9).** Misma técnica que el 17 y el 18-12 con un script: el inglés va en `borradores/en-<serie>-NN.md`, con los mismos bloques que el español, y una **fuente única de verdad para títulos, subtítulos y metadescripciones** (`en_headers.json`): el script falla si la cabecera del Markdown inglés no coincide con ella. El script también copia del español, índice a índice, escenas, cuadros de información y la lista de saltos de las tarjetas; copia el CSS de tablas de la parte española que lo necesite; y reescribe como `../../blog/X.html` + `<!-- TODO: update link when EN version exists -->` los enlaces a páginas sin versión inglesa. Decisiones de vocabulario: «crisis» de ansiedad → «anxiety attack» en el texto («una crisis» → «an attack») y «anxiety crisis» solo en el nombre de la serie; «oposición» → «civil-service exam»; «escuela infantil» → «preschool»; «selectividad» → «university entrance exams»; «Soy de ansiedad» → «I'm an anxious person» (todo en `translation-glossary.md`). Las series citadas sin página inglesa llevan el nombre inglés del glosario hasta que existan. Los teléfonos 024/112/016 se mantienen con «in Spain» y «elsewhere, your local emergency number». Tras traducir, comprobar por página que ES y EN tienen el mismo número de escenas, cuadros, `h2`, listas, citas, negritas y enlaces, y que no queda texto español visible.
-- **20-12-2026, series «I'm afraid and I don't know what to do about it» y «First-aid kit for when fear appears».** 22 páginas. Las escenas del inglés se copian **por índice** del español (el constructor las lee de la página ES y comprueba que el bloque sea un párrafo); no se detectan por «N años». Comprobar con un script la paridad ES/EN por página (scenario-block, infobox, h2, h3, listas, tablas, strong, em, enlaces, anclas): al hacerlo apareció una negrita que faltaba. Al maquetar con una página base de otra serie, no reemplazar el nombre base con un `replace` global: rompe enlaces como `…-barrera-21.html` (se reescribe con `(?![\w-])`). «Echarse atrás» = «to back out», «el trozo» = «the piece», «plantón» = «no-show»; las letras de una clave (P/T) pueden cambiar si la traducción cambia (P/R, «protects/reassures») mientras sea coherente en todo el texto. Las menciones antiguas a «El miedo y lo que hacemos con él» (cinco artículos, ES y EN) pasan al nombre nuevo con enlace a la primera parte.
-- **22-12-2026, series «When I get angry» y «First-aid kit for anger».** El inglés se escribe en Markdown con la misma estructura que el español (`borradores/ira/en/`), con títulos y metadescripciones en un único `meta.json`; comprobar la paridad sobre el Markdown antes de generar el HTML dio 0 diferencias a la primera. «Llama al 112/024» dentro del texto lleva «in Spain (elsewhere, your local emergency number)». Antes de enlazar series o artículos ya publicados, copiar el título exacto de su `h1` inglés.
+**Estructura**
+- Las escenas y los recuadros son los mismos que en español, por índice de bloque.
+- La navegación de series es manual también en `en/blog/`: la última parte de la serie anterior y el artículo siguiente.
+- Al publicar una serie, se quitan los TODO de los artículos ingleses que apuntaban a la versión española.
