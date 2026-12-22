@@ -501,3 +501,23 @@ Patrón reutilizable: amplía el precedente 56. El 016 atiende la violencia cont
 ### 104. Avisos de coherencia y recuadros, aceptados (Cuando me enfado, 22-12-2026)
 Aceptados: una hija que en el párrafo siguiente era un hijo; «Necesito que me ayudes» (pide) en un párrafo que hablaba de recibir ayuda → «Deja, que te ayudo»; un apartado titulado «sin confundir responsabilidad y culpa» que no las distinguía; «las medidas indicadas al comienzo de esta lectura», que estaban a mitad; «ceder» explicado dos veces; la segunda mitad de la frase para pedir ayuda, fuera de las comillas; «lo que mucha gente llama “carga mental”» y «“la ley del hielo”», porque es como lo busca el lector; «incapacidad para regularte» → «te falta paciencia». Un párrafo del autor por lectura, sin cambios, va en un recuadro «Prueba esto». «Lo pago con quien tengo delante» se queda: es la frase del lector.
 Patrón reutilizable: confirma los precedentes 48, 55, 65 y 95. Si los ejercicios van dentro de párrafos largos, se propone cuál va en recuadro; no se reescriben.
+
+### 105. Sin recuadro de vocabulario; los términos, en el cuerpo (Hay dolores que no podemos evitar, 22-12-2026)
+Original del autor: cada una de las 26 lecturas terminaba con un recuadro «Palabras que conviene conocer», con definiciones repetidas (validación, siete veces; rastreo, diez). Propuesta: quitarlo y nombrar cada término en el cuerpo, en la primera lectura donde aparece, con su ejemplo; lo que solo estaba en el recuadro y sirve al lector pasa al texto. Respuesta del autor: «sí a todo».
+Patrón reutilizable: si el original trae un glosario por parte, se propone quitarlo y anclar los términos en el cuerpo.
+
+### 106. Un ejercicio que se repite igual, una sola vez en la serie (Hay dolores que no podemos evitar, 22-12-2026)
+Original del autor: «Tierna y firme» copiado en ocho lecturas y «Tres maneras de responder» en cinco. Aceptado: se quedan en la primera, y en las demás solo si traen una versión propia, ligada al tema.
+Patrón reutilizable: amplía el precedente 24 a los ejercicios. Se busca con un script qué líneas del original aparecen en varias partes.
+
+### 107. El teléfono, junto a la frase que puede escribir quien piensa en morir (Hay dolores que no podemos evitar, 22-12-2026)
+Original del autor: «Querer que termine el día no es un fallo», con el 024 solo al final. Aceptado añadir ahí mismo: «Y si lo que a veces quieres que termine es algo más que el día, díselo hoy a alguien: el 024 atiende a cualquier hora, y el 112 si el peligro es ahora». Aceptado también que quien ha hecho daño y teme repetirlo tenga su propia salida («pon distancia y llama al 112») y que un hombre que «no quiere seguir viendo a sus amigos» deje claro que no aparta a su pareja de los de ella.
+Patrón reutilizable: amplía los precedentes 56, 100 y 102. Se busca en títulos y frases del lector la que puede escribir alguien en riesgo («que acabe el día», «no puedo más»), y el teléfono va detrás, además de al final.
+
+### 108. Restos de partir o juntar lecturas (Hay dolores que no podemos evitar, 22-12-2026)
+Aceptado corregir: resúmenes del principio y «Lo que viene» que hablaban de dos o tres lecturas; cierres con media frase de la lectura siguiente; un «No sirve si» y un ejercicio que eran de otra; una remisión a un título que ya no existía; «el artículo» donde quería decir la serie; un personaje contado en dos lecturas como si fueran dos personas. También partir cuatro lecturas (de 26 a 30) con el texto que faltaba escrito por el adaptador.
+Patrón reutilizable: amplía los precedentes 48, 55, 95 y 97. En cada parte se comprueba que el resumen inicial habla solo de la anterior, que «Lo que viene» anuncia solo la siguiente y que el cierre recoge lo que hay en esa parte.
+
+### 109. «Transformación de funciones» y un índice con grupos (Hay dolores que no podemos evitar, 22-12-2026)
+Aceptado: mantener «transformación de funciones», que es el término del original, y decir la primera vez que en otras series de la web se llama transferencia de funciones. Aceptado también ordenar el índice de una serie muy larga en grupos con nombre («Lo que has perdido», «Cuando no te escuchan»…) y quitar las listas de preguntas que lo repetían.
+Patrón reutilizable: si el autor cambia de término entre series, se mantiene el del texto y se dice la equivalencia una vez. Con más de veinte partes, el índice lleva grupos.
