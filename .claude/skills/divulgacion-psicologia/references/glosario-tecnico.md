@@ -195,6 +195,21 @@ Una respuesta se apaga donde ya no pasa nada, pero no se borra: lo nuevo compite
 ### Reciprocidad
 Se mantiene y se tiene presente en cualquier artículo sobre relaciones (José Javier, 13-12-2026): no exige ayudarse por turnos, sino que, con el tiempo, las dos partes puedan pedir, escuchar y poner límites.
 
+### Modelado
+Aprender viendo lo que hacen otros y lo que ocurre después. Se nombra donde el texto habla de quien presencia (hijos que oyen una discusión, un equipo que ve cómo se recibe una crítica). No confundir con el **moldeamiento** (precedente 98).
+
+### Efectividad interpersonal
+Buscar el equilibrio entre lo que se pide, la relación y el respeto por uno mismo. Se nombra cuando el texto propone preparar una petición con esas tres finalidades (precedente 98).
+
+### Red de procesos
+Mirar un problema como varias circunstancias que se empujan unas a otras, y no como el defecto de una persona. Se nombra cuando el texto propone dibujar y unir con flechas lo que ha cambiado (precedente 98).
+
+### Responsabilidad / culpa / vergüenza
+La responsabilidad pregunta «¿qué me toca hacer ahora?»; la culpa dice «hice esto» y puede llevar a reparar; la vergüenza dice «soy así» y suele empujar a esconderse o a atacar a quien protesta (precedentes 74, 92 y 98).
+
+### Control coercitivo
+Limitar la libertad de alguien con dinero, vigilancia, aislamiento o amenazas. Es de los pocos términos que se nombran en un texto para quien vive con miedo, porque le ayuda a explicarlo al pedir orientación (precedente 101).
+
 ## Conceptos de crianza y apego
 
 ### Estilos parentales (autoritativo / autoritario / permisivo / negligente)

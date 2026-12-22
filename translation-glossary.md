@@ -169,6 +169,21 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Dar vueltas (a algo) | Go over (something) / go round in circles |
 | La vuelta (cada episodio de rumiación) | The loop (en plural, también «the circles») |
 | Ensayo sin estreno | A rehearsal without an opening night / that never opens |
+| Enfado / enfadarse | Anger / to get angry |
+| Ira | Anger (también en «Botiquín de la ira»; nunca «wrath») |
+| Rabia (sustantivo) / «me da rabia» | Rage / "it makes me furious" (se distingue de «me enfada», "it makes me angry": la serie habla de la diferencia) |
+| Lo pago con (alguien) | I take it out on (someone) |
+| Estímulo discriminativo | Discriminative stimulus |
+| Modelado (aprender viendo a otros) | Modeling |
+| Efectividad interpersonal | Interpersonal effectiveness |
+| Red de procesos | Network of processes |
+| Control coercitivo | Coercive control |
+| Co-regulación | Co-regulation |
+| Responsabilidad / culpa / vergüenza | Responsibility / guilt / shame |
+| Carga mental | Mental load |
+| La ley del hielo | The silent treatment |
+| Prueba esto (rótulo de recuadro) | Try this |
+| Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
 ## Términos de la web:
@@ -234,6 +249,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Botiquín para cuando aparece el miedo: qué necesito ahora, en el momento y en los días de después | First-aid kit for when fear appears: what I need now, in the moment and in the days after |
 | Timidez, introversión y vergüenza: se parecen, pero no son lo mismo (serie sin versión inglesa aún) | Shyness, introversion and shame: they look alike, but they are not the same |
 | No puedo dejar de darle vueltas a todo: qué hacer cuando rumiar no te deja vivir | I can't stop going over everything: what to do when rumination won't let you live |
+| Cuando me enfado: cómo defender lo que te importa sin hacer daño | When I get angry: how to stand up for what matters to you without doing harm |
+| Cuando me enfado (nombre corto, en menciones) | When I get angry |
+| Botiquín de la ira: qué hacer cuando noto que voy a estallar o cuando alguien me intimida con su enfado | First-aid kit for anger: what to do when I feel I'm about to explode or when someone's anger intimidates me |
 | No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC? (serie sin versión aún) | I can't stop checking, doubting, looking again. OCD? |
 | Hay dolores que no podemos evitar (serie sin versión inglesa aún) | Some pains we cannot avoid |
 | Rabietas (serie sin versión inglesa aún) | Tantrums |
