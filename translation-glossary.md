@@ -166,6 +166,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Tercera convocatoria | Third attempt |
 | Carné (de conducir) | Driving license / driving test |
 | Glorieta | Roundabout |
+| Dar vueltas (a algo) | Go over (something) / go round in circles |
+| La vuelta (cada episodio de rumiación) | The loop (en plural, también «the circles») |
+| Ensayo sin estreno | A rehearsal without an opening night / that never opens |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
 ## Términos de la web:
@@ -230,6 +233,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Tengo miedo y no sé qué hacer con él (nombre corto, en insignias y menciones) | I'm afraid and I don't know what to do about it |
 | Botiquín para cuando aparece el miedo: qué necesito ahora, en el momento y en los días de después | First-aid kit for when fear appears: what I need now, in the moment and in the days after |
 | Timidez, introversión y vergüenza: se parecen, pero no son lo mismo (serie sin versión inglesa aún) | Shyness, introversion and shame: they look alike, but they are not the same |
+| No puedo dejar de darle vueltas a todo: qué hacer cuando rumiar no te deja vivir | I can't stop going over everything: what to do when rumination won't let you live |
+| No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC? (serie sin versión aún) | I can't stop checking, doubting, looking again. OCD? |
 | Hay dolores que no podemos evitar (serie sin versión inglesa aún) | Some pains we cannot avoid |
 | Rabietas (serie sin versión inglesa aún) | Tantrums |
 | Empatía sin desaparecer (serie sin versión inglesa aún) | Empathy without disappearing |
