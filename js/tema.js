@@ -21,8 +21,9 @@
     // Lo que se ve cuando el lector no ha elegido: el ajuste del dispositivo.
     function porDefecto() { return !!(mq && mq.matches); }
 
-    function leer() { try { return localStorage.getItem(CLAVE); } catch (e) { return null; } }
-    function guardar(v) { try { if (v === null) localStorage.removeItem(CLAVE); else localStorage.setItem(CLAVE, v); } catch (e) {} }
+    var memoria = null;      // si el navegador no deja guardar, la elección dura hasta cerrar la página
+    function leer() { try { return localStorage.getItem(CLAVE); } catch (e) { return memoria; } }
+    function guardar(v) { memoria = v; try { if (v === null) localStorage.removeItem(CLAVE); else localStorage.setItem(CLAVE, v); } catch (e) {} }
     function modo() { var s = leer(); return s === 'true' ? 'oscuro' : s === 'false' ? 'claro' : 'auto'; }
     function oscuro() { var m = modo(); return m === 'oscuro' || (m === 'auto' && porDefecto()); }
 

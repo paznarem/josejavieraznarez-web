@@ -99,8 +99,8 @@ function partir(h, idioma) {
 
 // ---------- teléfonos
 const quedan = (n, h) => new RegExp(`(?<!\\d)${n}(?!\\d)`).test(plano(h));
-function botones(html, idioma, sangria = '        ') {
-    const T = TXT[idioma], ns = ['112', '024', '016'].filter(n => quedan(n, html));
+function botones(html, idioma, sangria = '        ', cuales = ['112', '024', '016']) {
+    const T = TXT[idioma], ns = cuales.filter(n => quedan(n, html));
     if (!ns.length) return '';
     const s = '\n' + sangria;
     return `<div class="telefonos" data-auto>${T.donde ? `${s}    <p>${T.donde}</p>` : ''}${s}    <div>${ns.map(n => `<a href="tel:${n}"><b>${n}</b>${T.tel[n]}</a>`).join('')}</div>`
@@ -188,6 +188,11 @@ function preparar(html, idioma, { botiquin = false } = {}) {
     } else if (!botiquin) {
         const con = ns.filter(n => n.tag && quedan('112', escribir([n]))).pop();
         if (con) ns.splice(ns.indexOf(con) + 1, 0, { texto: '\n\n        ' }, nodo(botones(escribir(ns), idioma)));
+    }
+    // Si el 016 está en otra parte del texto y no ha salido, su botón va justo después de donde se nombra
+    if (!botiquin && quedan('016', escribir(ns)) && !escribir(ns).includes('href="tel:016"')) {
+        const con = ns.filter(n => n.tag && quedan('016', escribir([n]))).pop();
+        ns.splice(ns.indexOf(con) + 1, 0, { texto: '\n\n        ' }, nodo(botones('016', idioma, '        ', ['016'])));
     }
     enlazar(ns);
     return { html: escribir(ns), ahora, indice, plano: seguido };

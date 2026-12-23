@@ -264,6 +264,7 @@ div.article-intro { margin-bottom: 1.25em; }
 .article-body .telefonos { margin: 20px 0 1.4em; }
 .article-body .pedir-ayuda .telefonos { margin: 18px 0 0; }
 .article-body .telefonos p { margin: 0; }
+.article-body .telefonos a:only-child { flex: 0 1 260px; }
 .article-body .telefonos div + p { margin-top: 10px; }
 .article-body .telefonos a { color: var(--tinta); white-space: normal; }
 
