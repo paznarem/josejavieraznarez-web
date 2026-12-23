@@ -294,6 +294,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC? (serie sin versión aún) | I can't stop checking, doubting, looking again. OCD? |
 | Hay dolores que no podemos evitar: cómo vivir con una pérdida, un duelo o un daño que no se puede deshacer | Some pains we cannot avoid: how to live with a loss, a grief or a harm that can't be undone |
 | Hay dolores que no podemos evitar (nombre corto, en menciones) | Some pains we cannot avoid |
+| Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables | My family isn't, hasn't been and won't be perfect: giving thanks, repairing, restoring and changing without looking for someone to blame |
+| Mi familia no es, no ha sido y no será perfecta (nombre corto, en menciones) | My family isn't, hasn't been and won't be perfect |
 | Rabietas (serie sin versión inglesa aún) | Tantrums |
 | Empatía sin desaparecer (serie sin versión inglesa aún) | Empathy without disappearing |
 | La metáfora del rosal: tu vida en constante crecimiento (artículo sin versión inglesa aún) | The rosebush metaphor: your life in constant growth |

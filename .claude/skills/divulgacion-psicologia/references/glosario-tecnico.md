@@ -214,7 +214,7 @@ Limitar la libertad de alguien con dinero, vigilancia, aislamiento o amenazas. E
 José Javier los usa críticamente: los menciona para **proponer un marco distinto** (el de procesos, no categorías). Se mantienen tal cual, incluyendo su contextualización crítica.
 
 ### Apego (seguro / ansioso / evitativo / desorganizado)
-Se mantienen. Son nomenclatura clínica estándar.
+Se mantienen. Son nomenclatura clínica estándar. **Apego no es lo mismo que vínculo** (precedente 121): el vínculo es una relación que importa; el apego, un tipo de vínculo en el que la otra persona es además el refugio. En la crianza es asimétrico; entre adultos puede ser recíproco.
 
 ### Crianza respetuosa / consciente / con apego
 Términos de moda. José Javier los trata también con cautela crítica. **Se mantiene su posicionamiento**: no se suaviza ni se endurece. Si él dice que operan en el nivel de la categoría y no del proceso, la versión adaptada lo dice igual, con esas palabras u otras equivalentes, pero sin perder el sentido crítico.
