@@ -37,6 +37,7 @@ def fuente(nombre, tam):
 
 
 def texto_de(fragmento):
+    fragmento = re.sub(r'<br\s*/?>', ' ', fragmento)  # un salto de línea separa palabras
     return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', '', fragmento))).strip()
 
 

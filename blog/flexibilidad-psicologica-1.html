@@ -1924,7 +1924,7 @@ body::after {
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
-                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                target.scrollIntoView({ block: 'start' });
                 target.classList.add('reading-section-highlight');
                 setTimeout(function() {
                     target.style.background = 'transparent';
