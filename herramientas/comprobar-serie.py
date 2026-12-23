@@ -194,7 +194,8 @@ def paginas(s):
         vis = t[t.index('<body'):]
         c = cuerpo(t)
         for que, hay in (('marcas de Markdown', '**' in c or ':::' in c or '](' in c), ('marcadores {{ }}', '{{' in t),
-                         ('modo oscuro antiguo', "getItem('dark-mode')" in vis), ('notas de edición', re.search(r'BLOQUE PARA|Control de publicación|Informe de cambios', t)),
+                         ('modo oscuro antiguo', "getItem('dark-mode')" in vis),
+                         ('llamada a Google Fonts (las fuentes están en /fuentes/)', re.search(r'fonts\.(?:googleapis|gstatic)\.com', t)), ('notas de edición', re.search(r'BLOQUE PARA|Control de publicación|Informe de cambios', t)),
                          ('sin firma al final', not c.rstrip().endswith('<p class="article-signature">José Javier</p>'))):
             if hay:
                 r['restos'].append(f'{quien}: {que}')
