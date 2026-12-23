@@ -183,6 +183,14 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Carga mental | Mental load |
 | La ley del hielo | The silent treatment |
 | Prueba esto (rótulo de recuadro) | Try this |
+| Relevo (descanso de quien cuida o trabaja) | Someone to take over / backup (nunca «cover») |
+| Reparar (a alguien, después de hacer daño) | Make amends (con la persona); repair (el daño, el nombre del proceso) |
+| Mindfulness, o atención plena | Mindfulness, sin más: en inglés es la misma palabra y no se añade «full attention» |
+| Ayuda urgente | Emergency help |
+| Aseo (lavar a alguien que se cuida) | Washing them / helping them wash (nunca «the washing», que es la colada) |
+| Plaza (de trabajo) | Position (nunca «post») |
+| Horario | Schedule |
+| Móvil | Phone |
 | Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
@@ -210,6 +218,18 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Vida cotidiana (categoría del blog) | Everyday life |
 | Crianza y familia (categoría del blog) | Parenting and family |
 | Música y miedo escénico (categoría del blog) | Music and stage fright |
+
+## Frases que se repiten en muchas páginas (siempre iguales)
+
+| Español | English |
+|---|---|
+| (en el móvil puede quedar en el registro de llamadas, de donde se puede borrar) | (the call may stay in your phone's call log, but you can delete it from there) |
+| No aparece en la factura, pero puede quedar en el registro de llamadas del móvil, de donde se puede borrar | The call doesn't appear on the bill, but it may stay in your phone's call log, and you can delete it from there |
+| Tienes dos puertas que no se excluyen, tu centro de salud y un profesional de la psicología | You have two doors, and you can use both: your health center and a psychology professional |
+| No hace falta llegar al límite: se puede pedir ayuda en cualquier momento | You don't have to reach your limit: you can ask for help at any time |
+| Para empezar basta una frase como esta | A sentence like this is enough to get started |
+| Quiero entender qué me pasa y aprender a responder de otra manera | I want to understand what's going on with me and learn to respond differently |
+| Escribo estas lecturas para quien necesita un acompañamiento y hoy no puede tenerlo con un psicólogo al lado. Son un proceso de enseñanza y aprendizaje, no un rato de lectura | I write these readings for people who need support and can't have a psychologist at their side today. They are a process of teaching and learning, not just something to read |
 
 ## Términos musicales (serie MPA):
 

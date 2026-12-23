@@ -60,6 +60,14 @@ Lo que suele fallar:
 - Infinitivo donde va gerundio: «accepting is to stop fighting» → «accepting means no longer fighting».
 - Oficios y trámites sin equivalente («gestoría»): se dice para qué se va, no se traduce el nombre.
 
+- Sin contracciones, el texto suena rígido: «do not», «it is», «you are» → «don't», «it's», «you're». Sin contraer, solo donde haya énfasis («I am responsible for what I do») y en las frases con teléfonos o riesgo. Se ponen leyendo, no con un reemplazo: a ciegas salen «how useless you're» o «added to it's called», y cambian los títulos citados («Some pains we cannot avoid»).
+- «Recuperar» y «distinguir» calcados una y otra vez: «recover the words», «distinguish what is left» → «go back to the words», «think of a time when…», «separate», «tell … from …».
+- «Lo que falta por hacer»: «pending» casi nunca es natural → «unresolved», «still needs to be dealt with», «hasn't been sorted out».
+- Sustantivos abstractos donde el inglés usa un verbo: «the possibility of rehearsing another response depends on…» → «whether we can practice a different response depends on…».
+- «Ensayar» una respuesta o una pausa es «practice»; «rehearse», para lo que se repite en la cabeza o de memoria.
+- Británico sin querer: «timetable», «queue», «mobile», «programme», «centre», «towards», «have a shower» → «schedule», «line», «phone», «program», «center», «toward», «take a shower».
+- Palabras que en inglés dicen otra cosa: «the washing» es la colada; «cover» no es un relevo; «a post» no es una plaza.
+
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo. En el informe se dice qué partes se han releído así.
 
 ## Paso 4 — Ajustes técnicos
@@ -167,4 +175,5 @@ Lo que ha fallado alguna vez, ya convertido en regla. **Cuando Pablo o José Jav
 **Estructura**
 - Las escenas, los recuadros y los diálogos son los mismos que en español, con las mismas marcas (`:::escena`, `:::recuadro`…) y en el mismo orden.
 - Si una diferencia es de la traducción (dos términos españoles que en inglés son uno), se apunta en `diferencias_aceptadas` de `serie.json`, con su motivo.
+- Al corregir el inglés de páginas ya publicadas, `python3 herramientas/comparar-ingles.py` comprueba que solo cambia el texto; con `--seguridad` saca el antes y el ahora de las frases con teléfonos, riesgo o violencia, para enseñárselas a Pablo. Las frases que se repiten en muchas páginas están en el glosario y se cambian en todas a la vez.
 - Al publicar una serie, se quitan los TODO de los artículos ingleses que apuntaban a la versión española.
