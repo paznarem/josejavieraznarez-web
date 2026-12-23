@@ -78,6 +78,13 @@ function updateNavigation() {
             </a>`;
     }
 
+    // El primer artículo suelto no tiene anterior en el índice: su «Anterior» lleva a la
+    // última serie y lo pone herramientas/maquetar-serie.py. Se conserva tal como está.
+    if (!prevHref) {
+      const m = html.match(/<div class="article-nav-inner">\s*(<a href="[^"]+" class="article-nav-prev">[\s\S]*?<\/a>)/);
+      if (m) navInner += `\n            ${m[1]}`;
+    }
+
     if (nextHref && meta[nextHref]) {
       const crossCat = meta[nextHref].category !== currentCat;
       const label = crossCat ? `Siguiente → ${meta[nextHref].category}` : 'Siguiente →';

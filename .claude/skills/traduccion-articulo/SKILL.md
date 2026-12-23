@@ -12,6 +12,7 @@ Etapa 3 del pipeline (`FLUJO-DE-TRABAJO.md`): **contenido → presentación → 
 Resumen:
 1. Misma rama que la migración (nunca `main`).
 2. Artículo suelto: copiar la página española a `en/blog/` y traducir todo lo visible y los metadatos. Serie: escribir el inglés en Markdown con los mismos bloques y maquetarlo con el mismo script. La terminología técnica (CBS, ACT, RFT…) se mantiene y sale del glosario.
+   **Releer cada parte entera en inglés, sin el español delante,** y reescribir lo que suene calcado, antes de maquetar.
 3. Ajustes técnicos: `lang="en"`, rutas, canónica y hreflang en las dos versiones, cuenta inglesa de Instagram, selectores ES/EN.
 4. Tarjeta en el índice inglés (`en/blog/index.html`), imagen al compartir y sitemap.
 5. Verificar una vez, commit en español y abrir la PR con la descripción en español. A Pablo se le da siempre el enlace.

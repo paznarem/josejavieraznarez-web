@@ -102,7 +102,7 @@ José Javier
 
 - **Páginas vecinas aparte de `anterior` y `siguiente`:** la frase que remite a la serie nueva desde otros artículos se añade a mano, en ES y EN.
 - **Tarjetas sueltas y redirecciones** de los artículos que la serie sustituye. El script avisa si sigue la tarjeta.
-- **«Anterior» en `blog/que-ocurre-en-cada-sesion.html`:** la página española no tiene ese enlace; sale como aviso.
+- **Releer el inglés sin el español delante:** el comprobador solo avisa de las palabras dobles («what what»).
 - Que el inglés suene natural y que los teléfonos y recursos estén al día: lo mira una persona.
 
 ## Cómo se probó (22-12-2026)
