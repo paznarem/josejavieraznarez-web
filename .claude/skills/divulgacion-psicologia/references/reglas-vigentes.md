@@ -71,6 +71,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Series aún sin publicar:** se citan por su nombre, sin enlace, y no se cambian por la más parecida (77). La de la comprobación se llama «No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC?» (89). Las series relacionadas se enlazan desde el texto, no con una numeración común (38).
 - **Nota final de los modelos:** una vez, al final de la última parte, antes de la firma (20). Si la serie acaba en tarjetas, va en la última lectura y la tarjeta queda limpia (59). Sin autores ni «mindfulness contextual» (21, 26, 34). Texto vigente: `SKILL.md`, A (41). Si el original trae una bibliografía, se quita sin preguntar y van las notas de cierre de las últimas series, sin añadidos (112). Lo mismo con las advertencias («no sustituye un tratamiento…», «no sanitario»): el blog dice lo que hace, no lo que no hace (118).
 - **Pausas:** recuadro «Para reflexionar», o el subtítulo del autor si ayuda a la reflexión (19, 39). Si los ejercicios van dentro de párrafos largos, se propone cuál va en recuadro; no se reescriben (104).
+- **Rótulos de los recuadros:** con palabras del propio recuadro. Una metáfora que el texto no explica se propone cambiar (120).
 - **Glosario por parte:** se quita; los términos se anclan en el cuerpo, en la primera parte donde aparecen (105). Un ejercicio copiado igual en varias partes se deja una vez (106).
 - **Al partir o juntar partes:** el resumen del principio habla solo de la anterior, «Lo que viene» solo de la siguiente, y el cierre recoge lo que hay en esa parte (108). Con más de veinte partes, el índice lleva grupos con nombre (109).
 - **Firma:** «José Javier». Las credenciales irán en el futuro recuadro de autor (87).
@@ -82,6 +83,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Los teléfonos y el rastro que deja cada indicación: `SKILL.md`, C, regla 8 (56, 96, 100, 102, 103). Si una frase del lector la puede escribir quien piensa en morir («que acabe el día»), el 024 va detrás de ella, además de al final (107).
 - Un registro o autoobservación se acota a un momento del día y se presenta como autoanálisis funcional (regla, conducta, patrón, consecuencias a corto, medio y largo plazo), distinto de vigilarse: observarse no debe impedir vivir (114).
 - En una indicación con varios pasos: pedir compañía va antes de apartar el teléfono, y guardar una prueba, antes de pedir que la borren (113).
+- En textos sobre violencia o amenazas, nada va «antes de protegerte»: el contexto se mira para decidir cómo, no cuándo (115).
 
 ## 6. Coherencia: lo que más se ha tenido que corregir
 
