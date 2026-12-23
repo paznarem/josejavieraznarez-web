@@ -43,6 +43,13 @@ function navegacion(idioma) {
         return { lectura: l, titulo: serie ? pagina(l).serie : pagina(l).titulo, serie };
     };
 
+    // Una serie se llama igual en la página del blog (datos.json) y en sus artículos (la insignia)
+    const html = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    D.series.filter(s => s.lecturas.length > 1).forEach(s => hay(s).forEach(l => {
+        const n = (s[idioma] || {}).nombre || '';
+        if (pagina(l).serie !== html(n)) throw new Error(`${DIR[idioma]}/${l}.html: la serie se llama «${pagina(l).serie}» y en datos.json, «${n}»`);
+    }));
+
     const r = {};
     D.series.forEach(s => {
         const partes = s.lecturas.length, ls = hay(s);

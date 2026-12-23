@@ -56,7 +56,7 @@ Los escribe `update-nav.js` en los dos idiomas; no se editan a mano. Qué enlaza
 - **Artículo suelto:** solo la serie relacionada.
 - **En inglés,** solo páginas que existen en inglés. Si faltan partes por traducir, la última que hay dice «The rest is only in Spanish». Al publicar la traducción, basta con volver a ejecutarlo.
 
-El nombre de la serie es el que llevan sus páginas (`series-badge`). Avisa, además, de las lecturas a las que no enlaza ninguna otra.
+**Una serie se llama igual en `datos.json` y en sus páginas** (`series-badge`): si no, se para y lo dice. Avisa, además, de las lecturas a las que no enlaza ninguna otra.
 
 ## La seguridad
 
