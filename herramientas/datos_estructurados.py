@@ -26,7 +26,8 @@ FOTO = SITIO + 'sobre-mi-foto-900.jpg'
 ACBS = {'@type': 'Organization', 'name': 'Association for Contextual Behavioral Science (ACBS)'}
 REDES = ['https://www.instagram.com/jjaznarez.psicologo/',
          'https://www.instagram.com/jjaznarez.psychologist/',
-         'https://www.tiktok.com/@jjaznarez.psicologo']
+         'https://www.tiktok.com/@jjaznarez.psicologo',
+         'https://www.linkedin.com/in/jose-javier-aznarez-barrio/']
 CONTACTO = {'@type': 'ContactPoint', 'telephone': '+34628301511',
             'email': 'psicologo_terapiacontextual@josejavieraznarez.com'}
 
