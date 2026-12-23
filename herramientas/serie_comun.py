@@ -125,9 +125,8 @@ class Serie:
         self.es = idioma == 'es'
         self.dir = 'blog' if self.es else 'en/blog'
         self.conf = json.loads(leer(os.path.join(carpeta, 'serie.json')))
-        for k in ('pagina_base', 'anterior', 'siguiente'):
-            if not self.conf.get(k):
-                raise ErrorDeTexto(f'serie.json: falta «{k}»')
+        if not self.conf.get('pagina_base'):
+            raise ErrorDeTexto('serie.json: falta «pagina_base»')
         self.meta = json.loads(leer(os.path.join(carpeta, idioma, 'meta.json')))
         self.series = self.meta['series']
         self.partes = []          # [(serie, [direcciones])]

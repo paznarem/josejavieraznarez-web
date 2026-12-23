@@ -81,8 +81,8 @@
            4) <h1>Título</h1>
            5) <p class="article-meta">…</p>
 
-         Al final del cuerpo, NO añadas series-nav-bar si el artículo ya tiene
-         article-nav (bloque prev/next). Usa uno u otro, nunca los dos.
+         Los enlaces del final (article-nav) los escribe update-nav.js: no añadas
+         otros (series-nav-bar es antiguo y ya no se usa).
 
          Si el artículo usa series-badge o series-index en el HTML, debes incluir
          el CSS de esas clases en el <style> del propio archivo. Las clases
@@ -2786,20 +2786,8 @@ body::after {
     </article>
 
     <!-- ARTICLE NAVIGATION -->
-    <!-- Elimina el bloque .article-nav-prev si es el primer artículo, o .article-nav-next si es el último -->
-    <!-- Si el siguiente es de otro tema, lo pone update-nav.js: "Siguiente → [Nombre del tema]" -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="{{ANTERIOR_URL}}" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">{{ANTERIOR_TITULO}}</span>
-            </a>
-            <a href="{{SIGUIENTE_URL}}" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">{{SIGUIENTE_TITULO}}</span>
-            </a>
-        </div>
-    </div>
+    <!-- Vacío a propósito: lo rellena "node update-nav.js" a partir de herramientas/blog/datos.json -->
+    <div class="article-nav"></div>
 
     <!-- SHARE BAR -->
     <div class="share-bar">

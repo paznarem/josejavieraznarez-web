@@ -104,7 +104,7 @@ Lo que suele fallar:
 - **Selector de idioma**, justo antes de «Contact» / «Contactar»:
   - En la inglesa: `<li><a href="../../blog/<archivo>.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">ES</a></li>`
   - En la española (si no lo tiene): `<li><a href="../en/blog/<archivo>.html" style="…mismo estilo…">EN</a></li>`
-- **Enlaces a artículos sin versión inglesa** (índice de serie, anterior/siguiente, relacionados): apuntan a `../../blog/<nombre>.html` con `<!-- TODO: update link when EN version exists -->` al final de la línea.
+- **Enlaces a artículos sin versión inglesa** (índice de serie, relacionados, texto): apuntan a `../../blog/<nombre>.html` con `<!-- TODO: update link when EN version exists -->` al final de la línea.
 - Google Analytics con consentimiento, intacto (G-B6YNTT8HL4).
 
 ## Paso 5 — Página inglesa del blog y buscador
@@ -113,7 +113,7 @@ Lo que suele fallar:
 
 - **Nombre y descripción en inglés** de la serie o del artículo: campo `en` de su entrada en `herramientas/blog/datos.json` (en las series lo pone `maquetar-serie.py` desde `en/meta.json`).
 - **Frases cotidianas en `herramientas/blog/frases-en.json`**, entre 10 y 20 por lectura. Se escriben en inglés, como lo diría alguien de allí; no se traducen las españolas.
-- Después: `node herramientas/indice-blog.js` y `node herramientas/probar-buscador.js`.
+- Después: `node herramientas/indice-blog.js`, `node update-nav.js` y `node herramientas/probar-buscador.js`. Los enlaces del final de la lectura (anterior, siguiente y serie relacionada) los escribe `update-nav.js`, solo hacia páginas que existen en inglés: no se traducen a mano ni llevan TODO.
 
 ## Paso 6 — Herramientas del repo
 
@@ -140,7 +140,7 @@ Si el título inglés ha cambiado en una página que ya tenía imagen, pásale e
 - [ ] Releído entero en inglés, sin el español delante (Paso 3).
 - [ ] Mismo número de `scenario-block`, `infobox`, `practice-block`, `h2`, `h3`, listas, tablas, `strong`, `em`, enlaces y anclas que la página española.
 - [ ] Teléfonos con «in Spain» y la alternativa para quien está fuera.
-- [ ] `node herramientas/indice-blog.js --comprobar` y `node herramientas/probar-buscador.js`, sin fallos.
+- [ ] `node herramientas/indice-blog.js --comprobar`, `node update-nav.js --comprobar` y `node herramientas/probar-buscador.js`, sin fallos.
 - [ ] Imagen al compartir en `og/en/blog/` y sitemap actualizado.
 
 ## Paso 8 — Glosario
