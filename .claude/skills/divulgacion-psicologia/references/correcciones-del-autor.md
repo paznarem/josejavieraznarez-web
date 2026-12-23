@@ -545,3 +545,7 @@ Patrón reutilizable: amplía el precedente 67. Cuando un ejercicio pide un regi
 ### 115. Protegerse no espera: el contexto se mira para decidir cómo (Hay dolores que no podemos evitar, 23-12-2026)
 Texto publicado (lectura 21): «Antes de protegerte, mira el contexto». Podía leerse como que protegerse va después, justo donde lee alguien que quizá está en peligro. Aceptado: «Antes de decidir cómo protegerte, mira el contexto».
 Patrón reutilizable: amplía el precedente 113. En textos sobre violencia o amenazas, ninguna frase pone un paso antes de protegerse: lo que se mira o se piensa antes sirve para elegir la forma, no el momento.
+
+### 116. Un rótulo con una metáfora que el texto no explica (Hay dolores que no podemos evitar, 23-12-2026)
+Original del autor (lectura 21): el recuadro se titulaba «Mantener la puerta» y no hablaba de ninguna puerta; al preguntarle, tampoco él lo entendía. Opciones: un rótulo con palabras del propio recuadro, o conservar la puerta con una frase que la explicara («Un límite no es un muro, es una puerta…»). Elegido: «Cuidar a los dos». Además, en una lectura para quien puede tener miedo de su pareja, la puerta podía sonar a obligación de dejarla abierta.
+Patrón reutilizable: el rótulo de un recuadro se entiende sin leer nada más y sale de sus propias palabras. Si trae una metáfora que el texto no desarrolla, se propone cambiarlo en el diagnóstico.
