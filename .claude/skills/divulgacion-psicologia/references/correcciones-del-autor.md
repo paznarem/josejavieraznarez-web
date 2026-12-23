@@ -521,3 +521,7 @@ Patrón reutilizable: amplía los precedentes 48, 55, 95 y 97. En cada parte se 
 ### 109. «Transformación de funciones» y un índice con grupos (Hay dolores que no podemos evitar, 22-12-2026)
 Aceptado: mantener «transformación de funciones», que es el término del original, y decir la primera vez que en otras series de la web se llama transferencia de funciones. Aceptado también ordenar el índice de una serie muy larga en grupos con nombre («Lo que has perdido», «Cuando no te escuchan»…) y quitar las listas de preguntas que lo repetían.
 Patrón reutilizable: si el autor cambia de término entre series, se mantiene el del texto y se dice la equivalencia una vez. Con más de veinte partes, el índice lleva grupos.
+
+### 110. La confidencia que alguien difunde, dicha como la vive quien la contó (Cuando me enfado, 23-12-2026)
+Texto publicado (lectura 1): «Que retiren una confidencia difundida». No se entendía. Explicación del autor: en una relación recíproca, con empatía y confianza, las vulnerabilidades se comparten con la certeza de que no se usarán en interés propio, para hacer daño ni para ganar poder; si se difunden, retirarlas es el primer paso. Frase aceptada: «Que retiren algo que les contaste en confianza y han difundido».
+Patrón reutilizable: amplía la sección «Frases que el lector no entiende». Un sustantivo con participio («confidencia difundida») se convierte en quién hizo qué a quién. En una enumeración de ejemplos no se añade la explicación entera: va en la serie que trata el tema (aquí, la de la traición).
