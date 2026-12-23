@@ -192,6 +192,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Horario | Schedule |
 | Móvil | Phone |
 | Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
+| Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
 ## Términos de la web:
@@ -286,6 +287,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Rabietas (serie sin versión inglesa aún) | Tantrums |
 | Empatía sin desaparecer (serie sin versión inglesa aún) | Empathy without disappearing |
 | La metáfora del rosal: tu vida en constante crecimiento (artículo sin versión inglesa aún) | The rosebush metaphor: your life in constant growth |
+| Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo | When someone I trusted betrays me: taking care of myself, protecting myself and going on living |
+| Cuando me traiciona alguien en quien confiaba (nombre corto, en menciones) | When someone I trusted betrays me |
 
 ## Duelo y pérdida (serie «Hay dolores que no podemos evitar»)
 

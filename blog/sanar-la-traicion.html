@@ -19,18 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Sanar la traición. Guía de autocompasión — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="Cuando alguien cercano te traiciona, el dolor es profundo. Aprende a sanar con autocompasión, aceptación y respeto hacia ti mismo.">
-    <!-- Canonical -->
+    <title>«Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora? — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Acabas de enterarte y no sabes a quién llamar ni qué decir. Aprende a separar lo urgente de lo que puede esperar y a protegerte sin decidirlo todo hoy.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/sanar-la-traicion.html">
+    <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/sanar-la-traicion.html">
+    <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/sanar-la-traicion.html">
+    <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/sanar-la-traicion.html">
 
-    <meta property="og:title" content="Sanar la traición. Guía de autocompasión — José Javier Aznárez">
-    <meta property="og:description" content="Cuando alguien cercano te traiciona, el dolor es profundo. Aprende a sanar con autocompasión, aceptación y respeto hacia ti mismo.">
+    <meta property="og:title" content="«Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora? — José Javier Aznárez">
+    <meta property="og:description" content="Acabas de enterarte y no sabes a quién llamar ni qué decir. Aprende a separar lo urgente de lo que puede esperar y a protegerte sin decidirlo todo hoy.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://josejavieraznarez.com/og/blog/sanar-la-traicion.jpg">
-    <meta property="og:image:alt" content="Sanar la traición. Guía de autocompasión">
+    <meta property="og:image:alt" content="«Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -38,8 +40,12 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Sanar la traición. Guía de autocompasión",
-      "description": "Cuando alguien cercano te traiciona, el dolor es profundo. Aprende a sanar con autocompasión, aceptación y respeto hacia ti mismo.",
+      "headline": "«Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora?",
+      "description": "Acabas de enterarte y no sabes a quién llamar ni qué decir. Aprende a separar lo urgente de lo que puede esperar y a protegerte sin decidirlo todo hoy.",
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo"
+      },
       "author": {
         "@type": "Person",
         "name": "José Javier Aznárez Barrio",
@@ -61,7 +67,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
-        /* ==================== VARIABLES (same as landing) ==================== */
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -80,13 +86,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-        
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -110,135 +110,33 @@
         }
 
 
-        /* ==================== NAV (identical to landing) ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
+        .back-to-blog a:hover { color: var(--sage-dark); }
 
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            cursor: pointer;
-            gap: 5px;
-        }
-        .hamburger span {
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            transition: 0.3s;
-        }
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
 
-        /* ==================== ARTICLE LAYOUT ==================== */
-        .article-header {
-            padding: 8rem 2rem 3rem;
-            background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%);
-            text-align: center;
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .article-category {
-            display: inline-block;
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 1.2rem;
-            background: rgba(107,127,94,0.1);
-            padding: 0.4rem 1rem;
-            border-radius: 100px;
-        }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.8rem, 4vw, 2.8rem);
-            font-weight: 300;
-            line-height: 1.3;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: 1.2rem;
-        }
-
-        .article-meta {
-            font-size: 0.88rem;
-            color: var(--sage);
-        }
-
-        .article-meta a {
-            color: var(--sage);
-            text-decoration: none;
-        }
-
-        /* ==================== ARTICLE BODY ==================== */
         .article-body {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -255,109 +153,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
+        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
+        .article-body strong { color: var(--text-primary); font-weight: 600; }
+        .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.01em;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.2rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            margin-top: 2.5rem;
-            margin-bottom: 0.8rem;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body ul, .article-body ol {
-            margin-bottom: 1.6rem;
-            padding-left: 1.5rem;
-        }
-
-        .article-body li {
-            font-size: 1.02rem;
-            line-height: 1.8;
-            color: #2C2C2C;
-            margin-bottom: 0.5rem;
-            font-weight: 400;
-        }
-
-        .article-body blockquote {
-            border-left: 3px solid var(--sage-light);
-            padding: 1.2rem 1.8rem;
-            margin: 2rem 0;
-            background: var(--cream);
-            border-radius: 0 1rem 1rem 0;
-            font-style: italic;
-            color: #2C2C2C;
-            font-size: 1.05rem;
-            line-height: 1.8;
-        }
-
-        .article-body strong {
-            font-weight: 600;
-            color: var(--text-primary);
-        }
-
-        .article-body em {
-            color: inherit;
-        }
-
-        .article-body a {
-            color: var(--sage);
-            text-decoration: underline;
-            text-decoration-color: rgba(107,127,94,0.3);
-            text-underline-offset: 3px;
-            transition: text-decoration-color 0.3s;
-        }
-
-        .article-body a:hover {
-            text-decoration-color: var(--sage);
-        }
-
-        .article-body img {
-            max-width: 100%;
-            border-radius: 1rem;
-            margin: 2rem 0;
-        }
-
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
-        /* ==================== ARTICLE FOOTER / CTA ==================== */
-        .article-cta {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 3rem 2rem 5rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -365,324 +175,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.4rem;
-            font-weight: 400;
-            margin-bottom: 0.8rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            font-weight: 300;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
+        .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
+        .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            padding: 0.9rem 1.8rem;
-            border-radius: 100px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: all 0.3s;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.3);
-        }
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(37,211,102,0.4);
-        }
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
 
-        /* ==================== BACK LINK ==================== */
-        .back-to-blog {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 0 2rem 3rem;
-        }
-
-        .back-to-blog a {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            color: var(--sage);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: gap 0.3s;
-        }
-
-        .back-to-blog a:hover {
-            gap: 0.8rem;
-        }
-
-        /* ==================== ARTICLE NAVIGATION ==================== */
-        .article-nav {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 2.5rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 1.5rem;
-        }
-
-        .article-nav-prev,
-        .article-nav-next {
-            display: flex;
-            flex-direction: column;
-            gap: 0.3rem;
-            text-decoration: none;
-            max-width: 46%;
-        }
-
-        .article-nav-next {
-            text-align: right;
-        }
-
-        .article-nav-label {
-            font-size: 0.78rem;
-            font-weight: 500;
-            letter-spacing: 0.06em;
-            color: var(--sage);
-            text-transform: uppercase;
-        }
-
-        .article-nav-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 0.98rem;
-            font-weight: 400;
-            color: #3D3D3D;
-            line-height: 1.4;
-            transition: color 0.3s;
-        }
-
-        .article-nav-prev:hover .article-nav-title,
-        .article-nav-next:hover .article-nav-title {
-            color: var(--sage-dark);
-        }
-
-        /* ==================== RELATED ARTICLES ==================== */
-        .related {
-            padding: 4rem 2rem;
-            background: var(--cream);
-        }
-
-        .related-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            font-weight: 300;
-            margin-bottom: 2rem;
-            text-align: center;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 1.2rem;
-            padding: 2rem;
-            text-decoration: none;
-            color: inherit;
-            display: block;
-            border: 1px solid transparent;
-            transition: all 0.3s;
-        }
-
-        .related-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.06);
-            border-color: rgba(107,127,94,0.15);
-        }
-
-        .related-card-category {
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.8rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.05rem;
-            font-weight: 400;
-            line-height: 1.4;
-        }
-
-        /* ==================== FOOTER (identical to landing) ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.6);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            color: rgba(255,255,255,0.85);
-        }
-
-        .footer-links {
-            display: flex;
-            gap: 2rem;
-        }
-
-        .footer-links a {
-            color: rgba(255,255,255,0.5);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
-
-        .footer-links a:hover { color: rgba(255,255,255,0.85); }
-
-        .footer-legal {
-            width: 100%;
-            text-align: center;
-            font-size: 0.75rem;
-            color: rgba(255,255,255,0.3);
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            line-height: 1.7;
-        }
-
-        /* ==================== FLOATING WHATSAPP ==================== */
-        /* ==================== FLOATING INSTAGRAM ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        /* ==================== FLOATING TIKTOK ==================== */
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
-
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: var(--whatsapp);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
-        .whatsapp-float svg {
-            width: 30px;
-            height: 30px;
-            fill: white;
-        }
-
-        /* ==================== RESPONSIVE ==================== */
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -692,9 +235,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -725,109 +269,111 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== ARTICLE SUBTITLE ==================== */
+        /* Subtítulo que va bajo el h1 del header */
+        .article-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 300;
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -839,7 +385,109 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .practice-block {
+            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
+            border: 1px solid rgba(107,127,94,0.18);
+            border-radius: 12px;
+            padding: 2rem 2.2rem;
+            margin: 2.5rem 0;
+        }
+        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+        .practice-block p:last-child { margin-bottom: 0; }
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1068,6 +716,52 @@
 
         body.dark-mode .scenario-block p {
             color: #c0bdb7;
+        }
+
+
+        /* ==================== DIALOG ==================== */
+        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
+        .dialog-block {
+            background: var(--cream);
+            border-left: 3px solid var(--sage-light);
+            border-radius: 0 10px 10px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
+        .dialog-block p:last-child { margin-bottom: 0; }
+
+        .dialog-m { color: var(--text-secondary); }
+        .dialog-jj { color: var(--sage-dark); }
+
+        .speaker {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-right: 0.4rem;
+        }
+        .dialog-m .speaker { color: var(--terracotta); }
+        .dialog-jj .speaker { color: var(--sage-dark); }
+
+        /* Línea de acotación (itálica tenue) dentro del diálogo */
+        .dialog-stage,
+        .dialog-line {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 0.93rem !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* Nota contextual dentro del diálogo */
+        .dialog-note {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            background: rgba(107,127,94,0.06);
+            border-radius: 6px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 0.8rem !important;
         }
 
         body.dark-mode .dialog-block {
@@ -1729,6 +1423,15 @@ body::after {
     </style>
     <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
+    <style>
+        .table-wrap { overflow-x: auto; margin: 1.8rem 0; }
+        .article-table { width: 100%; border-collapse: collapse; font-family: 'Lora', Georgia, serif; font-size: 1rem; line-height: 1.55; }
+        .article-table th, .article-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.9rem; border: 1px solid var(--cream-dark); }
+        .article-table th { font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sage-dark); background: var(--cream); }
+        body.dark-mode .article-table th, body.dark-mode .article-table td { border-color: #3a3a3a; }
+        body.dark-mode .article-table th { background: #242424; color: var(--sage-light); }
+        @media (max-width: 600px) { .article-table { font-size: 0.95rem; } .article-table th, .article-table td { padding: 0.6rem 0.65rem; } }
+    </style>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -1853,6 +1556,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/sanar-la-traicion.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -1868,9 +1572,20 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">Sanar la traición. Guía de autocompasión</h1>
+            <span class="series-badge">Serie: Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo · Artículo 1 de 4</span>
+            <div class="series-index">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. «Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora?</li>
+                    <li><a href="sanar-la-traicion-2.html">2. «¿Cómo no me di cuenta?»: ¿cómo dejo de culparme y de darle vueltas?</a></li>
+                    <li><a href="sanar-la-traicion-3.html">3. «Ya no me fío de nadie, ni de mí»: ¿cómo me cuido después de una traición?</a></li>
+                    <li><a href="sanar-la-traicion-4.html">4. «Me ha pedido perdón y no sé qué hacer»: ¿me alejo o vuelvo a confiar?</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">«Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora?</h1>
+            <p class="article-subtitle">Aprende a atender lo urgente, a protegerte y a dejar el resto para mañana</p>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">2 min de lectura</span>
+                <span class="reading-time">8 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1878,69 +1593,96 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p>El dolor que surge cuando alguien cercano, con quien tienes un vínculo emocional fuerte, te traiciona, ofende o calumnia, puede ser profundamente perturbador, incluso devastador. Este tipo de sufrimiento no solo está relacionado con la herida emocional inmediata, sino también con cómo tu mente procesa y conecta esta experiencia con pensamientos, recuerdos y emociones pasadas, a menudo acompañadas de un sentimiento de culpa.</p>
+        <p class="article-intro">Alguien cercano, con quien tienes un vínculo emocional fuerte, te traiciona, te ofende o te calumnia. Y el dolor puede acompañarte en momentos tan corrientes como entrar en casa y tener ganas de contarle el día a esa misma persona. Aquí aprenderás a decidir qué atender hoy y qué puede esperar, y qué hacer con los recuerdos que ahora miras de otra manera.</p>
 
-        <p>Es natural que sientas una mezcla de emociones intensas, y enfrentarlas requiere un enfoque que combine reconocimiento, aceptación y amabilidad hacia ti mismo.</p>
+        <h2>Acabo de enterarme. ¿Qué necesito atender primero?</h2>
 
-        <h2>Reconocer y validar la culpa sin juzgarte</h2>
+        <p>Quizá le contaste a una amiga algo íntimo y, días después, alguien que apenas conoces te preguntó por ello. Te quedaste sin palabras. Desde entonces repasas qué le dijiste, quién más lo sabrá y cómo vas a sentarte a su lado el próximo domingo. A la pérdida de intimidad se añade otra que quizá cueste explicar: precisamente a ella la habrías llamado para contarle lo mal que estás.</p>
 
-        <p>Es importante reconocer y validar ese sentimiento de culpa sin juzgarte por ello; sentirlo es una respuesta humana natural ante el daño en una relación significativa.</p>
+        <p>Es natural que sientas una mezcla de emociones intensas, incluso algunas que te sorprendan. Puede dolerte lo sucedido y, al mismo tiempo, echar de menos a esa persona. Quizá predominen el enfado, la vergüenza o el desconcierto. Date un momento para preguntarte qué necesitas hoy. La decisión sobre el futuro de la relación puede esperar.</p>
 
-        <blockquote>
-            Aceptar estas emociones no significa aprobar lo que sucedió, sino permitirte sentirlas sin juzgarte por ello.
-        </blockquote>
+        <p>Hay un momento difícil de explicar a quien mira desde fuera. Ayer, ver su nombre en el teléfono era una buena noticia. Hoy, antes de leer el mensaje, ya has notado un vuelco en el estómago. Es la misma persona con la que has compartido años de conversaciones. Ahora hay algo que sabes de ella que ayer desconocías. Pueden seguir presentes el cariño de entonces y las ganas de apartarte de hoy.</p>
 
-        <p>Validar este sentimiento no significa que debas resignarte a que la otra persona continúe ofendiéndote.</p>
+        <p>Cuidarte empieza aquí, antes de que consigas entender lo ocurrido. No necesitas sentir cariño por ti para buscar un lugar donde estar a salvo, comer algo o pedir que alguien se haga cargo de una tarea. La <a href="autocompasion-autoestima-genuina.html"><strong>autocompasión</strong></a> consiste también en advertir qué te está haciendo sufrir y responder a ello con cuidado y firmeza. No exige disculpar a nadie.</p>
 
-        <h2>Acoger la culpa con autocompasión</h2>
+        <p>La palabra traición puede nombrar experiencias muy distintas: una promesa incumplida, una mentira deliberada, que alguien cuente lo que le dijiste en confianza o que se aproveche de la confianza que le diste. Importa qué compromiso existía, qué podía saber cada persona y qué consecuencias ha tenido lo ocurrido. Sentir que te han traicionado merece atención, pero no basta por sí solo para establecer qué hizo otra persona o con qué intención. Puedes protegerte mientras aclaras lo que todavía no sabes.</p>
 
-        <p>Aceptar y acoger tu culpa con autocompasión implica reconocer que eres digno de respeto y cuidado, sin justificar el comportamiento dañino del otro. Al ser amable contigo mismo, puedes liberar el peso de la culpa mientras mantienes la claridad necesaria para establecer límites.</p>
+        <p>Para decidir qué atender primero, puede ayudarte distinguir tres cosas. «Me han enseñado una captura de lo que escribí». «Sé que la recibió al menos una persona». «Todavía desconozco quién más la tiene». Esto puede servirte si estás a punto de escribir a todo el grupo y quieres decidir primero a quién preguntar. Sirve igual si tu pareja mantuvo otra relación después de que acordarais la exclusividad, o si en el trabajo un compañero presentó como suya una propuesta que preparaste tú. ¿Qué esperabas que esa persona cuidara? ¿Qué sabes que ocurrió y qué parte sigue abierta? Si solo tienes una sospecha, también puedes tomarte un tiempo para aclararla.</p>
 
-        <p>Esto es un acto de autocompasión: tratarte con la misma comprensión y amabilidad que ofrecerías a un ser querido en una situación similar. Al reconocer y acoger tu propio dolor, puedes evitar quedar atrapado en él o en las historias que la mente pueda construir.</p>
+        <p>Tal vez te hayas enterado en el autobús y lleves tres paradas redactando una respuesta. Mira dónde estás. ¿Quieres enviarla ahí, delante de desconocidos? Puedes guardar el borrador y bajarte donde pensabas. Si hace falta actuar pronto porque el mensaje sigue circulando, quizá prefieras guardar una captura, por si más adelante te hace falta, enviar ahora dos líneas pidiendo que lo retiren y dejar la conversación sobre vuestra amistad para otro día. Parar también puede servir para distinguir esas dos urgencias.</p>
 
-        <h2>Elegir quién quieres ser</h2>
+        <p>Si apenas puedes hablar, basta una petición que quepa en ese momento: «¿Puedes venir a buscarme? Te contaré lo que pueda cuando llegues». O quizá quieras que nadie venga. Poder elegir quién entra en tu intimidad después de que alguien la haya expuesto ya tiene importancia.</p>
 
-        <p>Desde este lugar de aceptación y autocuidado, puedes tomar decisiones que reflejen tus valores y que te permitan actuar en tu propio bienestar, eligiendo una respuesta que te empodere y proteja, sin dejar de lado tu dignidad ni tu integridad.</p>
+        <h2>¿Qué hago si todos me dan prisa?</h2>
 
-        <blockquote>
-            Elegir el tipo de persona que quieres ser, incluso en medio de la adversidad.
-        </blockquote>
+        <p>Cuando varias personas te dan consejos a la vez, puede ser difícil oír tu propia pregunta. Tu hermano dice que la llames inmediatamente. Tu amiga cree que deberías dar por terminada la relación. Tú quizá lo único que quieras saber esa tarde es si tu hijo también ha recibido el mensaje. Imagina por un momento que ninguno de ellos va a enterarse de lo que decidas. ¿Qué atenderías primero? Si la respuesta cambia, merece la pena preguntarte qué parte de tu prisa viene de lo ocurrido y qué parte viene de tener que dar explicaciones a quienes intentan ayudarte.</p>
 
-        <p class="article-signature" style="font-style:italic; color: var(--text-light); margin-top: 2.5rem;">José Javier</p>
+        <p>A veces es la otra persona quien fija el plazo. «Si quieres saber algo, pregúntamelo ahora, que luego quiero pasar página». Puede que tengas una pregunta que quieras hacer en ese instante. También puedes contestar «hoy solo sé que me ha dolido enterarme por otra persona. Mañana quizá tenga algo más que preguntarte». Si mañana se niega, esa negativa tendrá importancia para decidir qué puedes esperar de ella. Haber aceptado hablar hoy tampoco te compromete a decidir hoy.</p>
+
+        <h2>Cuando no puedo ni pensar</h2>
+
+        <p>Hay momentos en que ni siquiera puedes ordenar una pregunta. Tienes las manos temblorosas y estás a punto de publicar una acusación o enviar un mensaje que después no podrás retirar. Si no hay ningún peligro, pide primero a alguien que venga o que se quede contigo. Después deja el teléfono a unos pasos durante unos minutos y siéntate en un lugar seguro. Puedes beber agua, apoyar los pies en el suelo y atender a lo que tienes delante sin exigirte tranquilidad. Cuando notes que puedes volver a elegir, relee el borrador y piensa qué pasaría después de enviarlo. Si hay un peligro inmediato, no esperes: ponte a salvo y llama al 112. Y si aparecen ganas de hacerte daño, llama al 024, a cualquier hora.</p>
+
+        <p>Hay una dificultad especial cuando otras personas dependen de ti. Una pareja descubre una mentira importante media hora antes de recoger a sus hijos. Quedan la compra, la cena y una niña que quiere contar cómo le ha ido su primer entrenamiento. ¿Qué cabe hacer con media hora? Tal vez acordar quién va al colegio y a qué hora podréis hablar con intimidad. Podéis aplazar una conversación sin fingir que el asunto está resuelto. Si quien recoge a la niña necesita compañía o un relevo, pedirlo ya es responder a algo que está ocurriendo.</p>
+
+        <h2>Cuando también cambia el pasado</h2>
+
+        <p>Una fotografía de las vacaciones que antes te gustaba puede resultar ahora difícil de mirar. Al descubrir una mentira, recuerdos que asociabas al cariño empiezan a despertar sospechas. Lo que has sabido hoy modifica lo que esos recuerdos significan para ti. No demuestra por sí solo que todo lo vivido fuera falso, ni te obliga a conservar una interpretación amable de aquella época.</p>
+
+        <p>Pasa lo mismo con su nombre en el teléfono. Son las mismas letras, y ahora te dan un vuelco. No ha cambiado el nombre ni la foto: ha cambiado lo que sabes y, con ello, lo que provocan en ti. A ese cambio, que llega a través de las palabras y de lo que significan, en psicología contextual se le llama <strong>transformación de funciones</strong> (en otras series de la web, transferencia de funciones). Puede alcanzar a una canción, a un restaurante o al grupo de la familia. Por eso no hace falta tirar hoy las fotos: puedes guardarlas en una caja y decidir más adelante.</p>
+
+        <div class="infobox">
+            <div class="infobox-label">Prueba esto</div>
+
+            <p>Escoge un recuerdo que ahora te desconcierte, si tienes disposición para hacerlo. Distingue lo que viviste entonces, la información nueva que tienes y lo que continúa siendo una incógnita. A separar así lo que sabes de lo que supones se le llama <strong>comprobar los hechos</strong>. Por ejemplo: disfrutaste de aquella tarde; hoy sabes que durante ese mes te ocultaron una deuda; ignoras qué pensaba la otra persona mientras estabais juntos. Puedes reconocer las tres cosas sin resolverlas en una sola conclusión.</p>
+
+            <p>Si el ejercicio te lleva a investigar sin descanso, déjalo para otro momento: no necesitas revisar toda tu biografía para tomar la decisión que hoy te corresponde. En los días siguientes, cuando aparezca otro recuerdo, observa si distinguir esas tres cosas te permite conservar lo que sabes sin completar las incógnitas con suposiciones. Si aparece información fiable, revisa tu interpretación; no necesitas defender la primera que hiciste.</p>
+        </div>
+
+        <h2>Cuándo pedir ayuda</h2>
+
+        <p>Si lo ocurrido no te deja dormir, comer o atender lo de cada día, puedes pedir ayuda a un profesional. Para empezar basta una frase como esta: «Me ha traicionado alguien en quien confiaba y no consigo pensar en otra cosa».</p>
+
+        <p>Si piensas en hacerte daño o en quitarte la vida, llama al 024: es gratuito y atiende a cualquier hora. Si hay un peligro inmediato, para ti o para otra persona, llama al 112 (fuera de España, al número de emergencias de tu país).</p>
+
+        <p>En la próxima parte de esta serie miraremos la pregunta que suele llegar después, la de cómo no te diste cuenta, y por qué vuelves una y otra vez a lo que pasó.</p>
+
+        <p class="article-signature">José Javier</p>
 
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">Mi familia no es, no ha sido y no será perfecta</span>
-            </a>
-            <a href="la-metafora-del-rosal.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">La metáfora del rosal: tu vida en constante crecimiento</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo</span>
+            <span class="series-transition-progress">Artículo 1 de 4</span>
+        </div>
+        <div class="series-transition-cards">
+        <a href="hay-dolores-que-no-podemos-evitar-30.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">«Me sigue doliendo y ya no sé qué más hacer»: ¿cuándo cambiar, cuándo mantener y cómo cuidarte si el dolor sigue?</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="sanar-la-traicion-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">«¿Cómo no me di cuenta?»: ¿cómo dejo de culparme y de darle vueltas?</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
-
     <!-- SHARE BAR -->
     <div class="share-bar">
         <span class="share-bar-label">Compartir</span>
         <div class="share-icons">
-            <!-- WhatsApp -->
             <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
-            <!-- Twitter/X -->
             <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Facebook -->
             <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- Copiar enlace -->
             <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </button>
@@ -1976,7 +1718,7 @@ body::after {
     <div class="article-cta">
         <div class="article-cta-box">
             <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
+            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
             <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
         </div>
     </div>
@@ -1984,19 +1726,19 @@ body::after {
     <!-- RELATED ARTICLES -->
     <section class="related">
         <div class="related-inner">
-            <h2>Sigue leyendo</h2>
+            <h2>Más artículos de la serie</h2>
             <div class="related-grid">
-                <a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>Mi familia no es, no ha sido y no será perfecta</h3>
+                <a href="sanar-la-traicion-2.html" class="related-card">
+                    <div class="related-card-category">Serie: Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo</div>
+                    <h3>«¿Cómo no me di cuenta?»: ¿cómo dejo de culparme y de darle vueltas?</h3>
                 </a>
-                <a href="nuestra-procrastinacion-nuestra-companera-8.html" class="related-card">
-                    <div class="related-card-category">Serie: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello</div>
-                    <h3>«¿Y si no lo logro?»: ¿cómo corro el maratón de mi vida con dudas, cansancio y rozaduras?</h3>
+                <a href="sanar-la-traicion-3.html" class="related-card">
+                    <div class="related-card-category">Serie: Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo</div>
+                    <h3>«Ya no me fío de nadie, ni de mí»: ¿cómo me cuido después de una traición?</h3>
                 </a>
-                <a href="sin-traumas-1.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
-                    <h3>¿Una crianza sin traumas generacionales o una crianza sin transmisión rígida de patrones? (serie de 4)</h3>
+                <a href="sanar-la-traicion-4.html" class="related-card">
+                    <div class="related-card-category">Serie: Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo</div>
+                    <h3>«Me ha pedido perdón y no sé qué hacer»: ¿me alejo o vuelvo a confiar?</h3>
                 </a>
             </div>
         </div>
@@ -2287,6 +2029,13 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var article = document.querySelector('.article-body');
         if (!article || !('IntersectionObserver' in window)) return;
+        var isEN = document.documentElement.lang === 'en';
+        var i18n = {
+            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
+            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
+            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
+            bookmarkClose: isEN ? 'Close' : 'Cerrar'
+        };
         var slug = window.location.pathname;
         var storageKey = 'reading-pos-' + slug;
         var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -2318,10 +2067,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var banner = document.createElement('div');
             banner.className = 'reading-bookmark';
             banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
+            banner.setAttribute('aria-label', i18n.bookmarkAria);
+            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
+                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
+                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
