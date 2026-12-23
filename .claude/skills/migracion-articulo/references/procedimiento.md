@@ -61,7 +61,7 @@ Copia `blog-template.html` a `blog/<slug>.html` y rellena:
   <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/<slug>.html">
   ```
   La línea `hreflang="en"` solo si se publica también la versión inglesa en la misma PR (lo normal, porque se encadena la traducción). Si no, se quita y la añade la traducción cuando llegue.
-- `og:title` y el ld+json (`headline`, `description` y, si es serie, `isPartOf` como en `blog/colecho-1.html`). `og:image` y `og:image:alt` los pone la herramienta del Paso 5. (Ningún artículo lleva todavía `og:url` ni fechas en el ld+json: los añadirá para todo el sitio la fase técnica de la revisión de presencia. No los pongas sueltos en uno.)
+- `og:title`. `og:image` y `og:image:alt` los pone la herramienta del Paso 5. El ld+json **no se escribe a mano**: lo genera `herramientas/datos_estructurados.py` (Paso 5) a partir del h1, la metadescripción, la imagen, la canónica, el idioma y la insignia de la serie. Sin fechas.
 - Categoría (`article-category`): una de las del blog, **Crianza y familia**, **Música y miedo escénico** o **Vida cotidiana**. Si no encaja ninguna, preguntar.
 - Tiempo de lectura en `article-meta` («N min de lectura», a unas 200 palabras por minuto; el script de la página lo afina). Los artículos no muestran fecha.
 - Relacionados: tres artículos del blog de la misma serie o del mismo tema, con su categoría y título reales.
@@ -130,6 +130,7 @@ Desde la raíz del repo, en este orden:
 ```bash
 node update-nav.js                                        # anterior/siguiente de todo el blog
 python3 herramientas/imagenes-compartir.py blog/<slug>.html   # imagen al compartir (las de la serie, todas)
+python3 herramientas/datos_estructurados.py               # ld+json; siempre después de las imágenes
 python3 generate_sitemap.py                               # sitemap.xml
 ```
 

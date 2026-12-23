@@ -18,12 +18,13 @@ import html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from serie_comun import RAIZ, CONTENEDORES, ErrorDeTexto, Serie, leer
+from datos_estructurados import PUESTO, SITIO, articulo as datos_articulo, escrito
 
 TXT = {
     'es': dict(serie='Serie', art='Artículo', de='de', SERIE='SERIE', ant='← Anterior', sig='Siguiente →',
-               puesto='Psicólogo Contextual', tarjeta='◈ Serie · {} artículos', pista='Ver artículos ▾'),
+               puesto=PUESTO['es'], tarjeta='◈ Serie · {} artículos', pista='Ver artículos ▾'),
     'en': dict(serie='Series', art='Article', de='of', SERIE='SERIES', ant='← Previous', sig='Next →',
-               puesto='Contextual Psychologist', tarjeta='◈ Series · {} articles', pista='See articles ▾'),
+               puesto=PUESTO['en'], tarjeta='◈ Series · {} articles', pista='See articles ▾'),
 }
 PENDIENTE = '<!-- TODO: update link when EN version exists -->'
 
@@ -208,12 +209,9 @@ class Maqueta:
         for campo, valor in (('name="description"', desc), ('property="og:description"', desc),
                              ('property="og:title"', titulo + ' — José Javier Aznárez'), ('property="og:image:alt"', titulo)):
             t = una(rf'(<meta {campo} content=")[^"]*(")', lambda x: x[1] + attr(valor) + x[2], t, campo)
-        ld = {"@context": "https://schema.org", "@type": "Article", "headline": titulo, "description": desc,
-              "isPartOf": {"@type": "PublicationVolume", "name": s['nombre']},
-              "author": {"@type": "Person", "name": "José Javier Aznárez Barrio", "jobTitle": self.t['puesto']},
-              "publisher": {"@type": "Person", "name": "José Javier Aznárez Barrio"}}
-        ldj = json.dumps(ld, ensure_ascii=False, indent=2).replace('</', '<\\/').replace('\n', '\n    ')
-        t = una(r'(<script type="application/ld\+json">).*?(</script>)', lambda x: f'{x[1]}\n    {ldj}\n    {x[2]}', t, 'ld+json')
+        ld = escrito(datos_articulo(self.s.idioma, f'{SITIO}{self.ruta(f)}', titulo, desc,
+                              f'{SITIO}og/{self.s.dir}/{f}.jpg', s['nombre'], n))
+        t = una(r'<script type="application/ld\+json">.*?</script>', lambda _: ld, t, 'ld+json')
         # el nombre de la base puede ser el principio de otro (…-2 y …-21): se exige que acabe ahí
         t = re.sub(r'(?<![\w-])' + re.escape(self.base_nombre) + r'(?=\.(?:html|jpg))', f, t)
 

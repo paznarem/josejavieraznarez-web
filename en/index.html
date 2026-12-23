@@ -47,24 +47,40 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "ProfessionalService",
+      "@type": "Service",
       "name": "José Javier Aznárez Barrio — Contextual Psychologist",
       "description": "Online contextual psychotherapy. Psychological support and conscious parenting grounded in Contextual Behavioral Science.",
       "url": "https://josejavieraznarez.com/en/",
-      "telephone": "+34628301511",
-      "email": "psicologo_terapiacontextual@josejavieraznarez.com",
-      "serviceType": ["Contextual psychotherapy", "Parenting support", "Online ACT therapy"],
-      "areaServed": { "@type": "Country", "name": "ES" },
+      "serviceType": [
+        "Contextual psychotherapy",
+        "Parenting support",
+        "Online ACT therapy"
+      ],
+      "provider": {
+        "@type": "Person",
+        "@id": "https://josejavieraznarez.com/sobre-mi.html#jose-javier",
+        "name": "José Javier Aznárez Barrio",
+        "url": "https://josejavieraznarez.com/en/sobre-mi.html",
+        "alternateName": [
+          "José Javier Aznárez",
+          "Javier Aznárez",
+          "J. J. Aznárez"
+        ],
+        "jobTitle": "Contextual Psychologist",
+        "memberOf": {
+          "@type": "Organization",
+          "name": "Association for Contextual Behavioral Science (ACBS)"
+        }
+      },
       "availableChannel": {
         "@type": "ServiceChannel",
-        "serviceType": "Online"
-      },
-      "founder": {
-        "@type": "Person",
-        "name": "José Javier Aznárez Barrio",
-        "alternateName": ["José Javier Aznárez", "Javier Aznárez", "J. J. Aznárez"],
-        "jobTitle": "Contextual Psychologist",
-        "memberOf": { "@type": "Organization", "name": "Association for Contextual Behavioral Science (ACBS)" }
+        "serviceUrl": "https://josejavieraznarez.com/en/",
+        "availableLanguage": "es",
+        "servicePhone": {
+          "@type": "ContactPoint",
+          "telephone": "+34628301511",
+          "email": "psicologo_terapiacontextual@josejavieraznarez.com"
+        }
       }
     }
     </script>
