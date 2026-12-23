@@ -24,7 +24,7 @@ Todo va por rama y PR, con los commits en español. Cada comprobación se hace u
 
 ## Paso 2 — Qué se traduce (todo lo visible y los metadatos)
 
-- `<title>`, `meta description`, `og:title`, `og:description`.
+- `<title>`, `meta description`, `og:title`, `og:description`. El `<title>` inglés es «Título — José Javier Aznárez | Contextual Psychologist» y sale del título inglés, **no** del `<title>` español, que es el de Google.
 - ld+json: no se traduce a mano; lo genera `herramientas/datos_estructurados.py` a partir de la página inglesa (Paso 6).
 - Menú: Cómo trabajo → How I work, Sobre mí → About me, Servicios → Services, Blog, Contactar → Contact; `aria-label` del botón del menú.
 - Tema (etiqueta de encima del título): no se traduce a mano. Lo escribe `node herramientas/indice-blog.js`, con el nombre inglés de `herramientas/blog/datos.json` (los 13, en `translation-glossary.md`).

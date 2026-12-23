@@ -54,11 +54,15 @@ borradores/<serie>/          (no se sube al repo)
     {"nombre": "Nombre completo de la serie", "base": "direccion-de-la-parte-1", "n": 12, "desc": "Descripción para la página del blog"}
   ],
   "paginas": {
-    "direccion-de-la-parte-1": {"titulo": "…", "subtitulo": "…", "descripcion": "hasta 160 caracteres"},
-    "direccion-de-la-parte-1-2": {"titulo": "…", "subtitulo": "…", "descripcion": "…"}
+    "direccion-de-la-parte-1": {"titulo": "…", "titulo_google": "hasta 60 caracteres", "subtitulo": "…", "descripcion": "hasta 160 caracteres"},
+    "direccion-de-la-parte-1-2": {"titulo": "…", "titulo_google": "…", "subtitulo": "…", "descripcion": "…"}
   }
 }
 ```
+
+**`titulo_google`** (solo en `es/meta.json`, obligatorio en series nuevas) es el `<title>`: lo que sale en Google. Máximo 60 caracteres, con las palabras que se buscan al principio, sin nombre ni sufijo, sin prometer resultados y distinto de todos los demás. Lo decide Pablo, no hace falta el sí de José Javier. El `h1`, `og:title` y la imagen siguen con `titulo`. Opcional, `descripcion_google` (máximo 150) si la meta descripción debe ser distinta de `descripcion`. El script los apunta en `herramientas/titulos-google.txt`; las series antiguas, sin estos campos, los toman de ahí.
+
+El inglés sigue con `<title>` = «título — José Javier Aznárez | Contextual Psychologist».
 
 Si una serie y su botiquín se publican juntos, van los dos en `series`, en su orden.
 

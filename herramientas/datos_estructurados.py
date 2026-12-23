@@ -6,12 +6,16 @@ Uso, desde cualquier carpeta:
     python3 herramientas/datos_estructurados.py --comprobar  # solo comprueba; sale con 1 si algo falla
 
 Se puede repetir: solo cambia el bloque <script type="application/ld+json">.
-Los artículos toman todo de la propia página (h1, metadescripción, og:image,
-canónica, idioma e insignia de la serie). Hay que ejecutarlo después de
+Los artículos toman todo de la propia página (h1, og:description, og:image,
+canónica, idioma e insignia de la serie). No se usan <title> ni la meta
+descripción, que son solo para Google (titulos_google.py). Hay que ejecutarlo después de
 imagenes-compartir.py, que es quien pone la imagen de cada página.
 Sin fechas: la web solo muestra el año de la última revisión.
 """
 import glob, html, json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import titulos_google
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITIO = 'https://josejavieraznarez.com/'
@@ -133,7 +137,7 @@ def esperado(ruta, tipo, t):
     if tipo == 'portada':
         datos = servicio(idioma)
     elif tipo == 'sobre-mi':
-        datos = sobre_mi(idioma, texto(uno(r'<title>(.*?)</title>', t, ruta, 'title')))
+        datos = sobre_mi(idioma, texto(uno(r'<meta property="og:title" content="([^"]*)"', t, ruta, 'og:title')))
     else:
         cuerpo = re.sub(r'<!--.*?-->', '', t, flags=re.S)
         serie = posicion = None
@@ -146,8 +150,9 @@ def esperado(ruta, tipo, t):
         imagen = uno(r'<meta property="og:image" content="([^"]*)"', t, ruta, 'og:image')
         if not imagen.startswith(SITIO) or not os.path.exists(os.path.join(RAIZ, imagen[len(SITIO):])):
             raise ValueError(f'{ruta}: la imagen no existe: {imagen}')
-        datos = articulo(idioma, url, texto(uno(r'<h1[^>]*>(.*?)</h1>', cuerpo, ruta, 'h1')),
-                         html.unescape(uno(r'<meta name="description" content="([^"]*)"', t, ruta, 'metadescripción')),
+        descripcion = titulos_google.leer_archivo()['datos'].get(ruta) or html.unescape(
+            uno(r'<meta property="og:description" content="([^"]*)"', t, ruta, 'og:description'))
+        datos = articulo(idioma, url, texto(uno(r'<h1[^>]*>(.*?)</h1>', cuerpo, ruta, 'h1')), descripcion,
                          imagen, serie, posicion)
     if datos['url'] != url:
         raise ValueError(f'{ruta}: la URL de los datos ({datos["url"]}) no es la canónica ({url})')

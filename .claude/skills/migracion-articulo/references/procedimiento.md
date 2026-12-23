@@ -42,7 +42,9 @@ Se cambia **solo el cuerpo**: lo que hay entre `<article class="article-body">` 
 
 Se conserva todo lo demás: `<head>` (GA con consentimiento, meta, canónica, hreflang, og, ld+json, fuentes), nav, cabecera (tema, insignia e índice de serie, H1, autor y tiempo de lectura), «Volver al blog», navegación de la serie, barra de compartir, CTA, relacionados, pie, flotantes, aviso de cookies y scripts.
 
-Cambian además, solo si el texto aprobado los cambia: el título (H1, `<title>`, `og:title`, `headline` del ld+json; la página del blog lo toma de ahí con `node herramientas/indice-blog.js`), la descripción (`meta description`, `og:description`, ld+json y, si es un artículo suelto, su `descripcion` en `herramientas/blog/datos.json`) y el tiempo de lectura. Un título nuevo pide imagen nueva al compartir (Paso 5).
+Cambian además, solo si el texto aprobado los cambia: el título (H1, `og:title`, `headline` del ld+json; el `<title>` es el de Google y se trata aparte, abajo; la página del blog lo toma de ahí con `node herramientas/indice-blog.js`), la descripción (`meta description`, salvo que la página tenga una propia en `herramientas/titulos-google.txt`, `og:description`, ld+json y, si es un artículo suelto, su `descripcion` en `herramientas/blog/datos.json`) y el tiempo de lectura. Un título nuevo pide imagen nueva al compartir (Paso 5).
+
+**Título para Google.** El `<title>` y algunas meta descripciones de las páginas en español salen de `herramientas/titulos-google.txt`, no del `h1`. No se sustituyen por el título visible. Si el texto cambia tanto que dejan de decir lo que da el artículo, se proponen a Pablo, se cambian en ese archivo y se ejecuta `python3 herramientas/titulos_google.py`.
 
 Si el artículo está desfasado respecto a la plantilla (le falta `tema.js`, `comun.css`/`comun.js`, el `footer-colegiado` o el aviso de cookies, o aún lleva el script antiguo del modo oscuro), se toma esa parte de la plantilla. Se avisa en el informe.
 
@@ -51,7 +53,7 @@ Si el artículo está desfasado respecto a la plantilla (le falta `tema.js`, `co
 Copia `blog-template.html` a `blog/<slug>.html` y rellena:
 
 - `<html lang="es">`.
-- `<title>`: `<Título> — José Javier Aznárez | Psicólogo Contextual`.
+- `<title>`: el título para Google (máximo 60 caracteres, con las palabras que se buscan al principio, sin nombre ni sufijo, distinto de todos). Se apunta en `herramientas/titulos-google.txt` y se comprueba con `python3 herramientas/titulos_google.py --comprobar`.
 - `meta description` y `og:description`: una o dos frases, con las palabras que buscaría el lector.
 - Canónica y hreflang, como en `blog/colecho-1.html`:
   ```html
@@ -61,7 +63,7 @@ Copia `blog-template.html` a `blog/<slug>.html` y rellena:
   <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/<slug>.html">
   ```
   La línea `hreflang="en"` solo si se publica también la versión inglesa en la misma PR (lo normal, porque se encadena la traducción). Si no, se quita y la añade la traducción cuando llegue.
-- `og:title`. `og:image` y `og:image:alt` los pone la herramienta del Paso 5. El ld+json **no se escribe a mano**: lo genera `herramientas/datos_estructurados.py` (Paso 5) a partir del h1, la metadescripción, la imagen, la canónica, el idioma y la insignia de la serie. Sin fechas.
+- `og:title`. `og:image` y `og:image:alt` los pone la herramienta del Paso 5. El ld+json **no se escribe a mano**: lo genera `herramientas/datos_estructurados.py` (Paso 5) a partir del h1, `og:description`, la imagen, la canónica, el idioma y la insignia de la serie. Sin fechas.
 - Tema (`article-category`, un enlace a su tema en la página del blog): uno de los 13 de `herramientas/blog/datos.json`. Se pone en `datos.json` y lo escribe `node herramientas/indice-blog.js`; en el HTML vale cualquiera mientras tanto. Si no encaja ninguno, preguntar.
 - Tiempo de lectura en `article-meta` («N min de lectura»): lo escribe `node herramientas/indice-blog.js`, a 200 palabras por minuto, igual que en la página del blog. El script de la página ya no lo cambia. Los artículos no muestran fecha.
 - Relacionados: tres artículos del blog de la misma serie o del mismo tema, con su título real (el tema lo pone `indice-blog.js`).
@@ -152,7 +154,8 @@ Contenido
 - [ ] Un solo H1.
 
 Estructura
-- [ ] `<title>`, descripción, og, ld+json, canónica y hreflang coherentes con el título y la URL.
+- [ ] Descripción, og, ld+json, canónica y hreflang coherentes con el título y la URL.
+- [ ] `python3 herramientas/titulos_google.py --comprobar` sin fallos (título para Google puesto y sin repetir).
 - [ ] Nav con `id="navbar"`, cabecera, «Volver al blog», barra de compartir (WhatsApp, X, Facebook, copiar, PDF), CTA, relacionados, pie con `footer-colegiado`, flotantes y aviso de cookies.
 - [ ] `js/tema.js`, `css/comun.css` y `js/comun.js` enlazados como en la plantilla, con su `?v=`.
 - [ ] Ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')" <archivo>` → nada).
