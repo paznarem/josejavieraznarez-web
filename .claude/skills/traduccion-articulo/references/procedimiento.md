@@ -25,7 +25,7 @@ Todo va por rama y PR, con los commits en español. Cada comprobación se hace u
 ## Paso 2 — Qué se traduce (todo lo visible y los metadatos)
 
 - `<title>`, `meta description`, `og:title`, `og:description`.
-- ld+json: `headline`, `description`, `isPartOf.name`, `author.jobTitle` («Contextual Psychologist»).
+- ld+json: no se traduce a mano; lo genera `herramientas/datos_estructurados.py` a partir de la página inglesa (Paso 6).
 - Menú: Cómo trabajo → How I work, Sobre mí → About me, Servicios → Services, Blog, Contactar → Contact; `aria-label` del botón del menú.
 - Categoría (Crianza y familia → Parenting and family, Música y miedo escénico → Music and stage fright, Vida cotidiana → Everyday life; comprueba cómo la traducen los demás artículos ingleses y usa la misma).
 - Serie: nombre traducido en `<title>`, meta, ld+json, insignia («Series: <Name> · Article N of M»), índice («See all articles in the series»), `series-transition` («SERIES:», «Article X of Y», «← Previous», «Next →») y relacionados. **Nada en español.**
@@ -114,6 +114,7 @@ Lo que suele fallar:
 
 ```bash
 python3 herramientas/imagenes-compartir.py en/blog/<archivo>.html   # imagen al compartir en inglés
+python3 herramientas/datos_estructurados.py                        # ld+json; siempre después de las imágenes
 python3 generate_sitemap.py
 ```
 

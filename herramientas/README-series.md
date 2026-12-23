@@ -8,6 +8,7 @@ python3 herramientas/maquetar-serie.py  borradores/<serie> es
 python3 herramientas/maquetar-serie.py  borradores/<serie> en
 node update-nav.js
 python3 herramientas/imagenes-compartir.py blog/<…>.html en/blog/<…>.html
+python3 herramientas/datos_estructurados.py   # pone al día el ld+json (las páginas vecinas y las imágenes)
 python3 generate_sitemap.py            # después del commit; necesita el historial (git fetch --unshallow origin main)
 python3 herramientas/comprobar-serie.py borradores/<serie>            # todo, también los botones en el móvil
 ```
