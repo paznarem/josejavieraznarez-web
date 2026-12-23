@@ -6,7 +6,7 @@
 node herramientas/indice-blog.js               # rehace las dos páginas, el buscador, la sección de la portada y el tema y los minutos de cada lectura
 node herramientas/indice-blog.js --comprobar   # solo comprueba
 node herramientas/probar-buscador.js           # la ayuda en crisis y violencia, y las búsquedas (--ver: detalle)
-node update-nav.js                             # anterior y siguiente de los artículos sueltos: usa los mismos datos
+node update-nav.js                             # los enlaces del final de cada lectura (--comprobar: solo comprueba)
 python3 herramientas/version-recursos.py       # si has tocado css/blog.css, js/blog.js o js/buscador.js
 ```
 
@@ -32,7 +32,7 @@ Títulos, minutos (200 palabras por minuto) y número de lecturas se leen de las
 **`datos.json`**
 - `series`: el orden de la lista es el orden del blog. `lecturas`: las direcciones, sin `.html`. Una sola lectura es un artículo suelto.
 - `tema`: el principal, que es solo uno. Una serie puede salir además en otro tema: se añade a su lista en `temas`.
-- `relacionadas`: dos o tres series, para «Para seguir leyendo».
+- `relacionadas`: dos o tres series. **La primera es la que se propone al acabar la serie o el artículo suelto**; si no existe en inglés, allí se propone la siguiente. Un botiquín y su serie larga van primero el uno en la otra.
 - En inglés solo salen las lecturas que existen en `en/blog/`, y un tema sin ninguna no se enseña.
 - `ahora`, `suena` y `ayuda`: las lecturas de «¿Te está pasando ahora mismo?», de «¿Te suena alguna?» y las que salen ante una crisis o violencia. **Las de `ayuda` las aprueba José Javier.**
 
@@ -45,7 +45,18 @@ Títulos, minutos (200 palabras por minuto) y número de lecturas se leen de las
    - en masculino y en femenino, repartidas;
    - las inglesas se escriben en inglés, no se traducen.
    - Una frase de suicidio, autolesión o violencia no va aquí: el script la rechaza, porque la contesta la ayuda.
-3. `node herramientas/indice-blog.js` y `node herramientas/probar-buscador.js`.
+3. `node herramientas/indice-blog.js`, `node update-nav.js` y `node herramientas/probar-buscador.js`.
+
+## Los enlaces del final de cada lectura
+
+Los escribe `update-nav.js` en los dos idiomas; no se editan a mano. Qué enlaza cada lectura lo decide `herramientas/navegacion.js`, que solo tiene la lógica y se puede usar desde otros scripts:
+
+- **Primera parte de una serie:** solo «Siguiente». **Intermedia:** «Anterior» y «Siguiente».
+- **Última:** «Anterior», «Serie completa» y una serie relacionada, con su nombre.
+- **Artículo suelto:** solo la serie relacionada.
+- **En inglés,** solo páginas que existen en inglés. Si faltan partes por traducir, la última que hay dice «The rest is only in Spanish». Al publicar la traducción, basta con volver a ejecutarlo.
+
+**Una serie se llama igual en `datos.json` y en sus páginas** (`series-badge`): si no, se para y lo dice. Avisa, además, de las lecturas a las que no enlaza ninguna otra.
 
 ## La seguridad
 

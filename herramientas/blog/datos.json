@@ -197,8 +197,8 @@
         "flexibilidad-psicologica-3"
       ],
       "relacionadas": [
-        "aceptamos",
         "rosal",
+        "aceptamos",
         "estres-y-ansiedad"
       ]
     },
@@ -230,11 +230,11 @@
       "tipo": "serie",
       "tema": "autoestima",
       "es": {
-        "nombre": "No solo me pasa a mí: humanidad compartida",
+        "nombre": "Humanidad compartida",
         "descripcion": "Para cuando la vergüenza, el miedo a quedar mal o la soledad te hacen pensar que solo te pasa a ti: de dónde viene, qué aprendiste a decirte y qué puedes hacer aunque siga ahí. Desde la psicología contextual."
       },
       "en": {
-        "nombre": "It's not just me: common humanity",
+        "nombre": "Common humanity",
         "descripcion": "For when shame, the fear of looking bad or loneliness make you think it only happens to you: where it comes from, what you learned to tell yourself and what you can do even while it is still there. From contextual psychology."
       },
       "lecturas": [
@@ -243,9 +243,9 @@
         "humanidad-compartida-3"
       ],
       "relacionadas": [
+        "autoestima-dependiente",
         "autocompasion",
-        "comparacion-social",
-        "autoestima-dependiente"
+        "comparacion-social"
       ]
     },
     {
@@ -342,9 +342,9 @@
         "de-una-autoestima-dependiente-a-una-autoestima-genuina-7"
       ],
       "relacionadas": [
+        "comparacion-social",
         "autoestima-dependiente",
-        "autocompasion",
-        "comparacion-social"
+        "autocompasion"
       ]
     },
     {
@@ -369,9 +369,9 @@
         "la-tirania-de-la-comparacion-social-7"
       ],
       "relacionadas": [
+        "humildad-y-orgullo",
         "autoestima-genuina",
-        "autoestima-dependiente",
-        "humanidad-compartida"
+        "autoestima-dependiente"
       ]
     },
     {
@@ -396,9 +396,9 @@
         "mi-humildad-barrera-autoestima-7"
       ],
       "relacionadas": [
+        "autocompasion",
         "autoestima-genuina",
-        "comparacion-social",
-        "enfado"
+        "comparacion-social"
       ]
     },
     {
@@ -646,9 +646,9 @@
         "no-puedo-dejar-de-darle-vueltas-12"
       ],
       "relacionadas": [
+        "sesgo-de-negatividad",
         "miedo",
-        "hay-dolores",
-        "estres-y-ansiedad"
+        "hay-dolores"
       ]
     },
     {
@@ -898,9 +898,9 @@
         "colecho-4"
       ],
       "relacionadas": [
+        "crianza-saludable",
         "crianza-contextual",
-        "acompanar-validar",
-        "familia"
+        "acompanar-validar"
       ]
     },
     {
@@ -908,7 +908,7 @@
       "tipo": "serie",
       "tema": "crianza",
       "es": {
-        "nombre": "Criar sin repetir patrones rígidos",
+        "nombre": "Lo que se transmite entre generaciones",
         "descripcion": "Lo que realmente se transmite entre generaciones son patrones de respuesta, no daño como entidad. Cómo el marco con el que leemos la historia de nuestros padres organiza lo que aprenden nuestros hijos."
       },
       "en": {
@@ -1016,7 +1016,7 @@
         "descripcion": "Una serie para músicos que preparan audiciones o actuaciones con estrés y ansiedad presentes. Desde el reencuadre funcional hasta el cierre operativo, con herramientas basadas en la Ciencia Contextual del Comportamiento."
       },
       "en": {
-        "nombre": "Anxiety, stress and competent performance: a functional reframe",
+        "nombre": "When anxiety and stress come along",
         "descripcion": "Anxiety and stress are fully compatible with a competent musical audition. This article proposes a shift of direction: not to reduce activation, but to keep the repertoire available when it matters most. From Contextual Behavioral Science (CBS)."
       },
       "lecturas": [

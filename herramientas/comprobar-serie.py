@@ -20,7 +20,8 @@ import functools, html, http.server, json, os, re, subprocess, sys, threading
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from serie_comun import RAIZ, ErrorDeTexto, Serie, bloques, firma, leer
-from datos_estructurados import poner
+from datos_estructurados import PUESTO, poner
+import titulos_google
 
 SITIO = 'https://josejavieraznarez.com/'
 fallos, avisos, sin_mirar, bien = [], [], [], []
@@ -198,8 +199,7 @@ def paginas(s):
             if hay:
                 r['restos'].append(f'{quien}: {que}')
         nombre_base = s.conf['pagina_base']
-        vecinas = {s.conf['anterior'], s.conf['siguiente']}
-        if nombre_base not in vecinas and re.search(rf'(?<![\w-]){re.escape(nombre_base)}\.(html|jpg)', re.sub(re.escape(c), '', t)):
+        if re.search(rf'(?<![\w-]){re.escape(nombre_base)}\.(html|jpg)', re.sub(re.escape(c), '', t)):
             r['restos'].append(f'{quien}: queda la dirección de la página base')
         if s.idioma == 'en':
             v = re.sub(r'<script.*?</script>|<style.*?</style>|<!--.*?-->', '', vis, flags=re.S)
@@ -224,7 +224,7 @@ def paginas(s):
         if not og or not og[1].endswith(f'/{s.dir}/{f}.jpg') or not os.path.exists(og[1].replace(SITIO, '')):
             r['imagen al compartir'].append(f'{quien}: falta o no es la suya (imagenes-compartir.py)')
 
-    rutas = [f'{s.dir}/{f}.html' for f in s.todas + [s.conf['anterior'], s.conf['siguiente'], 'index']]
+    rutas = [f'{s.dir}/{f}.html' for f in s.todas + ['index']]
     for ruta in dict.fromkeys(x for x in rutas if os.path.exists(x)):
         t = leer(ruta)
         for u in sorted(set(re.findall(r'(?:href|src)="([^"]+)"', t))):
@@ -237,18 +237,6 @@ def paginas(s):
                 r['enlaces y anclas'].append(f'{ruta}: roto: {u}')
             elif ancla and destino.endswith('.html') and not re.search(rf'id="{re.escape(ancla)}"', leer(destino)):
                 r['enlaces y anclas'].append(f'{ruta}: no existe el ancla: {u}')
-    # la cadena entre series, en los dos sentidos
-    cadena = [s.conf['anterior']] + s.todas + [s.conf['siguiente']]
-    for x, y in zip(cadena, cadena[1:]):
-        for de, a, hacia in ((x, y, 'next'), (y, x, 'prev')):
-            ruta = f'{s.dir}/{de}.html'
-            if not os.path.exists(ruta):
-                continue
-            e = re.search(rf'<a href="([^"]+)" class="(?:series-card series-card|article-nav)-{hacia}"', leer(ruta))
-            if not e:
-                avisos.append(f'{ruta} no tiene «{"Siguiente" if hacia == "next" else "Anterior"}»')
-            elif os.path.basename(e[1]) != a + '.html':
-                r['enlaces y anclas'].append(f'{ruta}: «{hacia}» lleva a {e[1]}, no a {a}')
     for k, v in r.items():
         apartado(f'{k} ({s.idioma.upper()})', v)
 
@@ -256,6 +244,7 @@ def paginas(s):
 def pagina_del_blog():
     """Datos, frases cotidianas, página del blog y buscador: lo comprueban sus propias herramientas."""
     for nombre, orden in (('página del blog, portada, tema y minutos de cada lectura, y frases del buscador', ['node', 'herramientas/indice-blog.js', '--comprobar']),
+                          ('navegación: anterior, siguiente y serie relacionada de cada lectura (datos.json)', ['node', 'update-nav.js', '--comprobar']),
                           ('buscador: ayuda en crisis y violencia, y búsquedas', ['node', 'herramientas/probar-buscador.js'])):
         try:
             x = subprocess.run(orden, capture_output=True, text=True)

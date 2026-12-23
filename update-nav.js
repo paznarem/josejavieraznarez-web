@@ -1,116 +1,100 @@
 #!/usr/bin/env node
 /**
- * update-nav.js — Actualiza automáticamente los enlaces anterior/siguiente
- * de los artículos sueltos del blog según el orden de herramientas/blog/datos.json.
+ * update-nav.js — Escribe los enlaces del final de cada lectura del blog, en español y en inglés,
+ * a partir de herramientas/blog/datos.json. No se editan a mano.
  *
- * Uso: node update-nav.js
+ * Uso, desde cualquier carpeta:
+ *     node update-nav.js               # escribe los cambios
+ *     node update-nav.js --comprobar   # solo comprueba; sale con 1 si algo falla
+ *
+ * Qué enlaza cada lectura lo decide herramientas/navegacion.js:
+ *     primera parte      Siguiente
+ *     intermedia         Anterior y Siguiente
+ *     última             Anterior, «Serie completa» y una serie relacionada
+ *     artículo suelto    una serie relacionada
+ * En inglés, solo páginas que existen en inglés: al publicar una traducción, basta con volver a ejecutarlo.
  */
+const fs = require('fs'), path = require('path');
+const { navegacion, DIR, RAIZ } = require('./herramientas/navegacion.js');
+const comprobar = process.argv.includes('--comprobar');
 
-const fs = require('fs');
-const path = require('path');
+const TXT = {
+    es: { serie: 'SERIE', parte: (n, t) => `Artículo ${n} de ${t}`, completa: 'Serie completa', anterior: '← Anterior', siguiente: 'Siguiente →',
+          relacionada: 'Serie relacionada →', relacionado: 'Artículo relacionado →' },
+    en: { serie: 'SERIES', parte: (n, t) => `Article ${n} of ${t}`, completa: 'End of the series', sinTraducir: 'The rest is only in Spanish', anterior: '← Previous', siguiente: 'Next →',
+          relacionada: 'Related series →', relacionado: 'Related article →' },
+};
 
-const BLOG_DIR = path.join(__dirname, 'blog');
-const DATOS_PATH = path.join(__dirname, 'herramientas', 'blog', 'datos.json');
+const tarjeta = (lectura, lado, rotulo, titulo) => `        <a href="${lectura}.html" class="series-card series-card-${lado}">
+            <span class="series-card-direction">${rotulo}</span>
+            <span class="series-card-title">${titulo}</span>
+            <span class="series-card-summary"></span>
+        </a>
+`;
 
-function stripTags(html) {
-  return html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
+function bloque(x, nav, T) {
+    const rel = x.relacionada, rotulo = rel && (rel.serie ? T.relacionada : T.relacionado);
+    if (x.estado === 'suelto') return `<div class="article-nav">
+        <div class="article-nav-inner">
+            <a href="${rel.lectura}.html" class="article-nav-next">
+                <span class="article-nav-label">${rotulo}</span>
+                <span class="article-nav-title">${rel.titulo}</span>
+            </a>
+        </div>
+    </div>`;
+    const progreso = { sigue: T.parte(x.parte, x.partes), completa: T.completa, 'sin-traducir': T.sinTraducir }[x.estado];
+    return `<div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">${T.serie}: ${x.serie}</span>
+            <span class="series-transition-progress">${progreso}</span>
+        </div>
+        <div class="series-transition-cards">
+${x.anterior ? tarjeta(x.anterior, 'prev', T.anterior, nav[x.anterior].titulo) : ''}${x.siguiente ? tarjeta(x.siguiente, 'next', T.siguiente, nav[x.siguiente].titulo) : tarjeta(rel.lectura, 'next', rotulo, rel.titulo)}        </div>
+    </div>`;
 }
 
-function getH1(html) {
-  const m = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
-  return m ? stripTags(m[1]) : '';
+// Dónde empieza y dónde acaba el bloque de navegación, contando los <div> que lleva dentro
+function sitio(html, ruta) {
+    const inicios = [...html.matchAll(/<div class="article-nav(?: series-transition)?">/g)];
+    if (inicios.length !== 1) throw new Error(`${ruta}: hay ${inicios.length} bloques «article-nav»; tiene que haber uno`);
+    const a = inicios[0].index, re = /<(\/?)div\b[^>]*>/g;
+    re.lastIndex = a;
+    for (let n = 0, m; (m = re.exec(html));) if ((n += m[1] ? -1 : 1) === 0) return [a, re.lastIndex];
+    throw new Error(`${ruta}: el bloque «article-nav» no se cierra`);
 }
 
-// El tema de cada artículo suelto, de herramientas/blog/datos.json. Vacío si no tiene.
-function temas() {
-  const datos = JSON.parse(fs.readFileSync(DATOS_PATH, 'utf8')), r = {};
-  datos.series.filter(s => s.lecturas.length === 1).forEach(s => {
-    const t = datos.temas.find(x => x.id === s.tema);
-    r[s.lecturas[0] + '.html'] = t ? t.es.nombre : '';
-  });
-  return r;
+// Lecturas a las que ninguna otra lectura enlaza, en ninguna parte de la página
+function sinEntradas(nav, paginas) {
+    const entran = new Set();
+    Object.entries(paginas).forEach(([l, h]) => {
+        const visible = h.replace(/<!--[\s\S]*?-->|<script[\s\S]*?<\/script>/g, '');
+        for (const m of visible.matchAll(/<a [^>]*?href="([^"#/]+)\.html/g)) if (m[1] !== l) entran.add(m[1]);
+    });
+    return Object.keys(nav).filter(l => !entran.has(l));
 }
 
-// El orden sale de herramientas/blog/datos.json: los artículos sueltos (una sola lectura),
-// en el orden en que están. Las series llevan su propia navegación (maquetar-serie.py).
-function parseArticleOrder() {
-  const datos = JSON.parse(fs.readFileSync(DATOS_PATH, 'utf8'));
-  return datos.series.filter(s => s.lecturas.length === 1).map(s => s.lecturas[0] + '.html');
+let cambiadas = 0;
+const fallos = [], avisos = [];
+for (const idioma of ['es', 'en']) {
+    try {
+        const nav = navegacion(idioma), paginas = {}, nuevas = [];
+        for (const [l, x] of Object.entries(nav)) {
+            const ruta = `${DIR[idioma]}/${l}.html`, html = fs.readFileSync(path.join(RAIZ, ruta), 'utf8');
+            if (x.estado !== 'suelto' && !x.serie) throw new Error(`${ruta}: sin el nombre de su serie (series-badge)`);
+            const [a, b] = sitio(html, ruta);
+            paginas[l] = html.slice(0, a) + bloque(x, nav, TXT[idioma]) + html.slice(b);
+            if (paginas[l] !== html) nuevas.push(ruta);
+        }
+        for (const ruta of nuevas) {
+            if (comprobar) { fallos.push(`${ruta}: navegación sin poner al día (node update-nav.js)`); continue; }
+            fs.writeFileSync(path.join(RAIZ, ruta), paginas[path.basename(ruta, '.html')]);
+            console.log(`  ✓ ${ruta}`);
+            cambiadas++;
+        }
+        sinEntradas(nav, paginas).forEach(l => avisos.push(`${DIR[idioma]}/${l}.html: ninguna otra lectura la enlaza`));
+    } catch (e) { fallos.push(e.message); }
 }
-
-function updateNavigation() {
-  const order = parseArticleOrder();
-
-  // Precarga título y tema de cada artículo
-  const meta = {}, temaDe = temas();
-  for (const href of order) {
-    const filePath = path.join(BLOG_DIR, href);
-    if (!fs.existsSync(filePath)) continue;
-    const html = fs.readFileSync(filePath, 'utf8');
-    meta[href] = { title: getH1(html), tema: temaDe[href] };
-  }
-
-  let updated = 0;
-
-  for (let i = 0; i < order.length; i++) {
-    const href = order[i];
-    const filePath = path.join(BLOG_DIR, href);
-    if (!fs.existsSync(filePath)) {
-      console.warn(`  [omitido] no encontrado: ${href}`);
-      continue;
-    }
-
-    let html = fs.readFileSync(filePath, 'utf8');
-    const temaActual = meta[href]?.tema || '';
-
-    const prevHref = i > 0 ? order[i - 1] : null;
-    const nextHref = i < order.length - 1 ? order[i + 1] : null;
-
-    let navInner = '';
-
-    if (prevHref && meta[prevHref]) {
-      const otroTema = meta[prevHref].tema && meta[prevHref].tema !== temaActual;
-      const label = otroTema ? `← ${meta[prevHref].tema}` : '← Anterior';
-      navInner += `
-            <a href="${prevHref}" class="article-nav-prev">
-                <span class="article-nav-label">${label}</span>
-                <span class="article-nav-title">${meta[prevHref].title}</span>
-            </a>`;
-    }
-
-    // El primer artículo suelto no tiene anterior en el índice: su «Anterior» lleva a la
-    // última serie y lo pone herramientas/maquetar-serie.py. Se conserva tal como está.
-    if (!prevHref) {
-      const m = html.match(/<div class="article-nav-inner">\s*(<a href="[^"]+" class="article-nav-prev">[\s\S]*?<\/a>)/);
-      if (m) navInner += `\n            ${m[1]}`;
-    }
-
-    if (nextHref && meta[nextHref]) {
-      const otroTema = meta[nextHref].tema && meta[nextHref].tema !== temaActual;
-      const label = otroTema ? `Siguiente → ${meta[nextHref].tema}` : 'Siguiente →';
-      navInner += `
-            <a href="${nextHref}" class="article-nav-next">
-                <span class="article-nav-label">${label}</span>
-                <span class="article-nav-title">${meta[nextHref].title}</span>
-            </a>`;
-    }
-
-    const newBlock = `<div class="article-nav-inner">${navInner}
-        </div>`;
-
-    const newHtml = html.replace(
-      /<div class="article-nav-inner">[\s\S]*?<\/div>/,
-      newBlock
-    );
-
-    if (newHtml !== html) {
-      fs.writeFileSync(filePath, newHtml, 'utf8');
-      console.log(`  ✓ ${href}`);
-      updated++;
-    }
-  }
-
-  console.log(`\nNavegación actualizada en ${updated} artículo(s).`);
-}
-
-updateNavigation();
+fallos.forEach(f => console.log('✗ ' + f));
+avisos.forEach(a => console.log('! ' + a));
+console.log(`\nNavegación actualizada en ${cambiadas} artículo(s), ${fallos.length} fallos.`);
+process.exit(fallos.length ? 1 : 0);

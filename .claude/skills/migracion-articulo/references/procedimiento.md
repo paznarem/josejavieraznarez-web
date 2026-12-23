@@ -68,7 +68,7 @@ Copia `blog-template.html` a `blog/<slug>.html` y rellena:
 - Tiempo de lectura en `article-meta` («N min de lectura»): lo escribe `node herramientas/indice-blog.js`, a 200 palabras por minuto, igual que en la página del blog. El script de la página ya no lo cambia. Los artículos no muestran fecha.
 - Relacionados: tres artículos del blog de la misma serie o del mismo tema, con su título real (el tema lo pone `indice-blog.js`).
 - El selector de idioma «EN» del menú, solo si hay versión inglesa (lo añade la traducción).
-- **Página del blog y buscador** (`herramientas/README-blog.md`): se añade a `series` de `herramientas/blog/datos.json`, con su tema, descripción y relacionadas, y a la lista de ese tema; se escriben sus frases cotidianas en `frases-es.json`; y se ejecuta `node herramientas/indice-blog.js`. `blog/index.html` no se edita a mano. El orden de `series` es el que usa `update-nav.js` para anterior y siguiente.
+- **Página del blog y buscador** (`herramientas/README-blog.md`): se añade a `series` de `herramientas/blog/datos.json`, con su tema, descripción y relacionadas, y a la lista de ese tema; se escriben sus frases cotidianas en `frases-es.json`; y se ejecuta `node herramientas/indice-blog.js`. `blog/index.html` no se edita a mano. La primera de sus `relacionadas` es la que `update-nav.js` propone al final del artículo.
 
 ## Paso 2C — Serie
 
@@ -77,13 +77,13 @@ Copia `blog-template.html` a `blog/<slug>.html` y rellena:
 Lo que tiene que quedar en cada parte (el script lo hace; aquí está para saber qué mirar):
 - `series-badge`: `Serie: <Nombre> · Artículo N de M`.
 - `series-index`: el desplegable con todas las partes y la actual marcada (`series-index-current`).
-- Al final, el bloque `article-nav series-transition` (anterior y siguiente).
+- Al final, el bloque `article-nav series-transition`: `maquetar-serie.py` lo deja vacío y lo rellena `update-nav.js`.
 - Relacionados: las otras partes de la serie.
 - La serie, en `herramientas/blog/datos.json`, con su `tema` (va en `serie.json`). **Faltan las frases cotidianas de cada parte, que se escriben al maquetar** leyendo el texto (`herramientas/README-blog.md`); después, `node herramientas/indice-blog.js`. Se quitan de `datos.json` los artículos sustituidos.
 - **Si sustituye a un artículo publicado,** la parte 1 conserva su URL y las demás son `<esa URL>-2`, `-3`… **Si sustituye a varios,** las URL de los demás pasan a ser páginas de redirección (`meta refresh` y canónica, como las de `psicoeducaciónblog/`) a la parte donde empieza su tema; las redirecciones antiguas que apuntaban a ellas van directas, sin cadenas, y se borra su imagen al compartir (Pablo, 16-12-2026).
 - **Botiquín con tarjetas:** «¿Te está pasando ahora? Abrir las tarjetas» al principio de cada lectura; las tarjetas, juntas en la última página, con una lista de saltos arriba y sin nota final.
 - La nota de los modelos («Este artículo describe cómo trabajo…») va solo al final de la **última** parte, antes de la firma. Si la serie acaba en tarjetas, al final de la última lectura.
-- `update-nav.js` no toca las partes de las series. Su navegación y la de las dos vecinas las pone `maquetar-serie.py`, según `anterior` y `siguiente` de `serie.json`.
+- **Los enlaces del final no se escriben a mano**, tampoco en inglés: `node update-nav.js`, cuando estén los dos idiomas. «Anterior» y «Siguiente», solo entre las partes de la serie; la última propone la primera de sus `relacionadas`. Un botiquín y su serie larga se remiten entre sí.
 
 ---
 
@@ -130,7 +130,7 @@ Los enlaces entre artículos son relativos (`colecho-2.html`); a las páginas pr
 Desde la raíz del repo, en este orden:
 
 ```bash
-node update-nav.js                                        # anterior/siguiente de todo el blog
+node update-nav.js                                        # enlaces del final de cada lectura, ES y EN
 python3 herramientas/imagenes-compartir.py blog/<slug>.html   # imagen al compartir (las de la serie, todas)
 python3 herramientas/datos_estructurados.py               # ld+json; siempre después de las imágenes
 python3 generate_sitemap.py                               # sitemap.xml
@@ -220,7 +220,7 @@ Lo que ha fallado alguna vez, ya convertido en regla. **Cuando Pablo o José Jav
 - El `h1` es «título: pregunta», y el subtítulo va debajo como `<p class="article-subtitle">`.
 
 **Vecinos y restos**
-- La cadena entre series la pone el script en los dos idiomas; un aviso de que una vecina no tiene «Anterior» o «Siguiente» se le cuenta a Pablo. Si se sustituye una pieza de una agrupación antigua, también el `series-index` de las demás.
+- Las series no se encadenan entre sí. Piensa qué series deberían proponer la nueva al acabar (la primera de sus `relacionadas`, en `datos.json`) y díselo a Pablo. Si se sustituye una pieza de una agrupación antigua, también el `series-index` de las demás.
 - Al cambiar un título, buscar el antiguo en los relacionados, en los dos índices del blog y en las dos portadas (`index.html`, `en/index.html`, tarjeta «Más leído»).
 - Las menciones sin enlace a una serie que ahora se publica pasan a llevar enlace, con su nombre exacto.
 - Si dos frases aprobadas no encajan por el sitio donde cae una inserción, se avisa en la PR; no se mueve.

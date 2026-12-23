@@ -282,8 +282,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Flexibilidad psicológica | Psychological flexibility |
 | Colecho | Co-sleeping |
 | Autocompasión | Self-compassion |
-| Humanidad compartida (insignias y navegación) | Common humanity |
-| No solo me pasa a mí: humanidad compartida (tarjeta de la serie) | It's not just me: common humanity |
+| Humanidad compartida | Common humanity |
 | Aceptamos y no nos resignamos | We accept, we don't resign ourselves |
 | El sesgo de negatividad y la historia que nos contamos | Negativity bias and the story we tell ourselves |
 | La autoestima dependiente: cuando vivir se convierte en justificarse | Contingent self-esteem: when living turns into justifying yourself |

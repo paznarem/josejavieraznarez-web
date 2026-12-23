@@ -7,9 +7,9 @@ python3 herramientas/comprobar-serie.py borradores/<serie> --textos   # antes de
 python3 herramientas/maquetar-serie.py  borradores/<serie> es
 python3 herramientas/maquetar-serie.py  borradores/<serie> en
 node herramientas/indice-blog.js       # la página del blog, el buscador, la portada y los minutos de cada lectura; antes hay que escribir las frases (README-blog.md)
-node update-nav.js
+node update-nav.js                     # anterior, siguiente y serie relacionada de cada lectura; después de los dos idiomas
 python3 herramientas/imagenes-compartir.py blog/<…>.html en/blog/<…>.html
-python3 herramientas/datos_estructurados.py   # pone al día el ld+json (las páginas vecinas y las imágenes)
+python3 herramientas/datos_estructurados.py   # pone al día el ld+json (las imágenes)
 python3 generate_sitemap.py            # después del commit; necesita el historial (git fetch --unshallow origin main)
 python3 herramientas/comprobar-serie.py borradores/<serie>            # todo, también los botones en el móvil
 ```
@@ -30,8 +30,7 @@ borradores/<serie>/          (no se sube al repo)
 ```json
 {
   "pagina_base": "botiquin-de-la-ira-3",
-  "anterior": "botiquin-de-la-ira-3",
-  "siguiente": "que-ocurre-en-cada-sesion",
+  "indice_despues_de": "botiquin-de-la-ira-3",
   "tema": "enfado",
   "relacionadas": ["rumiacion", "miedo"],
   "malestar": true
@@ -39,11 +38,10 @@ borradores/<serie>/          (no se sube al repo)
 ```
 
 - `pagina_base`: la última parte de la serie publicada más recientemente. De ella sale todo lo que no es el texto.
-- `anterior` y `siguiente`: las páginas vecinas en la cadena. El script les pone el enlace a la serie nueva.
+- `indice_despues_de`: una lectura de la serie tras la que va en el orden del blog. Hace falta la primera vez; no crea ningún enlace entre las dos.
 - `tema`: el tema del blog, con su `id` de `herramientas/blog/datos.json`. Es el de la etiqueta de cada lectura y el de su imagen al compartir. Si se publican juntas dos series de temas distintos, va dentro de cada una, en `series` de `meta.json`.
-- `relacionadas`: dos o tres series del blog, con su `id`.
+- `relacionadas`: dos o tres series del blog, con su `id`. **La primera es la que se propone al acabar la serie.** Si se publican juntas una serie y su botiquín, se remiten la una a la otra sin apuntarlo.
 - `malestar`: `true` si todas las partes deben llevar el 112 y el 024; `false` si no.
-- Opcional, `indice_despues_de`: una parte de la serie tras la que va en el orden del blog, si no es `anterior`.
 - Opcional, `diferencias_aceptadas`: `{"<dirección>": "motivo"}`, si una parte tiene a propósito distinta estructura en inglés.
 
 **`meta.json`**, uno por idioma
@@ -109,7 +107,8 @@ José Javier
 
 ## Lo que no hacen
 
-- **Páginas vecinas aparte de `anterior` y `siguiente`:** la frase que remite a la serie nueva desde otros artículos se añade a mano, en ES y EN.
+- **Los enlaces del final de cada lectura:** los pone `node update-nav.js`. Las series se enlazan por sus `relacionadas`, no por su orden: para que otra serie lleve a la nueva, se pone la primera en las de aquella, en `datos.json`.
+- **Enlaces dentro del texto:** la frase que remite a la serie nueva desde otros artículos se añade a mano, en ES y EN.
 - **Las frases cotidianas** de cada lectura, para el buscador: el script dice cuáles faltan, y cómo se escriben está en `README-blog.md`.
 - **Redirecciones** de los artículos que la serie sustituye, y quitarlos de `herramientas/blog/datos.json` (`indice-blog.js` avisa si siguen).
 - **Releer el inglés sin el español delante:** el comprobador solo avisa de las palabras dobles («what what»).

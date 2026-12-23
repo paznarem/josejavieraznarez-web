@@ -2,10 +2,10 @@
 """Maqueta una serie del blog a partir de sus textos aprobados.
 
 Lee los Markdown de borradores/<serie>/es (o /en) y crea una página por parte,
-tomando como base una página de la serie publicada más reciente. Escribe también
-los enlaces de las dos páginas vecinas, apunta los títulos para Google
-en herramientas/titulos-google.txt y apunta la serie en el archivo de datos
-del blog (herramientas/blog/datos.json).
+tomando como base una página de la serie publicada más reciente. Apunta también
+los títulos para Google en herramientas/titulos-google.txt y la serie en el archivo
+de datos del blog (herramientas/blog/datos.json). Los enlaces del final de cada
+lectura los pone después update-nav.js.
 
 Uso, desde la raíz del repo:
     python3 herramientas/maquetar-serie.py borradores/<serie> es
@@ -24,9 +24,9 @@ from datos_estructurados import PUESTO, SITIO, articulo as datos_articulo, escri
 import titulos_google
 
 TXT = {
-    'es': dict(serie='Serie', art='Artículo', de='de', SERIE='SERIE', ant='← Anterior', sig='Siguiente →',
+    'es': dict(serie='Serie', art='Artículo', de='de',
                puesto=PUESTO['es']),
-    'en': dict(serie='Series', art='Article', de='of', SERIE='SERIES', ant='← Previous', sig='Next →',
+    'en': dict(serie='Series', art='Article', de='of',
                puesto=PUESTO['en']),
 }
 DATOS = 'herramientas/blog/datos.json'
@@ -191,30 +191,8 @@ class Maqueta:
             raise ErrorDeTexto(f'es/meta.json: el «titulo_google» de «{f}» tiene {len(titulo)} caracteres')
         return titulo, textos['descripciones'] or m['descripcion']
 
-    def vecinas(self, f):
-        cadena = [self.s.conf['anterior']] + self.s.todas + [self.s.conf['siguiente']]
-        i = cadena.index(f)
-        return cadena[i - 1], cadena[i + 1]
-
-    def href(self, f):
-        return self.enlace(f + '.html')[0]
-
-    def navegacion(self, f, s, n, N):
-        def tarjeta(u, clase, d):
-            return (f'        <a href="{self.href(u)}" class="series-card series-card-{clase}">\n'
-                    f'            <span class="series-card-direction">{d}</span>\n'
-                    f'            <span class="series-card-title">{esc(self.titulo(u))}</span>\n'
-                    f'            <span class="series-card-summary"></span>\n'
-                    f'        </a>\n')
-        ant, sig = self.vecinas(f)
-        return ('<div class="article-nav series-transition">\n'
-                '        <div class="series-transition-context">\n'
-                f'            <span class="series-transition-label">{self.t["SERIE"]}: {esc(s["nombre"])}</span>\n'
-                f'            <span class="series-transition-progress">{self.t["art"]} {n} {self.t["de"]} {N}</span>\n'
-                '        </div>\n'
-                '        <div class="series-transition-cards">\n'
-                + tarjeta(ant, 'prev', self.t['ant']) + tarjeta(sig, 'next', self.t['sig']) +
-                '        </div>\n    </div>\n    ')
+    # El bloque de navegación va vacío: lo rellena update-nav.js, a partir de datos.json
+    NAVEGACION = '<div class="article-nav series-transition"></div>\n    '
 
     def relacionados(self, f, ps, n):
         N = len(ps)
@@ -267,7 +245,7 @@ class Maqueta:
         # cuerpo, navegación y relacionados
         articulo = f'<article class="article-body">\n\n{self.pintar(cuerpo, 8, self.entrada(cuerpo))}\n\n    </article>'
         t = una(r'<article class="article-body">.*?</article>', lambda _: articulo, t, 'cuerpo')
-        t = una(r'<div class="article-nav series-transition">.*?(?=<!-- SHARE BAR -->)', lambda _: self.navegacion(f, s, n, N), t, 'navegación')
+        t = una(r'<div class="article-nav series-transition">.*?(?=<!-- SHARE BAR -->)', lambda _: self.NAVEGACION, t, 'navegación')
         t = una(r'(<div class="related-grid">\n).*?(\n            </div>\n        </div>\n    </section>)',
                 lambda x: x[1] + self.relacionados(f, ps, n) + x[2], t, 'relacionados')
 
@@ -278,30 +256,15 @@ class Maqueta:
             self.avisos.append(f'{f}: la página base no trae el CSS de {", ".join(sin)}: cópialo de blog-template.html a las páginas nuevas')
         self.salidas[self.ruta(f)] = t
 
-    # ---------- páginas vecinas y archivo de datos
-    def vecina(self, f, hacia, destino):
-        """Pone en la página vecina el enlace a la serie nueva."""
-        r = self.ruta(f)
-        if not os.path.exists(r):
-            self.avisos.append(f'{r} no existe: su enlace no se ha puesto')
-            return
-        t = self.leer_pagina(f)
-        for contenedor, clase_t in ((f'series-card series-card-{hacia}', 'series-card-title'), (f'article-nav-{hacia}', 'article-nav-title')):
-            pat = rf'<a href="[^"]+" class="{contenedor}">(.*?<span class="{clase_t}">).*?(</span>)'
-            t2, n = re.subn(pat, lambda x: f'<a href="{destino}.html" class="{contenedor}">{x[1]}{esc(self.titulo(destino))}{x[2]}', t, count=1, flags=re.S)
-            if n:
-                self.salidas[r] = t2
-                return
-        que = 'Siguiente' if hacia == 'next' else 'Anterior'
-        self.avisos.append(f'{r} no tiene «{que}»: no enlaza con la serie nueva')
-
+    # ---------- archivo de datos
     def datos(self):
         """Apunta la serie en herramientas/blog/datos.json, de donde salen la página del blog,
         el buscador y el orden. La página la escribe después indice-blog.js."""
         d = json.loads(leer(DATOS))
         series, idioma = d['series'], self.s.idioma
-        despues = self.s.conf.get('indice_despues_de', self.s.conf['anterior'])
+        despues = self.s.conf.get('indice_despues_de')
         temas = {x['id']: x for x in d['temas']}
+        ids = [next((x['id'] for x in series if ps[0] in x['lecturas']), s.get('id', s['base'])) for s, ps in self.s.partes]
         for s, ps in self.s.partes:
             tema = s.get('tema') or self.s.conf.get('tema')
             entrada = next((x for x in series if ps[0] in x['lecturas']), None)
@@ -325,9 +288,10 @@ class Maqueta:
             entrada[idioma] = {'nombre': s['nombre'], 'descripcion': s['desc']}
             entrada['lecturas'] = ps
             rel = self.s.conf.get('relacionadas', entrada.get('relacionadas', []))
-            entrada['relacionadas'] = [x for x in rel if x != entrada['id']]
+            # las que se publican juntas (una serie y su botiquín) se remiten la una a la otra
+            entrada['relacionadas'] = [x for x in dict.fromkeys(ids + rel) if x != entrada['id']]
             if not entrada['relacionadas']:
-                self.avisos.append(f'{DATOS}: «{entrada["id"]}» no tiene «relacionadas»: pon dos o tres series del mismo tema')
+                self.avisos.append(f'{DATOS}: «{entrada["id"]}» no tiene «relacionadas»: pon dos o tres series del mismo tema; la primera es la que se propone al acabar')
             # el mismo orden de campos en todas
             nueva = {k: entrada[k] for k in ('id', 'tipo', 'tema', 'es', 'en', 'lecturas', 'relacionadas') if k in entrada}
             entrada.clear()
@@ -340,12 +304,11 @@ class Maqueta:
             self.avisos.append(f'herramientas/blog/frases-{idioma}.json: escribe entre 10 y 20 frases cotidianas para cada una de estas '
                                f'{len(faltan)} lecturas (herramientas/README-blog.md): {", ".join(faltan)}')
         self.avisos.append('la página del blog y el buscador se rehacen con «node herramientas/indice-blog.js», cuando estén las frases: también pone los minutos de cada lectura')
+        self.avisos.append('los enlaces del final de cada lectura están vacíos hasta que se ejecute «node update-nav.js», después de maquetar los dos idiomas')
 
     def todo(self):
         for f in self.s.todas:
             self.construir(f)
-        self.vecina(self.s.conf['anterior'], 'next', self.s.todas[0])
-        self.vecina(self.s.conf['siguiente'], 'prev', self.s.todas[-1])
         self.datos()
         for r, t in self.salidas.items():
             with open(r, 'w', encoding='utf-8') as fh:
@@ -364,7 +327,7 @@ def main():
         m.todo()
     except ErrorDeTexto as e:
         sys.exit(f'✗ No se ha escrito nada. {e}')
-    print(f'✓ {len(m.s.todas)} páginas en {m.s.dir}/, las vecinas y herramientas/blog/datos.json')
+    print(f'✓ {len(m.s.todas)} páginas en {m.s.dir}/ y herramientas/blog/datos.json')
     for a in m.avisos:
         print('! ' + a)
 
