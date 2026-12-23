@@ -107,7 +107,7 @@ def telefonos(s):
 def repetidas(s):
     """Palabras dobles en inglés («what what», «in in»): casi siempre delatan una frase calcada del español."""
     for f in s.todas:
-        for m in re.finditer(r'\b([a-z]+) \1\b(?! week)', texto_md(s.texto(f))):   # «Try this this week» es un rótulo
+        for m in re.finditer(r'\b([a-z]+) \1\b', texto_md(s.texto(f))):
             t = m.string
             avisos.append(f'en {f}: relee «…{t[max(0, m.start() - 40):m.end() + 30]}…»')
 

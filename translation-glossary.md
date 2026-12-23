@@ -193,6 +193,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Psicólogo contextual | Contextual psychologist |
 | Psicología contextual | Contextual psychology |
 | Para reflexionar (rótulo de las pausas) | For reflection |
+| Prueba esto esta semana (rótulo) | Something to try this week |
 | Subtítulo propio de una pausa (rótulo del recuadro) | Se traduce el subtítulo («Para aquí un momento» → «Stop here a moment») |
 | ✦ Escena cotidiana (rótulo de las escenas) | ✦ Everyday scene |
 | Concepto clave (rótulo de recuadro) | Key concept |
