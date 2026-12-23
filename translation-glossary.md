@@ -231,11 +231,11 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Miedo (tema del blog) | Fear |
 | Tristeza y desgana (tema del blog) | Sadness and listlessness |
 | Enfado (tema del blog) | Anger |
-| Darle vueltas a todo (tema del blog) | Going over everything |
+| Darle vueltas a todo (tema del blog) | Overthinking |
 | Autoestima y comparación (tema del blog) | Self-esteem and comparison |
 | Pérdidas y duelo (tema del blog) | Loss and grief |
 | Vivir con dolor (tema del blog) | Living with pain |
-| Pareja, familia y confianza (tema del blog) | Couples, family and trust |
+| Pareja, familia y confianza (tema del blog) | Relationships, family and trust |
 | Proyecto de vida (tema del blog) | Your life project |
 | Aplazar lo importante (tema del blog) | Putting off what matters |
 | Crianza (tema del blog) | Parenting |
