@@ -505,7 +505,6 @@
             display: flex;
             align-items: center;
             gap: 1rem;
-            animation: float 6s ease-in-out infinite;
         }
 
         .hero-float-icon {
@@ -1488,11 +1487,6 @@
             }
         }
 
-        @keyframes float {
-            0%, 100% { transform: translateY(0); }
-            50% { transform: translateY(-10px); }
-        }
-
         .reveal {
             opacity: 0;
             transform: translateY(40px);
@@ -2457,12 +2451,12 @@
                 e.preventDefault();
                 const href = this.getAttribute('href');
                 if (href === '#') {
-                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                    window.scrollTo({ top: 0 });
                     return;
                 }
                 const target = document.querySelector(href);
                 if (target) {
-                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    target.scrollIntoView({ block: 'start' });
                     history.pushState(null, '', href);
                     target.setAttribute('tabindex', '-1');
                     target.focus({ preventScroll: true });
