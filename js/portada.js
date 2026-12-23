@@ -76,15 +76,30 @@
         }, { rootMargin: '-35% 0px -35% 0px' }).observe(dos);
     }
 
+    /* 2. La foto de «Sobre mí» se descarga en cuanto la página ha terminado de abrirse:
+          no retrasa la cabecera y está lista mucho antes de llegar a ella */
+    var foto = uno('.about-photo img');
+    function traer() { if (foto) foto.loading = 'eager'; }
+    if (document.readyState === 'complete') traer(); else window.addEventListener('load', traer);
+
     if (!mueve) return;
 
-    /* 2. Lo que entra una sola vez, al llegar */
+    /* 3. Lo que entra una sola vez, al llegar */
+    function entra(el) {
+        // Con una conexión lenta, la foto espera a estar entera y aparece fundida, sin salto
+        if (foto && el.contains(foto) && !foto.complete) {
+            foto.addEventListener('load', function () { entra(el); }, { once: true });
+            foto.addEventListener('error', function () { el.classList.add('on'); }, { once: true });
+            return;
+        }
+        el.classList.add('on');
+        setTimeout(function () { el.style.transitionDelay = ''; }, 1500);
+    }
     var llega = new IntersectionObserver(function (es) {
         es.forEach(function (e) {
             if (!e.isIntersecting) return;
             llega.unobserve(e.target);
-            e.target.classList.add('on');
-            setTimeout(function () { e.target.style.transitionDelay = ''; }, 1500);
+            entra(e.target);
         });
     }, { threshold: 0.18 });
     if (window.innerWidth > 900) todos('.identify-card, .service-card').forEach(function (c) {
@@ -92,7 +107,7 @@
     });
     todos('.rama, .dos, .identify-card, .service-card, .about-photo').forEach(function (e) { llega.observe(e); });
 
-    /* 3. El tallo crece al bajar (al subir no encoge) y enciende cada paso al alcanzarlo */
+    /* 4. El tallo crece al bajar (al subir no encoge) y enciende cada paso al alcanzarlo */
     var pasos = uno('.method-grid'), items = todos('.method-item'), crecido = 0, pendiente = false;
     function tallo() {
         pendiente = false;

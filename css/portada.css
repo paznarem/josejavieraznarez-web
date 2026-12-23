@@ -119,8 +119,10 @@ html.mov .service-icono svg * { stroke-dasharray: 1; transition: stroke-dashoffs
 html.mov .service-card:not(.on) .service-icono svg * { stroke-dashoffset: 1; }
 
 /* --- 6 · La foto de «Sobre mí» se asienta una vez ------------------------ */
-html.mov .about-photo img { transition: scale 1.8s cubic-bezier(.2,.6,.2,1); }
-html.mov .about-photo:not(.on) img { scale: 1.07; }
+/* Su hueco, reservado desde el principio: en el móvil medía 0 hasta que llegaba la foto, y el texto saltaba */
+@media (max-width: 900px) { .about-photo { width: 100%; } }
+html.mov .about-photo img { transition: scale 1.8s cubic-bezier(.2,.6,.2,1), opacity .5s ease; }
+html.mov .about-photo:not(.on) img { scale: 1.07; opacity: 0; }
 
 /* --- 7 · Preguntas que se abren con suavidad ----------------------------- */
 html.mov { interpolate-size: allow-keywords; }
@@ -144,3 +146,6 @@ html.mov .faq-item[open]::details-content { height: auto; }
 
 /* --- Pie: a 360 px, los cuatro enlaces no cabían en una línea y la página se movía de lado */
 @media (max-width: 600px) { .footer-links { flex-wrap: wrap; justify-content: center; gap: .6rem 1.6rem; } }
+
+/* --- «¿Te está pasando ahora mismo?», en una sola línea en el móvil, también en inglés */
+@media (max-width: 600px) { .blog-ahora a { font-size: min(.94rem, 4.4vw); } }
