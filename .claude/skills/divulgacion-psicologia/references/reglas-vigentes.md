@@ -86,6 +86,8 @@ La lista para repasar antes de entregar el diagnóstico está en `SKILL.md`, F. 
 
 Calibrado con las correcciones de Pablo como lector modelo; las frases están en el historial, sección «Correcciones del lector real». Lo que falla casi siempre: cadenas de sustantivos abstractos («la conservación del acceso al repertorio bajo presión»), jerga del enfoque sin ejemplo («variables de tarea», «nodos críticos») y un «esto» que no se sabe a qué se refiere. Y al revés: no se explica lo que el ejemplo ya deja claro.
 
+Un sustantivo con participio se convierte en quién hizo qué a quién: «una confidencia difundida» → «algo que les contaste en confianza y han difundido». En una lista de ejemplos, sin la explicación entera (110).
+
 ## 8. Preguntar al autor
 
 - Una propuesta opcional se explica con un ejemplo del propio texto (33).
