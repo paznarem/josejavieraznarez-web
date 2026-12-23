@@ -158,8 +158,8 @@ h1 .resto::first-letter { text-transform: uppercase; }
 /* --- El texto -------------------------------------------------------------------- */
 .cuerpo { display: grid; grid-template-columns: minmax(0, 1fr); }
 .indice { display: none; }
-@media (min-width: 1120px) {
-    .cuerpo { grid-template-columns: 230px minmax(0, 680px) 230px; justify-content: center; gap: 44px; }
+@media (min-width: 1160px) {
+    .cuerpo { grid-template-columns: minmax(0, 230px) 680px minmax(0, 230px); justify-content: center; gap: 44px; padding-inline: 22px; }
     .cuerpo .article-body { grid-column: 2; padding-inline: 0; }
     .indice { display: block; }
     .indice-movil { display: none; }
@@ -251,7 +251,7 @@ div.article-intro { margin-bottom: 1.25em; }
 .article-figure { margin: 1.9em 0; }
 .article-figure img { width: 100%; height: auto; border-radius: 18px; }
 .article-figure figcaption { margin-top: 10px; font: 400 .92rem/1.5 'Work Sans', system-ui, sans-serif; color: var(--suave); }
-@media (min-width: 760px) {
+@media (min-width: 600px) {
     .article-figure--float-right, .article-figure--float-left { width: 46%; margin-top: .4em; }
     .article-figure--float-right { float: right; margin-left: 28px; }
     .article-figure--float-left { float: left; margin-right: 28px; }
@@ -298,10 +298,10 @@ div.article-intro { margin-bottom: 1.25em; }
 @media (min-width: 700px) { .autor > div { padding: 28px 30px; } .autor .btn-whatsapp { justify-self: start; } }
 
 /* Otras series y compartir */
-.otras { max-width: 1080px; margin: 56px auto 0; padding-inline: 22px; }
+.otras { max-width: 724px; margin: 56px auto 0; padding-inline: 22px; }
 .otras h2 { margin-bottom: 18px; }
 .otras > div { display: grid; gap: 12px; }
-@media (min-width: 800px) { .otras > div { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; } }
+@media (min-width: 1100px) { .otras { max-width: 1124px; } .otras > div { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; } }
 .otras a { display: block; padding: 20px; border-radius: 18px; background: var(--crema); text-decoration: none; transition: background .25s; }
 .otras a:hover { background: var(--crema2); }
 .otras small { font-size: .9rem; font-weight: 500; color: var(--salvia); }
