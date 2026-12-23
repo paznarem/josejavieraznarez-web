@@ -10,13 +10,13 @@ Uso, desde la raíz del repo:
 Qué mira: que el español y el inglés tengan la misma estructura; que el texto
 de cada página sea el aprobado; metadatos, enlaces, anclas, restos de la página
 base o de español en el inglés; los teléfonos de ayuda; el índice, el sitemap y
-la imagen al compartir; y, en un navegador con pantalla de móvil, que el menú,
+la imagen al compartir; la página del blog y su buscador; y, en un navegador con pantalla de móvil, que el menú,
 la lectura inmersiva y el selector de apariencia se abren al pulsarlos.
 
 Acaba diciendo qué ha fallado y qué no se ha comprobado. Sale con error si hay
 algún fallo. No cambia ningún archivo.
 """
-import functools, html, http.server, json, os, re, sys, threading
+import functools, html, http.server, json, os, re, subprocess, sys, threading
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from serie_comun import RAIZ, ErrorDeTexto, Serie, bloques, firma, leer
@@ -206,9 +206,7 @@ def paginas(s):
             r['igual que la base'].append(f'{quien}: fuera del texto hay {len(set(lineas_base) ^ set(otras))} líneas distintas: {[d[:90] for d in dif]}')
 
         if f'href="{f}.html"' not in indice:
-            r['índice y sitemap'].append(f'{quien}: no está en {s.dir}/index.html')
-        if re.search(rf'<a href="{re.escape(f)}\.html" class="blog-card', indice):
-            r['índice y sitemap'].append(f'{quien}: tiene además una tarjeta suelta en el índice')
+            r['índice y sitemap'].append(f'{quien}: no está en {s.dir}/index.html (node herramientas/indice-blog.js)')
         if f'<loc>{url}</loc>' not in sitemap:
             r['índice y sitemap'].append(f'{quien}: no está en sitemap.xml (generate_sitemap.py)')
         og = re.search(r'property="og:image" content="([^"]*)"', t)
@@ -242,6 +240,19 @@ def paginas(s):
                 r['enlaces y anclas'].append(f'{ruta}: «{hacia}» lleva a {e[1]}, no a {a}')
     for k, v in r.items():
         apartado(f'{k} ({s.idioma.upper()})', v)
+
+
+def pagina_del_blog():
+    """Datos, frases cotidianas, página del blog y buscador: lo comprueban sus propias herramientas."""
+    for nombre, orden in (('página del blog, temas y frases del buscador', ['node', 'herramientas/indice-blog.js', '--comprobar']),
+                          ('buscador: ayuda en crisis y violencia, y búsquedas', ['node', 'herramientas/probar-buscador.js'])):
+        try:
+            x = subprocess.run(orden, capture_output=True, text=True)
+        except FileNotFoundError:
+            sin_mirar.append(f'{nombre}: falta Node')
+            continue
+        malos = [l[2:] for l in x.stdout.splitlines() if l.startswith('✗ ')]
+        apartado(nombre, malos or ([x.stderr.strip()[-300:]] if x.returncode else []))
 
 
 def paridad_paginas(es, en):
@@ -344,6 +355,7 @@ def main():
         else:
             for s in series:
                 paginas(s)
+            pagina_del_blog()
             if len(series) == 2 and not any('no existe' in x and 'texto aprobado' in x for x in fallos):
                 apartado('misma estructura en las dos páginas', paridad_paginas(*series))
             if '--sin-navegador' in op:

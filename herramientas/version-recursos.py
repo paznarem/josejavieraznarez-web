@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Versión de los archivos comunes — josejavieraznarez.com
 
-Los navegadores guardan css/comun.css, js/comun.js y js/tema.js durante un
-rato. Si se publica una página nueva que necesita una versión nueva de esos
-archivos, el navegador puede seguir usando la antigua y la página se ve rota
-(menús sin estilo, fotos enormes…).
+Los navegadores guardan los archivos comunes (css/comun.css, js/comun.js,
+js/tema.js…) y los de la página del blog durante un rato. Si se publica una
+página nueva que necesita una versión nueva de esos archivos, el navegador
+puede seguir usando la antigua y la página se ve rota (menús sin estilo,
+fotos enormes…).
 
 Para evitarlo, cada página los enlaza con «?v=» y una huella de su contenido.
 Cuando el contenido cambia, cambia la huella y el navegador descarga el nuevo.
@@ -15,7 +16,7 @@ Uso, desde la raíz del repo, SIEMPRE que se toque uno de esos archivos:
 import glob, hashlib, os, re
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RECURSOS = ['css/comun.css', 'js/comun.js', 'js/tema.js']
+RECURSOS = ['css/comun.css', 'css/blog.css', 'js/comun.js', 'js/tema.js', 'js/buscador.js', 'js/blog.js']
 
 huellas = {r: hashlib.sha1(open(os.path.join(RAIZ, r), 'rb').read()).hexdigest()[:10] for r in RECURSOS}
 cambiadas = 0

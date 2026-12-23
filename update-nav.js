@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /**
  * update-nav.js — Actualiza automáticamente los enlaces anterior/siguiente
- * de todos los artículos del blog según el orden definido en blog/index.html.
+ * de los artículos sueltos del blog según el orden de herramientas/blog/datos.json.
  *
  * Uso: node update-nav.js
  */
@@ -10,7 +10,7 @@ const fs = require('fs');
 const path = require('path');
 
 const BLOG_DIR = path.join(__dirname, 'blog');
-const INDEX_PATH = path.join(BLOG_DIR, 'index.html');
+const DATOS_PATH = path.join(__dirname, 'herramientas', 'blog', 'datos.json');
 
 function stripTags(html) {
   return html.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
@@ -26,16 +26,11 @@ function getArticleCategory(html) {
   return m ? stripTags(m[1]) : '';
 }
 
-// Lee el orden de artículos desde blog/index.html (sigue el orden de las tarjetas)
+// El orden sale de herramientas/blog/datos.json: los artículos sueltos (una sola lectura),
+// en el orden en que están. Las series llevan su propia navegación (maquetar-serie.py).
 function parseArticleOrder() {
-  const html = fs.readFileSync(INDEX_PATH, 'utf8');
-  const hrefs = [];
-  const re = /href="([a-z0-9\-]+\.html)" class="blog-card[^"]*"/g;
-  let m;
-  while ((m = re.exec(html)) !== null) {
-    if (!hrefs.includes(m[1])) hrefs.push(m[1]);
-  }
-  return hrefs;
+  const datos = JSON.parse(fs.readFileSync(DATOS_PATH, 'utf8'));
+  return datos.series.filter(s => s.lecturas.length === 1).map(s => s.lecturas[0] + '.html');
 }
 
 function updateNavigation() {

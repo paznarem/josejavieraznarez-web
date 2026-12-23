@@ -107,14 +107,13 @@ Lo que suele fallar:
 - **Enlaces a artículos sin versión inglesa** (índice de serie, anterior/siguiente, relacionados): apuntan a `../../blog/<nombre>.html` con `<!-- TODO: update link when EN version exists -->` al final de la línea.
 - Google Analytics con consentimiento, intacto (G-B6YNTT8HL4).
 
-## Paso 5 — Tarjeta en el índice inglés
+## Paso 5 — Página inglesa del blog y buscador
 
-`en/blog/index.html` lista solo los artículos traducidos, con la misma estructura que el índice español (tres secciones con los mismos `id`: `vivir-lo-que-vale`, `crianza-consciente`, `ansiedad-escenica`).
+`en/blog/index.html` no se edita a mano: la escribe `node herramientas/indice-blog.js`, solo con las lecturas que existen en `en/blog/` (`herramientas/README-blog.md`).
 
-- **Artículo suelto:** una `blog-card` en su sección, con el formato de las que ya hay (categoría en inglés, título, extracto y «Read →»). El extracto, a partir de la `meta description` inglesa.
-- **Parte de una serie:** un `<li>` en la `series-card` de esa serie, en su orden, y actualiza el contador («Series · N articles»). Si es la primera parte traducida de la serie, crea la `series-card` (copia el formato y traduce el título y la descripción de la tarjeta española).
-- Si la sección de música deja de tener solo un artículo en inglés, revisa la nota de su descripción que remite al blog en español.
-- El índice español no se toca: su selector «EN» ya apunta al índice inglés.
+- **Nombre y descripción en inglés** de la serie o del artículo: campo `en` de su entrada en `herramientas/blog/datos.json` (en las series lo pone `maquetar-serie.py` desde `en/meta.json`).
+- **Frases cotidianas en `herramientas/blog/frases-en.json`**, entre 10 y 20 por lectura. Se escriben en inglés, como lo diría alguien de allí; no se traducen las españolas.
+- Después: `node herramientas/indice-blog.js` y `node herramientas/probar-buscador.js`.
 
 ## Paso 6 — Herramientas del repo
 
@@ -141,7 +140,7 @@ Si el título inglés ha cambiado en una página que ya tenía imagen, pásale e
 - [ ] Releído entero en inglés, sin el español delante (Paso 3).
 - [ ] Mismo número de `scenario-block`, `infobox`, `practice-block`, `h2`, `h3`, listas, tablas, `strong`, `em`, enlaces y anclas que la página española.
 - [ ] Teléfonos con «in Spain» y la alternativa para quien está fuera.
-- [ ] Tarjeta o entrada de serie en `en/blog/index.html`, con el enlace funcionando.
+- [ ] `node herramientas/indice-blog.js --comprobar` y `node herramientas/probar-buscador.js`, sin fallos.
 - [ ] Imagen al compartir en `og/en/blog/` y sitemap actualizado.
 
 ## Paso 8 — Glosario

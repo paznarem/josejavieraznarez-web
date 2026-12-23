@@ -1,0 +1,50 @@
+# La página del blog, los temas y el buscador
+
+`blog/index.html` y `en/blog/index.html` **no se escriben a mano**. Lo que va entre `<!-- generado: … -->` y `<!-- /generado: … -->` lo pone un script a partir de un solo archivo de datos. El resto de la página (menú, pie, llamada a la acción) sí se edita ahí.
+
+```bash
+node herramientas/indice-blog.js               # rehace las dos páginas y el índice del buscador
+node herramientas/indice-blog.js --comprobar   # solo comprueba
+node herramientas/probar-buscador.js           # la ayuda en crisis y violencia, y las búsquedas (--ver: detalle)
+node update-nav.js                             # anterior y siguiente de los artículos sueltos: usa los mismos datos
+python3 herramientas/version-recursos.py       # si has tocado css/blog.css, js/blog.js o js/buscador.js
+```
+
+Títulos, minutos (200 palabras por minuto) y número de lecturas se leen de las páginas publicadas: no se apuntan en ningún sitio. **Si cambia el título o el texto de una lectura, hay que volver a ejecutar `indice-blog.js`.**
+
+## Los archivos, en `herramientas/blog/`
+
+| Archivo | Qué lleva |
+|---|---|
+| `datos.json` | Los temas, las series con su orden, nombre, descripción, tema y relacionadas, y las lecturas elegidas a mano |
+| `frases-es.json`, `frases-en.json` | Entre 10 y 20 frases cotidianas por lectura |
+| `seguridad.json` | Frases de crisis y violencia, y `corriente`: las que se parecen y no lo son |
+| `sinonimos.json` | Palabras que se tratan como la misma |
+| `pruebas.json` | Las frases con las que se prueba el buscador |
+
+**`datos.json`**
+- `series`: el orden de la lista es el orden del blog. `lecturas`: las direcciones, sin `.html`. Una sola lectura es un artículo suelto.
+- `tema`: el principal, que es solo uno. Una serie puede salir además en otro tema: se añade a su lista en `temas`.
+- `relacionadas`: dos o tres series, para «Para seguir leyendo».
+- En inglés solo salen las lecturas que existen en `en/blog/`, y un tema sin ninguna no se enseña.
+- `ahora`, `suena` y `ayuda`: las lecturas de «¿Te está pasando ahora mismo?», de «¿Te suena alguna?» y las que salen ante una crisis o violencia. **Las de `ayuda` las aprueba José Javier.**
+
+## Una lectura nueva
+
+1. **Serie:** `maquetar-serie.py` la apunta en `datos.json` (hace falta `"tema"` en `serie.json`). **Artículo suelto:** se añade a mano a `series` y a la lista de su tema.
+2. **Escribir sus frases**, en español y en inglés, después de leer la lectura entera. Son lo que alguien escribiría en el móvil cuando le pasa eso, no lo que dice el artículo:
+   - cortas, en primera persona y con palabras de la calle («me como la cabeza», no «rumiación»); una o dos, con el término técnico, por si lo buscan;
+   - situaciones concretas (la boda, el jefe, la suegra, el examen) y maneras distintas de decir lo mismo;
+   - en masculino y en femenino, repartidas;
+   - las inglesas se escriben en inglés, no se traducen.
+   - Una frase de suicidio, autolesión o violencia no va aquí: el script la rechaza, porque la contesta la ayuda.
+3. `node herramientas/indice-blog.js` y `node herramientas/probar-buscador.js`.
+
+## La seguridad
+
+- **Los teléfonos salen encima de cualquier resultado**, siempre. Reconocer una frase de riesgo no es infalible: con frases indirectas, que el buscador no había visto nunca, fallaba una de cada tres.
+- Si la frase habla de suicidio, autolesión o violencia, no decide el buscador: salen la ayuda y las lecturas de `ayuda`, y nada más. Si solo hay una señal suelta («moratones», «funeral»), sale la ayuda y, debajo, las lecturas.
+- Los textos de la ayuda están en `indice-blog.js` (`AYUDA` y `telefonos`) y salen de los que José Javier aprobó en los botiquines. **No se cambian sin su sí.**
+- Si alguien encuentra una frase que no se reconoce, se añade primero a `pruebas.json` y después a `seguridad.json` (o a las expresiones de `js/buscador.js`).
+- **Lo que se escribe no sale del dispositivo.** Ni a Analytics, ni a la dirección, ni al almacenamiento del navegador. La página lo promete: no se añade nada que lo incumpla.
+- En `js/buscador.js` no se usa `(?<=…)` ni `(?<!…)`: los iPhone antiguos no lo entienden y dejaría de funcionar entero.

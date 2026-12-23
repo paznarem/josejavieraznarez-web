@@ -227,6 +227,21 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Vida cotidiana (categoría del blog) | Everyday life |
 | Crianza y familia (categoría del blog) | Parenting and family |
 | Música y miedo escénico (categoría del blog) | Music and stage fright |
+| Ansiedad y estrés (tema del blog) | Anxiety and stress |
+| Miedo (tema del blog) | Fear |
+| Tristeza y desgana (tema del blog) | Sadness and listlessness |
+| Enfado (tema del blog) | Anger |
+| Darle vueltas a todo (tema del blog) | Overthinking |
+| Autoestima y comparación (tema del blog) | Self-esteem and comparison |
+| Pérdidas y duelo (tema del blog) | Loss and grief |
+| Vivir con dolor (tema del blog) | Living with pain |
+| Pareja, familia y confianza (tema del blog) | Relationships, family and trust |
+| Proyecto de vida (tema del blog) | Your life project |
+| Aplazar lo importante (tema del blog) | Putting off what matters |
+| Crianza (tema del blog) | Parenting |
+| Miedo escénico y música (tema del blog) | Stage fright and music |
+| Lo que duele y no se puede cambiar (línea de «Vivir con dolor») | What hurts and can't be changed |
+| Lectura / lecturas (del blog) | Reading / readings |
 
 ## Frases que se repiten en muchas páginas (siempre iguales)
 
