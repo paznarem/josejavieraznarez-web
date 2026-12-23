@@ -227,7 +227,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Ansiedad y estrés (tema del blog) | Anxiety and stress |
 | Miedo (tema del blog) | Fear |
 | Tristeza y desgana (tema del blog) | Sadness and listlessness |
-| Enfado (tema del blog) | Anger |
+| Ira (tema del blog) | Anger |
 | Darle vueltas a todo (tema del blog) | Overthinking |
 | Autoestima y comparación (tema del blog) | Self-esteem and comparison |
 | Pérdidas y duelo (tema del blog) | Loss and grief |
