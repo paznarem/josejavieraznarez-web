@@ -33,7 +33,7 @@ html.dark-mode {
 @keyframes bl-crece { to { stroke-dashoffset: 0; } }
 @keyframes bl-hoja { to { transform: scale(1); } }
 
-.bl-busca { margin-top: 1.5rem; }
+.bl-busca { margin-top: 1.5rem; scroll-margin-top: 6rem; }
 html:not(.con-js) .bl-busca, html:not(.con-js) .bl-solo-js { display: none; }
 .bl-busca label { display: block; font-weight: 600; margin-bottom: 0.5rem; color: var(--bl-tinta); }
 .bl-caja { display: flex; background: var(--bl-tarjeta); border: 1.5px solid var(--bl-salvia); border-radius: 16px; box-shadow: 0 8px 28px rgba(74, 91, 63, 0.12); }

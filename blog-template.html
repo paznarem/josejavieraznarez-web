@@ -45,20 +45,21 @@
          2. Sustituye los {{PLACEHOLDER}}:
             - {{TITULO}}         → Título del artículo
             - {{DESCRIPCION}}    → 1-2 frases para SEO (máx. 155 caracteres)
-            - {{CATEGORIA}}      → "Vida cotidiana" | "Crianza y familia" | "Música y miedo escénico"
-            - {{CATEGORIA_SLUG}} → "vivir-lo-que-vale" | "crianza-consciente" | "estres-y-ansiedad"
+            - {{TEMA}} y {{TEMA_ID}} → uno de los 13 temas del blog y su «id», de herramientas/blog/datos.json
             - {{SLUG}}           → URL del artículo (ej: "la-autocompasion")
-            - {{TIEMPO_LECTURA}} → palabras ÷ 150, redondeado
+            - {{TIEMPO_LECTURA}} → cualquier número: lo pone herramientas/indice-blog.js
             - {{CONTENIDO}}      → cuerpo en HTML (ver bloques narrativos abajo)
          3. Guarda en /blog/
-         4. Añade el artículo al listado en blog/index.html
+         4. Añádelo a herramientas/blog/datos.json, con su tema y sus frases, y ejecuta
+            node herramientas/indice-blog.js: escribe la página del blog, la etiqueta del
+            tema y los minutos (herramientas/README-blog.md)
 
 
          CABECERA (HEADER) — diseño oficial
          ─────────────────────────────────────────────
          Fondo: linear-gradient(165deg, var(--cream) 0%, #FFFDF8 60%, #FFFDF8 100%)
          Título: Playfair Display, font-weight 300, color var(--text-primary)
-         Categoría: píldora verde sobre fondo rgba(107,127,94,0.1)
+         Tema: píldora verde (enlace) sobre fondo rgba(107,127,94,0.1)
          Meta: color var(--text-light)
 
          ⚠️  NUNCA uses el gradiente verde oscuro:
@@ -68,7 +69,7 @@
          ARTÍCULOS QUE FORMAN PARTE DE UNA SERIE
          ─────────────────────────────────────────────
          Un artículo de serie lleva en el header, en este orden:
-           1) <span class="article-category">Categoría</span>
+           1) <a class="article-category" href="index.html#id-del-tema">Tema</a>
            2) <span class="series-badge">Serie: Nombre · Artículo N de M</span>
            3) <div class="series-index"> con botón desplegable (centrado) y <ul class="series-index-list">
               con un <li class="series-index-current"> para el artículo actual y <li><a>
@@ -2552,7 +2553,7 @@ body::after {
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
 <body>
@@ -2692,7 +2693,7 @@ body::after {
         <a href="index.html">← Volver al blog</a>
     </div>
         <div class="article-header-inner">
-            <span class="article-category">{{CATEGORIA}}</span>
+            <a class="article-category" href="index.html#{{TEMA_ID}}">{{TEMA}}</a>
             <h1 id="contenido">{{TITULO}}</h1>
             <p class="article-meta">
                 Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
@@ -2782,7 +2783,7 @@ body::after {
 
     <!-- ARTICLE NAVIGATION -->
     <!-- Elimina el bloque .article-nav-prev si es el primer artículo, o .article-nav-next si es el último -->
-    <!-- Para el último artículo de una categoría, usa "Siguiente → [Nombre categoría]" como label -->
+    <!-- Si el siguiente es de otro tema, lo pone update-nav.js: "Siguiente → [Nombre del tema]" -->
     <div class="article-nav">
         <div class="article-nav-inner">
             <a href="{{ANTERIOR_URL}}" class="article-nav-prev">
@@ -2854,24 +2855,24 @@ body::after {
     </div>
 
     <!-- RELATED ARTICLES -->
-    <!-- Criterio: 2 artículos de la misma categoría (preferiblemente los más cercanos en la serie) + 1 de otra categoría -->
+    <!-- Criterio: 2 artículos del mismo tema (preferiblemente los más cercanos en la serie) + 1 de otro. El tema lo pone herramientas/indice-blog.js -->
     <section class="related">
         <div class="related-inner">
             <h2>Sigue leyendo</h2>
             <div class="related-grid">
-                <!-- Artículo relacionado 1 — misma categoría -->
+                <!-- Artículo relacionado 1 — mismo tema -->
                 <a href="{{RELACIONADO_1_URL}}" class="related-card">
-                    <div class="related-card-category">{{CATEGORIA}}</div>
+                    <div class="related-card-category">{{TEMA}}</div>
                     <h3>{{RELACIONADO_1_TITULO}}</h3>
                 </a>
-                <!-- Artículo relacionado 2 — misma categoría -->
+                <!-- Artículo relacionado 2 — mismo tema -->
                 <a href="{{RELACIONADO_2_URL}}" class="related-card">
-                    <div class="related-card-category">{{CATEGORIA}}</div>
+                    <div class="related-card-category">{{TEMA}}</div>
                     <h3>{{RELACIONADO_2_TITULO}}</h3>
                 </a>
-                <!-- Artículo relacionado 3 — otra categoría -->
+                <!-- Artículo relacionado 3 — otro tema -->
                 <a href="{{RELACIONADO_3_URL}}" class="related-card">
-                    <div class="related-card-category">{{OTRA_CATEGORIA}}</div>
+                    <div class="related-card-category">{{OTRO_TEMA}}</div>
                     <h3>{{RELACIONADO_3_TITULO}}</h3>
                 </a>
             </div>
@@ -2986,27 +2987,6 @@ document.addEventListener("DOMContentLoaded", function() {
             return t || 1;
         }
 
-        function updateMeta() {
-            var meta = document.querySelector('.reading-time');
-            if (!meta) return;
-            var total = totalWeight();
-            var seconds = total * SECONDS_PER_UNIT;
-            var minutes = Math.max(1, Math.round(seconds / 60));
-            var hasPractice = false;
-            for (var i = 0; i < blocks.length; i++) {
-                if (blocks[i].el.classList && blocks[i].el.classList.contains('practice-block')) {
-                    hasPractice = true; break;
-                }
-            }
-            var isEnglish = /read/i.test(meta.textContent);
-            if (isEnglish) {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min slow read' : ' min read');
-            } else {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min de lectura pausada' : ' min de lectura');
-            }
-        }
-        updateMeta();
-
         var ticking = false;
         function update() {
             ticking = false;
@@ -3047,7 +3027,6 @@ document.addEventListener("DOMContentLoaded", function() {
         article.addEventListener('toggle', function(e) {
             if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
                 rebuild();
-                updateMeta();
                 update();
             }
         }, true);

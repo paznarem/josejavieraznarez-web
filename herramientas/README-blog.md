@@ -1,14 +1,21 @@
-# La página del blog, los temas y el buscador
+# La página del blog, los temas, los minutos y el buscador
 
 `blog/index.html` y `en/blog/index.html` **no se escriben a mano**. Lo que va entre `<!-- generado: … -->` y `<!-- /generado: … -->` lo pone un script a partir de un solo archivo de datos. El resto de la página (menú, pie, llamada a la acción) sí se edita ahí.
 
 ```bash
-node herramientas/indice-blog.js               # rehace las dos páginas y el índice del buscador
+node herramientas/indice-blog.js               # rehace las dos páginas, el buscador, la sección de la portada y el tema y los minutos de cada lectura
 node herramientas/indice-blog.js --comprobar   # solo comprueba
 node herramientas/probar-buscador.js           # la ayuda en crisis y violencia, y las búsquedas (--ver: detalle)
 node update-nav.js                             # anterior y siguiente de los artículos sueltos: usa los mismos datos
 python3 herramientas/version-recursos.py       # si has tocado css/blog.css, js/blog.js o js/buscador.js
 ```
+
+El mismo script escribe además:
+
+- **en cada lectura**, la etiqueta con su tema, que enlaza a él; los minutos, iguales que en la página del blog; y el tema de los «relacionados» que no son de una serie. En el HTML del artículo no se escriben a mano. «¿Qué ocurre en cada sesión…?» no tiene tema: su etiqueta es «Cómo es una sesión».
+- **en las dos portadas**, la sección «Artículos para comprenderte mejor»: la cifra, el acceso al buscador y los temas.
+
+**Si una serie cambia de tema**, después hay que rehacer sus imágenes al compartir, que lo llevan escrito: `python3 herramientas/imagenes-compartir.py blog/<…>.html en/blog/<…>.html`.
 
 Títulos, minutos (200 palabras por minuto) y número de lecturas se leen de las páginas publicadas: no se apuntan en ningún sitio. **Si cambia el título o el texto de una lectura, hay que volver a ejecutar `indice-blog.js`.**
 

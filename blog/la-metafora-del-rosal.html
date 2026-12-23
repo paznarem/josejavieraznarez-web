@@ -1742,7 +1742,7 @@ body::after {
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
 <body>
@@ -1882,7 +1882,7 @@ body::after {
         <a href="index.html">← Volver al blog</a>
     </div>
         <div class="article-header-inner">
-            <span class="article-category">Vida cotidiana</span>
+            <a class="article-category" href="index.html#proyecto">Proyecto de vida</a>
             <h1 id="contenido">La metáfora del rosal: tu vida en constante crecimiento</h1>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
                 <span class="reading-time">10 min de lectura</span>
@@ -2087,7 +2087,7 @@ body::after {
                 <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
             </a>
             <a href="la-clave-de-una-crianza-saludable.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente → Crianza y familia</span>
+                <span class="article-nav-label">Siguiente → Crianza</span>
                 <span class="article-nav-title">La clave de una crianza saludable: el equilibrio compasivo entre dar y recibir</span>
             </a>
         </div>
@@ -2156,7 +2156,7 @@ body::after {
             <h2>Sigue leyendo</h2>
             <div class="related-grid">
                 <a href="sanar-la-traicion.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
+                    <div class="related-card-category">Pareja, familia y confianza</div>
                     <h3>«Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora?</h3>
                 </a>
                 <a href="nuestra-procrastinacion-nuestra-companera-8.html" class="related-card">
@@ -2278,27 +2278,6 @@ document.addEventListener("DOMContentLoaded", function() {
             return t || 1;
         }
 
-        function updateMeta() {
-            var meta = document.querySelector('.reading-time');
-            if (!meta) return;
-            var total = totalWeight();
-            var seconds = total * SECONDS_PER_UNIT;
-            var minutes = Math.max(1, Math.round(seconds / 60));
-            var hasPractice = false;
-            for (var i = 0; i < blocks.length; i++) {
-                if (blocks[i].el.classList && blocks[i].el.classList.contains('practice-block')) {
-                    hasPractice = true; break;
-                }
-            }
-            var isEnglish = /read/i.test(meta.textContent);
-            if (isEnglish) {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min slow read' : ' min read');
-            } else {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min de lectura pausada' : ' min de lectura');
-            }
-        }
-        updateMeta();
-
         var ticking = false;
         function update() {
             ticking = false;
@@ -2339,7 +2318,6 @@ document.addEventListener("DOMContentLoaded", function() {
         article.addEventListener('toggle', function(e) {
             if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
                 rebuild();
-                updateMeta();
                 update();
             }
         }, true);

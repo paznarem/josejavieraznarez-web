@@ -131,7 +131,11 @@
     }
     window.addEventListener('hashchange', function () { ruta(true); });
     ruta(false);
-    window.addEventListener('load', function () { if (location.hash) ruta(false); });
+    window.addEventListener('load', function () {
+        if (location.hash) ruta(false);
+        // Desde la portada: con el cursor ya puesto. Al acabar de cargar, porque ir a un «#» quita el foco
+        if (location.hash === '#buscador') setTimeout(function () { campo.focus({ preventScroll: true }); }, 60);
+    });
 
     // ---- ¿Te suena alguna?: cambian solas, con pausa; quietas si se pide menos movimiento
     var frases = Array.prototype.slice.call($('bl-frases').children), cual = 0, sola = !quieto, reloj = null, visible = false;

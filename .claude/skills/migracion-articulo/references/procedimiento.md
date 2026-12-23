@@ -40,7 +40,7 @@ Lo que ya resuelven archivos comunes y **no se escribe en cada artículo**:
 
 Se cambia **solo el cuerpo**: lo que hay entre `<article class="article-body">` y la firma. No queda nada del texto antiguo: ni párrafos, ni `<hr>`, ni separadores.
 
-Se conserva todo lo demás: `<head>` (GA con consentimiento, meta, canónica, hreflang, og, ld+json, fuentes), nav, cabecera (categoría, insignia e índice de serie, H1, autor y tiempo de lectura), «Volver al blog», navegación de la serie, barra de compartir, CTA, relacionados, pie, flotantes, aviso de cookies y scripts.
+Se conserva todo lo demás: `<head>` (GA con consentimiento, meta, canónica, hreflang, og, ld+json, fuentes), nav, cabecera (tema, insignia e índice de serie, H1, autor y tiempo de lectura), «Volver al blog», navegación de la serie, barra de compartir, CTA, relacionados, pie, flotantes, aviso de cookies y scripts.
 
 Cambian además, solo si el texto aprobado los cambia: el título (H1, `<title>`, `og:title`, `headline` del ld+json; la página del blog lo toma de ahí con `node herramientas/indice-blog.js`), la descripción (`meta description`, `og:description`, ld+json y, si es un artículo suelto, su `descripcion` en `herramientas/blog/datos.json`) y el tiempo de lectura. Un título nuevo pide imagen nueva al compartir (Paso 5).
 
@@ -62,9 +62,9 @@ Copia `blog-template.html` a `blog/<slug>.html` y rellena:
   ```
   La línea `hreflang="en"` solo si se publica también la versión inglesa en la misma PR (lo normal, porque se encadena la traducción). Si no, se quita y la añade la traducción cuando llegue.
 - `og:title`. `og:image` y `og:image:alt` los pone la herramienta del Paso 5. El ld+json **no se escribe a mano**: lo genera `herramientas/datos_estructurados.py` (Paso 5) a partir del h1, la metadescripción, la imagen, la canónica, el idioma y la insignia de la serie. Sin fechas.
-- Categoría (`article-category`): una de las del blog, **Crianza y familia**, **Música y miedo escénico** o **Vida cotidiana**. Si no encaja ninguna, preguntar.
-- Tiempo de lectura en `article-meta` («N min de lectura», a unas 200 palabras por minuto; el script de la página lo afina). Los artículos no muestran fecha.
-- Relacionados: tres artículos del blog de la misma serie o del mismo tema, con su categoría y título reales.
+- Tema (`article-category`, un enlace a su tema en la página del blog): uno de los 13 de `herramientas/blog/datos.json`. Se pone en `datos.json` y lo escribe `node herramientas/indice-blog.js`; en el HTML vale cualquiera mientras tanto. Si no encaja ninguno, preguntar.
+- Tiempo de lectura en `article-meta` («N min de lectura»): lo escribe `node herramientas/indice-blog.js`, a 200 palabras por minuto, igual que en la página del blog. El script de la página ya no lo cambia. Los artículos no muestran fecha.
+- Relacionados: tres artículos del blog de la misma serie o del mismo tema, con su título real (el tema lo pone `indice-blog.js`).
 - El selector de idioma «EN» del menú, solo si hay versión inglesa (lo añade la traducción).
 - **Página del blog y buscador** (`herramientas/README-blog.md`): se añade a `series` de `herramientas/blog/datos.json`, con su tema, descripción y relacionadas, y a la lista de ese tema; se escriben sus frases cotidianas en `frases-es.json`; y se ejecuta `node herramientas/indice-blog.js`. `blog/index.html` no se edita a mano. El orden de `series` es el que usa `update-nav.js` para anterior y siguiente.
 

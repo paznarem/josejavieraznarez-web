@@ -1205,7 +1205,7 @@ body::after {
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
 <body>
@@ -1344,7 +1344,7 @@ body::after {
         <a href="index.html">← Back to blog</a>
     </div>
         <div class="article-header-inner">
-            <span class="article-category">Parenting and family</span>
+            <a class="article-category" href="index.html#crianza">Parenting</a>
             <span class="series-badge">Series: Contextual Functional Parenting &middot; Article 2 of 7</span>
             <div class="series-index">
                 <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">See all articles in the series <span class="series-index-arrow">▼</span></button>
@@ -1360,7 +1360,7 @@ body::after {
             </div>
             <h1 id="contenido">What your child teaches you without knowing it: parenting as a system of mutual learning</h1>
             <p class="article-meta">By <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">12 min read</span>
+                <span class="reading-time">8 min read</span>
             </p>
         </div>
     </header>
@@ -1632,27 +1632,6 @@ document.addEventListener("DOMContentLoaded", function() {
             return t || 1;
         }
 
-        function updateMeta() {
-            var meta = document.querySelector('.reading-time');
-            if (!meta) return;
-            var total = totalWeight();
-            var seconds = total * SECONDS_PER_UNIT;
-            var minutes = Math.max(1, Math.round(seconds / 60));
-            var hasPractice = false;
-            for (var i = 0; i < blocks.length; i++) {
-                if (blocks[i].el.classList && blocks[i].el.classList.contains('practice-block')) {
-                    hasPractice = true; break;
-                }
-            }
-            var isEnglish = document.documentElement.lang === 'en';
-            if (isEnglish) {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min slow read' : ' min read');
-            } else {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min de lectura pausada' : ' min de lectura');
-            }
-        }
-        updateMeta();
-
         var ticking = false;
         function update() {
             ticking = false;
@@ -1693,7 +1672,6 @@ document.addEventListener("DOMContentLoaded", function() {
         article.addEventListener('toggle', function(e) {
             if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
                 rebuild();
-                updateMeta();
                 update();
             }
         }, true);

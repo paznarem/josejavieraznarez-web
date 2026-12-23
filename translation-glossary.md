@@ -224,9 +224,6 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Malestar | Distress (nunca 'discomfort' en contexto clínico) |
 | Crianza | Parenting |
 | Pareja | Couples / Relationships |
-| Vida cotidiana (categoría del blog) | Everyday life |
-| Crianza y familia (categoría del blog) | Parenting and family |
-| Música y miedo escénico (categoría del blog) | Music and stage fright |
 | Ansiedad y estrés (tema del blog) | Anxiety and stress |
 | Miedo (tema del blog) | Fear |
 | Tristeza y desgana (tema del blog) | Sadness and listlessness |

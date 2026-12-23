@@ -1044,104 +1044,116 @@
             gap: 0.7rem;
         }
 
-        .blog-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .blog-card {
-            background: var(--white);
-            border-radius: 1.2rem;
-            padding: 2rem;
-            transition: all 0.3s;
-            text-decoration: none;
-            color: inherit;
-            display: block;
-            border: 1px solid transparent;
-        }
-
-        .blog-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.06);
-            border-color: rgba(107,127,94,0.15);
-        }
-
-        .blog-card-category {
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.8rem;
-        }
-
-        .blog-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
-            font-weight: 400;
-            margin-bottom: 0.7rem;
-            line-height: 1.4;
-        }
-
-        .blog-card p {
-            font-size: 0.9rem;
+        /* Buscador y temas: el HTML lo escribe herramientas/indice-blog.js */
+        .blog-cifra {
             color: var(--text-secondary);
-            line-height: 1.6;
-            font-weight: 300;
-            margin-bottom: 1rem;
+            max-width: 56ch;
+            margin: -1.6rem 0 1.4rem;
         }
 
-        .blog-card-header {
+        .blog-busca {
             display: flex;
-            justify-content: space-between;
             align-items: center;
-            margin-bottom: 0.8rem;
-            gap: 0.6rem;
+            gap: 12px;
+            max-width: 640px;
+            min-height: 58px;
+            padding: 0 18px;
+            background: #fff;
+            border: 1.5px solid #596C4D;
+            border-radius: 16px;
+            box-shadow: 0 8px 26px rgba(74, 91, 63, 0.12);
+            color: #5A5A5A;
+            font-size: 1.03rem;
+            text-decoration: none;
+            transition: box-shadow 0.25s;
         }
 
-        .blog-card-header .blog-card-category {
-            margin-bottom: 0;
+        .blog-busca:hover {
+            box-shadow: 0 10px 32px rgba(74, 91, 63, 0.22);
         }
 
-        .blog-card-badge {
-            display: inline-block;
-            background: var(--terracotta);
-            color: white;
-            font-size: 0.65rem;
-            font-weight: 600;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            padding: 0.18rem 0.55rem;
-            border-radius: 100px;
-            white-space: nowrap;
-        }
-
-        .blog-card-meta {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-            font-size: 0.78rem;
-            color: var(--text-light);
-            font-weight: 400;
-            margin-top: auto;
-        }
-
-        .blog-card-meta svg {
-            width: 13px;
-            height: 13px;
-            stroke: currentColor;
+        .blog-busca svg {
+            flex: none;
+            width: 22px;
+            stroke: #596C4D;
             fill: none;
             stroke-width: 2;
+            stroke-linecap: round;
         }
 
-        .blog-card {
+        .blog-temas {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+            margin: 18px 0;
+        }
+
+        .blog-temas li:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
+        }
+
+        .blog-temas a {
             display: flex;
             flex-direction: column;
+            justify-content: center;
+            gap: 4px;
+            height: 100%;
+            min-height: 64px;
+            padding: 12px 14px;
+            background: #FDFBF7;
+            border: 1px solid rgba(107, 127, 94, 0.22);
+            border-radius: 14px;
+            color: var(--text-primary);
+            text-decoration: none;
+            transition: transform 0.25s, border-color 0.25s;
         }
 
-        .blog-grid {
-            grid-template-rows: 1fr 1fr;
+        .blog-temas a:hover {
+            transform: translateY(-2px);
+            border-color: #6B7F5E;
+        }
+
+        .blog-temas b {
+            font: 400 1.08rem/1.25 'Playfair Display', Georgia, serif;
+        }
+
+        .blog-temas i {
+            font-style: normal;
+            font-size: 0.875rem;
+            line-height: 1.35;
+            color: var(--text-secondary);
+        }
+
+        .blog-ahora a {
+            display: inline-flex;
+            align-items: center;
+            min-height: 44px;
+            color: #96503B;
+            font-weight: 600;
+            text-underline-offset: 4px;
+        }
+
+        @media (min-width: 760px) {
+            .blog-temas {
+                grid-template-columns: repeat(20, minmax(0, 1fr));   /* 13 temas: 5 + 4 + 4 */
+                gap: 14px;
+            }
+
+            .blog-temas li,
+            .blog-temas li:last-child:nth-child(odd) {
+                grid-column: span 5;
+            }
+
+            .blog-temas li:nth-child(-n+5) {
+                grid-column: span 4;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .blog-busca, .blog-temas a { transition: none; }
+            .blog-temas a:hover { transform: none; }
         }
 
         /* ==================== FAQ SECTION ==================== */
@@ -1576,10 +1588,6 @@
                 grid-template-columns: 1fr;
             }
 
-            .blog-grid {
-                grid-template-columns: 1fr;
-            }
-
             .blog-header {
                 flex-direction: column;
                 gap: 1rem;
@@ -1653,46 +1661,6 @@
             }
         }
 
-        /* ==================== MOBILE READ MORE ==================== */
-        @media (max-width: 640px) {
-            .mobile-collapsible .mobile-hidden {
-                display: none;
-            }
-            .mobile-collapsible.expanded .mobile-hidden {
-                display: block;
-            }
-            .mobile-collapsible.expanded .mobile-hidden-flex {
-                display: flex;
-            }
-            .mobile-collapsible .mobile-hidden-flex {
-                display: none;
-            }
-            .btn-read-more {
-                display: block;
-                width: 100%;
-                margin-top: 1.2rem;
-                padding: 0.75rem 1.5rem;
-                background: transparent;
-                border: 1px solid var(--cream-dark);
-                border-radius: 100px;
-                color: var(--text-secondary);
-                font-size: 0.9rem;
-                font-family: 'Work Sans', sans-serif;
-                cursor: pointer;
-                transition: all 0.3s;
-            }
-            .btn-read-more:hover {
-                border-color: var(--sage);
-                color: var(--sage-dark);
-            }
-            .mobile-collapsible.expanded .btn-read-more {
-                display: none;
-            }
-        }
-        @media (min-width: 641px) {
-            .btn-read-more { display: none; }
-            .mobile-hidden, .mobile-hidden-flex { display: revert !important; }
-        }
 
         /* ==================== DARK TOGGLE ==================== */
         .dark-toggle {
@@ -1883,18 +1851,14 @@
         /* Blog preview */
         body.dark-mode .blog-preview { background: #1a1a1a; }
         body.dark-mode .blog-preview h2 { color: var(--text-primary); }
-        body.dark-mode .blog-card {
-            background: #222;
-            border-color: #333;
+        body.dark-mode .blog-busca,
+        body.dark-mode .blog-temas a {
+            background: #252525;
+            border-color: #55624C;
         }
-        body.dark-mode .blog-card:hover {
-            border-color: var(--sage);
-            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
-        }
-        body.dark-mode .blog-card h3 { color: var(--text-primary); }
-        body.dark-mode .blog-card p { color: var(--text-secondary); }
-        body.dark-mode .blog-card-category { color: var(--sage-light); }
-        body.dark-mode .btn-read-more { color: var(--sage-light); }
+        body.dark-mode .blog-busca { color: #DDD8CC; }
+        body.dark-mode .blog-busca svg { stroke: #9DB38F; }
+        body.dark-mode .blog-ahora a { color: #E0A48F; }
 
         /* Buttons */
         body.dark-mode .btn-primary {
@@ -1920,11 +1884,6 @@
         body.dark-mode .hero-actions-meta { color: var(--text-light); }
         body.dark-mode .hero-actions-meta a { color: var(--text-secondary); }
         body.dark-mode .hero-actions-meta a:hover { color: var(--sage-light); }
-        body.dark-mode .blog-card-badge {
-            background: var(--terracotta);
-            color: #fff;
-        }
-        body.dark-mode .blog-card-meta { color: var(--text-light); }
 
         body.dark-mode .section-label { color: var(--sage-light); }
 
@@ -1999,8 +1958,8 @@
         .method .section-label { color: #E8DCC6; }
         .footer-links a { color: rgba(255,255,255,0.75); }
         .footer-legal { color: rgba(255,255,255,0.75); }
-        .blog-card-badge, .libro-badge { background: #9C5540; }
-        body.dark-mode .blog-card-badge, body.dark-mode .libro-badge { background: var(--terracotta); color: #1a1a1a; }
+        .libro-badge { background: #9C5540; }
+        body.dark-mode .libro-badge { background: var(--terracotta); color: #1a1a1a; }
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
@@ -2020,7 +1979,7 @@
             .hero-subtitle { line-height: 1.65; }
         }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
 <body>
@@ -2276,7 +2235,7 @@
                         <span>Musicians</span>
                         <span>Performance</span>
                     </div>
-                    <a href="../blog/index.html#ansiedad-escenica" hreflang="es" class="enlace-salvia">Explore the Play, even if you're shaking series (in Spanish) →</a>
+                    <a href="../blog/index.html#musica" hreflang="es" class="enlace-salvia">Explore the Play, even if you're shaking series (in Spanish) →</a>
                 </div>
             </div>
         </div>
@@ -2290,51 +2249,28 @@
                     <span class="section-label">Psychoeducation</span>
                     <h2>Articles to understand yourself better</h2>
                 </div>
-                <a href="blog/index.html" class="blog-link">See all articles →</a>
             </div>
 
-            <div class="blog-grid mobile-collapsible">
-                <a href="blog/crianza-contextual-funcional-1.html" class="blog-card">
-                    <div class="blog-card-header">
-                        <div class="blog-card-category">Parenting and family</div>
-                        <span class="blog-card-badge">Most read</span>
-                    </div>
-                    <h3>You are not the problem: why "am I a good mother?" has no useful answer</h3>
-                    <p>The question itself traps you. What if the better one is "what am I doing that I want to keep doing?"</p>
-                    <span class="blog-card-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>7 min read</span>
-                </a>
-                <a href="blog/flexibilidad-psicologica-1.html" class="blog-card">
-                    <div class="blog-card-category">Everyday life</div>
-                    <h3>When giving up trying to feel better lets you start living better</h3>
-                    <p>Why fighting your distress tends to feed it, and what changes when you stop.</p>
-                    <span class="blog-card-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>7 min read</span>
-                </a>
-                <a href="blog/flexibilidad-psicologica-3.html" class="blog-card">
-                    <div class="blog-card-category">Everyday life</div>
-                    <h3>When you know it isn't dangerous… yet still can't do it</h3>
-                    <p>Understanding why insight alone doesn't change behavior — and what does.</p>
-                    <span class="blog-card-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>8 min read</span>
-                </a>
-                <a href="blog/crianza-contextual-funcional-4.html" class="blog-card mobile-hidden">
-                    <div class="blog-card-category">Parenting and family</div>
-                    <h3>What happens to you when your child cries</h3>
-                    <p>The processes that organize your response before you have time to think.</p>
-                    <span class="blog-card-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>7 min read</span>
-                </a>
-                <a href="blog/crianza-contextual-funcional-7.html" class="blog-card mobile-hidden">
-                    <div class="blog-card-category">Parenting and family</div>
-                    <h3>When other bonds compete with yours</h3>
-                    <p>Your child between family, peers, and the screen — and how to stay relevant.</p>
-                    <span class="blog-card-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>9 min read</span>
-                </a>
-                <a href="blog/sin-traumas-2.html" class="blog-card mobile-hidden">
-                    <div class="blog-card-category">Everyday life</div>
-                    <h3>What hurts isn't always what harms</h3>
-                    <p>Distinguishing painful experiences from harmful ones — and why this changes how you carry your story.</p>
-                    <span class="blog-card-meta"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>6 min read</span>
-                </a>
-                <button class="btn-read-more" onclick="this.closest('.mobile-collapsible').classList.add('expanded')">See 3 more articles ↓</button>
-            </div>
+            <!-- generado: temas -->
+            <p class="blog-cifra">213 free readings, organized by what you're going through.</p>
+            <a class="blog-busca" href="blog/index.html#buscador"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>What's going on? Say it here</a>
+            <ul class="blog-temas">
+                <li><a href="blog/index.html#ansiedad"><b>Anxiety and stress</b></a></li>
+                <li><a href="blog/index.html#miedo"><b>Fear</b></a></li>
+                <li><a href="blog/index.html#tristeza"><b>Sadness and listlessness</b></a></li>
+                <li><a href="blog/index.html#enfado"><b>Anger</b></a></li>
+                <li><a href="blog/index.html#vueltas"><b>Overthinking</b></a></li>
+                <li><a href="blog/index.html#autoestima"><b>Self-esteem and comparison</b></a></li>
+                <li><a href="blog/index.html#perdidas"><b>Loss and grief</b></a></li>
+                <li><a href="blog/index.html#dolor"><b>Living with pain</b><i>What hurts and can't be changed</i></a></li>
+                <li><a href="blog/index.html#relaciones"><b>Relationships, family and trust</b></a></li>
+                <li><a href="blog/index.html#proyecto"><b>Your life project</b></a></li>
+                <li><a href="blog/index.html#aplazar"><b>Putting off what matters</b></a></li>
+                <li><a href="blog/index.html#crianza"><b>Parenting</b></a></li>
+                <li><a href="blog/index.html#musica"><b>Stage fright and music</b></a></li>
+            </ul>
+            <p class="blog-ahora"><a href="blog/index.html#ahora">Is it happening to you right now? →</a></p>
+            <!-- /generado: temas -->
         </div>
     </section>
 

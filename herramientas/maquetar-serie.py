@@ -161,6 +161,15 @@ class Maqueta:
                 return i
         return None
 
+    def tema(self, s, ps):
+        """El tema del blog de una serie: el de serie.json o, si no lo trae, el que ya tiene en datos.json."""
+        d = json.loads(leer(DATOS))
+        ya = next((x['tema'] for x in d['series'] if ps[0] in x['lecturas']), None)
+        cual, temas = s.get('tema') or self.s.conf.get('tema') or ya, {x['id']: x for x in d['temas']}
+        if cual not in temas:
+            raise ErrorDeTexto(f'serie.json: falta «tema», o no es uno de los del blog: {", ".join(temas)}')
+        return temas[cual]
+
     # ---------- piezas de la página
     def vecinas(self, f):
         cadena = [self.s.conf['anterior']] + self.s.todas + [self.s.conf['siguiente']]
@@ -221,11 +230,12 @@ class Maqueta:
         indice = '\n'.join(
             f'                    <li class="series-index-current">{i}. {esc(self.titulo(p))}</li>' if p == f else
             f'                    <li><a href="{p}.html">{i}. {esc(self.titulo(p))}</a></li>' for i, p in enumerate(ps, 1))
+        # aproximado: el exacto, el mismo que en la página del blog, lo pone después indice-blog.js
         palabras = len(re.sub(r'\]\([^)]*\)|[#*:\[\]]', ' ', leer(self.s.ruta_texto(f))).split())
         minutos = max(1, round(palabras / 200))
-        categoria = self.s.conf.get('categoria', {}).get(self.s.idioma)
-        if categoria:
-            t = una(r'(<span class="article-category">).*?(</span>)', lambda x: x[1] + esc(categoria) + x[2], t, 'categoría')
+        tema = self.tema(s, ps)
+        t = una(r'<a class="article-category"[^>]*>.*?</a>',
+                lambda _: f'<a class="article-category" href="index.html#{tema["id"]}">{esc(tema[self.s.idioma]["nombre"])}</a>', t, 'tema')
         insignia = f'{self.t["serie"]}: {s["nombre"]} · {self.t["art"]} {n} {self.t["de"]} {N}'
         t = una(r'(<span class="series-badge">).*?(</span>)', lambda x: x[1] + esc(insignia) + x[2], t, 'insignia')
         t = una(r'(<ul class="series-index-list">\n).*?(\n                </ul>)', lambda x: x[1] + indice + x[2], t, 'índice de la serie')
@@ -308,7 +318,7 @@ class Maqueta:
         if faltan:
             self.avisos.append(f'herramientas/blog/frases-{idioma}.json: escribe entre 10 y 20 frases cotidianas para cada una de estas '
                                f'{len(faltan)} lecturas (herramientas/README-blog.md): {", ".join(faltan)}')
-        self.avisos.append('la página del blog y el buscador se rehacen con «node herramientas/indice-blog.js», cuando estén las frases')
+        self.avisos.append('la página del blog y el buscador se rehacen con «node herramientas/indice-blog.js», cuando estén las frases: también pone los minutos de cada lectura')
 
     def todo(self):
         for f in self.s.todas:

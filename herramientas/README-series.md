@@ -6,7 +6,7 @@ Dos scripts. El primero crea las páginas de una serie a partir de los textos ap
 python3 herramientas/comprobar-serie.py borradores/<serie> --textos   # antes de maquetar: ES y EN iguales, teléfonos
 python3 herramientas/maquetar-serie.py  borradores/<serie> es
 python3 herramientas/maquetar-serie.py  borradores/<serie> en
-node herramientas/indice-blog.js       # la página del blog y el buscador; antes hay que escribir las frases (README-blog.md)
+node herramientas/indice-blog.js       # la página del blog, el buscador, la portada y los minutos de cada lectura; antes hay que escribir las frases (README-blog.md)
 node update-nav.js
 python3 herramientas/imagenes-compartir.py blog/<…>.html en/blog/<…>.html
 python3 herramientas/datos_estructurados.py   # pone al día el ld+json (las páginas vecinas y las imágenes)
@@ -32,7 +32,6 @@ borradores/<serie>/          (no se sube al repo)
   "pagina_base": "botiquin-de-la-ira-3",
   "anterior": "botiquin-de-la-ira-3",
   "siguiente": "que-ocurre-en-cada-sesion",
-  "categoria": {"es": "Vida cotidiana", "en": "Everyday life"},
   "tema": "enfado",
   "relacionadas": ["rumiacion", "miedo"],
   "malestar": true
@@ -41,7 +40,7 @@ borradores/<serie>/          (no se sube al repo)
 
 - `pagina_base`: la última parte de la serie publicada más recientemente. De ella sale todo lo que no es el texto.
 - `anterior` y `siguiente`: las páginas vecinas en la cadena. El script les pone el enlace a la serie nueva.
-- `tema`: el tema del blog, con su `id` de `herramientas/blog/datos.json`. Si se publican juntas dos series de temas distintos, va dentro de cada una, en `series` de `meta.json`.
+- `tema`: el tema del blog, con su `id` de `herramientas/blog/datos.json`. Es el de la etiqueta de cada lectura y el de su imagen al compartir. Si se publican juntas dos series de temas distintos, va dentro de cada una, en `series` de `meta.json`.
 - `relacionadas`: dos o tres series del blog, con su `id`.
 - `malestar`: `true` si todas las partes deben llevar el 112 y el 024; `false` si no.
 - Opcional, `indice_despues_de`: una parte de la serie tras la que va en el orden del blog, si no es `anterior`.
