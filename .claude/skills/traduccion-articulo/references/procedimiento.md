@@ -99,7 +99,7 @@ Lo que suele fallar:
   - Páginas principales que tienen versión inglesa: `../como-trabajo.html`, `../sobre-mi.html`, `../index.html#servicios`, `../index.html#contacto`, `../aviso-legal.html`, `../consentimiento-tarifas.html` (apuntan a `en/…`).
   - Enlaces entre artículos ingleses: relativos dentro de `en/blog/` (`colecho-2.html`).
   - «Back to blog» y «Blog» del menú: `index.html` (el índice inglés, `en/blog/index.html`).
-  - Los archivos comunes van con ruta absoluta (`/js/tema.js?v=…`, `/css/comun.css?v=…`, `/js/comun.js?v=…`) y no cambian.
+  - Los archivos comunes van con ruta absoluta (`/js/tema.js?v=…`, `/css/comun.css?v=…`, `/js/comun.js?v=…`) y no cambian. Tampoco el `preload` de la fuente (`/fuentes/…`).
 - **Instagram:** la cuenta inglesa `https://www.instagram.com/jjaznarez.psychologist/` en el menú y en el flotante. TikTok sigue siendo `@jjaznarez.psicologo`.
 - **Selector de idioma**, justo antes de «Contact» / «Contactar»:
   - En la inglesa: `<li><a href="../../blog/<archivo>.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">ES</a></li>`

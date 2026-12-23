@@ -32,7 +32,8 @@ La plantilla lleva comentarios de instrucciones (el bloque largo del principio d
 Lo que ya resuelven archivos comunes y **no se escribe en cada artículo**:
 - `js/tema.js` (en el `<head>`): apariencia Automático/Claro/Oscuro. Nada de `if(localStorage.getItem('dark-mode')==='true')…` ni del antiguo «script dark mode (localStorage toggle)». Las reglas CSS `html.dark-mode` y `body.dark-mode` de la plantilla sí se quedan: son los colores del modo oscuro.
 - `css/comun.css` y `js/comun.js`: botón flotante de WhatsApp, eventos de contacto de GA4 y el enlace «Cookies» del pie.
-- Se enlazan con `?v=<huella>`. Cópialos tal cual de la plantilla. Si la plantilla y un artículo tienen huellas distintas, `python3 herramientas/version-recursos.py` las pone al día en todo el sitio.
+- **Fuentes:** Playfair Display, Work Sans y Lora están en `/fuentes/` y las declara `css/comun.css`. El `<head>` solo lleva el `preload` de Work Sans, como la plantilla. Nada de `fonts.googleapis.com` ni `fonts.gstatic.com`.
+- Los archivos comunes se enlazan con `?v=<huella>`. Cópialos tal cual de la plantilla. Si la plantilla y un artículo tienen huellas distintas, `python3 herramientas/version-recursos.py` las pone al día en todo el sitio.
 
 ---
 
@@ -158,6 +159,7 @@ Estructura
 - [ ] `python3 herramientas/titulos_google.py --comprobar` sin fallos (título para Google puesto y sin repetir).
 - [ ] Nav con `id="navbar"`, cabecera, «Volver al blog», barra de compartir (WhatsApp, X, Facebook, copiar, PDF), CTA, relacionados, pie con `footer-colegiado`, flotantes y aviso de cookies.
 - [ ] `js/tema.js`, `css/comun.css` y `js/comun.js` enlazados como en la plantilla, con su `?v=`.
+- [ ] Fuentes propias: el `preload` de `/fuentes/` como en la plantilla y ninguna llamada a Google Fonts (`grep -nE "fonts\.(googleapis|gstatic)" <archivo>` → nada).
 - [ ] Ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')" <archivo>` → nada).
 - [ ] Ningún marcador `{{…}}` ni comentario de instrucciones de la plantilla (`grep -n "{{" <archivo>` → nada).
 - [ ] HTML bien cerrado.
