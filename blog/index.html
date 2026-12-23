@@ -2125,6 +2125,30 @@
                 </div>
                 <!-- END series-card: Hay dolores que no podemos evitar: cómo vivir con una pérdida, un duelo o un daño que no se puede deshacer -->
 
+                <!-- BEGIN series-card: Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo -->
+                <div class="series-card" tabindex="0">
+                    <div class="series-card-summary">
+                        <div class="series-card-top">
+                            <span class="series-card-label">◈ Serie · 4 artículos</span>
+                            <span class="series-card-arrow">▾</span>
+                        </div>
+                        <div class="series-card-title">Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo</div>
+                        <div class="series-card-desc">Qué atender primero, cómo dejar de culparte por haber confiado, cómo cuidarte y qué hacer con la relación cuando te traiciona alguien cercano.</div>
+                        <span class="series-card-hint">Ver artículos ▾</span>
+                    </div>
+                    <div class="series-card-body">
+                        <div class="series-card-body-inner">
+                            <ol class="series-card-list">
+                                <li><a href="sanar-la-traicion.html">«Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora?</a></li>
+                                <li><a href="sanar-la-traicion-2.html">«¿Cómo no me di cuenta?»: ¿cómo dejo de culparme y de darle vueltas?</a></li>
+                                <li><a href="sanar-la-traicion-3.html">«Ya no me fío de nadie, ni de mí»: ¿cómo me cuido después de una traición?</a></li>
+                                <li><a href="sanar-la-traicion-4.html">«Me ha pedido perdón y no sé qué hacer»: ¿me alejo o vuelvo a confiar?</a></li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+                <!-- END series-card: Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo -->
+
                 <!-- Artículos individuales después -->
                 <a href="que-ocurre-en-cada-sesion.html" class="blog-card">
                     <div class="blog-card-category">Vida cotidiana</div>
@@ -2136,12 +2160,6 @@
                     <div class="blog-card-category">Vida cotidiana</div>
                     <h3>Mi familia no es, no ha sido y no será perfecta</h3>
                     <p class="blog-card-excerpt">La familia ideal es una ilusión: todos cargamos monstruos que ocultamos bien. Soltar esa imagen perfecta abre espacio para una mirada más amable y honesta.</p>
-                    <span class="blog-card-arrow">Leer →</span>
-                </a>
-                <a href="sanar-la-traicion.html" class="blog-card">
-                    <div class="blog-card-category">Vida cotidiana</div>
-                    <h3>Sanar la traición. Guía de autocompasión</h3>
-                    <p class="blog-card-excerpt">Cuando alguien cercano te traiciona, el dolor se enreda con culpa y recuerdos antiguos. Una guía para sostener esa herida con reconocimiento, aceptación y amabilidad.</p>
                     <span class="blog-card-arrow">Leer →</span>
                 </a>
                 <a href="la-metafora-del-rosal.html" class="blog-card">
@@ -2432,7 +2450,7 @@
                     gridObserver.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.1 });
+        }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
 
         document.querySelectorAll('.blog-grid').forEach(grid => gridObserver.observe(grid));
 

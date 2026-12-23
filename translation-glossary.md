@@ -192,6 +192,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Horario | Schedule |
 | Móvil | Phone |
 | Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
+| Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
 ## Términos de la web:
@@ -226,6 +227,13 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | (en el móvil puede quedar en el registro de llamadas, de donde se puede borrar) | (the call may stay in your phone's call log, but you can delete it from there) |
 | No aparece en la factura, pero puede quedar en el registro de llamadas del móvil, de donde se puede borrar | The call doesn't appear on the bill, but it may stay in your phone's call log, and you can delete it from there |
 | Tienes dos puertas que no se excluyen, tu centro de salud y un profesional de la psicología | You have two doors, and you can use both: your health center and a psychology professional |
+| Algunos días, descansar o pedir ayuda también es lo que te cuida | Some days, taking care of yourself also means resting or asking for help |
+| Para empezar, puede bastar una frase: «…» | One sentence may be enough to get started: "…" |
+| Algunos movimientos para practicar lo que has leído. Son voluntarios: elige uno, o ninguno por hoy | A few moves to put what you've read into practice. They're optional: pick one, or none today |
+| Para llevarlo a tu situación (rótulo) | In your own situation |
+| Preguntar directamente y sin juicio —«¿estás pensando en quitarte la vida?»— abre la conversación, y las revisiones disponibles no encuentran que aumente el riesgo | Asking directly and without judgment—"are you thinking about taking your own life?"—opens up the conversation, and the research reviews available have not found that it increases the risk |
+| Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona que haya sufrido un delito, aunque no haya denunciado | The Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito) offer free help to anyone who has been the victim of a crime, even if they haven't reported it |
+| Si eres menor de edad, la Fundación ANAR atiende en el 116 111 y en el 900 20 20 10, gratis y a cualquier hora | If you're under 18, in Spain you can call the ANAR Foundation at 116 111 or 900 20 20 10, free of charge and at any hour |
 | No hace falta llegar al límite: se puede pedir ayuda en cualquier momento | You don't have to reach your limit: you can ask for help at any time |
 | Para empezar basta una frase como esta | A sentence like this is enough to get started |
 | Quiero entender qué me pasa y aprender a responder de otra manera | I want to understand what's going on with me and learn to respond differently |
@@ -279,6 +287,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Rabietas (serie sin versión inglesa aún) | Tantrums |
 | Empatía sin desaparecer (serie sin versión inglesa aún) | Empathy without disappearing |
 | La metáfora del rosal: tu vida en constante crecimiento (artículo sin versión inglesa aún) | The rosebush metaphor: your life in constant growth |
+| Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo | When someone I trusted betrays me: taking care of myself, protecting myself and going on living |
+| Cuando me traiciona alguien en quien confiaba (nombre corto, en menciones) | When someone I trusted betrays me |
 
 ## Duelo y pérdida (serie «Hay dolores que no podemos evitar»)
 

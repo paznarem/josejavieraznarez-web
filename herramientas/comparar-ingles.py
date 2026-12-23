@@ -22,7 +22,7 @@ import difflib, html, json, re, subprocess, sys
 TEXTOS = {'content', 'alt', 'title', 'aria-label'}
 BLOQUE = re.compile(r'<(p|li|h1|h2|h3|title|td|th)\b[^>]*>(.*?)</\1>', re.S)
 TELEFONOS = re.compile(r'(?<!\d)(?:112|024|016|900 20 20 10|600 000 016|116 111)(?!\d)')
-SEGURIDAD = re.compile(r'(?<!\d)(?:112|024|016|900 20 20 10|600 000 016|116 111)(?!\d)|emergency|suicid|taking your life|'
+SEGURIDAD = re.compile(r'(?<!\d)(?:112|024|016|900 20 20 10|600 000 016|116 111)(?!\d)|emergency|suicid|taking your (?:own )?life|victim of|suffered a crime|'
                        r'harming (?:your|my)self|violen|threat|risk of|afraid (?:of doing|you might do) harm|surveillance|monitored|coercive', re.I)
 # Contracción donde el inglés no la admite (final de frase o ante una pausa) y restos de sustituir a ciegas
 CONTRACCION = re.compile(r"\b(?:I'm|I've|(?:you|we|they)'(?:re|ve|ll|d)|(?:it|that|there|he|she)'s)(?=[.,;:?!)\"]|$)"

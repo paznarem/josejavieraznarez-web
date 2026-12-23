@@ -61,12 +61,12 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 
 ## 4. Series: partes, títulos y remisiones
 
-- **Longitud:** orientativa. Las series recientes tienen partes de 1.300 a 2.900 palabras, y la última puede llegar a 4.000. Se respetan los cortes del autor si cada parte responde a una sola pregunta (31, 91).
+- **Longitud:** orientativa. Las series recientes tienen partes de 1.300 a 2.900 palabras, y la última puede llegar a 4.000. Se respetan los cortes del autor si cada parte responde a una sola pregunta (31, 91). Si pasa de unas 3.000 palabras y responde a dos, se recomienda partirla, también si es la primera (111).
 - **Partir una parte:** se propone si es muy larga o si reúne dos barreras en las que se reconocen personas distintas, sobre todo si una puede estar en peligro (99). Cada mitad lleva título de barrera, subtítulo, pregunta con la dirección del cambio y todos los apartados fijos de la serie; se renumeran entradas y anuncios (46, 97). Lo que falte lo escribe el adaptador, sin contenido clínico, y **se entrega aparte, señalado como texto nuevo** (97).
 - **Títulos** con las palabras del lector que busca en Google; subtítulo y entradilla con lo que aprende a hacer («Aquí aprenderás a…») (79 — norma). El nombre de la serie lleva subtítulo con la dirección del cambio (56).
 - **Remisiones:** a otra serie, «la serie sobre…», nunca «el artículo» ni «el próximo artículo» (38, 40). Al empezar una parte, «lo que veíamos en la primera parte», no «lo que acabamos de ver» (32). Comprobar que «la parte anterior» es la correcta (55).
 - **Series aún sin publicar:** se citan por su nombre, sin enlace, y no se cambian por la más parecida (77). La de la comprobación se llama «No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC?» (89). Las series relacionadas se enlazan desde el texto, no con una numeración común (38).
-- **Nota final de los modelos:** una vez, al final de la última parte, antes de la firma (20). Si la serie acaba en tarjetas, va en la última lectura y la tarjeta queda limpia (59). Sin autores ni «mindfulness contextual» (21, 26, 34). Texto vigente: `SKILL.md`, A (41).
+- **Nota final de los modelos:** una vez, al final de la última parte, antes de la firma (20). Si la serie acaba en tarjetas, va en la última lectura y la tarjeta queda limpia (59). Sin autores ni «mindfulness contextual» (21, 26, 34). Texto vigente: `SKILL.md`, A (41). Si el original trae una bibliografía, se quita sin preguntar y van las notas de cierre de las últimas series, sin añadidos (112).
 - **Pausas:** recuadro «Para reflexionar», o el subtítulo del autor si ayuda a la reflexión (19, 39). Si los ejercicios van dentro de párrafos largos, se propone cuál va en recuadro; no se reescriben (104).
 - **Glosario por parte:** se quita; los términos se anclan en el cuerpo, en la primera parte donde aparecen (105). Un ejercicio copiado igual en varias partes se deja una vez (106).
 - **Al partir o juntar partes:** el resumen del principio habla solo de la anterior, «Lo que viene» solo de la siguiente, y el cierre recoge lo que hay en esa parte (108). Con más de veinte partes, el índice lleva grupos con nombre (109).
@@ -77,6 +77,8 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Sin términos técnicos ni fuente, aunque los traiga el original** (58, 76 — norma). Lo mismo en la parte de una serie larga dirigida a quien vive con miedo a otra persona; la excepción es «control coercitivo», que le sirve para pedir orientación (101).
 - «¿Te está pasando ahora? Abrir las tarjetas» al principio de cada lectura del botiquín; la serie larga remite al botiquín (59).
 - Los teléfonos y el rastro que deja cada indicación: `SKILL.md`, C, regla 8 (56, 96, 100, 102, 103). Si una frase del lector la puede escribir quien piensa en morir («que acabe el día»), el 024 va detrás de ella, además de al final (107).
+- Un registro o autoobservación se acota a un momento del día y se presenta como autoanálisis funcional (regla, conducta, patrón, consecuencias a corto, medio y largo plazo), distinto de vigilarse: observarse no debe impedir vivir (114).
+- En una indicación con varios pasos: pedir compañía va antes de apartar el teléfono, y guardar una prueba, antes de pedir que la borren (113).
 
 ## 6. Coherencia: lo que más se ha tenido que corregir
 

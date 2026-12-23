@@ -66,6 +66,14 @@ Lo que suele fallar:
 - Sustantivos abstractos donde el inglés usa un verbo: «the possibility of rehearsing another response depends on…» → «whether we can practice a different response depends on…».
 - «Ensayar» una respuesta o una pausa es «practice»; «rehearse», para lo que se repite en la cabeza o de memoria.
 - Británico sin querer: «timetable», «queue», «mobile», «programme», «centre», «towards», «have a shower» → «schedule», «line», «phone», «program», «center», «toward», «take a shower».
+- Raya a la española (« —así— »): en inglés americano va pegada a las dos palabras, «feel—rage, sadness, nothing—doesn't», y sin coma detrás.
+- El término inglés repetido entre paréntesis: «pliance (*pliance*)». El paréntesis del español sobra, porque la palabra ya es inglesa: se quita y la explicación va seguida.
+- «Quien…» como sujeto: «whoever insists», «whoever resigns themself» → «people who insist», «a man who resigns himself», «if you never rest».
+- Definir con el verbo «ser»: «accepting is stopping arguing» → «accepting means no longer having the same argument».
+- «Here we look at… Here you'll learn to…» en la entradilla: el segundo «here» sobra → «You'll learn to…».
+- «Una herramienta: …», «Una frase: …» sin verbo → «Here's a tool: …», «Here's a sentence to take with you: …».
+- «Reclamar» no es «claim» a secas: «pursue it», «press for an answer», «ask for». «Actuación» no es «action» suelta ni «actuation»: «something you can do».
+- «What is missing», «what is there», «what is lost» seguidos: di el sujeto («what you've lost», «what you still need»).
 - Palabras que en inglés dicen otra cosa: «the washing» es la colada; «cover» no es un relevo; «a post» no es una plaza.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo. En el informe se dice qué partes se han releído así.
