@@ -6,6 +6,7 @@ Dos scripts. El primero crea las páginas de una serie a partir de los textos ap
 python3 herramientas/comprobar-serie.py borradores/<serie> --textos   # antes de maquetar: ES y EN iguales, teléfonos
 python3 herramientas/maquetar-serie.py  borradores/<serie> es
 python3 herramientas/maquetar-serie.py  borradores/<serie> en
+node herramientas/indice-blog.js       # la página del blog y el buscador; antes hay que escribir las frases (README-blog.md)
 node update-nav.js
 python3 herramientas/imagenes-compartir.py blog/<…>.html en/blog/<…>.html
 python3 herramientas/datos_estructurados.py   # pone al día el ld+json (las páginas vecinas y las imágenes)
@@ -32,14 +33,18 @@ borradores/<serie>/          (no se sube al repo)
   "anterior": "botiquin-de-la-ira-3",
   "siguiente": "que-ocurre-en-cada-sesion",
   "categoria": {"es": "Vida cotidiana", "en": "Everyday life"},
+  "tema": "enfado",
+  "relacionadas": ["rumiacion", "miedo"],
   "malestar": true
 }
 ```
 
 - `pagina_base`: la última parte de la serie publicada más recientemente. De ella sale todo lo que no es el texto.
 - `anterior` y `siguiente`: las páginas vecinas en la cadena. El script les pone el enlace a la serie nueva.
+- `tema`: el tema del blog, con su `id` de `herramientas/blog/datos.json`. Si se publican juntas dos series de temas distintos, va dentro de cada una, en `series` de `meta.json`.
+- `relacionadas`: dos o tres series del blog, con su `id`.
 - `malestar`: `true` si todas las partes deben llevar el 112 y el 024; `false` si no.
-- Opcional, `indice_despues_de`: una parte de la serie tras la que va la tarjeta en el índice, si no es `anterior`.
+- Opcional, `indice_despues_de`: una parte de la serie tras la que va en el orden del blog, si no es `anterior`.
 - Opcional, `diferencias_aceptadas`: `{"<dirección>": "motivo"}`, si una parte tiene a propósito distinta estructura en inglés.
 
 **`meta.json`**, uno por idioma
@@ -47,7 +52,7 @@ borradores/<serie>/          (no se sube al repo)
 ```json
 {
   "series": [
-    {"nombre": "Nombre completo de la serie", "base": "direccion-de-la-parte-1", "n": 12, "desc": "Texto de la tarjeta del índice"}
+    {"nombre": "Nombre completo de la serie", "base": "direccion-de-la-parte-1", "n": 12, "desc": "Descripción para la página del blog"}
   ],
   "paginas": {
     "direccion-de-la-parte-1": {"titulo": "…", "subtitulo": "…", "descripcion": "hasta 160 caracteres"},
@@ -102,7 +107,8 @@ José Javier
 ## Lo que no hacen
 
 - **Páginas vecinas aparte de `anterior` y `siguiente`:** la frase que remite a la serie nueva desde otros artículos se añade a mano, en ES y EN.
-- **Tarjetas sueltas y redirecciones** de los artículos que la serie sustituye. El script avisa si sigue la tarjeta.
+- **Las frases cotidianas** de cada lectura, para el buscador: el script dice cuáles faltan, y cómo se escriben está en `README-blog.md`.
+- **Redirecciones** de los artículos que la serie sustituye, y quitarlos de `herramientas/blog/datos.json` (`indice-blog.js` avisa si siguen).
 - **Releer el inglés sin el español delante:** el comprobador solo avisa de las palabras dobles («what what»).
 - Que el inglés suene natural y que los teléfonos y recursos estén al día: lo mira una persona.
 

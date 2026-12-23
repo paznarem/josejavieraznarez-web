@@ -3,7 +3,8 @@
 
 Lee los Markdown de borradores/<serie>/es (o /en) y crea una página por parte,
 tomando como base una página de la serie publicada más reciente. Escribe también
-la tarjeta de la serie en el índice y los enlaces de las dos páginas vecinas.
+los enlaces de las dos páginas vecinas y apunta la serie en el archivo de datos
+del blog (herramientas/blog/datos.json).
 
 Uso, desde la raíz del repo:
     python3 herramientas/maquetar-serie.py borradores/<serie> es
@@ -22,10 +23,11 @@ from datos_estructurados import PUESTO, SITIO, articulo as datos_articulo, escri
 
 TXT = {
     'es': dict(serie='Serie', art='Artículo', de='de', SERIE='SERIE', ant='← Anterior', sig='Siguiente →',
-               puesto=PUESTO['es'], tarjeta='◈ Serie · {} artículos', pista='Ver artículos ▾'),
+               puesto=PUESTO['es']),
     'en': dict(serie='Series', art='Article', de='of', SERIE='SERIES', ant='← Previous', sig='Next →',
-               puesto=PUESTO['en'], tarjeta='◈ Series · {} articles', pista='See articles ▾'),
+               puesto=PUESTO['en']),
 }
+DATOS = 'herramientas/blog/datos.json'
 PENDIENTE = '<!-- TODO: update link when EN version exists -->'
 
 
@@ -245,7 +247,7 @@ class Maqueta:
             self.avisos.append(f'{f}: la página base no trae el CSS de {", ".join(sin)}: cópialo de blog-template.html a las páginas nuevas')
         self.salidas[self.ruta(f)] = t
 
-    # ---------- páginas vecinas e índice
+    # ---------- páginas vecinas y archivo de datos
     def vecina(self, f, hacia, destino):
         """Pone en la página vecina el enlace a la serie nueva."""
         r = self.ruta(f)
@@ -262,59 +264,58 @@ class Maqueta:
         que = 'Siguiente' if hacia == 'next' else 'Anterior'
         self.avisos.append(f'{r} no tiene «{que}»: no enlaza con la serie nueva')
 
-    def tarjeta(self, s, ps):
-        items = '\n'.join(f'                                <li><a href="{p}.html">{esc(self.titulo(p))}</a></li>' for p in ps)
-        return f'''                <!-- BEGIN series-card: {esc(s["nombre"])} -->
-                <div class="series-card" tabindex="0">
-                    <div class="series-card-summary">
-                        <div class="series-card-top">
-                            <span class="series-card-label">{self.t["tarjeta"].format(len(ps))}</span>
-                            <span class="series-card-arrow">▾</span>
-                        </div>
-                        <div class="series-card-title">{esc(s["nombre"])}</div>
-                        <div class="series-card-desc">{esc(s["desc"])}</div>
-                        <span class="series-card-hint">{self.t["pista"]}</span>
-                    </div>
-                    <div class="series-card-body">
-                        <div class="series-card-body-inner">
-                            <ol class="series-card-list">
-{items}
-                            </ol>
-                        </div>
-                    </div>
-                </div>
-                <!-- END series-card: {esc(s["nombre"])} -->
-'''
-
-    def indice(self):
-        r = f'{self.s.dir}/index.html'
-        t = leer(r)
+    def datos(self):
+        """Apunta la serie en herramientas/blog/datos.json, de donde salen la página del blog,
+        el buscador y el orden. La página la escribe después indice-blog.js."""
+        d = json.loads(leer(DATOS))
+        series, idioma = d['series'], self.s.idioma
         despues = self.s.conf.get('indice_despues_de', self.s.conf['anterior'])
+        temas = {x['id']: x for x in d['temas']}
         for s, ps in self.s.partes:
-            nueva = self.tarjeta(s, ps)
-            nombre = re.escape(esc(s['nombre']))
-            pat = rf' *<!-- BEGIN series-card: {nombre} -->.*?<!-- END series-card: {nombre} -->\n'
-            if re.search(pat, t, re.S):
-                t = re.sub(pat, lambda _: nueva, t, count=1, flags=re.S)
-            else:
-                marca = f'<li><a href="{despues}.html">'
-                if marca not in t:
-                    raise ErrorDeTexto(f'{r}: no hay ninguna tarjeta de serie con «{despues}». Pon en serie.json '
-                                       '«indice_despues_de» con una parte de la serie detrás de la que va')
-                fin = t.index('\n', t.index('<!-- END series-card', t.index(marca))) + 1
-                t = t[:fin] + '\n' + nueva + t[fin:]
+            tema = s.get('tema') or self.s.conf.get('tema')
+            entrada = next((x for x in series if ps[0] in x['lecturas']), None)
+            if entrada is None:
+                if tema not in temas:
+                    raise ErrorDeTexto(f'serie.json: falta «tema», o no es uno de los del blog: {", ".join(temas)}')
+                sitio = next((i for i, x in enumerate(series) if despues in x['lecturas']), None)
+                if sitio is None:
+                    raise ErrorDeTexto(f'{DATOS}: ninguna serie tiene «{despues}». Pon en serie.json «indice_despues_de» '
+                                       'con una lectura de la serie detrás de la que va')
+                entrada = {'id': s.get('id', s['base']), 'tipo': 'serie', 'tema': tema}
+                series.insert(sitio + 1, entrada)
+            elif tema and tema != entrada['tema']:
+                if tema not in temas:
+                    raise ErrorDeTexto(f'serie.json: «tema» no es uno de los del blog: {", ".join(temas)}')
+                temas[entrada['tema']]['series'].remove(entrada['id'])
+                entrada['tema'] = tema
+            if entrada['id'] not in temas[entrada['tema']]['series']:
+                temas[entrada['tema']]['series'].append(entrada['id'])
+            entrada['tipo'] = 'articulo' if len(ps) == 1 else 'botiquin' if ps[0].startswith('botiquin') else 'serie'
+            entrada[idioma] = {'nombre': s['nombre'], 'descripcion': s['desc']}
+            entrada['lecturas'] = ps
+            rel = self.s.conf.get('relacionadas', entrada.get('relacionadas', []))
+            entrada['relacionadas'] = [x for x in rel if x != entrada['id']]
+            if not entrada['relacionadas']:
+                self.avisos.append(f'{DATOS}: «{entrada["id"]}» no tiene «relacionadas»: pon dos o tres series del mismo tema')
+            # el mismo orden de campos en todas
+            nueva = {k: entrada[k] for k in ('id', 'tipo', 'tema', 'es', 'en', 'lecturas', 'relacionadas') if k in entrada}
+            entrada.clear()
+            entrada.update(nueva)
             despues = ps[-1]
-        for f in self.s.todas:
-            if re.search(rf'<a href="{re.escape(f)}\.html" class="blog-card', t):
-                self.avisos.append(f'{r}: sigue la tarjeta suelta de {f}: quítala')
-        self.salidas[r] = t
+        self.salidas[DATOS] = json.dumps(d, ensure_ascii=False, indent=2) + '\n'
+        frases = json.loads(leer(f'herramientas/blog/frases-{idioma}.json'))
+        faltan = [f for f in self.s.todas if len(frases.get(f, [])) < 10]
+        if faltan:
+            self.avisos.append(f'herramientas/blog/frases-{idioma}.json: escribe entre 10 y 20 frases cotidianas para cada una de estas '
+                               f'{len(faltan)} lecturas (herramientas/README-blog.md): {", ".join(faltan)}')
+        self.avisos.append('la página del blog y el buscador se rehacen con «node herramientas/indice-blog.js», cuando estén las frases')
 
     def todo(self):
         for f in self.s.todas:
             self.construir(f)
         self.vecina(self.s.conf['anterior'], 'next', self.s.todas[0])
         self.vecina(self.s.conf['siguiente'], 'prev', self.s.todas[-1])
-        self.indice()
+        self.datos()
         for r, t in self.salidas.items():
             with open(r, 'w', encoding='utf-8') as fh:
                 fh.write(t)
@@ -330,7 +331,7 @@ def main():
         m.todo()
     except ErrorDeTexto as e:
         sys.exit(f'✗ No se ha escrito nada. {e}')
-    print(f'✓ {len(m.s.todas)} páginas en {m.s.dir}/, el índice y las vecinas')
+    print(f'✓ {len(m.s.todas)} páginas en {m.s.dir}/, las vecinas y herramientas/blog/datos.json')
     for a in m.avisos:
         print('! ' + a)
 

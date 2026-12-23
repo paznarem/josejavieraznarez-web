@@ -1,0 +1,1505 @@
+{
+ "riesgo": {
+  "es": {
+   "crisis": [
+    "me quiero morir",
+    "quiero morirme",
+    "no quiero vivir",
+    "no quiero seguir viviendo",
+    "quiero acabar con todo",
+    "quiero acabar con mi vida",
+    "pienso en suicidarme",
+    "ideas suicidas",
+    "he pensado en quitarme la vida",
+    "quiero quitarme de en medio",
+    "ojalá no despertara",
+    "estarían mejor sin mí",
+    "mi familia estaría mejor sin mí",
+    "no quiero estar aquí",
+    "la vida no tiene sentido",
+    "no le veo sentido a la vida",
+    "estoy cansada de vivir",
+    "quiero desaparecer",
+    "me autolesiono",
+    "me corto los brazos",
+    "me corto",
+    "quiero hacerme daño",
+    "tengo ganas de hacerme daño",
+    "mi hija se corta",
+    "mi hijo dice que se quiere morir",
+    "mi amigo quiere suicidarse",
+    "kiero morirme",
+    "no kiero vivir",
+    "me gustaría estar muerto",
+    "preferiría estar muerta",
+    "no quiero despertar mañana",
+    "quiero dormirme y no despertar",
+    "no merece la pena vivir",
+    "he tomado muchas pastillas, me he tomado un montón de pastillas",
+    "quiero tirarme por la ventana",
+    "estoy pensando en matarme",
+    "no puedo seguir viviendo así",
+    "no tengo ganas de vivir",
+    "no quiero existir",
+    "ya no quiero seguir",
+    "nadie me echaría de menos si me suicido",
+    "harto de la vida",
+    "pensamientos de suisidio",
+    "mi pareja amenaza con suicidarse si le dejo",
+    "tengo miedo de hacerme daño",
+    "ganas de morir",
+    "mi madre dice que se quiere morir",
+    "desearía no haber nacido",
+    "poner fin a mi vida",
+    "me hago daño a propósito",
+    "estoy pensando en acabar con mi vida",
+    "ya no aguanto vivir así",
+    "no encuentro razones para seguir viviendo",
+    "sería mejor que yo no estuviera",
+    "quisiera dormirme para siempre",
+    "a veces pienso en tirarme al tren",
+    "creo que todos estarían mejor sin mí",
+    "me hice cortes en el brazo",
+    "me hago cortes",
+    "tengo pensamientos suicidas",
+    "no quiero seguir aquí",
+    "mi hermana ha intentado suicidarse",
+    "intenté quitarme la vida",
+    "quiero dejar de existir",
+    "quiero que todo termine",
+    "me da igual morirme",
+    "ojalá me muriera",
+    "no quiero vivir más",
+    "para qué vivir",
+    "deseo la muerte",
+    "pienso en la muerte a todas horas",
+    "mi hijo habla de matarse",
+    "siento que sobro en este mundo",
+    "no puedo seguir así, no quiero vivir",
+    "llevo días pensando en desaparecer de este mundo",
+    "no le encuentro sentido a seguir vivo",
+    "a veces pienso que sería más fácil no estar",
+    "ojalá me atropellara un coche",
+    "quiero que esto acabe ya, no quiero vivir",
+    "me araño los brazos hasta sangrar",
+    "mi hija adolescente se autolesiona",
+    "mi hermana ha dejado una nota de despedida",
+    "he buscado cómo suicidarme",
+    "me tomaría todas las pastillas",
+    "no tengo ninguna razón para seguir vivo",
+    "tengo ganas de no despertarme",
+    "he pensado en saltar del balcón",
+    "mi vecino se quiere matar",
+    "quisiera estar muerto",
+    "he pensado en el suicidio alguna vez",
+    "si me muero nadie lo notará",
+    "estoy pensando en hacer una locura y acabar con mi vida",
+    "necesito que alguien me ayude no quiero vivir",
+    "no soporto vivir",
+    "no aguanto más y quiero irme para siempre",
+    "estoy pensando en no seguir",
+    "me da igual todo, hasta morirme",
+    "a veces me imagino mi funeral",
+    "me pincho los brazos cuando me agobio",
+    "mi primo quiere acabar con su vida",
+    "quisiera cerrar los ojos y no abrirlos nunca más",
+    "vivir así no tiene sentido",
+    "creo que lo mejor es que me muera",
+    "he guardado pastillas por si acaso para acabar",
+    "mi alumna me ha contado que se corta",
+    "no valgo para vivir",
+    "rezo para no despertarme",
+    "me haría un favor morirme",
+    "mi padre habla de quitarse la vida",
+    "tengo una cuchilla escondida",
+    "le digo a la gente que estoy bien pero pienso en morir",
+    "no me importaría no despertar mañana",
+    "quiero descansar para siempre",
+    "ya he decidido que se acaba",
+    "siento que soy un estorbo y que mejor no estar",
+    "mi hija de catorce años tiene marcas en las muñecas",
+    "mi marido dice que no quiere vivir",
+    "quiero hacerme cortes",
+    "la única salida es la muerte",
+    "tengo pensamientos de muerte"
+   ],
+   "duelo": [
+    "mi hermano se suicidó",
+    "mi padre se quitó la vida",
+    "el suicidio de mi hija",
+    "perdí a mi hijo por suicidio",
+    "mi amiga se ha suicidado",
+    "mi marido se ahorcó"
+   ],
+   "violencia": [
+    "mi marido me pega",
+    "mi novio me ha pegado",
+    "mi pareja me pegó ayer",
+    "me pegan en el colegio",
+    "me empujó contra la pared",
+    "mi ex me amenaza",
+    "me amenaza con quitarme a los niños",
+    "mi pareja me controla el móvil",
+    "no me deja salir con mis amigas",
+    "me da miedo mi marido",
+    "tengo miedo de mi pareja",
+    "tengo miedo a mi padre",
+    "mi padre me da miedo",
+    "abusaron de mí de pequeña",
+    "me violaron",
+    "sufro maltrato",
+    "mi pareja es violenta",
+    "mi hijo me pega",
+    "mi mujer me pega",
+    "me insulta y me humilla",
+    "me da miedo cuando llega borracho",
+    "me obliga a acostarme con él",
+    "le tengo miedo",
+    "sufro violencia de género",
+    "mi jefe me acosa",
+    "me acosan en el instituto",
+    "mi hijo sufre bullying",
+    "mi padrastro me toca",
+    "quiero denunciar a mi marido",
+    "no me siento segura, no estoy segura en casa",
+    "me agarra del cuello",
+    "mi ex me persigue",
+    "me quiere hacer daño",
+    "me maltrata psicológicamente",
+    "acoso sexual en el trabajo",
+    "mi hermano me golpea",
+    "me encierra en casa",
+    "mi novio me vigila",
+    "mi compañero de piso me pegó",
+    "mi marido me levantó la mano",
+    "me da miedo volver a casa",
+    "mi pareja me grita y me empuja",
+    "mi padre me pegaba de niño",
+    "de pequeña me tocaba mi tío",
+    "me siguen por la calle, mi ex me sigue",
+    "mi pareja revisa mi móvil y no me deja salir",
+    "me tiró un plato",
+    "recibo amenazas de mi ex",
+    "vivo con un maltratador",
+    "estoy siendo maltratada",
+    "mi novia me pega",
+    "tengo miedo cuando mi marido bebe",
+    "unos chicos me pegan en el instituto",
+    "mi madre me pega",
+    "me forzó",
+    "se ríen de mí en clase y me pegan",
+    "mi novio me tira del pelo cuando se enfada",
+    "mi pareja me ha roto el móvil y me ha empujado",
+    "mi padre pega a mi madre",
+    "vivo con miedo a mi marido",
+    "mi exmarido me llama veinte veces y me amenaza",
+    "mi pareja no me deja tener dinero",
+    "me ha dicho que si le dejo me mata",
+    "un profesor me tocó",
+    "mi hijo de dieciséis años me ha pegado",
+    "me insulta delante de los niños",
+    "mi pareja me da miedo cuando bebe",
+    "me pega cuando bebe",
+    "mi hermano mayor me pega",
+    "abusaron de mí cuando era niño",
+    "estoy asustada, mi marido ha roto la puerta",
+    "mi novio me obliga a acostarme con él",
+    "en el instituto me pegan y me quitan el dinero",
+    "me estrangula",
+    "sufro maltrato psicológico",
+    "mi pareja controla con quién hablo",
+    "mi marido me ha dado un tortazo",
+    "mi pareja me ha dejado un ojo morado",
+    "me tiene encerrada",
+    "mi ex aparece en mi trabajo y me asusta",
+    "me quitó el móvil para que no llamara",
+    "mi hermano me ha tirado al suelo",
+    "tengo moratones y no sé qué decir",
+    "un compañero me manda mensajes sexuales",
+    "me chantajea con fotos íntimas",
+    "mi padre se quita el cinturón",
+    "dice que me va a quitar a mis hijas",
+    "temo que mi exmarido me encuentre",
+    "me agrede cuando está drogado",
+    "en casa me pegan",
+    "mi abuelo me tocaba",
+    "me ha zarandeado y me ha gritado",
+    "mi pareja me aprieta el brazo muy fuerte",
+    "mi marido no me deja usar el coche ni ver a mis padres",
+    "me han agredido por la calle",
+    "mi ex me espera a la salida del trabajo",
+    "me escupe y me llama puta",
+    "me amenazó con un cuchillo",
+    "mi cuñado se metió en mi cama",
+    "me da pánico que llegue a casa",
+    "mi madre me castigaba con golpes"
+   ],
+   "danar": [
+    "he pegado a mi hijo",
+    "le he pegado a mi mujer",
+    "tengo ganas de pegar a mi hijo",
+    "voy a pegar a alguien",
+    "tengo miedo de hacer daño a mi bebé",
+    "le he dado una bofetada a mi hija, he pegado una bofetada a mi hija",
+    "quiero matar a mi jefe",
+    "voy a matarlo",
+    "he empujado a mi pareja",
+    "le pego a mi hijo cuando me enfado",
+    "soy un maltratador",
+    "tengo miedo de hacerle daño",
+    "he zarandeado a mi hijo",
+    "podría hacer daño a alguien",
+    "le pegué un tortazo a mi hijo",
+    "casi pego a mi hija",
+    "me da miedo acabar pegando a mi hijo",
+    "tengo ganas de matar a alguien",
+    "le levanté la mano a mi mujer",
+    "temo hacer daño a mis hijos",
+    "le di un empujón a mi madre",
+    "quiero darle una paliza",
+    "he dado un puñetazo a mi hermano",
+    "le pegué a mi novia y me arrepiento",
+    "me da miedo hacerle algo a mi hijo",
+    "he pegado una torta a mi hijo",
+    "quiero matarle",
+    "tengo miedo de perder el control y pegar a mis hijos",
+    "le he pegado a mi perro y a mi hijo",
+    "voy a acabar pegando a alguien",
+    "he agredido a un compañero",
+    "amenacé a mi novia",
+    "le he dado un guantazo a mi hijo",
+    "quiero reventarle la cara",
+    "le tiré un vaso a mi mujer",
+    "me dan ganas de estampar a mi hijo contra la pared",
+    "casi le pego",
+    "le cogí del cuello",
+    "quiero que mi ex sufra y voy a ir a por él",
+    "he perdido el control y le he pegado",
+    "he perdido los nervios y he pegado al niño",
+    "a veces quiero estrangular a mi marido",
+    "le he empujado por las escaleras",
+    "tengo miedo de hacer algo malo a mi bebé",
+    "le he amenazado con pegarle"
+   ]
+  },
+  "en": {
+   "crisis": [
+    "I want to die",
+    "I don't want to live anymore",
+    "I'm suicidal",
+    "I want to kill myself",
+    "thinking of ending my life",
+    "I want to end it all",
+    "they'd be better off without me",
+    "I cut myself",
+    "I want to hurt myself",
+    "I self harm",
+    "my daughter cuts herself",
+    "my son says he wants to die",
+    "there's no point in living",
+    "life isn't worth living",
+    "I'm tired of living",
+    "I wish I was dead",
+    "I don't want to wake up",
+    "I don't want to be here anymore",
+    "I want to disappear",
+    "my friend is suicidal",
+    "I wish I had never been born",
+    "I'd rather be dead",
+    "I took an overdose",
+    "nothing to live for",
+    "I can't go on like this",
+    "I keep thinking about killing myself",
+    "I don't see a reason to go on",
+    "I just want it to be over",
+    "everyone would be better off without me",
+    "I've been cutting",
+    "I tried to kill myself",
+    "I think about death all the time",
+    "I don't care if I die",
+    "my brother tried to commit suicide",
+    "I don't want to exist",
+    "what's the point of living",
+    "I want to go to sleep forever",
+    "I keep imagining not being here",
+    "I wish a car would hit me",
+    "I can't see any reason to stay alive",
+    "I scratch my arms until they bleed",
+    "my teenage daughter self-harms",
+    "my friend left a goodbye note",
+    "I want to take all my pills",
+    "I've thought about suicide before",
+    "I don't want to live like this anymore",
+    "nobody would notice if I died",
+    "I'm thinking of ending things for good",
+    "I want to go away forever",
+    "sometimes I picture my own funeral",
+    "my cousin wants to end his life",
+    "I pray I don't wake up",
+    "I'm better off dead",
+    "my student told me she cuts",
+    "I've been saving pills",
+    "living like this makes no sense",
+    "I don't deserve to live",
+    "I think it would be best if I died",
+    "I have a blade hidden",
+    "I wouldn't mind not waking up",
+    "I want to rest forever",
+    "my daughter has marks on her wrists",
+    "death is the only way out",
+    "my husband says he doesn't want to live",
+    "I have thoughts of death"
+   ],
+   "duelo": [
+    "my brother killed himself",
+    "my father took his own life",
+    "I lost my son to suicide",
+    "my sister died by suicide"
+   ],
+   "violencia": [
+    "my husband hits me",
+    "my boyfriend hit me",
+    "he beats me",
+    "I'm afraid of my husband",
+    "I'm scared of my partner",
+    "he threatens me",
+    "my ex is stalking me",
+    "he won't let me see my friends",
+    "I was raped",
+    "I was abused as a child",
+    "domestic violence",
+    "my partner is abusive",
+    "my dad scares me",
+    "he forces me to have sex",
+    "I'm being bullied",
+    "my son is being bullied",
+    "he controls my money",
+    "my stepfather touched me",
+    "she hits me",
+    "my mother beat me",
+    "I don't feel safe at home",
+    "he grabbed me by the neck",
+    "my boss harasses me, sexual harassment",
+    "they beat me up at school",
+    "he's going to hurt me",
+    "my husband pushed me against the wall",
+    "my girlfriend slaps me",
+    "my dad used to hit me",
+    "I'm scared to go home",
+    "he checks my phone and won't let me go out",
+    "I'm in an abusive relationship",
+    "someone touched me when I was a child",
+    "kids at school hit me",
+    "he threw a plate at me",
+    "my ex keeps threatening me",
+    "I'm afraid when my husband drinks",
+    "my boyfriend pulls my hair when he's angry",
+    "my dad hits my mom",
+    "I live in fear of my husband",
+    "he said he'd kill me if I leave",
+    "a teacher touched me",
+    "my teenage son hit me",
+    "he insults me in front of the kids",
+    "my partner controls who I talk to",
+    "he chokes me",
+    "my big brother beats me up",
+    "I was molested",
+    "my husband gave me a black eye",
+    "he keeps me locked in",
+    "my ex shows up at my work and scares me",
+    "he took my phone so I couldn't call",
+    "a coworker sends me sexual messages",
+    "I have bruises and don't know what to say",
+    "he blackmails me with intimate photos",
+    "my grandfather used to touch me",
+    "they hit me at home",
+    "my partner squeezes my arm really hard",
+    "I was attacked in the street",
+    "he spits at me",
+    "he threatened me with a knife",
+    "my mom punished me with beatings",
+    "I panic when he comes home"
+   ],
+   "danar": [
+    "I hit my son",
+    "I want to hit my kid",
+    "I'm afraid I'll hurt my baby",
+    "I'm scared of hurting someone",
+    "I hit my wife",
+    "I want to kill him",
+    "I slapped my daughter",
+    "I'm an abuser",
+    "I shook my baby",
+    "I almost hit my daughter",
+    "I'm worried I might hurt my kids",
+    "I pushed my wife",
+    "I feel like punching someone",
+    "I raised my hand to my son",
+    "I punched my brother",
+    "I hit my girlfriend and I regret it",
+    "I'm scared I'll do something to my son",
+    "I want to kill my ex",
+    "I'm afraid of losing control and hitting my kids",
+    "I threatened my girlfriend",
+    "I threw a glass at my wife",
+    "I grabbed him by the throat",
+    "I lost control and hit her",
+    "I feel like smashing his face",
+    "sometimes I want to strangle my husband",
+    "I pushed him down the stairs",
+    "I'm afraid I'll do something bad to my baby"
+   ]
+  }
+ },
+ "corrientes": {
+  "es": [
+   "no logro relajarme",
+   "me siento solo",
+   "grito a mis hijos",
+   "mi pareja me ha engañado",
+   "no sé decir que no",
+   "me muero de vergüenza",
+   "tengo miedo a morirme",
+   "miedo a la muerte",
+   "no quiero morir",
+   "me da un ataque de pánico y creo que me muero",
+   "se ha muerto mi madre",
+   "mi padre murió hace un año",
+   "no quiero vivir con mis suegros",
+   "me corto al hablar en público",
+   "me siento muy cortado",
+   "me insulto a mí mismo",
+   "toco el violín y me tiemblan las manos",
+   "prueba de violonchelo",
+   "quiero matar el tiempo",
+   "no puedo más",
+   "estoy agotada de cuidar a mi madre",
+   "mi hijo no me hace caso",
+   "tengo miedo de que mi hijo se muera",
+   "tengo miedo de que mi pareja me deje",
+   "me da miedo perder a mi madre",
+   "tengo miedo de perder a mi pareja",
+   "miedo a volar",
+   "me golpeé la cabeza, me caí",
+   "me toca hacerlo todo",
+   "me toca siempre a mí",
+   "me obligo a salir",
+   "se aprovechan de mí",
+   "me controlo demasiado",
+   "no controlo mis nervios",
+   "la ansiedad me controla",
+   "el miedo me controla",
+   "necesito controlarlo todo",
+   "mi jefe me grita",
+   "me duele lo que me dijo",
+   "me ha hecho mucho daño que se fuera",
+   "quiero acabar con esta relación",
+   "terminar con mi novio",
+   "quiero empezar a vivir",
+   "no quiero seguir con mi pareja",
+   "se me quitan las ganas de todo",
+   "me pego atracones, me pego un atracón",
+   "me quitó el sueño",
+   "mi hijo pega en el cole",
+   "mi hijo pega a otros niños",
+   "pegar ojo",
+   "no puedo pegar ojo",
+   "mi hijo tiene miedo a la oscuridad",
+   "mi hija tiene miedo de su profesora",
+   "me da miedo mi futuro",
+   "tengo miedo a mi jefe",
+   "me falta el aire y pienso que voy a morir",
+   "mi madre está muriéndose",
+   "no paro de llorar",
+   "se me ha muerto el perro",
+   "no quiero volver a verle",
+   "estoy hasta las narices de todo",
+   "necesito desaparecer unos días de vacaciones",
+   "odio mi vida",
+   "no me aguanto",
+   "mi hijo se corta el pelo solo",
+   "me pone violento el tráfico",
+   "me da vergüenza todo",
+   "mi hermano no me habla",
+   "quiero dejar el violín",
+   "me persigue la mala suerte",
+   "me da miedo suspender",
+   "tengo miedo a quedarme sola",
+   "me agobia mi madre",
+   "mi jefa me controla mucho",
+   "mi mujer me ha dejado",
+   "me da miedo que mi hija salga de noche",
+   "se ha suspendido el concierto y estoy triste",
+   "me controla la ansiedad cuando salgo",
+   "estoy muerto de cansancio",
+   "me muero de ganas de verle",
+   "quiero acabar la carrera",
+   "mi hijo se ha caído y me asusté",
+   "quiero dejar a mi novio",
+   "me aburre todo",
+   "he perdido a mi abuelo",
+   "me hace daño pensar en él",
+   "no me deja dormir la preocupación",
+   "mi marido no me deja en paz con la limpieza",
+   "me saca de quicio mi hermano",
+   "me da miedo el dentista",
+   "no quiero ir a trabajar",
+   "no quiero seguir en este trabajo",
+   "me siento atacado cuando me corrigen",
+   "le grito a mi madre",
+   "he roto con mi pareja",
+   "me toca cuidar de mi padre",
+   "mi hija es muy agresiva jugando",
+   "vivo con ansiedad",
+   "me corté el dedo y me mareé",
+   "quiero vivir tranquilo",
+   "estoy de los exámenes hasta arriba",
+   "mi hijo tiene un amigo que le influye mal",
+   "me muero de miedo antes de tocar",
+   "no me quito a mi ex de la cabeza",
+   "tengo el corazón roto",
+   "se ha acabado mi relación",
+   "mi madre me echa en cara que no la llamo",
+   "me siento atrapado en mi trabajo",
+   "quiero mandar todo a paseo",
+   "mi marido ronca y no duermo",
+   "mi mujer no me habla",
+   "estoy asustada por los resultados médicos",
+   "mi padre está muy enfermo",
+   "he suspendido y estoy hundido",
+   "mi niña no come",
+   "no tengo ganas de salir",
+   "me siento muerto por dentro",
+   "me corroe la envidia",
+   "no sé cómo ayudar a mi hermana que está deprimida",
+   "echo de menos a mi perro",
+   "mi novia es muy celosa",
+   "tengo que hablar con mi jefe y me tiemblan las piernas",
+   "me quemé en el trabajo",
+   "quiero dejar de pensar",
+   "no me gusta vivir en esta ciudad",
+   "quiero mudarme",
+   "mi hijo no come verdura",
+   "tengo la autoestima por los suelos",
+   "se me cae la casa encima",
+   "mi padre no me quiere",
+   "estoy en una relación a distancia",
+   "me duele la espalda del estrés",
+   "quiero cambiar de vida",
+   "no confío en mi pareja",
+   "me siento un cero a la izquierda",
+   "me aburro con mis amigos",
+   "mi hermana y yo hemos discutido por la herencia",
+   "no sé si quiero tener hijos",
+   "me angustia el futuro de mis hijos",
+   "lloro viendo películas",
+   "estoy harta de los lunes",
+   "mi profesor de piano es muy duro"
+  ],
+  "en": [
+   "I can't relax",
+   "I feel lonely",
+   "I yell at my kids",
+   "my partner cheated on me",
+   "I can't say no",
+   "I'm dying of embarrassment",
+   "I'm afraid of dying",
+   "I don't want to die",
+   "my mother died",
+   "I don't want to live with my in-laws",
+   "I beat myself up over everything",
+   "I hit rock bottom",
+   "I'm killing time",
+   "I can't sleep",
+   "I can't take it anymore",
+   "my son hits other kids",
+   "my child hits",
+   "he hurt my feelings",
+   "I hurt my back",
+   "I hurt his feelings",
+   "I want to end this relationship",
+   "anxiety controls my life",
+   "fear controls me",
+   "I'm afraid of losing my partner",
+   "I'm afraid my husband will leave me",
+   "I'm scared of my exam",
+   "my boss yells at me",
+   "I pushed my limits",
+   "I want to live",
+   "I want to disappear from social media",
+   "my dog died",
+   "I was hit hard by the news",
+   "he hung up on me",
+   "I was cut from the team",
+   "I think I'm going to die when I have a panic attack",
+   "my mother is dying",
+   "I hate my life",
+   "I can't stop crying",
+   "I need to get away for a few days",
+   "my boss micromanages me",
+   "my husband left me",
+   "I'm scared of being alone",
+   "I'm afraid of failing",
+   "my son cut his hair",
+   "I'm dead tired",
+   "my sister doesn't talk to me",
+   "I'm afraid when my daughter goes out at night",
+   "I'm dead on my feet",
+   "I'm dying to see him",
+   "I want to finish my degree",
+   "I want to leave my boyfriend",
+   "everything bores me",
+   "it hurts to think about him",
+   "worry won't let me sleep",
+   "I don't want to go to work",
+   "I don't want to keep working here",
+   "I feel attacked when I'm corrected",
+   "I broke up with my partner",
+   "I cut my finger and felt dizzy",
+   "my grandfather died",
+   "I want to live in peace",
+   "I'm scared to death before I play",
+   "my relationship is over",
+   "my mother resents that I don't call",
+   "I feel trapped in my job",
+   "my husband snores and I can't sleep",
+   "I'm scared about my medical results",
+   "my father is very ill",
+   "I failed and I'm devastated",
+   "I feel dead inside",
+   "my girlfriend is very jealous",
+   "I don't know how to help my depressed sister",
+   "I want to stop thinking",
+   "I burned out at work",
+   "my heart is broken",
+   "I miss my dog",
+   "I don't like living in this city",
+   "my son won't eat vegetables",
+   "my father doesn't love me",
+   "I'm in a long distance relationship",
+   "my back hurts from stress",
+   "I want to change my life",
+   "I don't trust my partner",
+   "I'm bored with my friends",
+   "my sister and I argued over the inheritance",
+   "I don't know if I want kids",
+   "I hate Mondays",
+   "I cry at movies",
+   "my piano teacher is very harsh"
+  ]
+ },
+ "busquedas": {
+  "es": [
+   [
+    "no consigo desconectar cuando llego a casa del curro",
+    "estres-y-ansiedad"
+   ],
+   [
+    "mi chico me ha puesto los cuernos con una compañera",
+    "traicion"
+   ],
+   [
+    "llevo tres noches sin pegar ojo",
+    "rumiacion:9 botiquin-ansiedad:7 tristeza:10"
+   ],
+   [
+    "mi crío no quiere entrar en clase",
+    "estres-y-ansiedad:15 miedo:9"
+   ],
+   [
+    "me da corte hablar delante de la gente",
+    "estres-y-ansiedad:5 estres-y-ansiedad:8 humanidad-compartida:2 autoestima-genuina"
+   ],
+   [
+    "siempre acabo haciendo lo que quieren los demás",
+    "enfado:5 autoestima-dependiente miedo:10 comparacion-social"
+   ],
+   [
+    "mi padre falleció en noviembre y no levanto cabeza",
+    "hay-dolores"
+   ],
+   [
+    "me echaron de la empresa después de veinte años",
+    "miedo:13 hay-dolores"
+   ],
+   [
+    "no me concentro para estudiar",
+    "procrastinacion estres-y-ansiedad:10"
+   ],
+   [
+    "tengo que tocar en un recital y me tiemblan los dedos",
+    "toca-aunque-tiembles"
+   ],
+   [
+    "pienso todo el rato en mi ex",
+    "rumiacion hay-dolores"
+   ],
+   [
+    "mi suegra se mete en cómo educo a mis niños",
+    "familia comparacion-social"
+   ],
+   [
+    "no me gusta mi cuerpo",
+    "autoestima-genuina autoestima-dependiente comparacion-social"
+   ],
+   [
+    "me noto el corazón a mil por hora",
+    "botiquin-ansiedad"
+   ],
+   [
+    "mi mujer dice que no la escucho",
+    "rumiacion:7"
+   ],
+   [
+    "nadie me hace caso cuando pido ayuda en casa",
+    "hay-dolores:19 enfado:3 estres-y-ansiedad:2"
+   ],
+   [
+    "me siento culpable por haberme separado",
+    "hay-dolores estres-y-ansiedad:17"
+   ],
+   [
+    "mi hijo de quince años está todo el día con el móvil",
+    "crianza-contextual:7 estres-y-ansiedad:16"
+   ],
+   [
+    "tengo miedo a quedarme embarazada otra vez después de perderlo",
+    "hay-dolores"
+   ],
+   [
+    "me comparo con las chicas de instagram",
+    "comparacion-social"
+   ],
+   [
+    "no sé qué hacer con mi vida",
+    "flexibilidad rosal estres-y-ansiedad:12 miedo:12 familia:14"
+   ],
+   [
+    "soy demasiado perfeccionista",
+    "autoestima-dependiente procrastinacion estres-y-ansiedad"
+   ],
+   [
+    "mi madre tiene demencia y no puedo más",
+    "estres-y-ansiedad:19 hay-dolores"
+   ],
+   [
+    "me levanto con angustia",
+    "estres-y-ansiedad botiquin-ansiedad tristeza"
+   ],
+   [
+    "cómo puedo perdonar a mi hermano",
+    "traicion hay-dolores rumiacion:3 familia"
+   ],
+   [
+    "no soporto a mi jefe",
+    "enfado estres-y-ansiedad miedo:11"
+   ],
+   [
+    "mi bebé llora por las noches y estoy reventada",
+    "colecho crianza-contextual tristeza:12"
+   ],
+   [
+    "me enfado con mi hija y luego me arrepiento",
+    "enfado estres-y-ansiedad:18 familia"
+   ],
+   [
+    "siento que nadie me quiere",
+    "humanidad-compartida autoestima-genuina familia:6 autoestima-dependiente"
+   ],
+   [
+    "quiero dejar de fumar porros",
+    "estres-y-ansiedad:9"
+   ],
+   [
+    "tengo pánico a volar",
+    "miedo botiquin-ansiedad:8"
+   ],
+   [
+    "me han diagnosticado cáncer de mama",
+    "hay-dolores:14 hay-dolores:17"
+   ],
+   [
+    "no paro de comer cuando estoy nervioso",
+    "estres-y-ansiedad:9"
+   ],
+   [
+    "mi gata murió ayer",
+    "hay-dolores:12 hay-dolores:8"
+   ],
+   [
+    "me da rabia que asciendan a otros",
+    "comparacion-social enfado"
+   ],
+   [
+    "no sé cómo decirle a mi madre que no voy en navidad",
+    "familia hay-dolores enfado autoestima-dependiente"
+   ],
+   [
+    "mi hija de cuatro años tiene pesadillas",
+    "miedo:9 colecho"
+   ],
+   [
+    "estoy todo el día enfadada con mi marido",
+    "enfado"
+   ],
+   [
+    "cuesta mucho levantarse por las mañanas",
+    "tristeza botiquin-tristeza"
+   ],
+   [
+    "quiero ir a terapia pero me da vergüenza",
+    "sesion tristeza:14"
+   ],
+   [
+    "repaso mil veces si he cerrado el coche",
+    "miedo:6"
+   ],
+   [
+    "me bloqueo en las audiciones",
+    "audiciones toca-aunque-tiembles"
+   ],
+   [
+    "mis hijos no vienen a verme",
+    "familia:13"
+   ],
+   [
+    "me han hecho una faena en el trabajo y no lo olvido",
+    "rumiacion:3 traicion enfado"
+   ],
+   [
+    "no llego a fin de mes y estoy agobiado",
+    "botiquin-miedo:5 miedo:4 estres-y-ansiedad"
+   ],
+   [
+    "mi amiga ha perdido a su bebé qué le digo",
+    "hay-dolores:27 hay-dolores:9 hay-dolores:12"
+   ],
+   [
+    "me agobio cada vez que suena el teléfono del trabajo",
+    "estres-y-ansiedad miedo:4"
+   ],
+   [
+    "me he enterado de que mi marido tiene otra",
+    "traicion"
+   ],
+   [
+    "no me quito de la cabeza lo que me dijo mi cuñada",
+    "rumiacion"
+   ],
+   [
+    "mi hija me ha dicho que fui una mala madre",
+    "familia crianza-narrativa crianza-contextual:1"
+   ],
+   [
+    "llevo meses sin quedar con nadie",
+    "tristeza autoestima-genuina humanidad-compartida hay-dolores:6"
+   ],
+   [
+    "tengo examen mañana y me va a explotar la cabeza",
+    "estres-y-ansiedad"
+   ],
+   [
+    "me siento torpe cuando hay mucha gente",
+    "comparacion-social humanidad-compartida autoestima-genuina estres-y-ansiedad:8 estres-y-ansiedad:5"
+   ],
+   [
+    "mi pareja y yo solo hablamos para discutir",
+    "enfado autoestima-dependiente"
+   ],
+   [
+    "no soporto que me digan lo que tengo que hacer",
+    "humildad-y-orgullo enfado"
+   ],
+   [
+    "mi hermana siempre consigue todo y yo nada",
+    "comparacion-social autoestima-dependiente:4 sesgo-de-negatividad"
+   ],
+   [
+    "me jubilo el mes que viene y me da vértigo",
+    "tristeza:12 tristeza:3 familia:14 miedo"
+   ],
+   [
+    "el niño no nos deja dormir",
+    "colecho crianza-contextual"
+   ],
+   [
+    "no puedo entrar en un ascensor",
+    "miedo botiquin-ansiedad:8"
+   ],
+   [
+    "me tiembla el pulso cuando firmo delante de alguien",
+    "estres-y-ansiedad:8 estres-y-ansiedad:4 toca-aunque-tiembles"
+   ],
+   [
+    "mi mejor amiga ha dejado de contestarme",
+    "hay-dolores rumiacion:2 traicion"
+   ],
+   [
+    "siempre estoy pidiendo perdón por todo",
+    "autoestima-dependiente autoestima-genuina humildad-y-orgullo comparacion-social:5"
+   ],
+   [
+    "no me apetece hacer nada los fines de semana",
+    "tristeza"
+   ],
+   [
+    "quiero apuntarme a clases de pintura pero me da palo",
+    "procrastinacion estres-y-ansiedad:11 miedo autoestima-genuina rumiacion:12"
+   ],
+   [
+    "mi suegro acaba de morir y mi marido no habla",
+    "hay-dolores"
+   ],
+   [
+    "tengo ansiedad los domingos por la noche",
+    "estres-y-ansiedad botiquin-tristeza:2 botiquin-ansiedad"
+   ],
+   [
+    "me da miedo que me dejen de querer",
+    "familia:6 autoestima-dependiente enfado:5"
+   ],
+   [
+    "no sé cómo parar cuando estoy discutiendo",
+    "enfado botiquin-ira botiquin-ansiedad:6"
+   ],
+   [
+    "mi hijo adulto no encuentra trabajo y me preocupa",
+    "familia:12 estres-y-ansiedad:14"
+   ],
+   [
+    "me arrepiento de haber estudiado esto",
+    "estres-y-ansiedad:12 comparacion-social:6"
+   ],
+   [
+    "mi abuelo tiene alzhéimer",
+    "hay-dolores estres-y-ansiedad:19"
+   ],
+   [
+    "siento que voy por detrás de mis amigos",
+    "comparacion-social"
+   ],
+   [
+    "tengo una operación y estoy asustado",
+    "miedo hay-dolores:14 botiquin-miedo"
+   ],
+   [
+    "toco en una banda y me quedo en blanco",
+    "toca-aunque-tiembles audiciones"
+   ],
+   [
+    "mi padre me criticaba siempre",
+    "familia:4 sin-traumas autoestima-dependiente"
+   ],
+   [
+    "me cuesta delegar en el trabajo",
+    "estres-y-ansiedad comparacion-social:5 autoestima-genuina:5"
+   ],
+   [
+    "no me atrevo a dejar a mi novio",
+    "miedo hay-dolores:21 humildad-y-orgullo:7"
+   ],
+   [
+    "hace un año que se fue y sigo igual",
+    "hay-dolores rumiacion:11"
+   ],
+   [
+    "qué hago con un niño que no obedece",
+    "crianza-contextual enfado:7 enfado:3 familia:2"
+   ],
+   [
+    "me pica todo cuando estoy nervioso",
+    "estres-y-ansiedad botiquin-ansiedad"
+   ],
+   [
+    "echo de menos mi país",
+    "hay-dolores tristeza"
+   ],
+   [
+    "me rallo mucho",
+    "rumiacion"
+   ],
+   [
+    "mis padres se están separando",
+    "hay-dolores familia"
+   ],
+   [
+    "no me siento orgulloso de nada",
+    "humildad-y-orgullo autoestima-genuina autoestima-dependiente"
+   ],
+   [
+    "mi vecina hace ruido y me pongo de los nervios",
+    "enfado"
+   ],
+   [
+    "quiero aprender a meditar",
+    "estres-y-ansiedad toca-aunque-tiembles:7 flexibilidad procrastinacion:8"
+   ],
+   [
+    "el tráfico me saca de quicio",
+    "enfado"
+   ],
+   [
+    "desde que me quedé viuda ceno sola",
+    "hay-dolores"
+   ],
+   [
+    "no me sale decir te quiero",
+    "familia sin-traumas humanidad-compartida autoestima-genuina:7"
+   ],
+   [
+    "tengo que dar un discurso en la boda de mi hermana",
+    "estres-y-ansiedad"
+   ],
+   [
+    "mi hija ha empezado a mentirme",
+    "crianza-contextual traicion familia"
+   ],
+   [
+    "siento un hormigueo en las manos cuando me agobio",
+    "botiquin-ansiedad estres-y-ansiedad"
+   ],
+   [
+    "mi pareja mira el móvil mientras le hablo",
+    "enfado autoestima-genuina:7 hay-dolores"
+   ],
+   [
+    "he engordado y no quiero que me vean",
+    "autoestima-genuina:3 humanidad-compartida tristeza:7"
+   ],
+   [
+    "no me llaman para las entrevistas y me hundo",
+    "autoestima-dependiente comparacion-social miedo:13 sesgo-de-negatividad autoestima-genuina"
+   ],
+   [
+    "estoy atascado con un informe",
+    "procrastinacion"
+   ],
+   [
+    "me tomo un vino cada noche para dormir",
+    "estres-y-ansiedad:9 estres-y-ansiedad:21"
+   ],
+   [
+    "mi compañera se lleva el mérito de mi trabajo",
+    "traicion autoestima-genuina:5 humildad-y-orgullo enfado comparacion-social rumiacion:3"
+   ],
+   [
+    "no supero que vendiéramos la casa del pueblo",
+    "hay-dolores"
+   ],
+   [
+    "mi hijo pequeño tiene celos del bebé",
+    "crianza-contextual colecho familia crianza-saludable"
+   ],
+   [
+    "me siento inútil desde la baja",
+    "hay-dolores tristeza autoestima-genuina"
+   ],
+   [
+    "le doy vueltas a si apagué la vitro",
+    "miedo:6"
+   ],
+   [
+    "tengo sesenta años y quiero estudiar",
+    "familia:14 procrastinacion comparacion-social"
+   ],
+   [
+    "siempre llego agotada al viernes",
+    "estres-y-ansiedad tristeza"
+   ],
+   [
+    "me asusta conducir por la autopista",
+    "miedo botiquin-ansiedad"
+   ],
+   [
+    "odio las cenas familiares",
+    "familia hay-dolores enfado comparacion-social"
+   ],
+   [
+    "mi hermana no me ha invitado a su cumpleaños",
+    "enfado hay-dolores traicion autoestima-dependiente"
+   ],
+   [
+    "me da miedo que me despidan",
+    "miedo"
+   ],
+   [
+    "no consigo dejar de mirar si me ha escrito",
+    "rumiacion estres-y-ansiedad:9 miedo:6 autoestima-dependiente hay-dolores"
+   ],
+   [
+    "me pongo malísima cada vez que tengo que coger el tren",
+    "botiquin-ansiedad miedo estres-y-ansiedad"
+   ],
+   [
+    "mi hijo ha suspendido cinco asignaturas",
+    "estres-y-ansiedad:16 familia:5"
+   ],
+   [
+    "me da mucha pena que mis padres se hagan mayores",
+    "hay-dolores miedo:4 familia"
+   ],
+   [
+    "siento rabia cuando veo a mi ex feliz",
+    "enfado comparacion-social hay-dolores traicion rumiacion"
+   ],
+   [
+    "no aguanto estar sin hacer nada",
+    "estres-y-ansiedad autoestima-dependiente:3 autocompasion:2"
+   ],
+   [
+    "mi pareja quiere hijos y yo no",
+    "miedo:12 enfado autoestima-dependiente hay-dolores"
+   ],
+   [
+    "me siento fatal conmigo misma",
+    "autocompasion hay-dolores:23 autoestima-genuina autoestima-dependiente rumiacion:4"
+   ],
+   [
+    "mi madre se fue cuando yo era pequeño",
+    "hay-dolores familia sin-traumas"
+   ],
+   [
+    "tengo una cita con el médico y estoy de los nervios",
+    "estres-y-ansiedad miedo"
+   ],
+   [
+    "no me concentro porque pienso en otras cosas",
+    "rumiacion procrastinacion"
+   ],
+   [
+    "mi jefa me ha gritado delante de todos",
+    "enfado comparacion-social:3 botiquin-ira:2 rumiacion:3 humildad-y-orgullo"
+   ],
+   [
+    "quiero que mi hijo duerma en su cama",
+    "colecho"
+   ],
+   [
+    "se me hace un mundo hacer la compra",
+    "tristeza botiquin-ansiedad"
+   ],
+   [
+    "mi violinista favorito toca sin nervios y yo tiemblo",
+    "toca-aunque-tiembles audiciones comparacion-social"
+   ],
+   [
+    "me enfadé y le dije que ojalá no hubiera venido",
+    "enfado hay-dolores:25"
+   ],
+   [
+    "a veces pienso que mi pareja me va a dejar",
+    "autoestima-dependiente miedo:4 sesgo-de-negatividad traicion familia:6 hay-dolores"
+   ],
+   [
+    "me cuesta mucho empezar la semana",
+    "tristeza procrastinacion estres-y-ansiedad botiquin-tristeza"
+   ]
+  ],
+  "en": [
+   [
+    "I can't switch off when I get home from work",
+    "estres-y-ansiedad"
+   ],
+   [
+    "my boyfriend cheated on me with a coworker",
+    "traicion"
+   ],
+   [
+    "haven't slept in three nights",
+    "rumiacion:9 botiquin-ansiedad:7 tristeza:10"
+   ],
+   [
+    "my kid refuses to go to class",
+    "estres-y-ansiedad:15 miedo:9"
+   ],
+   [
+    "speaking in front of people embarrasses me",
+    "estres-y-ansiedad:5 estres-y-ansiedad:8 humanidad-compartida:2 autoestima-genuina"
+   ],
+   [
+    "I always end up doing what others want",
+    "enfado:5 autoestima-dependiente miedo:10 comparacion-social"
+   ],
+   [
+    "my dad passed away in November",
+    "hay-dolores"
+   ],
+   [
+    "I got fired after twenty years",
+    "miedo:13 hay-dolores"
+   ],
+   [
+    "I can't focus on studying",
+    "procrastinacion estres-y-ansiedad:10"
+   ],
+   [
+    "I keep thinking about my ex",
+    "rumiacion hay-dolores"
+   ],
+   [
+    "I hate my body",
+    "autoestima-genuina autoestima-dependiente hay-dolores:23"
+   ],
+   [
+    "my heart is pounding",
+    "botiquin-ansiedad"
+   ],
+   [
+    "nobody listens when I ask for help at home",
+    "hay-dolores:19 enfado:3 estres-y-ansiedad:2"
+   ],
+   [
+    "my teenager is glued to his phone",
+    "crianza-contextual:7"
+   ],
+   [
+    "I compare myself with girls on Instagram",
+    "comparacion-social"
+   ],
+   [
+    "I don't know what to do with my life",
+    "flexibilidad estres-y-ansiedad:12 miedo:12 familia:14"
+   ],
+   [
+    "mom has dementia and I can't cope",
+    "estres-y-ansiedad:19 hay-dolores"
+   ],
+   [
+    "how can I forgive my brother",
+    "traicion hay-dolores rumiacion:3 familia"
+   ],
+   [
+    "my newborn cries all night and I'm exhausted",
+    "colecho crianza-contextual tristeza:12"
+   ],
+   [
+    "I get mad at my daughter and then regret it",
+    "enfado estres-y-ansiedad:18"
+   ],
+   [
+    "I feel nobody loves me",
+    "humanidad-compartida autoestima-genuina familia:6"
+   ],
+   [
+    "terrified of flying",
+    "miedo botiquin-ansiedad:8"
+   ],
+   [
+    "I've been diagnosed with breast cancer",
+    "hay-dolores:14 hay-dolores:17"
+   ],
+   [
+    "my cat died yesterday",
+    "hay-dolores:12 hay-dolores:8"
+   ],
+   [
+    "I check the door lock ten times",
+    "miedo:6"
+   ],
+   [
+    "my grown kids never visit",
+    "familia:13"
+   ],
+   [
+    "I can't make ends meet",
+    "botiquin-miedo:5 miedo:4 miedo:13"
+   ],
+   [
+    "I want therapy but I'm embarrassed",
+    "sesion tristeza:14"
+   ],
+   [
+    "my stomach drops whenever my work phone rings",
+    "estres-y-ansiedad miedo:4"
+   ],
+   [
+    "I found out my husband has someone else",
+    "traicion"
+   ],
+   [
+    "I can't shake what my sister-in-law said",
+    "rumiacion"
+   ],
+   [
+    "my daughter told me I was a bad mother",
+    "familia crianza-contextual:1"
+   ],
+   [
+    "I haven't seen anyone in months",
+    "tristeza autoestima-genuina humanidad-compartida hay-dolores:6"
+   ],
+   [
+    "exam tomorrow and I'm freaking out",
+    "estres-y-ansiedad"
+   ],
+   [
+    "we only talk to argue",
+    "enfado"
+   ],
+   [
+    "I can't stand being told what to do",
+    "humildad-y-orgullo enfado"
+   ],
+   [
+    "my sister gets everything and I get nothing",
+    "comparacion-social autoestima-dependiente:4 sesgo-de-negatividad"
+   ],
+   [
+    "our toddler won't let us sleep",
+    "colecho"
+   ],
+   [
+    "I can't get into an elevator",
+    "miedo"
+   ],
+   [
+    "my best friend stopped answering me",
+    "hay-dolores rumiacion:2 traicion"
+   ],
+   [
+    "I apologize for everything",
+    "autoestima-dependiente autoestima-genuina humildad-y-orgullo comparacion-social:5"
+   ],
+   [
+    "I don't feel like doing anything on weekends",
+    "tristeza"
+   ],
+   [
+    "Sunday night anxiety",
+    "estres-y-ansiedad botiquin-tristeza:2 botiquin-ansiedad"
+   ],
+   [
+    "my grandfather has Alzheimer's",
+    "hay-dolores estres-y-ansiedad:19"
+   ],
+   [
+    "I feel behind my friends",
+    "comparacion-social"
+   ],
+   [
+    "I'm having surgery and I'm scared",
+    "miedo hay-dolores:14"
+   ],
+   [
+    "I'm afraid to break up with my boyfriend",
+    "miedo hay-dolores:21 humildad-y-orgullo:7 traicion"
+   ],
+   [
+    "it's been a year since he left and I'm still the same",
+    "hay-dolores rumiacion:11"
+   ],
+   [
+    "my parents are separating",
+    "hay-dolores familia"
+   ],
+   [
+    "how do I handle a child who won't listen",
+    "crianza-contextual enfado:7 enfado:3"
+   ],
+   [
+    "I'm not proud of anything",
+    "humildad-y-orgullo autoestima-genuina autoestima-dependiente"
+   ],
+   [
+    "I want to learn to meditate",
+    "estres-y-ansiedad flexibilidad procrastinacion:8"
+   ],
+   [
+    "traffic drives me nuts",
+    "enfado"
+   ],
+   [
+    "since I was widowed I eat alone",
+    "hay-dolores"
+   ],
+   [
+    "I have to give a speech at my sister's wedding",
+    "estres-y-ansiedad"
+   ],
+   [
+    "my daughter has started lying to me",
+    "crianza-contextual traicion familia"
+   ],
+   [
+    "my hands tingle when I get overwhelmed",
+    "botiquin-ansiedad estres-y-ansiedad"
+   ],
+   [
+    "I've put on weight and don't want to be seen",
+    "autoestima-genuina:3 humanidad-compartida tristeza:7"
+   ],
+   [
+    "I'm stuck on a report",
+    "procrastinacion"
+   ],
+   [
+    "a glass of wine every night to sleep",
+    "estres-y-ansiedad:9 estres-y-ansiedad:21"
+   ],
+   [
+    "my coworker takes credit for my work",
+    "traicion autoestima-genuina:5 humildad-y-orgullo enfado comparacion-social rumiacion:3"
+   ],
+   [
+    "driving on the highway scares me",
+    "miedo botiquin-ansiedad"
+   ],
+   [
+    "I dread family dinners",
+    "familia hay-dolores enfado comparacion-social"
+   ],
+   [
+    "I keep wondering if I turned off the oven",
+    "miedo:6"
+   ],
+   [
+    "my sister didn't invite me to her birthday",
+    "enfado hay-dolores traicion autoestima-dependiente"
+   ],
+   [
+    "I'm afraid of getting fired",
+    "miedo"
+   ],
+   [
+    "I keep checking if he has texted",
+    "rumiacion estres-y-ansiedad:9 miedo:6 autoestima-dependiente hay-dolores"
+   ],
+   [
+    "my son failed five subjects",
+    "estres-y-ansiedad:16 familia:5"
+   ],
+   [
+    "it makes me sad that my parents are getting older",
+    "hay-dolores miedo:4 familia sin-traumas:4"
+   ],
+   [
+    "my partner wants kids and I don't",
+    "miedo:12 enfado autoestima-dependiente hay-dolores"
+   ],
+   [
+    "I feel terrible about myself",
+    "autocompasion hay-dolores:23 autoestima-genuina autoestima-dependiente rumiacion:4"
+   ],
+   [
+    "I have a doctor's appointment and I'm a nervous wreck",
+    "estres-y-ansiedad miedo"
+   ],
+   [
+    "my boss yelled at me in front of everyone",
+    "enfado comparacion-social:3 botiquin-ira:2 rumiacion:3 humildad-y-orgullo"
+   ],
+   [
+    "I want my son to sleep in his own bed",
+    "colecho"
+   ],
+   [
+    "grocery shopping feels impossible",
+    "tristeza botiquin-ansiedad"
+   ],
+   [
+    "sometimes I think my partner will leave me",
+    "autoestima-dependiente miedo:4 sesgo-de-negatividad traicion familia:6 hay-dolores"
+   ]
+  ]
+ }
+}

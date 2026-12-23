@@ -42,7 +42,7 @@ Se cambia **solo el cuerpo**: lo que hay entre `<article class="article-body">` 
 
 Se conserva todo lo demás: `<head>` (GA con consentimiento, meta, canónica, hreflang, og, ld+json, fuentes), nav, cabecera (categoría, insignia e índice de serie, H1, autor y tiempo de lectura), «Volver al blog», navegación de la serie, barra de compartir, CTA, relacionados, pie, flotantes, aviso de cookies y scripts.
 
-Cambian además, solo si el texto aprobado los cambia: el título (H1, `<title>`, `og:title`, `headline` del ld+json y la tarjeta de `blog/index.html`), la descripción (`meta description`, `og:description`, ld+json y la tarjeta) y el tiempo de lectura. Un título nuevo pide imagen nueva al compartir (Paso 5).
+Cambian además, solo si el texto aprobado los cambia: el título (H1, `<title>`, `og:title`, `headline` del ld+json; la página del blog lo toma de ahí con `node herramientas/indice-blog.js`), la descripción (`meta description`, `og:description`, ld+json y, si es un artículo suelto, su `descripcion` en `herramientas/blog/datos.json`) y el tiempo de lectura. Un título nuevo pide imagen nueva al compartir (Paso 5).
 
 Si el artículo está desfasado respecto a la plantilla (le falta `tema.js`, `comun.css`/`comun.js`, el `footer-colegiado` o el aviso de cookies, o aún lleva el script antiguo del modo oscuro), se toma esa parte de la plantilla. Se avisa en el informe.
 
@@ -66,7 +66,7 @@ Copia `blog-template.html` a `blog/<slug>.html` y rellena:
 - Tiempo de lectura en `article-meta` («N min de lectura», a unas 200 palabras por minuto; el script de la página lo afina). Los artículos no muestran fecha.
 - Relacionados: tres artículos del blog de la misma serie o del mismo tema, con su categoría y título reales.
 - El selector de idioma «EN» del menú, solo si hay versión inglesa (lo añade la traducción).
-- **Tarjeta en `blog/index.html`**, con el formato de las demás (`blog-card` con categoría, título, extracto y «Leer →»), en su categoría. El orden de las tarjetas es el que usa `update-nav.js` para anterior y siguiente.
+- **Página del blog y buscador** (`herramientas/README-blog.md`): se añade a `series` de `herramientas/blog/datos.json`, con su tema, descripción y relacionadas, y a la lista de ese tema; se escriben sus frases cotidianas en `frases-es.json`; y se ejecuta `node herramientas/indice-blog.js`. `blog/index.html` no se edita a mano. El orden de `series` es el que usa `update-nav.js` para anterior y siguiente.
 
 ## Paso 2C — Serie
 
@@ -77,7 +77,7 @@ Lo que tiene que quedar en cada parte (el script lo hace; aquí está para saber
 - `series-index`: el desplegable con todas las partes y la actual marcada (`series-index-current`).
 - Al final, el bloque `article-nav series-transition` (anterior y siguiente).
 - Relacionados: las otras partes de la serie.
-- En los índices ES y EN, una tarjeta de serie (`series-card`) con su lista de partes, en vez de una tarjeta por parte. Se quitan las tarjetas sueltas de los artículos sustituidos.
+- La serie, en `herramientas/blog/datos.json`, con su `tema` (va en `serie.json`). **Faltan las frases cotidianas de cada parte, que se escriben al maquetar** leyendo el texto (`herramientas/README-blog.md`); después, `node herramientas/indice-blog.js`. Se quitan de `datos.json` los artículos sustituidos.
 - **Si sustituye a un artículo publicado,** la parte 1 conserva su URL y las demás son `<esa URL>-2`, `-3`… **Si sustituye a varios,** las URL de los demás pasan a ser páginas de redirección (`meta refresh` y canónica, como las de `psicoeducaciónblog/`) a la parte donde empieza su tema; las redirecciones antiguas que apuntaban a ellas van directas, sin cadenas, y se borra su imagen al compartir (Pablo, 16-12-2026).
 - **Botiquín con tarjetas:** «¿Te está pasando ahora? Abrir las tarjetas» al principio de cada lectura; las tarjetas, juntas en la última página, con una lista de saltos arriba y sin nota final.
 - La nota de los modelos («Este artículo describe cómo trabajo…») va solo al final de la **última** parte, antes de la firma. Si la serie acaba en tarjetas, al final de la última lectura.
@@ -140,7 +140,7 @@ python3 generate_sitemap.py                               # sitemap.xml
 
 ## Paso 6 — Comprobación antes del commit
 
-**Series:** `python3 herramientas/comprobar-serie.py borradores/<serie>`. Tiene que acabar con «Fallos (0)». Cubre casi toda la lista de abajo, también los botones en el móvil. Quedan para mirar a mano: las frases añadidas en otros artículos, las redirecciones y las tarjetas de lo sustituido, el valor antiguo de un título o una URL, y una captura de la parte 1 y de las tarjetas. Lo que el script pone en «No comprobado» va tal cual al informe final.
+**Series:** `python3 herramientas/comprobar-serie.py borradores/<serie>`. Tiene que acabar con «Fallos (0)». Cubre casi toda la lista de abajo, también los botones en el móvil. Quedan para mirar a mano: las frases añadidas en otros artículos, las redirecciones de lo sustituido, el valor antiguo de un título o una URL, y una captura de la parte 1 y de las tarjetas. Lo que el script pone en «No comprobado» va tal cual al informe final.
 
 **Artículos sueltos:** la lista entera.
 
@@ -161,7 +161,7 @@ Estructura
 - [ ] Fuera del cuerpo, la página nueva solo difiere de su base en lo previsto (título, metadatos, cabecera, navegación, CTA, relacionados): compara con `diff` la página y la base. Que no falte la barra de compartir ni ningún script.
 - [ ] **Botones en el móvil**, pulsados de verdad con Playwright (`is_mobile`, `has_touch`, contra `python3 -m http.server`) en una página en español y una en inglés de cada serie: menú (`#hamburger-btn`), lectura inmersiva (`#immersive-toggle`) y apariencia (`#dark-toggle`). Una captura no lo sustituye. Si no se ha podido hacer, se dice en la PR.
 - [ ] Serie: insignia, índice y navegación correctos en **todas** las partes.
-- [ ] Tarjeta en `blog/index.html` (artículo nuevo o título cambiado).
+- [ ] `node herramientas/indice-blog.js --comprobar` y `node herramientas/probar-buscador.js`, sin fallos (artículo nuevo, título o texto cambiado).
 - [ ] Imagen al compartir creada en `og/blog/` y enlazada.
 - [ ] Sitemap actualizado.
 - [ ] Si se ha sustituido un valor (un título, una URL), el antiguo no queda en ningún archivo: `grep -rn "<valor antiguo>" --include=*.html --include=*.xml --include=*.md .`

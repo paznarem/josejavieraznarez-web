@@ -1,0 +1,1098 @@
+{
+  "temas": [
+    {
+      "id": "ansiedad",
+      "es": {
+        "nombre": "Ansiedad y estrés"
+      },
+      "en": {
+        "nombre": "Anxiety and stress"
+      },
+      "series": [
+        "estres-y-ansiedad",
+        "botiquin-ansiedad"
+      ]
+    },
+    {
+      "id": "miedo",
+      "es": {
+        "nombre": "Miedo"
+      },
+      "en": {
+        "nombre": "Fear"
+      },
+      "series": [
+        "miedo",
+        "botiquin-miedo"
+      ]
+    },
+    {
+      "id": "tristeza",
+      "es": {
+        "nombre": "Tristeza y desgana"
+      },
+      "en": {
+        "nombre": "Sadness and listlessness"
+      },
+      "series": [
+        "tristeza",
+        "botiquin-tristeza"
+      ]
+    },
+    {
+      "id": "enfado",
+      "es": {
+        "nombre": "Enfado"
+      },
+      "en": {
+        "nombre": "Anger"
+      },
+      "series": [
+        "enfado",
+        "botiquin-ira"
+      ]
+    },
+    {
+      "id": "vueltas",
+      "es": {
+        "nombre": "Darle vueltas a todo"
+      },
+      "en": {
+        "nombre": "Going over everything"
+      },
+      "series": [
+        "rumiacion",
+        "sesgo-de-negatividad"
+      ]
+    },
+    {
+      "id": "autoestima",
+      "es": {
+        "nombre": "Autoestima y comparación"
+      },
+      "en": {
+        "nombre": "Self-esteem and comparison"
+      },
+      "series": [
+        "autoestima-dependiente",
+        "autoestima-genuina",
+        "comparacion-social",
+        "humildad-y-orgullo",
+        "autocompasion",
+        "humanidad-compartida"
+      ]
+    },
+    {
+      "id": "perdidas",
+      "es": {
+        "nombre": "Pérdidas y duelo"
+      },
+      "en": {
+        "nombre": "Loss and grief"
+      },
+      "series": [
+        "hay-dolores"
+      ]
+    },
+    {
+      "id": "dolor",
+      "es": {
+        "nombre": "Vivir con dolor",
+        "linea": "Lo que duele y no se puede cambiar"
+      },
+      "en": {
+        "nombre": "Living with pain",
+        "linea": "What hurts and can't be changed"
+      },
+      "series": [
+        "aceptamos",
+        "hay-dolores"
+      ]
+    },
+    {
+      "id": "relaciones",
+      "es": {
+        "nombre": "Pareja, familia y confianza"
+      },
+      "en": {
+        "nombre": "Couples, family and trust"
+      },
+      "series": [
+        "traicion",
+        "familia"
+      ]
+    },
+    {
+      "id": "proyecto",
+      "es": {
+        "nombre": "Proyecto de vida"
+      },
+      "en": {
+        "nombre": "Your life project"
+      },
+      "series": [
+        "flexibilidad",
+        "rosal"
+      ]
+    },
+    {
+      "id": "aplazar",
+      "es": {
+        "nombre": "Aplazar lo importante"
+      },
+      "en": {
+        "nombre": "Putting off what matters"
+      },
+      "series": [
+        "procrastinacion"
+      ]
+    },
+    {
+      "id": "crianza",
+      "es": {
+        "nombre": "Crianza"
+      },
+      "en": {
+        "nombre": "Parenting"
+      },
+      "series": [
+        "crianza-contextual",
+        "colecho",
+        "sin-traumas",
+        "crianza-saludable",
+        "acompanar-validar",
+        "crianza-narrativa"
+      ]
+    },
+    {
+      "id": "musica",
+      "es": {
+        "nombre": "Miedo escénico y música"
+      },
+      "en": {
+        "nombre": "Stage fright and music"
+      },
+      "series": [
+        "toca-aunque-tiembles",
+        "audiciones"
+      ]
+    }
+  ],
+  "series": [
+    {
+      "id": "flexibilidad",
+      "tipo": "serie",
+      "tema": "proyecto",
+      "es": {
+        "nombre": "Flexibilidad psicológica",
+        "descripcion": "Una trilogía sobre el patrón que nos impide vivir la vida que queremos: organizar nuestra conducta en torno a evitar el malestar. Tres formas en que ese patrón aparece, y cómo relacionarse con él de otra manera. Desde la terapia de aceptación y compromiso (ACT)."
+      },
+      "en": {
+        "nombre": "Psychological flexibility",
+        "descripcion": "A trilogy on the pattern that keeps us from living the life we want: organizing our behavior around avoiding distress. Three ways this pattern shows up, and how to relate to it differently. From Acceptance and Commitment Therapy (ACT)."
+      },
+      "lecturas": [
+        "flexibilidad-psicologica-1",
+        "flexibilidad-psicologica-2",
+        "flexibilidad-psicologica-3"
+      ],
+      "relacionadas": [
+        "aceptamos",
+        "rosal",
+        "estres-y-ansiedad"
+      ]
+    },
+    {
+      "id": "autocompasion",
+      "tipo": "serie",
+      "tema": "autoestima",
+      "es": {
+        "nombre": "Autocompasión",
+        "descripcion": "Para cuando la ansiedad, la culpa o el vacío pesan en tu día a día: reconocer lo humano que hay en ello, acoger lo que duele y moverte hacia lo que importa. Desde la psicología contextual."
+      },
+      "en": {
+        "nombre": "Self-compassion",
+        "descripcion": "For when anxiety, guilt or emptiness weigh on your everyday life: recognizing what is human in it, welcoming what hurts and moving towards what matters. From contextual psychology."
+      },
+      "lecturas": [
+        "autocompasion-autoestima-genuina",
+        "autocompasion-2",
+        "autocompasion-3"
+      ],
+      "relacionadas": [
+        "humanidad-compartida",
+        "autoestima-genuina",
+        "aceptamos"
+      ]
+    },
+    {
+      "id": "humanidad-compartida",
+      "tipo": "serie",
+      "tema": "autoestima",
+      "es": {
+        "nombre": "No solo me pasa a mí: humanidad compartida",
+        "descripcion": "Para cuando la vergüenza, el miedo a quedar mal o la soledad te hacen pensar que solo te pasa a ti: de dónde viene, qué aprendiste a decirte y qué puedes hacer aunque siga ahí. Desde la psicología contextual."
+      },
+      "en": {
+        "nombre": "It's not just me: common humanity",
+        "descripcion": "For when shame, the fear of looking bad or loneliness make you think it only happens to you: where it comes from, what you learned to tell yourself and what you can do even while it is still there. From contextual psychology."
+      },
+      "lecturas": [
+        "humanidad-compartida",
+        "humanidad-compartida-2",
+        "humanidad-compartida-3"
+      ],
+      "relacionadas": [
+        "autocompasion",
+        "comparacion-social",
+        "autoestima-dependiente"
+      ]
+    },
+    {
+      "id": "aceptamos",
+      "tipo": "serie",
+      "tema": "dolor",
+      "es": {
+        "nombre": "Aceptamos y no nos resignamos",
+        "descripcion": "Para cuando esperas a sentirte mejor para hacer lo que te importa: por qué aceptar no es aguantar ni resignarse, cómo se acepta en situaciones muy distintas y qué puedes probar esta semana."
+      },
+      "en": {
+        "nombre": "We accept, we don't resign ourselves",
+        "descripcion": "For when you wait to feel better before doing what matters to you: why accepting is not putting up with things or resigning yourself, how acceptance looks in very different situations, and what you can try this week."
+      },
+      "lecturas": [
+        "aceptamos-y-no-nos-resignamos",
+        "aceptamos-y-no-nos-resignamos-2",
+        "aceptamos-y-no-nos-resignamos-3"
+      ],
+      "relacionadas": [
+        "hay-dolores",
+        "flexibilidad",
+        "autocompasion"
+      ]
+    },
+    {
+      "id": "sesgo-de-negatividad",
+      "tipo": "serie",
+      "tema": "vueltas",
+      "es": {
+        "nombre": "El sesgo de negatividad y la historia que nos contamos",
+        "descripcion": "Para cuando recuerdas sobre todo lo malo: por qué lo malo se queda pegado y lo bueno resbala, cómo se mantiene la historia que te cuentas y qué puedes hacer esta semana aunque el miedo siga ahí."
+      },
+      "en": {
+        "nombre": "Negativity bias and the story we tell ourselves",
+        "descripcion": "For when you mostly remember the bad: why the bad sticks and the good slides off, how the story you tell yourself keeps going, and what you can do this week even with the fear still there."
+      },
+      "lecturas": [
+        "sesgo-de-negatividad-narrativa-personal",
+        "sesgo-de-negatividad-narrativa-personal-2",
+        "sesgo-de-negatividad-narrativa-personal-3",
+        "sesgo-de-negatividad-narrativa-personal-4"
+      ],
+      "relacionadas": [
+        "rumiacion",
+        "autoestima-genuina",
+        "miedo"
+      ]
+    },
+    {
+      "id": "autoestima-dependiente",
+      "tipo": "serie",
+      "tema": "autoestima",
+      "es": {
+        "nombre": "La autoestima dependiente: cuando vivir se convierte en justificarse",
+        "descripcion": "Para cuando decides pendiente de lo que van a pensar: de dónde viene esa costumbre, cómo se nota en el trabajo, la amistad, la pareja y la crianza, y qué puedes empezar a hacer hoy."
+      },
+      "en": {
+        "nombre": "Contingent self-esteem: when living turns into justifying yourself",
+        "descripcion": "For when your decisions hang on what others will think: where that habit comes from, how it shows at work, in friendship, in your relationship and in parenting, and what you can start doing today."
+      },
+      "lecturas": [
+        "la-autoestima-dependiente-una-conducta-aprendida",
+        "la-autoestima-dependiente-una-conducta-aprendida-2",
+        "la-autoestima-dependiente-una-conducta-aprendida-3",
+        "la-autoestima-dependiente-una-conducta-aprendida-4",
+        "la-autoestima-dependiente-una-conducta-aprendida-5"
+      ],
+      "relacionadas": [
+        "autoestima-genuina",
+        "comparacion-social",
+        "humildad-y-orgullo"
+      ]
+    },
+    {
+      "id": "autoestima-genuina",
+      "tipo": "serie",
+      "tema": "autoestima",
+      "es": {
+        "nombre": "La autoestima genuina: dejar de convertir cada situación en un examen",
+        "descripcion": "Para cuando esperas a sentirte seguro para empezar: cómo hablar aunque dudes, moverte con la vergüenza o el miedo presentes, elegir lo que te importa y tratarte con cuidado cuando te equivocas."
+      },
+      "en": {
+        "nombre": "Genuine self-esteem: no longer turning every situation into a test",
+        "descripcion": "For when you wait to feel confident before you start: how to speak up even when you doubt, move with shame or fear present, choose what matters to you and treat yourself with care when you get it wrong."
+      },
+      "lecturas": [
+        "de-una-autoestima-dependiente-a-una-autoestima-genuina",
+        "de-una-autoestima-dependiente-a-una-autoestima-genuina-2",
+        "de-una-autoestima-dependiente-a-una-autoestima-genuina-3",
+        "de-una-autoestima-dependiente-a-una-autoestima-genuina-4",
+        "de-una-autoestima-dependiente-a-una-autoestima-genuina-5",
+        "de-una-autoestima-dependiente-a-una-autoestima-genuina-6",
+        "de-una-autoestima-dependiente-a-una-autoestima-genuina-7"
+      ],
+      "relacionadas": [
+        "autoestima-dependiente",
+        "autocompasion",
+        "comparacion-social"
+      ]
+    },
+    {
+      "id": "comparacion-social",
+      "tipo": "serie",
+      "tema": "autoestima",
+      "es": {
+        "nombre": "«¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera",
+        "descripcion": "Para cuando lo que vales parece depender de cómo le va a otro: buscar una pega, evitar, borrarte o decidir por el qué dirán, y cómo usar la comparación como brújula y no como jaula."
+      },
+      "en": {
+        "nombre": "\"What will they think of me?\": comparison and social judgment when what people will say becomes a barrier",
+        "descripcion": "For when what you're worth seems to depend on how someone else is doing: looking for a flaw, avoiding, erasing yourself or deciding by what people will say, and how to use comparison as a compass and not as a cage."
+      },
+      "lecturas": [
+        "la-tirania-de-la-comparacion-social",
+        "la-tirania-de-la-comparacion-social-2",
+        "la-tirania-de-la-comparacion-social-3",
+        "la-tirania-de-la-comparacion-social-4",
+        "la-tirania-de-la-comparacion-social-5",
+        "la-tirania-de-la-comparacion-social-6",
+        "la-tirania-de-la-comparacion-social-7"
+      ],
+      "relacionadas": [
+        "autoestima-genuina",
+        "autoestima-dependiente",
+        "humanidad-compartida"
+      ]
+    },
+    {
+      "id": "humildad-y-orgullo",
+      "tipo": "serie",
+      "tema": "autoestima",
+      "es": {
+        "nombre": "Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar",
+        "descripcion": "Para cuando te quitas mérito o no puedes admitir un error: cuándo la humildad te abre y cuándo te borra, cuándo el orgullo te sostiene y cuándo te atrinchera, y cómo poner un límite a quien te deja en evidencia."
+      },
+      "en": {
+        "nombre": "Neither less nor more than anyone: humility, modesty and pride to take your place",
+        "descripcion": "For when you take away your own credit or can't admit a mistake: when humility opens you up and when it erases you, when pride holds you up and when it makes you dig in, and how to set a limit with someone who shows you up."
+      },
+      "lecturas": [
+        "mi-humildad-barrera-autoestima",
+        "mi-humildad-barrera-autoestima-2",
+        "mi-humildad-barrera-autoestima-3",
+        "mi-humildad-barrera-autoestima-4",
+        "mi-humildad-barrera-autoestima-5",
+        "mi-humildad-barrera-autoestima-6",
+        "mi-humildad-barrera-autoestima-7"
+      ],
+      "relacionadas": [
+        "autoestima-genuina",
+        "comparacion-social",
+        "enfado"
+      ]
+    },
+    {
+      "id": "procrastinacion",
+      "tipo": "serie",
+      "tema": "aplazar",
+      "es": {
+        "nombre": "Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello",
+        "descripcion": "Para cuando aplazas justo lo que te importa: qué te alivia al apartarte, las formas que toma, lo que no es falta de voluntad, cómo volver a la tarea con el malestar a cuestas y qué pasa cuando lo aplazado implica a otros."
+      },
+      "en": {
+        "nombre": "Our procrastination, our companion: why you put off what matters to you and how to come back to it",
+        "descripcion": "For when you put off exactly what matters to you: what relief you get from turning away, the forms it takes, what isn't a lack of willpower, how to go back to the task with the distress on your back and what happens when what you put off involves others."
+      },
+      "lecturas": [
+        "nuestra-procrastinacion-nuestra-companera",
+        "nuestra-procrastinacion-nuestra-companera-2",
+        "nuestra-procrastinacion-nuestra-companera-3",
+        "nuestra-procrastinacion-nuestra-companera-4",
+        "nuestra-procrastinacion-nuestra-companera-5",
+        "nuestra-procrastinacion-nuestra-companera-6",
+        "nuestra-procrastinacion-nuestra-companera-7",
+        "nuestra-procrastinacion-nuestra-companera-8"
+      ],
+      "relacionadas": [
+        "autoestima-genuina",
+        "autocompasion",
+        "estres-y-ansiedad"
+      ]
+    },
+    {
+      "id": "tristeza",
+      "tipo": "serie",
+      "tema": "tristeza",
+      "es": {
+        "nombre": "Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida",
+        "descripcion": "Para cuando la tristeza se queda y la vida se va estrechando: cuándo deja de ser una señal, qué hay dentro de «estoy mal», qué hacer con lo que te dices, cómo volver a tener ocasiones antes de que lleguen las ganas y cuándo pedir ayuda."
+      },
+      "en": {
+        "nombre": "Lately everything is hard: sadness, distress, tiredness, listlessness and small steps to take part in your life again",
+        "descripcion": "For when sadness stays and life keeps narrowing: when it stops being a signal, what lies inside \"I feel bad\", what to do with what you tell yourself, how to get chances back before the motivation returns and when to ask for help."
+      },
+      "lecturas": [
+        "la-tristeza-y-la-inactividad",
+        "la-tristeza-y-la-inactividad-2",
+        "la-tristeza-y-la-inactividad-3",
+        "la-tristeza-y-la-inactividad-4",
+        "la-tristeza-y-la-inactividad-5",
+        "la-tristeza-y-la-inactividad-6",
+        "la-tristeza-y-la-inactividad-7",
+        "la-tristeza-y-la-inactividad-8",
+        "la-tristeza-y-la-inactividad-9",
+        "la-tristeza-y-la-inactividad-10",
+        "la-tristeza-y-la-inactividad-11",
+        "la-tristeza-y-la-inactividad-12",
+        "la-tristeza-y-la-inactividad-13",
+        "la-tristeza-y-la-inactividad-14"
+      ],
+      "relacionadas": [
+        "botiquin-tristeza",
+        "rumiacion",
+        "hay-dolores"
+      ]
+    },
+    {
+      "id": "botiquin-tristeza",
+      "tipo": "botiquin",
+      "tema": "tristeza",
+      "es": {
+        "nombre": "Botiquín para una oleada de tristeza: qué hacer cuando la tristeza te desborda",
+        "descripcion": "Para los minutos en que la tristeza sube de golpe: qué hacer en los primeros instantes, mientras dura la oleada y cuando no sale en lágrimas sino en no poder empezar, con una tarjeta de consulta inmediata."
+      },
+      "en": {
+        "nombre": "First-aid kit for a wave of sadness: what to do when sadness overwhelms you",
+        "descripcion": "For the minutes when sadness rises suddenly: what to do in the first moments, while the wave lasts and when it comes out not as tears but as being unable to start, with a quick-reference card."
+      },
+      "lecturas": [
+        "botiquin-oleada-tristeza",
+        "botiquin-oleada-tristeza-2",
+        "botiquin-oleada-tristeza-3",
+        "botiquin-oleada-tristeza-4"
+      ],
+      "relacionadas": [
+        "tristeza",
+        "hay-dolores",
+        "autocompasion"
+      ]
+    },
+    {
+      "id": "estres-y-ansiedad",
+      "tipo": "serie",
+      "tema": "ansiedad",
+      "es": {
+        "nombre": "Estrés y ansiedad: ¿y si el problema no fuera sentirlos?",
+        "descripcion": "Estrés y ansiedad: qué hacer cuando te desbordan, te bloquean o no te dejan dormir. El pulso que se acelera, el nudo en el estómago, la cabeza que no para, comprobar, aplazar o no poder parar son respuestas tuyas, aprendidas en tu historia y en tus circunstancias, que unas veces te ayudan y otras te torpedean. Veinte partes en seis bloques y un epílogo."
+      },
+      "en": {
+        "nombre": "Stress and anxiety: what if the problem were not feeling them?",
+        "descripcion": "Stress and anxiety: what to do when they overwhelm you, block you or won't let you sleep. The racing pulse, the knot in your stomach, the mind that won't stop, checking, putting things off or being unable to stop are responses of yours, learned in your history and your circumstances, that sometimes help you and sometimes torpedo you. Twenty parts in six blocks and an epilogue."
+      },
+      "lecturas": [
+        "cuando-el-estres-se-convierte-en-barrera",
+        "cuando-el-estres-se-convierte-en-barrera-2",
+        "cuando-el-estres-se-convierte-en-barrera-3",
+        "cuando-el-estres-se-convierte-en-barrera-4",
+        "cuando-el-estres-se-convierte-en-barrera-5",
+        "cuando-el-estres-se-convierte-en-barrera-6",
+        "cuando-el-estres-se-convierte-en-barrera-7",
+        "cuando-el-estres-se-convierte-en-barrera-8",
+        "cuando-el-estres-se-convierte-en-barrera-9",
+        "cuando-el-estres-se-convierte-en-barrera-10",
+        "cuando-el-estres-se-convierte-en-barrera-11",
+        "cuando-el-estres-se-convierte-en-barrera-12",
+        "cuando-el-estres-se-convierte-en-barrera-13",
+        "cuando-el-estres-se-convierte-en-barrera-14",
+        "cuando-el-estres-se-convierte-en-barrera-15",
+        "cuando-el-estres-se-convierte-en-barrera-16",
+        "cuando-el-estres-se-convierte-en-barrera-17",
+        "cuando-el-estres-se-convierte-en-barrera-18",
+        "cuando-el-estres-se-convierte-en-barrera-19",
+        "cuando-el-estres-se-convierte-en-barrera-20",
+        "cuando-el-estres-se-convierte-en-barrera-21"
+      ],
+      "relacionadas": [
+        "botiquin-ansiedad",
+        "miedo",
+        "rumiacion"
+      ]
+    },
+    {
+      "id": "botiquin-ansiedad",
+      "tipo": "botiquin",
+      "tema": "ansiedad",
+      "es": {
+        "nombre": "Botiquín para una crisis de ansiedad: qué hacer en un ataque de ansiedad cuando no consigues pararlo",
+        "descripcion": "Hay crisis que empiezan sin aviso: en la cola del súper, en clase, en el coche, a las cuatro de la mañana. Este botiquín acompaña ese momento. Aquí la propuesta es otra: hacer lo que te protege con la crisis puesta, aunque sigas temblando."
+      },
+      "en": {
+        "nombre": "First-aid kit for an anxiety crisis: what to do in an anxiety attack when you can't make it stop",
+        "descripcion": "Some attacks start without warning: in the supermarket queue, in class, in the car, at four in the morning. This first-aid kit accompanies that moment. Here the proposal is a different one: do what protects you with the attack on board, even if you keep shaking."
+      },
+      "lecturas": [
+        "botiquin-crisis-de-ansiedad",
+        "botiquin-crisis-de-ansiedad-2",
+        "botiquin-crisis-de-ansiedad-3",
+        "botiquin-crisis-de-ansiedad-4",
+        "botiquin-crisis-de-ansiedad-5",
+        "botiquin-crisis-de-ansiedad-6",
+        "botiquin-crisis-de-ansiedad-7",
+        "botiquin-crisis-de-ansiedad-8",
+        "botiquin-crisis-de-ansiedad-9"
+      ],
+      "relacionadas": [
+        "estres-y-ansiedad",
+        "miedo",
+        "botiquin-miedo"
+      ]
+    },
+    {
+      "id": "miedo",
+      "tipo": "serie",
+      "tema": "miedo",
+      "es": {
+        "nombre": "Tengo miedo y no sé qué hacer con él: cómo reconocer lo que temes, entender qué haces cuando aparece y volver a elegir",
+        "descripcion": "Debajo de muchas dificultades —la ansiedad, la tristeza, lo que cuesta pedir, decidir o acercarse a alguien— suele haber miedo. Estas lecturas no enseñan a quitárselo de encima: enseñan a cuidarte mientras está, y a vivir con él la vida que quieres vivir."
+      },
+      "en": {
+        "nombre": "I'm afraid and I don't know what to do about it: how to recognize what you fear, understand what you do when it appears and choose again",
+        "descripcion": "Underneath many difficulties —anxiety, sadness, how hard it is to ask for things, to decide, or to get close to someone— there is often fear. These readings do not teach you to get rid of it: they teach you to take care of yourself while it is there, and to live the life you want to live alongside it."
+      },
+      "lecturas": [
+        "tengo-miedo-y-no-se-que-hacer-con-el",
+        "tengo-miedo-y-no-se-que-hacer-con-el-2",
+        "tengo-miedo-y-no-se-que-hacer-con-el-3",
+        "tengo-miedo-y-no-se-que-hacer-con-el-4",
+        "tengo-miedo-y-no-se-que-hacer-con-el-5",
+        "tengo-miedo-y-no-se-que-hacer-con-el-6",
+        "tengo-miedo-y-no-se-que-hacer-con-el-7",
+        "tengo-miedo-y-no-se-que-hacer-con-el-8",
+        "tengo-miedo-y-no-se-que-hacer-con-el-9",
+        "tengo-miedo-y-no-se-que-hacer-con-el-10",
+        "tengo-miedo-y-no-se-que-hacer-con-el-11",
+        "tengo-miedo-y-no-se-que-hacer-con-el-12",
+        "tengo-miedo-y-no-se-que-hacer-con-el-13",
+        "tengo-miedo-y-no-se-que-hacer-con-el-14",
+        "tengo-miedo-y-no-se-que-hacer-con-el-15"
+      ],
+      "relacionadas": [
+        "botiquin-miedo",
+        "estres-y-ansiedad",
+        "rumiacion"
+      ]
+    },
+    {
+      "id": "botiquin-miedo",
+      "tipo": "botiquin",
+      "tema": "miedo",
+      "es": {
+        "nombre": "Botiquín para cuando aparece el miedo: qué necesito ahora, en el momento y en los días de después",
+        "descripcion": "El miedo aparece en momentos concretos, y en esos momentos no hay tiempo para leer mucho. Este botiquín está hecho para consultarlo cuando hace falta, no para leerlo entero de una vez: seis lecturas y una página con dos tarjetas."
+      },
+      "en": {
+        "nombre": "First-aid kit for when fear appears: what I need now, in the moment and in the days after",
+        "descripcion": "Fear appears at specific moments, and at those moments there is no time to read much. This first-aid kit is made to be consulted when needed, not to be read through all at once: six readings and a page with two cards."
+      },
+      "lecturas": [
+        "botiquin-cuando-aparece-el-miedo",
+        "botiquin-cuando-aparece-el-miedo-2",
+        "botiquin-cuando-aparece-el-miedo-3",
+        "botiquin-cuando-aparece-el-miedo-4",
+        "botiquin-cuando-aparece-el-miedo-5",
+        "botiquin-cuando-aparece-el-miedo-6",
+        "botiquin-cuando-aparece-el-miedo-7"
+      ],
+      "relacionadas": [
+        "miedo",
+        "botiquin-ansiedad",
+        "estres-y-ansiedad"
+      ]
+    },
+    {
+      "id": "rumiacion",
+      "tipo": "serie",
+      "tema": "vueltas",
+      "es": {
+        "nombre": "No puedo dejar de darle vueltas a todo: qué hacer cuando rumiar no te deja vivir",
+        "descripcion": "Estas lecturas no van de pensar menos ni de convencerte de nada. Van de notar qué haces cuando das vueltas, de comprender por qué cuesta tanto parar y de aprender a responder de otra manera mientras el pensamiento sigue ahí."
+      },
+      "en": {
+        "nombre": "I can't stop going over everything: what to do when rumination won't let you live",
+        "descripcion": "These readings are not about thinking less or convincing yourself of anything. They are about noticing what you do when you go round in circles, understanding why it is so hard to stop and learning to respond differently while the thought is still there."
+      },
+      "lecturas": [
+        "no-puedo-dejar-de-darle-vueltas",
+        "no-puedo-dejar-de-darle-vueltas-2",
+        "no-puedo-dejar-de-darle-vueltas-3",
+        "no-puedo-dejar-de-darle-vueltas-4",
+        "no-puedo-dejar-de-darle-vueltas-5",
+        "no-puedo-dejar-de-darle-vueltas-6",
+        "no-puedo-dejar-de-darle-vueltas-7",
+        "no-puedo-dejar-de-darle-vueltas-8",
+        "no-puedo-dejar-de-darle-vueltas-9",
+        "no-puedo-dejar-de-darle-vueltas-10",
+        "no-puedo-dejar-de-darle-vueltas-11",
+        "no-puedo-dejar-de-darle-vueltas-12"
+      ],
+      "relacionadas": [
+        "miedo",
+        "hay-dolores",
+        "estres-y-ansiedad"
+      ]
+    },
+    {
+      "id": "enfado",
+      "tipo": "serie",
+      "tema": "enfado",
+      "es": {
+        "nombre": "Cuando me enfado: cómo defender lo que te importa sin hacer daño",
+        "descripcion": "Esta serie no pretende enseñarte a vivir sin enfadarte. Pretende ayudarte a reconocer qué ocurre, qué has aprendido a hacer en esas circunstancias y qué otras respuestas puedes aprender."
+      },
+      "en": {
+        "nombre": "When I get angry: how to stand up for what matters to you without doing harm",
+        "descripcion": "This series isn't trying to teach you to live without getting angry. It's meant to help you recognize what happens, what you've learned to do in those circumstances and what other responses you can learn."
+      },
+      "lecturas": [
+        "cuando-me-enfado",
+        "cuando-me-enfado-2",
+        "cuando-me-enfado-3",
+        "cuando-me-enfado-4",
+        "cuando-me-enfado-5",
+        "cuando-me-enfado-6",
+        "cuando-me-enfado-7",
+        "cuando-me-enfado-8",
+        "cuando-me-enfado-9",
+        "cuando-me-enfado-10",
+        "cuando-me-enfado-11",
+        "cuando-me-enfado-12"
+      ],
+      "relacionadas": [
+        "botiquin-ira",
+        "rumiacion",
+        "humildad-y-orgullo"
+      ]
+    },
+    {
+      "id": "botiquin-ira",
+      "tipo": "botiquin",
+      "tema": "enfado",
+      "es": {
+        "nombre": "Botiquín de la ira: qué hacer cuando noto que voy a estallar o cuando alguien me intimida con su enfado",
+        "descripcion": "Este botiquín acompaña a la serie «Cuando me enfado». Aquella enseña a comprender el enfado y a aprender otras respuestas con tiempo; este está pensado para el momento en que no hay tiempo."
+      },
+      "en": {
+        "nombre": "First-aid kit for anger: what to do when I feel I'm about to explode or when someone's anger intimidates me",
+        "descripcion": "This first-aid kit goes with the series \"When I get angry\". The series teaches you to understand anger and, over time, to learn other ways to respond; this kit is for the moments when there's no time."
+      },
+      "lecturas": [
+        "botiquin-de-la-ira",
+        "botiquin-de-la-ira-2",
+        "botiquin-de-la-ira-3"
+      ],
+      "relacionadas": [
+        "enfado",
+        "miedo",
+        "hay-dolores"
+      ]
+    },
+    {
+      "id": "hay-dolores",
+      "tipo": "serie",
+      "tema": "perdidas",
+      "es": {
+        "nombre": "Hay dolores que no podemos evitar: cómo vivir con una pérdida, un duelo o un daño que no se puede deshacer",
+        "descripcion": "Muerte, ruptura, enfermedad, culpa, cuidados: cómo vivir con lo que no se puede deshacer, sin exigir que el dolor desaparezca."
+      },
+      "en": {
+        "nombre": "Some pains we cannot avoid: how to live with a loss, a grief or a harm that can't be undone",
+        "descripcion": "Death, breakup, illness, guilt, caring: how to live with what can't be undone, without demanding that the pain disappear."
+      },
+      "lecturas": [
+        "hay-dolores-que-no-podemos-evitar",
+        "hay-dolores-que-no-podemos-evitar-2",
+        "hay-dolores-que-no-podemos-evitar-3",
+        "hay-dolores-que-no-podemos-evitar-4",
+        "hay-dolores-que-no-podemos-evitar-5",
+        "hay-dolores-que-no-podemos-evitar-6",
+        "hay-dolores-que-no-podemos-evitar-7",
+        "hay-dolores-que-no-podemos-evitar-8",
+        "hay-dolores-que-no-podemos-evitar-9",
+        "hay-dolores-que-no-podemos-evitar-10",
+        "hay-dolores-que-no-podemos-evitar-11",
+        "hay-dolores-que-no-podemos-evitar-12",
+        "hay-dolores-que-no-podemos-evitar-13",
+        "hay-dolores-que-no-podemos-evitar-14",
+        "hay-dolores-que-no-podemos-evitar-15",
+        "hay-dolores-que-no-podemos-evitar-16",
+        "hay-dolores-que-no-podemos-evitar-17",
+        "hay-dolores-que-no-podemos-evitar-18",
+        "hay-dolores-que-no-podemos-evitar-19",
+        "hay-dolores-que-no-podemos-evitar-20",
+        "hay-dolores-que-no-podemos-evitar-21",
+        "hay-dolores-que-no-podemos-evitar-22",
+        "hay-dolores-que-no-podemos-evitar-23",
+        "hay-dolores-que-no-podemos-evitar-24",
+        "hay-dolores-que-no-podemos-evitar-25",
+        "hay-dolores-que-no-podemos-evitar-26",
+        "hay-dolores-que-no-podemos-evitar-27",
+        "hay-dolores-que-no-podemos-evitar-28",
+        "hay-dolores-que-no-podemos-evitar-29",
+        "hay-dolores-que-no-podemos-evitar-30"
+      ],
+      "relacionadas": [
+        "aceptamos",
+        "tristeza",
+        "rumiacion"
+      ]
+    },
+    {
+      "id": "traicion",
+      "tipo": "serie",
+      "tema": "relaciones",
+      "es": {
+        "nombre": "Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo",
+        "descripcion": "Qué atender primero, cómo dejar de culparte por haber confiado, cómo cuidarte y qué hacer con la relación cuando te traiciona alguien cercano."
+      },
+      "en": {
+        "nombre": "When someone I trusted betrays me: taking care of myself, protecting myself and going on living",
+        "descripcion": "What to deal with first, how to stop blaming yourself for trusting, how to take care of yourself and what to do about the relationship when someone close betrays you."
+      },
+      "lecturas": [
+        "sanar-la-traicion",
+        "sanar-la-traicion-2",
+        "sanar-la-traicion-3",
+        "sanar-la-traicion-4"
+      ],
+      "relacionadas": [
+        "hay-dolores",
+        "rumiacion",
+        "autocompasion"
+      ]
+    },
+    {
+      "id": "familia",
+      "tipo": "serie",
+      "tema": "relaciones",
+      "es": {
+        "nombre": "Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables",
+        "descripcion": "La familia en la que crecimos, la que construimos y la que seguimos siendo. Relaciones respetuosas y dignas entre adultos: lo que dolió, lo que recibimos y lo que todavía podemos cambiar."
+      },
+      "en": {
+        "nombre": "My family isn't, hasn't been and won't be perfect: giving thanks, repairing, restoring and changing without looking for someone to blame",
+        "descripcion": "The family we grew up in, the one we build and the one we go on being. Respectful, dignified relationships between adults: what hurt, what we received and what we can still change."
+      },
+      "lecturas": [
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-2",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-3",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-4",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-5",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-6",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-7",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-8",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-9",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-10",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-11",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-12",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-13",
+        "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-14"
+      ],
+      "relacionadas": [
+        "sin-traumas",
+        "hay-dolores",
+        "autoestima-dependiente"
+      ]
+    },
+    {
+      "id": "sesion",
+      "tipo": "sesion",
+      "tema": null,
+      "es": {
+        "nombre": "¿Qué ocurre en cada sesión de psicoterapia contextual?",
+        "descripcion": "Si sientes que algo se repite y nada termina de avanzar, conoce desde dentro cómo es una sesión de psicoterapia contextual y qué puedes esperar del proceso."
+      },
+      "en": {
+        "nombre": "What happens in each contextual psychotherapy session?",
+        "descripcion": "Discover how contextual psychotherapy works, what sessions look like, and how you can start building a life more aligned with what truly matters."
+      },
+      "lecturas": [
+        "que-ocurre-en-cada-sesion"
+      ],
+      "relacionadas": [
+        "flexibilidad",
+        "estres-y-ansiedad",
+        "tristeza"
+      ]
+    },
+    {
+      "id": "rosal",
+      "tipo": "articulo",
+      "tema": "proyecto",
+      "es": {
+        "nombre": "La metáfora del rosal: tu vida en constante crecimiento",
+        "descripcion": "Nacida observando un rosal familiar, esta metáfora te invita a mirar tu vida como un jardín donde conviven espinas, brotes y flores, sin elegir solo unos."
+      },
+      "lecturas": [
+        "la-metafora-del-rosal"
+      ],
+      "relacionadas": [
+        "flexibilidad",
+        "aceptamos",
+        "autocompasion"
+      ]
+    },
+    {
+      "id": "crianza-contextual",
+      "tipo": "serie",
+      "tema": "crianza",
+      "es": {
+        "nombre": "Crianza Contextual Funcional",
+        "descripcion": "Una serie sobre por qué la conducta de nuestros hijos tiene sentido cuando miramos el contexto y la función. Del vínculo seguro a la adolescencia, un recorrido completo basado en la Ciencia Contextual del Comportamiento."
+      },
+      "en": {
+        "nombre": "Contextual Functional Parenting",
+        "descripcion": "A series on why our children's behavior makes sense when we look at context and function. From secure attachment to adolescence, a complete journey based on Contextual Behavioral Science."
+      },
+      "lecturas": [
+        "crianza-contextual-funcional-1",
+        "crianza-contextual-funcional-2",
+        "crianza-contextual-funcional-3",
+        "crianza-contextual-funcional-4",
+        "crianza-contextual-funcional-5",
+        "crianza-contextual-funcional-6",
+        "crianza-contextual-funcional-7"
+      ],
+      "relacionadas": [
+        "familia",
+        "sin-traumas",
+        "crianza-saludable"
+      ]
+    },
+    {
+      "id": "colecho",
+      "tipo": "serie",
+      "tema": "crianza",
+      "es": {
+        "nombre": "Colecho",
+        "descripcion": "Una serie corta sobre dormir junto al bebé en los primeros tres años. Del vínculo y la regulación fisiológica a los mitos sobre dependencia y límites, mirado desde la Ciencia Conductual Contextual y con honestidad sobre lo que vive el cuidador."
+      },
+      "en": {
+        "nombre": "Co-sleeping",
+        "descripcion": "A short series on sleeping close to your baby in the first three years. From the bond and physiological regulation to the myths about dependence and limits, seen from Contextual Behavioral Science and with honesty about what the caregiver goes through."
+      },
+      "lecturas": [
+        "colecho-1",
+        "colecho-2",
+        "colecho-3",
+        "colecho-4"
+      ],
+      "relacionadas": [
+        "crianza-contextual",
+        "acompanar-validar",
+        "familia"
+      ]
+    },
+    {
+      "id": "sin-traumas",
+      "tipo": "serie",
+      "tema": "crianza",
+      "es": {
+        "nombre": "Criar sin repetir patrones rígidos",
+        "descripcion": "Lo que realmente se transmite entre generaciones son patrones de respuesta, no daño como entidad. Cómo el marco con el que leemos la historia de nuestros padres organiza lo que aprenden nuestros hijos."
+      },
+      "en": {
+        "nombre": "What is transmitted across generations",
+        "descripcion": "What is really transmitted across generations are response patterns, not harm as an entity. How the framework from which we read our parents' story organizes what our children learn."
+      },
+      "lecturas": [
+        "sin-traumas-1",
+        "sin-traumas-2",
+        "sin-traumas-3",
+        "sin-traumas-4"
+      ],
+      "relacionadas": [
+        "familia",
+        "crianza-contextual",
+        "crianza-narrativa"
+      ]
+    },
+    {
+      "id": "crianza-saludable",
+      "tipo": "articulo",
+      "tema": "crianza",
+      "es": {
+        "nombre": "La clave de una crianza saludable: el equilibrio compasivo entre dar y recibir",
+        "descripcion": "Una hija que no saluda, una madre con un nudo en el pecho. Criar sano pasa por encontrar el equilibrio compasivo entre dar, recibir y no perderse a uno mismo."
+      },
+      "en": {
+        "nombre": "The key to healthy parenting: the compassionate balance between giving and receiving",
+        "descripcion": "Healthy parenting is not boundless sacrifice: it is teaching how to give and receive with awareness, gratitude and shared responsibility."
+      },
+      "lecturas": [
+        "la-clave-de-una-crianza-saludable"
+      ],
+      "relacionadas": [
+        "crianza-contextual",
+        "familia",
+        "acompanar-validar"
+      ]
+    },
+    {
+      "id": "acompanar-validar",
+      "tipo": "articulo",
+      "tema": "crianza",
+      "es": {
+        "nombre": "Acompañar, validar, confiar: la crianza que construye identidad y fortaleza emocional",
+        "descripcion": "Acompañar, validar y confiar tejen el apego seguro desde los primeros años. Así se construyen la identidad y la fortaleza emocional con las que un hijo mirará el mundo."
+      },
+      "lecturas": [
+        "acompanar-validar-confiar-crianza-identidad-fortaleza-emocional"
+      ],
+      "relacionadas": [
+        "crianza-contextual",
+        "colecho",
+        "crianza-saludable"
+      ]
+    },
+    {
+      "id": "crianza-narrativa",
+      "tipo": "articulo",
+      "tema": "crianza",
+      "es": {
+        "nombre": "Crianza, narrativa y responsabilidad: un enfoque contextual",
+        "descripcion": "No todo lo difícil de adulto fue culpa de tus padres. Una mirada contextual a la crianza, al recuerdo y a la responsabilidad, lejos de las simplificaciones de moda."
+      },
+      "lecturas": [
+        "crianza-narrativa-y-responsabilidad"
+      ],
+      "relacionadas": [
+        "familia",
+        "sin-traumas",
+        "crianza-contextual"
+      ]
+    },
+    {
+      "id": "toca-aunque-tiembles",
+      "tipo": "serie",
+      "tema": "musica",
+      "es": {
+        "nombre": "Toca aunque tiembles",
+        "descripcion": "Un programa fundamentado en la Ciencia Contextual del Comportamiento (ACT/CBS) para músicos con ansiedad escénica. No reducir el miedo: aprender a tocar con él presente."
+      },
+      "lecturas": [
+        "toca-aunque-tiembles-1",
+        "toca-aunque-tiembles-2",
+        "toca-aunque-tiembles-3",
+        "toca-aunque-tiembles-4",
+        "toca-aunque-tiembles-5",
+        "toca-aunque-tiembles-6",
+        "toca-aunque-tiembles-7",
+        "toca-aunque-tiembles-8",
+        "toca-aunque-tiembles-9"
+      ],
+      "relacionadas": [
+        "audiciones",
+        "miedo",
+        "estres-y-ansiedad"
+      ]
+    },
+    {
+      "id": "audiciones",
+      "tipo": "serie",
+      "tema": "musica",
+      "es": {
+        "nombre": "Cuando la ansiedad y el estrés acompañan",
+        "descripcion": "Una serie para músicos que preparan audiciones o actuaciones con estrés y ansiedad presentes. Desde el reencuadre funcional hasta el cierre operativo, con herramientas basadas en la Ciencia Contextual del Comportamiento."
+      },
+      "en": {
+        "nombre": "Anxiety, stress and competent performance: a functional reframe",
+        "descripcion": "Anxiety and stress are fully compatible with a competent musical audition. This article proposes a shift of direction: not to reduce activation, but to keep the repertoire available when it matters most. From Contextual Behavioral Science (CBS)."
+      },
+      "lecturas": [
+        "ansiedad-audicion-1",
+        "ansiedad-audicion-2",
+        "ansiedad-audicion-3",
+        "ansiedad-audicion-4",
+        "ansiedad-audicion-5",
+        "ansiedad-audicion-6"
+      ],
+      "relacionadas": [
+        "toca-aunque-tiembles",
+        "estres-y-ansiedad",
+        "autoestima-genuina"
+      ]
+    }
+  ],
+  "ahora": [
+    {
+      "lectura": "botiquin-crisis-de-ansiedad-9",
+      "es": "Me está dando una crisis de ansiedad",
+      "en": "I'm having an anxiety attack"
+    },
+    {
+      "lectura": "botiquin-cuando-aparece-el-miedo-7",
+      "es": "El miedo me hace echarme atrás",
+      "en": "Fear is making me back out"
+    },
+    {
+      "lectura": "botiquin-oleada-tristeza-4",
+      "es": "Me desborda la tristeza",
+      "en": "Sadness is overwhelming me"
+    },
+    {
+      "lectura": "botiquin-de-la-ira-3",
+      "es": "Voy a estallar, o me da miedo su enfado",
+      "en": "I'm about to explode, or their anger scares me"
+    }
+  ],
+  "suena": [
+    "cuando-me-enfado-5",
+    "cuando-el-estres-se-convierte-en-barrera-2",
+    "no-puedo-dejar-de-darle-vueltas-9",
+    "nuestra-procrastinacion-nuestra-companera",
+    "la-tirania-de-la-comparacion-social",
+    "tengo-miedo-y-no-se-que-hacer-con-el-5",
+    "la-tristeza-y-la-inactividad-3",
+    "la-autoestima-dependiente-una-conducta-aprendida-3",
+    "hay-dolores-que-no-podemos-evitar-24",
+    "humanidad-compartida-2",
+    "mi-humildad-barrera-autoestima",
+    "no-puedo-dejar-de-darle-vueltas-6",
+    "cuando-el-estres-se-convierte-en-barrera-13",
+    "cuando-me-enfado-2",
+    "hay-dolores-que-no-podemos-evitar-8",
+    "sesgo-de-negatividad-narrativa-personal"
+  ],
+  "ayuda": {
+    "crisis": [
+      "botiquin-oleada-tristeza-2",
+      "botiquin-oleada-tristeza-4",
+      "la-tristeza-y-la-inactividad-14"
+    ],
+    "duelo": [
+      "hay-dolores-que-no-podemos-evitar-8",
+      "hay-dolores-que-no-podemos-evitar-22"
+    ],
+    "violencia": [
+      "botiquin-de-la-ira-2",
+      "cuando-me-enfado-8",
+      "hay-dolores-que-no-podemos-evitar-21"
+    ],
+    "danar": [
+      "botiquin-de-la-ira",
+      "cuando-me-enfado-12",
+      "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-7"
+    ]
+  }
+}
