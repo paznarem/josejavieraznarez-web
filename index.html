@@ -920,12 +920,6 @@
             transform: translateY(-3px);
         }
 
-        .service-emoji {
-            font-size: 2rem;
-            margin-bottom: 1.2rem;
-            display: block;
-        }
-
         .service-card h3 {
             font-family: 'Playfair Display', serif;
             font-size: 1.3rem;
@@ -955,63 +949,6 @@
             border-radius: 100px;
             font-size: 0.75rem;
             font-weight: 500;
-        }
-
-        /* ==================== LIBRO ==================== */
-        .libro-section {
-            background: var(--cream);
-            padding: 6rem 2rem;
-            text-align: center;
-        }
-
-        .libro-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .libro-badge {
-            display: inline-block;
-            background: var(--terracotta);
-            color: white;
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            padding: 0.35rem 1rem;
-            border-radius: 100px;
-            margin-bottom: 1.2rem;
-        }
-
-        .libro-section .section-label {
-            display: block;
-            margin-bottom: 1rem;
-        }
-
-        .libro-section h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.6rem, 3vw, 2.4rem);
-            font-weight: 400;
-            line-height: 1.25;
-            letter-spacing: -0.02em;
-            color: var(--text-primary);
-            margin-bottom: 1rem;
-        }
-
-        .libro-subtitle {
-            font-size: 1.05rem;
-            color: var(--text-secondary);
-            font-weight: 300;
-            margin-bottom: 1.2rem;
-            line-height: 1.7;
-        }
-
-        .libro-desc {
-            font-size: 0.95rem;
-            color: var(--text-secondary);
-            font-weight: 300;
-            max-width: 520px;
-            margin: 0 auto;
-            line-height: 1.7;
         }
 
         /* ==================== BLOG PREVIEW ==================== */
@@ -1525,17 +1462,6 @@
             }
         }
 
-        .reveal {
-            opacity: 0;
-            transform: translateY(40px);
-            transition: opacity 0.8s ease, transform 0.8s ease;
-        }
-
-        .reveal.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
         /* ==================== RESPONSIVE ==================== */
         @media (max-width: 900px) {
             .hero-inner {
@@ -1848,16 +1774,6 @@
             color: var(--text-secondary);
         }
 
-        /* Libro */
-        body.dark-mode .libro-section { background: #222; }
-        body.dark-mode .libro-section h2 { color: var(--text-primary); }
-        body.dark-mode .libro-subtitle { color: var(--text-secondary); }
-        body.dark-mode .libro-desc { color: var(--text-secondary); }
-        body.dark-mode .libro-badge {
-            background: #2a2a2a;
-            color: var(--sage-light);
-        }
-
         /* Blog preview */
         body.dark-mode .blog-preview { background: #1a1a1a; }
         body.dark-mode .blog-preview h2 { color: var(--text-primary); }
@@ -1961,15 +1877,12 @@
                 transition-duration: 0.01ms !important;
             }
             html { scroll-behavior: auto !important; }
-            .reveal { opacity: 1 !important; transform: none !important; }
         }
         .section-label { color: var(--sage-dark); }
         body.dark-mode .section-label { color: var(--sage-light); }
         .method .section-label { color: #E8DCC6; }
         .footer-links a { color: rgba(255,255,255,0.75); }
         .footer-legal { color: rgba(255,255,255,0.75); }
-        .libro-badge { background: #9C5540; }
-        body.dark-mode .libro-badge { background: var(--terracotta); color: #1a1a1a; }
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
@@ -1989,8 +1902,11 @@
             .hero-subtitle { line-height: 1.65; }
         }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
+    <link rel="stylesheet" href="/css/comun.css?v=6a7ccade04">
+    <link rel="stylesheet" href="/css/portada.css?v=31ff622a34">
+    <script>(function(c){c.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mov')})(document.documentElement.classList)</script>
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
+    <script src="/js/portada.js?v=2d22f291ca" defer onerror="document.documentElement.classList.remove('js','mov')"></script>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -2033,6 +1949,10 @@
                 </p>
             </div>
             <div class="hero-visual">
+                <svg class="rama" viewBox="0 0 230 420" aria-hidden="true">
+                    <path class="tallito" pathLength="1" d="M168 420C214 330 208 250 172 180S120 70 60 28"/><path class="tallito" pathLength="1" d="M198 290C214 250 222 220 224 180" style="transition-delay:1.1s"/>
+                    <g transform="translate(204 262) rotate(-28)"><path class="hoja" style="transition-delay:1.2s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(193 222) rotate(-150)"><path class="hoja" style="transition-delay:1.4s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(183 196) rotate(-15)"><path class="hoja" style="transition-delay:1.6s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(158 150) rotate(-165)"><path class="hoja" style="transition-delay:1.8s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(146 128) rotate(-30)"><path class="hoja" style="transition-delay:2s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(118 82) rotate(-172)"><path class="hoja" style="transition-delay:2.2s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(104 66) rotate(-45)"><path class="hoja" style="transition-delay:2.35s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(60 28) rotate(-150)"><path class="hoja" style="transition-delay:2.6s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(224 180) rotate(-80)"><path class="hoja" style="transition-delay:2.2s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g>
+                </svg>
                 <div class="hero-image-frame">
                     <picture><source srcset="hero.webp" type="image/webp"><img src="hero.jpg" alt="José Javier Aznárez, psicólogo contextual online" width="900" height="1200" fetchpriority="high" decoding="async"></picture>
                 </div>
@@ -2101,7 +2021,117 @@
             <span class="section-label">¿Te identificas?</span>
             <h2>A veces el malestar no se mantiene porque falte esfuerzo, sino por lo que haces cuando aparece</h2>
             <p>Se mantiene porque las estrategias que usas funcionan a corto plazo, pero con el tiempo te bloquean. Si algo de esto te suena, quizá es momento de trabajar de otra manera.</p>
-            
+
+            <!-- Cinco escenas. Para añadir una: un botón en «.fichas» y un bloque «.esc», con su nota final (evita el reproche). Movimiento: js/portada.js -->
+            <div class="dos">
+                <h3>Lo que alivia en segundos y lo que cuesta en meses</h3>
+                <div class="fichas" role="tablist" aria-label="Temas">
+                    <button type="button" role="tab" id="ficha-miedo" aria-controls="escena-miedo" aria-selected="true">Miedo</button>
+                    <button type="button" role="tab" id="ficha-autoestima" aria-controls="escena-autoestima" aria-selected="false">Autoestima</button>
+                    <button type="button" role="tab" id="ficha-ira" aria-controls="escena-ira" aria-selected="false">Ira</button>
+                    <button type="button" role="tab" id="ficha-desgana" aria-controls="escena-desgana" aria-selected="false">Desgana</button>
+                    <button type="button" role="tab" id="ficha-crianza" aria-controls="escena-crianza" aria-selected="false">Crianza</button>
+                </div>
+                <div class="escenas">
+                    <div class="esc act" role="tabpanel" id="escena-miedo" aria-labelledby="ficha-miedo">
+                        <p class="situacion">Has quedado el sábado con dos amigas a las que aprecias. El viernes aparece el miedo.</p>
+                        <svg class="horca" viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true"><path class="no" d="M50 0C50 40 25 26 25 72"/><path d="M50 0C50 40 75 26 75 72"/></svg>
+                        <div class="vias">
+                            <div class="via no">
+                                <div class="globo">«Perdonad, al final no voy a poder»</div>
+                                <p><b>En segundos</b>Notas alivio.</p>
+                                <p><b>En meses</b>Quizá dejan de proponerte planes, para no insistir.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v18"/></svg>
+                            </div>
+                            <div class="via si">
+                                <div class="globo">«Me paso un rato, sobre las once me voy»</div>
+                                <p><b>En segundos</b>El miedo sigue ahí.</p>
+                                <p><b>En meses</b>Vas comprobando que puedes estar y que puedes irte.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v44"/><path transform="translate(46 34) rotate(-28)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 26) rotate(-152)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 46) rotate(8)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
+                            </div>
+                        </div>
+                        <p class="nota">Cancelar no está mal. Lo que miramos juntos es qué te cuesta con el tiempo. <a href="blog/tengo-miedo-y-no-se-que-hacer-con-el-5.html">Leer esta lectura →</a></p>
+                    </div>
+                    <div class="esc" role="tabpanel" id="escena-autoestima" aria-labelledby="ficha-autoestima">
+                        <p class="situacion">El proyecto salió adelante en buena parte gracias a ti. En la reunión, nadie dice tu nombre.</p>
+                        <svg class="horca" viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true"><path class="no" d="M50 0C50 40 25 26 25 72"/><path d="M50 0C50 40 75 26 75 72"/></svg>
+                        <div class="vias">
+                            <div class="via no">
+                                <div class="globo">«Bueno, ha sido cosa de todos»</div>
+                                <p><b>En segundos</b>Te ahorras la vergüenza.</p>
+                                <p><b>En meses</b>Tu trabajo sigue sin llevar tu nombre.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v18"/></svg>
+                            </div>
+                            <div class="via si">
+                                <div class="globo">«¿Podemos poner quién hizo cada parte?»</div>
+                                <p><b>En segundos</b>Te arde la cara y nadie habla.</p>
+                                <p><b>En meses</b>Vas eligiendo cuánto espacio ocupas.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v44"/><path transform="translate(46 34) rotate(-28)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 26) rotate(-152)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 46) rotate(8)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
+                            </div>
+                        </div>
+                        <p class="nota">Reconocer a los demás también importa. Lo que miramos juntos es qué te frena al pedirlo. <a href="blog/la-tirania-de-la-comparacion-social-5.html">Leer esta lectura →</a></p>
+                    </div>
+                    <div class="esc" role="tabpanel" id="escena-ira" aria-labelledby="ficha-ira">
+                        <p class="situacion">Tu hermano ha contado a toda la familia algo que le confiaste. Te arde la cara y aprietas los puños.</p>
+                        <svg class="horca" viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true"><path class="no" d="M50 0C50 40 25 26 25 72"/><path d="M50 0C50 40 75 26 75 72"/></svg>
+                        <div class="vias">
+                            <div class="via no">
+                                <div class="globo">«¡Eres un bocazas! ¡Contigo no se puede!»</div>
+                                <p><b>En segundos</b>Gritas, le señalas con el dedo y se calla. Te desahogas.</p>
+                                <p><b>En meses</b>Se habla de tus gritos y ya nadie habla de lo que hizo.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v18"/></svg>
+                            </div>
+                            <div class="via si">
+                                <div class="globo">«Estoy que ardo. Salgo cinco minutos y lo hablamos»</div>
+                                <p><b>En segundos</b>La ira sigue ahí y te tiembla la voz.</p>
+                                <p><b>En meses</b>Vas pudiendo reclamar lo que te importa sin hacer daño.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v44"/><path transform="translate(46 34) rotate(-28)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 26) rotate(-152)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 46) rotate(8)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
+                            </div>
+                        </div>
+                        <p class="nota">La ira puede tener motivos. Lo que miramos juntos es qué haces con ella y a quién alcanza. <a href="blog/cuando-me-enfado.html">Leer esta lectura →</a></p>
+                    </div>
+                    <div class="esc" role="tabpanel" id="escena-desgana" aria-labelledby="ficha-desgana">
+                        <p class="situacion">Llegas a casa a las seis, sin fuerzas para nada.</p>
+                        <svg class="horca" viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true"><path class="no" d="M50 0C50 40 25 26 25 72"/><path d="M50 0C50 40 75 26 75 72"/></svg>
+                        <div class="vias">
+                            <div class="via no">
+                                <div class="globo">«Me tumbo un rato con el móvil»</div>
+                                <p><b>En segundos</b>Por fin dejas de decidir.</p>
+                                <p><b>En meses</b>Acabas muchas tardes con más cansancio del que traías.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v18"/></svg>
+                            </div>
+                            <div class="via si">
+                                <div class="globo">«Salgo diez minutos a la terraza y luego me siento»</div>
+                                <p><b>En segundos</b>Cuesta más que el sofá.</p>
+                                <p><b>En meses</b>Vas viendo qué te descansa de verdad.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v44"/><path transform="translate(46 34) rotate(-28)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 26) rotate(-152)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 46) rotate(8)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
+                            </div>
+                        </div>
+                        <p class="nota">Necesitar descanso no es vagancia. Lo que miramos juntos es si esas tardes te dan el que buscas. <a href="blog/la-tristeza-y-la-inactividad-5.html">Leer esta lectura →</a></p>
+                    </div>
+                    <div class="esc" role="tabpanel" id="escena-crianza" aria-labelledby="ficha-crianza">
+                        <p class="situacion">Semana dura en el trabajo. En un atasco gritas, y tus hijos se quedan callados en el asiento de atrás.</p>
+                        <svg class="horca" viewBox="0 0 100 74" preserveAspectRatio="none" aria-hidden="true"><path class="no" d="M50 0C50 40 25 26 25 72"/><path d="M50 0C50 40 75 26 75 72"/></svg>
+                        <div class="vias">
+                            <div class="via no">
+                                <div class="globo">«No pasa nada, estoy bien»</div>
+                                <p><b>En segundos</b>Evitas un momento incómodo.</p>
+                                <p><b>En meses</b>Aprenden a no fiarse de lo que oyen.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v18"/></svg>
+                            </div>
+                            <div class="via si">
+                                <div class="globo">«Estoy nervioso por el trabajo, no es por vosotros»</div>
+                                <p><b>En segundos</b>Cuesta decirlo.</p>
+                                <p><b>En meses</b>Aprenden a nombrar lo que pasa.</p>
+                                <svg class="brote" viewBox="0 0 92 52" aria-hidden="true"><path class="r" d="M46 0v44"/><path transform="translate(46 34) rotate(-28)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 26) rotate(-152)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/><path transform="translate(46 46) rotate(8)" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
+                            </div>
+                        </div>
+                        <p class="nota">Explicar no borra un grito; ayuda a que no se quede sin nombre. <a href="blog/cuando-el-estres-se-convierte-en-barrera-18.html">Leer esta lectura →</a></p>
+                    </div>
+                </div>
+                <button type="button" class="pausa" data-pausar="Pausar las escenas" data-seguir="Que las escenas cambien solas" hidden></button>
+            </div>
+
             <div class="identify-cards">
                 <div class="identify-card">
                     <div class="identify-card-icon">
@@ -2141,22 +2171,27 @@
                     <div class="method-number">01</div>
                     <h3>Escucho el recuerdo de tu historia, sin juicio</h3>
                     <p>Empezamos con una conversación honesta. Me cuentas qué haces cuando aparece el malestar, qué te dices en esos momentos, lo que has intentado para aliviarlo y lo que esperas. Comenzamos a ver los patrones que se repiten. Sin prisas, sin formularios previos.</p>
+                    <svg class="hojita" viewBox="0 -13 36 22" aria-hidden="true"><path d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
                 </div>
                 <div class="method-item">
                     <div class="method-number">02</div>
                     <h3>Observamos qué mantiene el malestar</h3>
                     <p>No busco causas en el pasado. Analizamos cómo tus respuestas actuales y la forma en que te relacionas con lo que piensas y sientes alivian a corto plazo, pero restringen lo que puedes hacer con el tiempo.</p>
+                    <svg class="hojita" viewBox="0 -13 36 22" aria-hidden="true"><path d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
                 </div>
                 <div class="method-item">
                     <div class="method-number">03</div>
                     <h3>Practicamos nuevas formas de responder</h3>
                     <p>Cada sesión es un espacio activo donde ensayamos respuestas distintas ante pensamientos, emociones, sensaciones y situaciones concretas, ampliando tu capacidad de actuar incluso cuando el malestar está presente. No hay teoría sin práctica.</p>
+                    <svg class="hojita" viewBox="0 -13 36 22" aria-hidden="true"><path d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
                 </div>
                 <div class="method-item">
                     <div class="method-number">04</div>
                     <h3>Recuperas dirección hacia lo que importa</h3>
                     <p>El objetivo no es eliminar el malestar, sino que deje de limitar tus decisiones. Recuperas dirección y construyes una vida guiada por lo que valoras, no por lo que intentas evitar.</p>
+                    <svg class="hojita" viewBox="0 -13 36 22" aria-hidden="true"><path d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></svg>
                 </div>
+                <span class="tallo" aria-hidden="true"></span>
             </div>
             
             <p class="method-note">
@@ -2204,7 +2239,7 @@
             
             <div class="services-grid">
                 <div class="service-card">
-                    <span class="service-emoji">🧭</span>
+                    <span class="service-icono"><svg viewBox="0 0 48 48" aria-hidden="true"><circle pathLength="1" cx="24" cy="24" r="19"/><path pathLength="1" d="M31 17l-4 10-10 4 4-10z"/></svg></span>
                     <h3>Psicoterapia contextual individual</h3>
                     <p>Para personas adultas que sienten que han quedado atrapadas en formas de responder —como la evitación, el bloqueo emocional, el sobrecontrol o la desconexión— que alivian en el momento, pero limitan su vida con el tiempo, y quieren aprender a actuar de forma distinta, incluso cuando el malestar sigue presente.</p>
                     <div class="service-tags">
@@ -2216,7 +2251,7 @@
                     <a href="blog/flexibilidad-psicologica-1.html" class="enlace-salvia">Explora la serie Flexibilidad psicológica →</a>
                 </div>
                 <div class="service-card">
-                    <span class="service-emoji">🌱</span>
+                    <span class="service-icono"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M24 43V22"/><path pathLength="1" d="M24 26C24 15 15 10 6 10c0 10 7 16 18 16z"/><path pathLength="1" d="M24 21c0-9 7-14 18-14 0 9-7 14-18 14z"/></svg></span>
                     <h3>Acompañamiento en crianza</h3>
                     <p>Para madres y padres que quieren responder de forma distinta en la relación con sus hijos —en los momentos difíciles, pero también en el día a día— y que, a pesar de su responsabilidad, presencia y compromiso, sienten que a veces reaccionan sin poder sostener lo que está ocurriendo.</p>
                     <div class="service-tags">
@@ -2227,7 +2262,7 @@
                     <a href="blog/crianza-contextual-funcional-1.html" class="enlace-salvia">Explora la serie Crianza Contextual Funcional →</a>
                 </div>
                 <div class="service-card">
-                    <span class="service-emoji">💞</span>
+                    <span class="service-icono"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M7 9h22a4 4 0 014 4v10a4 4 0 01-4 4H17l-8 7v-7H7a4 4 0 01-4-4V13a4 4 0 014-4z"/><path pathLength="1" d="M38 18h3a4 4 0 014 4v10a4 4 0 01-4 4h-2v6l-7-6h-9"/></svg></span>
                     <h3>Consultoría de pareja</h3>
                     <p>Para parejas que sienten que han quedado atrapadas en formas de relacionarse —como evitar conversaciones difíciles, reaccionar a la defensiva o repetir los mismos bucles de discusión— que alivian en el momento, pero mantienen la distancia con el tiempo.</p>
                     <div class="service-tags">
@@ -2237,7 +2272,7 @@
                     </div>
                 </div>
                 <div class="service-card">
-                    <span class="service-emoji">🎵</span>
+                    <span class="service-icono"><svg viewBox="0 0 48 48" aria-hidden="true"><path pathLength="1" d="M18 36V10l22-4v26"/><circle pathLength="1" cx="12" cy="36" r="6"/><circle pathLength="1" cx="34" cy="32" r="6"/></svg></span>
                     <h3>Ansiedad escénica (MPA)</h3>
                     <p>Para músicos y artistas que sufren miedo escénico o ansiedad de rendimiento. Un abordaje contextual que va más allá de las técnicas de relajación.</p>
                     <div class="service-tags">
@@ -2281,32 +2316,13 @@
             </ul>
             <p class="blog-ahora"><a href="blog/index.html#ahora">¿Te está pasando ahora mismo? →</a></p>
             <!-- /generado: temas -->
-            <aside class="ig-lecturas" aria-labelledby="ig-lecturas-titulo">
-                <h3 id="ig-lecturas-titulo">Más lecturas prácticas en Instagram</h3>
-                <p>Encontrarás publicaciones en diapositivas, organizadas por temas, con ejemplos, preguntas y propuestas para probar en tu vida cotidiana. Muchas se leen en unos diez minutos.</p>
-                <a class="ig-lecturas-boton" href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Explorar las lecturas en Instagram</a>
-                <p class="ig-temas-titulo">O ve directamente a un tema:</p>
-                <ul class="ig-temas">
-                    <li><a href="https://www.instagram.com/stories/highlights/18111341162290058/" target="_blank" rel="noopener">Ansiedad y estrés</a></li>
-                    <li><a href="https://www.instagram.com/stories/highlights/18085750532341556/" target="_blank" rel="noopener">Tristeza y malestar</a></li>
-                    <li><a href="https://www.instagram.com/stories/highlights/18123530951074945/" target="_blank" rel="noopener">Pareja y relación</a></li>
-                    <li><a href="https://www.instagram.com/stories/highlights/18135526657801105/" target="_blank" rel="noopener">Rabietas y berrinches</a></li>
-                    <li><a href="https://www.instagram.com/stories/highlights/17942490627403711/" target="_blank" rel="noopener">Colecho</a></li>
-                    <li><a href="https://www.instagram.com/stories/highlights/18659775037036199/" target="_blank" rel="noopener">Dolor</a></li>
-                    <li><a href="https://www.instagram.com/stories/highlights/18016391873768855/" target="_blank" rel="noopener">Sentido vital</a></li>
-                </ul>
+            <aside class="ig-breve" aria-labelledby="ig-breve-titulo">
+                <div>
+                    <h3 id="ig-breve-titulo">También en Instagram</h3>
+                    <p>Lecturas en diapositivas, con ejemplos y propuestas para probar.</p>
+                </div>
+                <a class="ig-lecturas-boton" href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>Ver las lecturas en Instagram</a>
             </aside>
-        </div>
-    </section>
-
-    <!-- LIBRO -->
-    <section class="libro-section">
-        <div class="libro-inner">
-            <div class="libro-badge">Nuevo libro</div>
-            <span class="section-label">Próximamente</span>
-            <h2>Lo que siente tu hijo: cómo acompañarle en el momento en que más te necesita</h2>
-            <p class="libro-subtitle"><em>Guía práctica de educación emocional para padres y abuelos basada en la ciencia conductual contextual</em></p>
-            <p class="libro-desc">Un nuevo libro de José Javier Aznárez donde la ciencia contextual se convierte en herramienta práctica para familias, educadores y profesionales. Disponible próximamente.</p>
         </div>
     </section>
 
