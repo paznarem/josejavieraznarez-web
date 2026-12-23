@@ -19,18 +19,20 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Mi familia no es, no ha sido y no será perfecta — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="La familia perfecta no existe. Descubre cómo las historias que aprendemos en la infancia moldean nuestra autoestima y cómo liberarnos de ellas.">
-    <!-- Canonical -->
+    <title>«Me equivoqué al criar a mis hijos»: ¿fue un error o, sencillamente, nadie cría viendo el futuro? — José Javier Aznárez | Psicólogo Contextual</title>
+    <meta name="description" content="Te pesa una decisión que tomaste al criar. Aprende a distinguir un error de una decisión responsable que salió de otra manera, sin castigarte.">
+    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html">
+    <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html">
+    <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html">
+    <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html">
 
-    <meta property="og:title" content="Mi familia no es, no ha sido y no será perfecta — José Javier Aznárez">
-    <meta property="og:description" content="La familia perfecta no existe. Descubre cómo las historias que aprendemos en la infancia moldean nuestra autoestima y cómo liberarnos de ellas.">
+    <meta property="og:title" content="«Me equivoqué al criar a mis hijos»: ¿fue un error o, sencillamente, nadie cría viendo el futuro? — José Javier Aznárez">
+    <meta property="og:description" content="Te pesa una decisión que tomaste al criar. Aprende a distinguir un error de una decisión responsable que salió de otra manera, sin castigarte.">
     <meta property="og:type" content="article">
     <meta name="twitter:card" content="summary_large_image">
     <meta property="og:image" content="https://josejavieraznarez.com/og/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.jpg">
-    <meta property="og:image:alt" content="Mi familia no es, no ha sido y no será perfecta">
+    <meta property="og:image:alt" content="«Me equivoqué al criar a mis hijos»: ¿fue un error o, sencillamente, nadie cría viendo el futuro?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
 
@@ -38,12 +40,17 @@
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      "headline": "Mi familia no es, no ha sido y no será perfecta",
-      "description": "La familia perfecta no existe. Descubre cómo las historias que aprendemos en la infancia moldean nuestra autoestima y cómo liberarnos de ellas.",
+      "headline": "«Me equivoqué al criar a mis hijos»: ¿fue un error o, sencillamente, nadie cría viendo el futuro?",
+      "description": "Te pesa una decisión que tomaste al criar. Aprende a distinguir un error de una decisión responsable que salió de otra manera, sin castigarte.",
       "url": "https://josejavieraznarez.com/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html",
       "mainEntityOfPage": "https://josejavieraznarez.com/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html",
       "image": "https://josejavieraznarez.com/og/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.jpg",
       "inLanguage": "es",
+      "isPartOf": {
+        "@type": "CreativeWorkSeries",
+        "name": "Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables"
+      },
+      "position": 1,
       "author": {
         "@type": "Person",
         "@id": "https://josejavieraznarez.com/sobre-mi.html#jose-javier",
@@ -68,7 +75,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
     <style>
-        /* ==================== VARIABLES (same as landing) ==================== */
+        /* ==================== VARIABLES ==================== */
         :root {
             --sage: #6B7F5E;
             --sage-light: #8A9E7C;
@@ -87,13 +94,7 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; font-size: 16px; }
-        
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-        }
+        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
         body::before {
             content: '';
             position: fixed;
@@ -117,156 +118,33 @@
         }
 
 
-        /* ==================== NAV (identical to landing) ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 0.7rem 2rem;
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
 
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
+        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
+        .article-header-inner { max-width: 680px; margin: 0 auto; }
+        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
+        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
+        .article-meta a { color: var(--sage); text-decoration: none; }
 
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
-
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            gap: 5px;
-            cursor: pointer;
-            padding: 5px;
-        }
-
-        .hamburger span {
-            display: block;
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            border-radius: 2px;
-        }
-
-        /* ==================== ARTICLE HEADER ==================== */
-        .article-header {
-            background: linear-gradient(135deg, var(--sage-dark) 0%, var(--sage) 60%, var(--sage-light) 100%);
-            padding: 8rem 2rem 4rem;
-            text-align: center;
-            color: var(--white);
-        }
-
-        .article-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-        }
-
-        .article-category {
-            display: inline-block;
-            background: rgba(107,127,94,0.1);
-            color: var(--sage-dark);
-            font-size: 0.78rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            padding: 0.35rem 1rem;
-            border-radius: 100px;
-            margin-bottom: 1.5rem;
-        }
-
-        .article-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 300;
-            font-size: clamp(2rem, 5vw, 3.2rem);
-            line-height: 1.2;
-            letter-spacing: -0.02em;
-            margin-bottom: 1.5rem;
-            color: var(--text-primary);
-        }
-
-        .article-meta {
-            font-size: 0.9rem;
-            color: var(--text-secondary);
-        }
-
-        .article-meta a {
-            color: var(--text-secondary);
-            text-decoration: none;
-            border-bottom: 1px solid rgba(107,127,94,0.3);
-        }
-
-        /* ==================== BACK LINK ==================== */
-        .back-to-blog {
-            max-width: 740px;
-            margin: 0 auto;
-            padding: 2rem 2rem 0;
-        }
-
-        .back-to-blog a {
-            font-size: 0.85rem;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
+        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
+        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
         .back-to-blog a:hover { color: var(--sage-dark); }
 
-        /* ==================== ARTICLE BODY ==================== */
+        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
+
         .article-body {
-            max-width: 740px;
-            margin: 0 auto;
-            padding: 3rem 2.5rem 5rem;
             font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
             font-kerning: normal;
             text-rendering: optimizeLegibility;
@@ -283,131 +161,21 @@
         .article-body h3 {
             font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
         }
-
-        .article-body p {
-            font-size: 1.05rem;
-            line-height: 1.9;
-            color: #2C2C2C;
-            margin-bottom: 1.6rem;
-            font-weight: 400;
-        }
-
-        .article-body h2 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.5rem;
-            color: var(--text-primary);
-            margin-top: 3.5rem;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.02em;
-            line-height: 1.3;
-            padding-top: 2rem;
-            border-top: 1px solid var(--cream-dark);
-            scroll-margin-top: 80px;
-        }
-
-        .article-body h2:first-of-type {
-            border-top: none;
-            padding-top: 0;
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.25rem;
-            color: var(--sage-dark);
-            margin: 2.5rem 0 1rem;
-            letter-spacing: -0.01em;
-            scroll-margin-top: 80px;
-        }
-
-        .article-body blockquote {
-            border-left: 3px solid var(--warm);
-            padding: 1rem 1.5rem;
-            margin: 2.5rem 0;
-            background: var(--cream);
-            border-radius: 0 8px 8px 0;
-        }
-
-        .article-body blockquote p {
-            font-family: 'Playfair Display', serif;
-            font-style: italic;
-            font-size: 1.15rem;
-            color: var(--text-primary);
-            margin-bottom: 0;
-        }
-
-        .article-body ul, .article-body ol {
-            padding-left: 1.5rem;
-            margin-bottom: 1.6rem;
-        }
-
-        .article-body li {
-            font-size: 1.02rem;
-            line-height: 1.8;
-            color: #2C2C2C;
-            margin-bottom: 0.5rem;
-            font-weight: 400;
-        }
-
+        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
+        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
+        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
+        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
+        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
+        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
+        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
+        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
         .article-body strong { color: var(--text-primary); font-weight: 600; }
         .article-body em { font-style: italic; }
+        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
+        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+        .article-body a:hover { color: var(--sage); }
 
-        .article-body hr {
-            border: none;
-            border-top: 1px solid var(--cream-dark);
-            margin: 3rem 0;
-        }
-
-        /* ==================== ARTICLE NAV ==================== */
-        .article-nav {
-            max-width: 740px;
-            margin: 0 auto;
-            padding: 3rem 2rem 2.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .article-nav-inner {
-            display: flex;
-            justify-content: space-between;
-            gap: 2rem;
-        }
-
-        .article-nav-prev, .article-nav-next {
-            text-decoration: none;
-            color: var(--text-secondary);
-            max-width: 45%;
-            transition: color 0.3s;
-        }
-
-        .article-nav-prev:hover, .article-nav-next:hover { color: var(--sage-dark); }
-
-        .article-nav-next { text-align: right; margin-left: auto; }
-
-        .article-nav-label {
-            display: block;
-            font-size: 0.78rem;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            margin-bottom: 0.3rem;
-        }
-
-        .article-nav-title {
-            display: block;
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            line-height: 1.4;
-        }
-
-        /* ==================== CTA BOX ==================== */
-        .article-cta {
-            max-width: 740px;
-            margin: 0 auto;
-            padding: 3rem 2rem 5rem;
-        }
-
+        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
         .article-cta-box {
             background: var(--cream-dark);
             border-radius: 1.5rem;
@@ -415,250 +183,57 @@
             text-align: center;
             border: 1px solid var(--cream-dark);
         }
+        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
+        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
 
-        .article-cta-box h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.4rem;
-            color: var(--text-primary);
-            margin-bottom: 0.8rem;
-        }
+        .related { background: var(--cream); padding: 4rem 2rem; }
+        .related-inner { max-width: 1000px; margin: 0 auto; }
+        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
+        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
+        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
+        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
+        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
 
-        .article-cta-box p {
-            color: var(--text-secondary);
-            font-size: 0.95rem;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            text-decoration: none;
-            padding: 0.85rem 1.8rem;
-            border-radius: 100px;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: transform 0.2s, box-shadow 0.2s;
-            box-shadow: 0 4px 15px rgba(37,211,102,0.3);
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 25px rgba(37,211,102,0.4);
-        }
-
-        /* ==================== RELATED ==================== */
-        .related {
-            background: var(--cream);
-            padding: 4rem 2rem;
-        }
-
-        .related-inner {
-            max-width: 960px;
-            margin: 0 auto;
-        }
-
-        .related h2 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 300;
-            font-size: 1.8rem;
-            color: var(--text-primary);
-            margin-bottom: 2rem;
-            letter-spacing: -0.02em;
-        }
-
-        .related-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1.5rem;
-        }
-
-        .related-card {
-            background: var(--white);
-            border-radius: 12px;
-            padding: 1.5rem;
-            text-decoration: none;
-            color: var(--text-primary);
-            transition: transform 0.3s, box-shadow 0.3s;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
-        }
-
-        .related-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 8px 30px rgba(0,0,0,0.08);
-        }
-
-        .related-card-category {
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 0.6rem;
-        }
-
-        .related-card h3 {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.05rem;
-            line-height: 1.4;
-            color: var(--text-primary);
-        }
-
-        /* ==================== FOOTER ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.6);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            color: rgba(255,255,255,0.85);
-        }
-
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
         .footer-links { display: flex; gap: 2rem; }
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
+        .footer-links a:hover { color: var(--white); }
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
 
-        .footer-links a {
-            color: rgba(255,255,255,0.5);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
+        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
+        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
+        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
+        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
+        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
+        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
 
-        .footer-links a:hover { color: rgba(255,255,255,0.85); }
+        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
+        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
+        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
+        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
+        .share-icon:hover { color: var(--sage-dark); }
+        .share-icon svg { display: block; }
+        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
+        .share-copy-tooltip.visible { opacity: 1; }
+        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
+        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .share-btn-pdf:hover { color: var(--sage-dark); }
 
-        .footer-legal {
-            width: 100%;
-            text-align: center;
-            font-size: 0.75rem;
-            color: rgba(255,255,255,0.3);
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            line-height: 1.7;
-        }
-
-        /* ==================== FLOATING WHATSAPP ==================== */
-        /* ==================== FLOATING INSTAGRAM ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        /* ==================== FLOATING TIKTOK ==================== */
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
-
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            background: var(--whatsapp);
-            width: 56px;
-            height: 56px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
-        .whatsapp-float svg {
-            width: 30px;
-            height: 30px;
-            fill: white;
-        }
-
-        /* ==================== RESPONSIVE ==================== */
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
             .hamburger { display: flex; }
             .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
         }
-
         @media (max-width: 900px) and (min-width: 601px) {
             .article-body p { font-size: 1.02rem; line-height: 1.85; }
             .article-body li { font-size: 1rem; line-height: 1.75; }
@@ -668,9 +243,10 @@
             .article-body { padding: 2rem 1.5rem 4rem; }
             .article-cta { padding: 2.5rem 1.5rem 4rem; }
             .back-to-blog { padding: 0 1.5rem 2rem; }
-            .article-nav { padding: 2rem 1.5rem 0; }
-            .article-nav-prev,
-            .article-nav-next { max-width: 100%; }
+            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
+            .series-nav-link { max-width: 100%; }
+            .series-nav-next { text-align: left; margin-left: 0; }
+            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
             .article-body p {
                 line-height: 1.8;
                 font-size: 1rem;
@@ -701,109 +277,111 @@
                 line-height: 1.8;
             }
         }
-
-
-        /* ==================== SHARE BAR ==================== */
-        .share-bar {
-            max-width: 680px;
-            margin: 3rem auto 2rem;
-            padding: 0 2rem;
-            display: flex;
-            align-items: center;
-            gap: 1.2rem;
-        }
-
-        .share-bar-label {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            text-transform: uppercase;
-            letter-spacing: 0.13em;
-            flex-shrink: 0;
-        }
-
-        .share-icons {
-            display: flex;
-            align-items: center;
-            gap: 0.85rem;
-        }
-
-        .share-icon {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            color: var(--sage);
-            text-decoration: none;
-            transition: color 0.2s;
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            line-height: 1;
-        }
-
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-
-        .share-copy-tooltip {
-            font-size: 0.68rem;
-            font-weight: 500;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            opacity: 0;
-            transition: opacity 0.25s;
-            pointer-events: none;
-            white-space: nowrap;
-        }
-
-        .share-copy-tooltip.visible { opacity: 1; }
-
-        .share-bar-sep {
-            width: 1px;
-            height: 1.1rem;
-            background: var(--cream-dark);
-            flex-shrink: 0;
-        }
-
-        .share-btn-pdf {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--sage);
-            background: none;
-            border: none;
-            cursor: pointer;
-            padding: 0;
-            text-decoration: none;
-            transition: color 0.2s;
-            flex-shrink: 0;
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-        }
-
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 600px) {
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-        }
-
-        /* ==================== PRINT ==================== */
         @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float,
-            .article-cta, .related, .back-to-blog, .article-nav { display: none !important; }
+            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
             body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
             .article-header { background: none !important; padding: 2rem 0 1rem !important; }
             .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-header .article-meta,
-            .article-header .article-category { color: #444 !important; }
             .article-body { padding: 0 !important; max-width: 100% !important; }
             .article-body p, .article-body li { color: #000 !important; }
             .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            .article-body blockquote { border-left: 3px solid #999; padding-left: 1em; color: #333 !important; }
             a { color: #000 !important; text-decoration: none; }
         }
-    
+
+        /* ==================== ARTICLE SUBTITLE ==================== */
+        /* Subtítulo que va bajo el h1 del header */
+        .article-subtitle {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            font-weight: 300;
+            color: var(--text-secondary);
+            margin-bottom: 1.2rem;
+            line-height: 1.5;
+        }
+
+        /* ==================== SERIES BADGE ==================== */
+        .series-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(107,127,94,0.12);
+            color: var(--sage-dark);
+            border: 1px solid rgba(107,127,94,0.25);
+            padding: 0.35rem 1rem;
+            border-radius: 100px;
+            font-size: 0.78rem;
+            font-weight: 500;
+            letter-spacing: 0.04em;
+            margin-bottom: 1rem;
+        }
+
+        .series-badge::before {
+            content: "♡";
+            font-size: 0.9em;
+            opacity: 0.7;
+        }
+
+        /* ==================== SERIES INDEX ==================== */
+        .series-index { margin-bottom: 1rem; text-align: center; }
+        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
+        .series-index-toggle:hover { text-decoration: underline; }
+        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
+        .series-index.open .series-index-arrow { transform: rotate(180deg); }
+        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
+        .series-index.open .series-index-list { display: block; }
+        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
+        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
+        .series-index-list li a:hover { text-decoration: underline; }
+        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
+
+        /* ==================== ARTICLE INTRO ==================== */
+        .article-intro {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 1rem !important;
+            border-left: 3px solid var(--cream-dark);
+            padding-left: 1.2rem;
+            margin-bottom: 2.5rem !important;
+        }
+
+        /* ==================== SERIES NAV ==================== */
+        .series-nav-bar {
+            max-width: 680px;
+            margin: 0 auto;
+            padding: 2rem 2rem 2.5rem;
+            display: flex;
+            justify-content: space-between;
+            gap: 1.5rem;
+            border-top: 1px solid var(--cream-dark);
+        }
+
+        .series-nav-link {
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+            text-decoration: none;
+            max-width: 45%;
+            transition: opacity 0.3s;
+        }
+
+        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
+        .series-nav-next { text-align: right; margin-left: auto; }
+
+        .series-nav-label {
+            font-size: 0.72rem;
+            color: var(--sage);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .series-nav-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            line-height: 1.3;
+        }
+
         .reading-time {
             font-size: 0.82rem;
             color: var(--sage);
@@ -815,7 +393,109 @@
             content: '·';
             color: var(--warm);
         }
-    
+
+        /* ==================== RICH COMPONENTS ==================== */
+        .emotional-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
+            border-radius: 12px;
+            padding: 1.5rem 1.8rem;
+            margin: 1.5rem 0;
+            border-left: 3px solid var(--warm);
+        }
+        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
+        .emotional-block p:last-child { margin-bottom: 0; }
+
+        .closing-block {
+            text-align: center;
+            padding: 2.5rem 2rem;
+            margin: 2rem 0;
+            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
+            border-radius: 16px;
+        }
+        .closing-block p {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            font-style: italic;
+            color: var(--text-primary);
+            line-height: 1.75;
+            max-width: 560px;
+            margin: 0 auto;
+        }
+
+        .collapsible-note {
+            margin: 2.5rem 0;
+            border: 1px solid var(--cream-dark);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+        .collapsible-note summary {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 1.1rem 1.5rem;
+            cursor: pointer;
+            background: var(--cream);
+            list-style: none;
+            user-select: none;
+            transition: background 0.2s;
+        }
+        .collapsible-note summary::-webkit-details-marker { display: none; }
+        .collapsible-note summary:hover { background: var(--cream-dark); }
+        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
+        .collapsible-tag {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
+            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
+        }
+        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
+        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
+        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
+        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
+        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
+        .collapsible-content p:last-child { margin-bottom: 0; }
+
+        .practice-block {
+            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
+            border: 1px solid rgba(107,127,94,0.18);
+            border-radius: 12px;
+            padding: 2rem 2.2rem;
+            margin: 2.5rem 0;
+        }
+        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
+        .practice-block p:last-child { margin-bottom: 0; }
+        .infobox {
+            border-left: 3px solid var(--warm);
+            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
+            border-radius: 0 12px 12px 0;
+            padding: 1.2rem 1.6rem;
+            margin: 2rem 0;
+        }
+        .infobox-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.5rem;
+        }
+        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
+        .infobox p:last-child { margin-bottom: 0; }
+
+        .scenario-block {
+            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
+            border-left: 3px solid var(--warm-light);
+            border-radius: 0 12px 12px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2rem 0;
+        }
+        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
+        .scenario-block p:last-child { margin-bottom: 0; }
+        .scenario-label {
+            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+            color: var(--warm); margin-bottom: 0.6rem; display: block;
+        }
+
+        .article-signature {
+            font-style: italic;
+            color: var(--text-light);
+            margin-top: 2.5rem;
+        }
+
         .reading-progress {
             position: fixed;
             top: 0;
@@ -1044,6 +724,52 @@
 
         body.dark-mode .scenario-block p {
             color: #c0bdb7;
+        }
+
+
+        /* ==================== DIALOG ==================== */
+        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
+        .dialog-block {
+            background: var(--cream);
+            border-left: 3px solid var(--sage-light);
+            border-radius: 0 10px 10px 0;
+            padding: 1.5rem 1.8rem;
+            margin: 2.5rem 0;
+        }
+        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
+        .dialog-block p:last-child { margin-bottom: 0; }
+
+        .dialog-m { color: var(--text-secondary); }
+        .dialog-jj { color: var(--sage-dark); }
+
+        .speaker {
+            font-family: 'Work Sans', sans-serif;
+            font-weight: 600;
+            font-size: 0.82rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            margin-right: 0.4rem;
+        }
+        .dialog-m .speaker { color: var(--terracotta); }
+        .dialog-jj .speaker { color: var(--sage-dark); }
+
+        /* Línea de acotación (itálica tenue) dentro del diálogo */
+        .dialog-stage,
+        .dialog-line {
+            font-style: italic;
+            color: var(--text-secondary) !important;
+            font-size: 0.93rem !important;
+            margin: 0.4rem 0 !important;
+        }
+
+        /* Nota contextual dentro del diálogo */
+        .dialog-note {
+            font-size: 0.92rem;
+            color: var(--text-secondary);
+            background: rgba(107,127,94,0.06);
+            border-radius: 6px;
+            padding: 0.6rem 1rem;
+            margin-bottom: 0.8rem !important;
         }
 
         body.dark-mode .dialog-block {
@@ -1705,6 +1431,15 @@ body::after {
     </style>
     <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
+    <style>
+        .table-wrap { overflow-x: auto; margin: 1.8rem 0; }
+        .article-table { width: 100%; border-collapse: collapse; font-family: 'Lora', Georgia, serif; font-size: 1rem; line-height: 1.55; }
+        .article-table th, .article-table td { text-align: left; vertical-align: top; padding: 0.75rem 0.9rem; border: 1px solid var(--cream-dark); }
+        .article-table th { font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sage-dark); background: var(--cream); }
+        body.dark-mode .article-table th, body.dark-mode .article-table td { border-color: #3a3a3a; }
+        body.dark-mode .article-table th { background: #242424; color: var(--sage-light); }
+        @media (max-width: 600px) { .article-table { font-size: 0.95rem; } .article-table th, .article-table td { padding: 0.6rem 0.65rem; } }
+    </style>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -1829,6 +1564,7 @@ body::after {
                 <li><a href="index.html" class="active">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
+                <li><a href="../en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
             <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
@@ -1844,9 +1580,30 @@ body::after {
     </div>
         <div class="article-header-inner">
             <span class="article-category">Vida cotidiana</span>
-            <h1 id="contenido">Mi familia no es, no ha sido y no será perfecta</h1>
+            <span class="series-badge">Serie: Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables · Artículo 1 de 14</span>
+            <div class="series-index">
+                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
+                <ul class="series-index-list">
+                    <li class="series-index-current">1. «Me equivoqué al criar a mis hijos»: ¿fue un error o, sencillamente, nadie cría viendo el futuro?</li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-2.html">2. «Si mi hijo llora, es que algo hago mal»: ¿cómo le acompaño sin tener que quitarle el malestar?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-3.html">3. «Mi hermano recuerda otra casa»: ¿cómo miro hoy lo que viví en mi infancia?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-4.html">4. «Soy así por cómo me criaron»: ¿cuánto explica hoy lo que viví entonces?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-5.html">5. «Si mi hijo falla, es que yo he fallado»: ¿cómo dejo de ponerme nota como madre o como padre?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-6.html">6. «Si no les ayudo, ¿me seguirán queriendo?»: ¿cómo dejo de ganarme el cariño?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-7.html">7. «Papá, tú me pegaste»: ¿qué es equivocarse, qué es hacer daño y cómo se repara?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-8.html">8. «Aquello me dolió»: ¿cómo hablamos de lo que pasó, ya entre adultos, sin condenar ni absolver?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-9.html">9. «A mi edad, y siguen opinando de mi vida»: ¿cómo nos tratamos de igual a igual en la familia?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-10.html">10. «Parece que tengo que justificarme por agradecer»: ¿cómo reconozco lo que recibí de mis padres sin ponerles nota?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-11.html">11. «Quiero darles lo que recibí, pero mis hijos no son yo»: ¿qué conservo, qué cambio y qué ofrezco?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-12.html">12. «Mis hijos ya son adultos y sigo pendiente de todo»: ¿hasta dónde quiero y puedo seguir ayudándoles?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-13.html">13. «He estado siempre para ellos. ¿Y ahora quién está para mí?»: ¿cómo pido cariño y compañía sin exigirlos?</a></li>
+                    <li><a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-14.html">14. «Cuando ellos estén bien, ya haré mis planes»: ¿cómo vuelvo a mi vida sin dejar de quererlos?</a></li>
+                </ul>
+            </div>
+            <h1 id="contenido">«Me equivoqué al criar a mis hijos»: ¿fue un error o, sencillamente, nadie cría viendo el futuro?</h1>
+            <p class="article-subtitle">Aprende a distinguir un error de una decisión responsable que salió de otra manera, y a revisarla sin castigarte</p>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">6 min de lectura</span>
+                <span class="reading-time">14 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1854,123 +1611,122 @@ body::after {
     <!-- ARTICLE BODY -->
     <article class="article-body">
 
-        <p>Si alguna vez soñaste con la familia ideal, donde los padres son impecables e infalibles, y sus hijos crecen en un equilibrio perfecto de bienestar, independencia y fuerza, permíteme decirte que esa imagen es solo una ilusión.</p>
+        <p class="article-intro">Si alguna vez soñaste con la familia ideal, donde los padres son impecables e infalibles, y sus hijos crecen en un equilibrio perfecto de bienestar, independencia y fuerza, permíteme decirte que esa imagen es solo una ilusión. Aquí aprenderás a distinguir un error de una decisión responsable que salió de otra manera, a saber cuándo toca reparar y a revisar lo que hiciste sin castigarte por no haber visto el futuro.</p>
 
-        <p>La realidad es que la familia perfecta es un contexto que no existe, como tampoco existe un ser humano perfecto (todos tenemos nuestros monstruos, aunque los ocultemos muy bien a los demás).</p>
+        <p>La realidad es que la familia perfecta es un contexto que no existe, como tampoco existe un ser humano perfecto. Todos tenemos cosas que preferimos que no se vean, y casi todos procuramos esconderlas bien. A veces se ve mejor en lo que pasa cualquier domingo. En una misma mesa, alguien se acuerda de prepararte tu plato favorito y, un rato después, hace un comentario sobre tu cuerpo que llevas años pidiéndole que se ahorre. Puedes agradecer lo primero y pedir que cambie lo segundo. Las dos cosas son de la misma familia.</p>
 
-        <p>Incluso los padres democráticos, los más amorosos, dedicados, cuidadosos, ecuánimes, amables, tolerantes, responsables, atentos, que respetan las opiniones y las diferencias, pueden tener miedo, cometer errores, mantener discusiones, sentirse inseguros… en algún momento.</p>
+        <p>Quizá has abierto esta lectura con setenta años y, al leer la palabra «criar», te han venido a la memoria tus hijos de pequeños. Y también lo que hiciste ayer. Llevaste a tu hija al hospital, comisteis juntos y te llamó al llegar a casa para saber si habías vuelto bien. Hace mucho que ella cumplió los cuarenta. Hay algo de vuestra historia que se perdería si termináramos de contarla el día en que se fue de casa.</p>
 
-        <p>Sin querer, sin ser conscientes en sus interrelaciones tanto formales como informales, en su "educación", pueden influir en sus hijos con enseñanzas que contienen creencias y reglas limitantes e inútiles sobre sí mismos. Los hijos aprenden, en consecuencia, patrones sobre lo que pueden ser y hacer en la vida, y cómo estar correctamente en la sociedad, en la relación con los demás, lo que les puede conducir a una <strong>autoestima contingente y dependiente</strong>.</p>
+        <p>A lo mejor te ha hecho sonreír acordarte de todo lo que habéis vivido juntos. O te ha dado tristeza. Puede que, al repasar algunas decisiones que tomaste, te resulte mucho más fácil recordar aquella tarde en que te equivocaste que las innumerables ocasiones en las que supiste qué hacer. Me gustaría que, mientras lees, también tuvieras presentes esas ocasiones. ¿De cuál te alegras especialmente? Que lo que salió mal venga antes a la cabeza nos pasa a casi todos. Se llama <a href="sesgo-de-negatividad-narrativa-personal.html"><strong>sesgo de negatividad</strong></a>, y de él trata otra serie.</p>
 
-        <blockquote>
-            <p>Lo que realmente importa es el amor, la comunicación, la comprensión, la validación, el apoyo y el respeto. Con estos ingredientes, podemos construir familias imperfectas pero llenas de vida y significado.</p>
-        </blockquote>
+        <p>Esta serie mira esa familia imperfecta desde varios lugares. Las lecturas 1 y 2, desde quien cría: lo que decidimos sin poder ver el futuro y lo que hacemos cuando un hijo lo pasa mal. La 3 y la 4, desde quien recuerda su infancia ya de adulto. La 5 y la 6, desde la costumbre de ponernos nota y la de ganarnos el cariño ayudando.</p>
 
-        <h2>Las historias que nos contamos sobre nosotros mismos</h2>
+        <p>La 7, la 8 y la 9, desde lo que dolió: cómo se repara y qué se puede restaurar, cómo se habla y cómo nos tratamos cuando todos somos adultos. La 10, desde lo que recibimos. La 11, desde lo que elegimos dar a nuestros hijos. La 12, desde la ayuda que sigue circulando mucho después de la crianza. Y la 13 y la 14, desde quien lleva años cuidando y también quiere sentirse querido, escuchado y acompañado. Puedes empezar por la que más se parezca a lo que te pasa hoy.</p>
 
-        <p>No solo son los padres quienes influyen en la imagen y en las historias vitales que cada uno aprendemos y construimos de nosotros mismos. También aprendemos durante la infancia y adolescencia en nuestras relaciones con familiares (tíos, abuelos, primos…), profesores, amigos y compañeros.</p>
+        <p>Todas comparten un mismo punto de partida: ser imperfecto es propio del ser humano. Nadie ve el futuro, todos aprendemos cada día, y cada persona tiene su propia manera de hacer las cosas. Esa imperfección, y esa manera de ser de cada uno, no deben confundirse con el maltrato, el abandono o la irresponsabilidad, que son otra cosa y piden otra respuesta.</p>
 
-        <p>Todos contribuyen a una narrativa selectiva, subjetiva, irracional y no real que nos la creemos como única y cierta. Una historia que nos contamos, a veces saboteándonos, que define supuestamente quiénes somos, limitándonos, encadenándonos y haciéndonos, en ocasiones, la vida más difícil y más alejada de lo que deseamos.</p>
+        <p>Y todas miran hacia el mismo horizonte: al terminar la crianza, cambia la relación. Entre adultos, cada cual responde de sus decisiones, de cómo trata al otro y de los compromisos que asume. Pueden querer distinta cercanía y disponer de tiempos y recursos muy diferentes. El respeto, la dignidad y la identidad de cada uno no son un privilegio de una generación, sino la norma básica entre personas. Y cada uno conserva la libertad de seguir escribiendo, cada día, su propia historia.</p>
 
-        <p>Nuestra autoestima dependiente se ha construido a base de nuestras historias personales, poco a poco desde que nacemos, desde que afrontamos salir de la comodidad del cuerpo de nuestra mamá.</p>
+        <h2>Nadie cría viendo el futuro</h2>
 
-        <p>Y estas historias, que son un repertorio de conductas que nuestra mente ha ido aprendiendo en distintos marcos relacionales, tienen sentido para nosotros, pero <strong>no son absolutamente reales</strong>. Nuestra memoria no es tan potente como para construir una única historia verdadera.</p>
+        <p>Incluso los padres que más se esfuerzan por criar como se espera de ellos pueden tener miedo, cometer errores, discutir o sentirse inseguros en algún momento. Da igual el nombre que les haya dado cada época: democráticos, respetuosos, conscientes. También les pasa a los más amorosos, dedicados, cuidadosos, ecuánimes, amables, tolerantes, responsables y atentos, y a los que respetan las opiniones y las diferencias.</p>
 
-        <h2>¿Por qué nuestra mente nos trae esas historias al presente?</h2>
+        <p>Y casi nunca deciden a solas. Hoy recibimos recomendaciones sobre cómo criar de todas partes: profesionales de la psicología, pediatras y matronas, familiares, amigos, otras madres y otros padres, libros, pódcast, redes sociales. Pueden ayudar a decidir, pero también traen dudas, presión y la sensación de que nunca se hace lo suficiente. Y al final, quienes deciden son esa madre o ese padre, con lo que saben, con lo que tienen y en la vida que les ha tocado.</p>
 
-        <p>Nuestra mente siempre nos las trae al presente, sobre todo ante un reto, un desafío, cuando salimos de nuestro sillón. Está claro que nos pueden causar —y nos causan en ocasiones— mucho daño, tristeza, inseguridad, rabia, culpa y desesperanza, y pueden ser extremadamente autolimitantes. Pero se desarrollaron en nuestra infancia por razones muy importantes: <strong>para ayudarnos a sobrevivir, a mantenernos seguros, protegidos y vivos</strong> en los contextos en los que a cada uno de nosotros "nos tocó por suerte" crecer.</p>
+        <p>Cada generación cría así: con los conocimientos, los recursos, los valores y las condiciones de su tiempo. Hoy sabemos cosas que nuestros padres no podían saber, y nuestros hijos sabrán cosas que nosotros todavía no podemos conocer. También nuestra manera de criar será mirada desde el futuro, con otra perspectiva y otros recursos. Por eso no podemos certificar que nuestra crianza sea, en conjunto, mejor que la de antes: nuestros hijos todavía están creciendo, y no sabemos en qué mundo vivirán ni qué les pedirá. Eso invita a cierta prudencia cuando miramos cómo criaron quienes nos precedieron. No porque cualquier cosa hecha en otra época fuera adecuada, sino porque ninguna generación cría desde el futuro.</p>
 
-        <p>Es por eso que a menudo resulta valioso, para autopercibirse, autocomprenderse, para sentirse, para autoaceptarse y ser amable con uno mismo, volver a visitar la infancia, preguntarse por esas historias propias, a su vez totalmente originales y a su vez compartidas por muchísimos seres humanos.</p>
+        <p>Tampoco nadie llega a criar con su historia resuelta. Imagina que para tener hijos hubiera que demostrar antes unas cuantas condiciones: haber superado cada malestar de tu infancia, no levantar jamás la voz, no necesitar cinco minutos a solas, no sentir culpa después de equivocarte y no discutir nunca con tu pareja por el reparto de las tareas. No quedaría nadie en condiciones de criar. A criar se aprende criando: con amor, responsabilidad, compromiso y presencia, y también con apoyos, recursos y oportunidades reales de aprender. Eso no significa que cualquier cosa valga. Aprender no es una excusa para mantener lo que pone en peligro a un hijo.</p>
 
-        <p>Revivir nuestras historias voluntariamente, siendo conscientes de nuestra limitada memoria, nos ayuda a entender mejor lo que está pasando ahora, por qué nuestra mente nos engaña al enviarnos de forma automática esos pensamientos.</p>
+        <p>Quizá cambiaste a tu hija de colegio porque allí lo estaba pasando mal. Visitaste el nuevo centro con ella, hablasteis de lo que podía costarle y, aun así, echó muchísimo de menos a sus amigos. Lo que echa de menos merece que la escuches. Para revisar tu decisión cuentan también qué sabíais entonces, qué alternativas teníais y qué podéis hacer ahora.</p>
 
-        <blockquote>
-            <p>Sin este conocimiento de los orígenes de nuestras historias personales, puede resultar extremadamente difícil tomar distancia y separarnos de ellas para vivir la vida real que queremos vivir, aquí, en el presente.</p>
-        </blockquote>
+        <p>Imperfecto, además, no significa descuidado. Hay madres que abrazan poco y cuidan muchísimo, padres que hablan poco y no faltan nunca, abuelos muy estrictos con los horarios y muy tiernos en la merienda. Cada uno cría con su manera de ser, y esa manera puede gustarnos más o menos, costarnos o chocar con la nuestra. Eso no la convierte en un fallo. El maltrato, el abandono y la desatención de lo que un hijo necesita son otra cosa, y no se diluyen en la palabra «imperfección».</p>
 
-        <h2>Cuando la autoestima está "baja": algunas voces conocidas</h2>
+        <p>También aprendemos unos de otros los días en que todo ha ido bien. Tu hija, la mayor, se ha quedado un rato jugando con su hermano mientras preparabas la cena. Al recoger la mesa le dices, con cariño, «¡Qué haría yo sin ti!». A ella le ha encantado oírtelo. A ti, verla disfrutar con su hermano.</p>
 
-        <p>Nuestra autoestima dependiente aprendida es muy eficiente para llamar nuestra atención, sobre todo cuando cometemos errores o nos sentimos vulnerables. Ve continuamente amenazas en el futuro mientras ignora todas las ocasiones en las que las cosas están progresando. Algunas de esas voces internas que quizás reconoces:</p>
+        <p>¿Qué ocurre la tarde en que ha quedado con sus amigas y te dice que hoy no puede? También ese día aprende algo de lo que significa ayudar en casa. Puede descubrir que cuentas con ella y que también tienes en cuenta sus planes. O quizá, si cada vez que hace planes acaba renunciando a ellos para que nadie se disguste, empiece a pensar que, para ser buena hija, tiene que estar siempre disponible. Para entender cómo ha llegado a esa conclusión habría que conocer muchas tardes de esa familia.</p>
 
-        <ul>
-            <li><em>"Siempre me toca lo peor"</em>, <em>"Las desgracias me persiguen como una sombra"</em></li>
-            <li><em>"Nadie me aprecia de verdad, solo buscan algo a cambio"</em></li>
-            <li><em>"Soy una carga para los demás"</em>, <em>"Nadie disfruta realmente de mi presencia"</em></li>
-            <li><em>"Si me conocieran como realmente soy, me rechazarían"</em></li>
-            <li><em>"No valgo para nada"</em>, <em>"Soy un desastre"</em>, <em>"No puedo hacer nada bien"</em></li>
-            <li><em>"Tengo miedo de intentarlo, porque sé que voy a fallar"</em></li>
-            <li><em>"No merezco ser amado"</em></li>
-            <li><em>"En cualquier momento se darán cuenta de que no soy tan bueno como creen"</em></li>
-            <li><em>"El futuro solo me depara desgracias"</em>, <em>"No tengo esperanza de ser feliz"</em></li>
-        </ul>
+        <p>A una frase así, que quizá nadie le ha dicho y que acaba organizando lo que hace, en psicología contextual se le llama <strong>regla verbal</strong>. Hay reglas que facilitan la vida y otras que la estrechan. Tú también tienes las tuyas: «los hombres no lloran», «si pido ayuda, molesto», «en este trabajo no se dice que no». Puedes empezar por apuntar una y mirar qué haces cuando aparece.</p>
 
-        <h2>Cuando la autoestima está "alta": otras trampas igualmente limitantes</h2>
+        <h2>Una equivocación no es lo mismo que una decisión que salió de otra manera</h2>
 
-        <p>Y si nuestra mente ha construido nuestras historias sobre todo en base a una autoestima "alta", cuando nos relacionemos con nuestro entorno, nos podrá enviar pensamientos y sentimientos igualmente alejados de la realidad:</p>
+        <p>Aquí está una distinción que cambia mucho la manera de mirarse como madre o como padre: no es lo mismo equivocarse que tomar una decisión responsable que no salió como esperábamos.</p>
 
-        <ul>
-            <li><em>"Todos giran a mi alrededor"</em>, <em>"Mi bienestar es lo único que importa"</em></li>
-            <li><em>"Necesito que me admiren constantemente"</em>, <em>"Las críticas son un ataque personal"</em></li>
-            <li><em>"Soy superior a los demás"</em>, <em>"Nadie puede alcanzar mi nivel"</em></li>
-            <li><em>"Estoy por encima de las normas cuando lo necesito"</em></li>
-            <li><em>"Puedo usar a los demás para lograr mis objetivos"</em></li>
-            <li><em>"Merezco todo lo bueno con y sin esfuerzo"</em></li>
-            <li><em>"Jamás me equivoco; cualquier error es culpa de otros"</em></li>
-            <li><em>"Las críticas son envidia"</em></li>
-            <li><em>"Solo me rodeo de quienes me aportan admiración o beneficios"</em></li>
-        </ul>
+        <p>El miedo o el agotamiento pueden ayudar a entender en qué circunstancias nos equivocamos. También podemos equivocarnos estando muy tranquilos y convencidos de que hacemos lo correcto. Lo que importa revisar es qué hicimos o dejamos de hacer. Podemos hacer daño a un hijo al gritarle, humillarle, retirarle el afecto, desatender algo que necesitaba. Ahí sí hay una responsabilidad concreta: reconocer lo que pasó, asumir nuestra parte, reparar lo que corresponda, contribuir a recuperar la confianza y aprender a responder de otra manera. Si, al cambiarla de colegio, te hubieras burlado de tu hija por echar de menos a sus amigos, eso sí sería algo concreto que reconocer y cambiar.</p>
 
-        <h2>Autoaceptación y autocompasión: el camino de vuelta a uno mismo</h2>
+        <p>Pero hay decisiones de otra naturaleza. Son las que se toman pensando sinceramente en el bienestar de un hijo, desde el amor, con la información disponible, con las circunstancias y las posibilidades de esa familia, mirando lo que parecía mejor a corto, medio y largo plazo. Pueden salir como esperábamos o no.</p>
 
-        <p>La <strong>autoaceptación</strong> nos invita a desafiar esa narrativa aprendida e impuesta, y a reconocer que somos estupendos con nuestra humanidad, con sus luces y sombras. Aceptar que la familia, los amigos, los profesores perfectos no existen nos libera de una presión innecesaria y nos abre las puertas a la compasión, al perdón, y nos dota de responsabilidad para el cambio.</p>
+        <p>Incluso puede que, con lo que sabemos hoy, hubiéramos decidido otra cosa. Pero entonces no sabíamos lo que supimos después. Que algo saliera mal no demuestra, por sí solo, que aquella decisión fuera equivocada o irresponsable. También podemos descubrir un error comprensible en una decisión tomada con cuidado: quizá interpretamos mal una información que teníamos a nuestro alcance. Reconocerlo no equivale a acusarnos de negligencia. Y que algo salga bien tampoco convierte en adecuada cualquier manera de haber actuado.</p>
 
-        <p>La <strong>autocompasión</strong> nos permite abrazar nuestros errores como nuestra riqueza y parte natural del aprendizaje: perdonándonos, dándonos ánimo, apoyándonos, sin flagelarnos, siendo nuestro mejor entrenador. Nos permite enfocarnos en construir relaciones sanas y positivas, basadas en la comprensión. En este camino, aprenderemos a aceptarnos y valorarnos tal y como somos, sin importar las expectativas de los demás.</p>
+        <p>Eso no hace las decisiones incuestionables. Puedes escuchar cómo la vivió tu hijo, reconocer su experiencia, acompañar las consecuencias y cambiar lo que decidas a partir de ahora, sin tener que declarar equivocada toda tu manera de criar. Cuando te equivocas, toca reconocerlo y corregir lo que puedas. Si causas un perjuicio, toca además ocuparte de él y repararlo en lo posible. Una decisión responsable se puede revisar sin tener que arrepentirte de lo que no podías prever. Si tu hija lo pasó mal con el cambio de colegio, puedes ayudarla a volver a ver a sus amigos sin declararte culpable de haberla cambiado. Una cosa es responsabilizarte de tus errores, y otra muy distinta vivir sintiéndote culpable por no haber podido conocer de antemano todas las consecuencias.</p>
 
-        <p>La familia es un espacio de aprendizaje y crecimiento, donde todos somos vulnerables y cometemos errores. Aceptando esta realidad, podemos construir relaciones más auténticas y enriquecedoras, convirtiendo nuestra familia en un trampolín hacia la autoaceptación y la autocompasión.</p>
+        <p>Es fácil juzgar con lo que sabes ahora a la madre o al padre que eras entonces. Distinguir entre ahora y entonces, entre aquí y allí, entre yo y tú, tiene un nombre: <strong>marcos deícticos</strong>. Ayuda también cuando te reprochas haber dejado unos estudios o haber aceptado un trabajo: aquel día no sabías lo que sabes hoy.</p>
 
-        <blockquote>
-            <p>Los errores son inevitables, pero no tienen por qué definirnos negativamente. Somos únicos, mucho más que las opiniones de los demás, y está en nuestras manos creer en nuestro propio potencial.</p>
-        </blockquote>
+        <p>Entre una cosa y otra hay un terreno que conviene mirar con calma: las decisiones que no se tomaron pensando en lo que el hijo necesitaba, sino para calmar algo del adulto, como el miedo al conflicto, el qué dirán, la comodidad o la prisa. Una madre deja, sin pensarlo mucho, que su hijo de catorce años se haga un piercing: teme perder el vínculo con él si le dice que no. Un padre descubre que su hija fuma a escondidas y empieza a vigilar cada paso que da.</p>
 
-        <p>Podemos desafiar las creencias limitantes que heredamos de nuestra familia y nuestro entorno próximo en la infancia y adolescencia, y construir día a día una vida adulta basada en nuestros valores, desentrañando las trampas del lenguaje de nuestra mente que nos mantienen atrapados en la narrativa familiar y social.</p>
+        <p>En los dos casos, el adulto decide desde su miedo. Eso también se puede reconocer y cambiar, y una pregunta ayuda a distinguirlo: «¿Qué necesitaba mi hijo, qué necesitaba yo y qué consecuencias estaba teniendo en cuenta?». Las dos necesidades pueden coexistir. Lo importante es averiguar si, al buscar alivio, dejé sin atender algo que él necesitaba.</p>
 
-        <p>Además, si nos rodeamos de personas que nos comprendan, nos apoyen y nos acepten tal como somos, con las que tengamos confianza e intimidad, podemos flexibilizar nuestra mente y crear, en este momento, un entorno propicio para nuestro crecimiento y desarrollo personal.</p>
+        <p>Por fuera, dejar hacer y vigilar son conductas opuestas. A esos dos adultos les sirven para lo mismo: que baje el miedo. A la forma que se ve se le llama <strong>topografía</strong>; a para qué sirve, <strong>función</strong>. Y a mirar qué pasó antes, qué hiciste y qué vino después, <strong>análisis funcional conductual-contextual</strong>. Prueba con lo que quieras: con tu pareja, que contesta «nada» cuando le preguntas qué le pasa, o con un compañero que dice a todo que sí. Antes de juzgarlo, mira qué ocurre justo después.</p>
 
-        <p class="article-signature" style="font-style:italic; color: var(--text-light); margin-top: 2.5rem;">José Javier</p>
+        <p>Volvamos a la madre que cede. Hay muchos padres y madres que temen, mientras crían, perder el afecto de sus hijos: «si le digo que no, dejará de quererme». Con ese miedo es fácil confundir el cuidado del vínculo con la sumisión: se cede, se calla, se evita cada desacuerdo. Por fuera parece cercanía. Pero se va formando un patrón de conducta poco recíproco: decide siempre el mismo, se dialoga poco, se colabora poco y la confianza se debilita. Él no sabe qué piensa de verdad su madre, y ella no se atreve a decírselo.</p>
+
+        <p>No se trata de que un niño devuelva lo que recibe, sino de que vaya descubriendo que los demás también cuentan. Si durante años solo cuenta él, al llegar a la edad adulta puede costar mucho que el apego sea <strong>bidireccional</strong>, es decir, que los dos puedan apoyarse en el otro. Un «no» dicho con respeto también cuida el vínculo. Puedes probar con algo pequeño: «Hoy la respuesta es no. Y quiero saber qué te parece».</p>
+
+        <p>Responsabilizarnos de cómo actuamos no significa atribuirnos el control sobre el desarrollo de nuestros hijos. Podemos tomar una decisión responsable y que nuestro hijo se enfade; acompañarle con cuidado y que siga teniendo miedo; ofrecerle recursos y que no los use como esperábamos; estar disponibles y no poder evitarle una decepción. Criar no es controlar el resultado. Es seguir amando, decidiendo, observando, aprendiendo, revisando y reparando cuando corresponda.</p>
+
+        <div class="infobox">
+            <div class="infobox-label">Prueba esto</div>
+
+            <p>Si todavía te pesa una decisión de crianza, vuelve a aquel momento. Escribe en dos líneas qué sabías entonces y qué intentabas cuidar. Revisa por separado lo que decidiste y cómo lo llevaste a cabo. Tal vez mantendrías la decisión y cambiarías la manera de comunicarla. ¿Hay algo que reconocer, corregir o reparar? ¿Qué sabes hoy que entonces no podías saber? Elige un paso que puedas dar sin castigarte por no haber visto el futuro. Cuando vuelva una situación parecida, prepara una respuesta distinta y observa qué ocurre: qué necesita tu hijo, qué consigue hacer y qué puedes ajustar. No midas el aprendizaje por una sola tarde ni por la desaparición inmediata del malestar.</p>
+        </div>
+
+        <h2>Cuándo pedir ayuda</h2>
+
+        <p>Puedes pedir ayuda en cualquier momento; no hace falta llegar al límite. Conviene hacerlo si la duda sobre cómo has criado te ocupa buena parte del día o si una decisión de hace años vuelve cada noche. Puedes empezar en tu centro de salud o con un profesional de la psicología. En mi trabajo de acompañamiento psicológico con familias, una parte importante es justamente esta: distinguir lo que toca reparar de lo que solo toca revisar.</p>
+
+        <p>Si piensas en hacerte daño o en quitarte la vida, llama al 024: es gratuito y atiende a cualquier hora. Si hay un peligro inmediato, para ti o para otra persona, llama al 112 (fuera de España, al número de emergencias de tu país).</p>
+
+        <p>Si alguien te intimida o te hace daño, puedes pedir orientación sin esperar a que el peligro sea inmediato. El 016 atiende a cualquier hora la violencia contra las mujeres y no deja rastro en la factura (en el móvil puede quedar en el registro de llamadas, de donde se puede borrar). Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona que haya sufrido un delito, aunque no haya denunciado.</p>
+
+        <p>Si eres menor de edad, la Fundación ANAR atiende en el 116 111 y en el 900 20 20 10, gratis y a cualquier hora. Si eres adulto y te preocupa un niño o adolescente, ANAR tiene una línea para familias y centros escolares: 600 50 51 52.</p>
+
+        <p>En la próxima parte de esta serie miraremos esos momentos en que tu hijo llora, se enfada o lo pasa mal, y tú harías cualquier cosa para que terminara.</p>
+
+        <p class="article-signature">José Javier</p>
 
     </article>
 
-    <!-- ARTICLE NAVIGATION -->
-    <div class="article-nav">
-        <div class="article-nav-inner">
-            <a href="que-ocurre-en-cada-sesion.html" class="article-nav-prev">
-                <span class="article-nav-label">← Anterior</span>
-                <span class="article-nav-title">¿Qué ocurre en cada sesión de psicoterapia contextual?</span>
-            </a>
-            <a href="la-metafora-del-rosal.html" class="article-nav-next">
-                <span class="article-nav-label">Siguiente →</span>
-                <span class="article-nav-title">La metáfora del rosal: tu vida en constante crecimiento</span>
-            </a>
+    <!-- SERIES NAVIGATION -->
+    <div class="article-nav series-transition">
+        <div class="series-transition-context">
+            <span class="series-transition-label">SERIE: Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables</span>
+            <span class="series-transition-progress">Artículo 1 de 14</span>
+        </div>
+        <div class="series-transition-cards">
+        <a href="sanar-la-traicion-4.html" class="series-card series-card-prev">
+            <span class="series-card-direction">← Anterior</span>
+            <span class="series-card-title">«Me ha pedido perdón y no sé qué hacer»: ¿me alejo o vuelvo a confiar?</span>
+            <span class="series-card-summary"></span>
+        </a>
+        <a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-2.html" class="series-card series-card-next">
+            <span class="series-card-direction">Siguiente →</span>
+            <span class="series-card-title">«Si mi hijo llora, es que algo hago mal»: ¿cómo le acompaño sin tener que quitarle el malestar?</span>
+            <span class="series-card-summary"></span>
+        </a>
         </div>
     </div>
-
     <!-- SHARE BAR -->
     <div class="share-bar">
         <span class="share-bar-label">Compartir</span>
         <div class="share-icons">
-            <!-- WhatsApp -->
             <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
             </a>
-            <!-- Twitter/X -->
             <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
             </a>
-            <!-- Facebook -->
             <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
             </a>
-            <!-- Copiar enlace -->
             <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
             </button>
@@ -2006,7 +1762,7 @@ body::after {
     <div class="article-cta">
         <div class="article-cta-box">
             <h3>¿Te ha resonado este artículo?</h3>
-            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme sin compromiso. Un mensaje corto es suficiente.</p>
+            <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
             <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
         </div>
     </div>
@@ -2014,19 +1770,19 @@ body::after {
     <!-- RELATED ARTICLES -->
     <section class="related">
         <div class="related-inner">
-            <h2>Sigue leyendo</h2>
+            <h2>Más artículos de la serie</h2>
             <div class="related-grid">
-                <a href="nuestra-procrastinacion-nuestra-companera-8.html" class="related-card">
-                    <div class="related-card-category">Serie: Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello</div>
-                    <h3>«¿Y si no lo logro?»: ¿cómo corro el maratón de mi vida con dudas, cansancio y rozaduras?</h3>
+                <a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-2.html" class="related-card">
+                    <div class="related-card-category">Serie: Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables</div>
+                    <h3>«Si mi hijo llora, es que algo hago mal»: ¿cómo le acompaño sin tener que quitarle el malestar?</h3>
                 </a>
-                <a href="sanar-la-traicion.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
-                    <h3>«Me ha traicionado alguien en quien confiaba»: ¿qué hago ahora?</h3>
+                <a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-3.html" class="related-card">
+                    <div class="related-card-category">Serie: Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables</div>
+                    <h3>«Mi hermano recuerda otra casa»: ¿cómo miro hoy lo que viví en mi infancia?</h3>
                 </a>
-                <a href="sin-traumas-1.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
-                    <h3>¿Una crianza sin traumas generacionales o una crianza sin transmisión rígida de patrones? (serie de 4)</h3>
+                <a href="mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-4.html" class="related-card">
+                    <div class="related-card-category">Serie: Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables</div>
+                    <h3>«Soy así por cómo me criaron»: ¿cuánto explica hoy lo que viví entonces?</h3>
                 </a>
             </div>
         </div>
@@ -2317,6 +2073,13 @@ document.addEventListener("DOMContentLoaded", function() {
     (function() {
         var article = document.querySelector('.article-body');
         if (!article || !('IntersectionObserver' in window)) return;
+        var isEN = document.documentElement.lang === 'en';
+        var i18n = {
+            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
+            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
+            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
+            bookmarkClose: isEN ? 'Close' : 'Cerrar'
+        };
         var slug = window.location.pathname;
         var storageKey = 'reading-pos-' + slug;
         var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
@@ -2348,10 +2111,10 @@ document.addEventListener("DOMContentLoaded", function() {
             var banner = document.createElement('div');
             banner.className = 'reading-bookmark';
             banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', 'Retomar lectura');
-            banner.innerHTML = '<span class="reading-bookmark-text">Retomar donde lo dejaste</span>' +
-                '<button type="button" class="reading-bookmark-continue">Continuar</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="Cerrar">&times;</button>';
+            banner.setAttribute('aria-label', i18n.bookmarkAria);
+            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
+                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
+                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
             document.body.appendChild(banner);
             requestAnimationFrame(function() { banner.classList.add('visible'); });
             banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
