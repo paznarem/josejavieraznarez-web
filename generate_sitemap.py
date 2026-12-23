@@ -255,7 +255,19 @@ def indent(elem: ET.Element, level: int = 0) -> None:
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 
+def require_history() -> None:
+    """In a shallow clone every page would get the same date: stop instead."""
+    import subprocess
+    import sys
+    out = subprocess.run(["git", "rev-parse", "--is-shallow-repository"],
+                         capture_output=True, text=True, cwd=ROOT).stdout.strip()
+    if out == "true":
+        sys.exit("✗ No se ha tocado sitemap.xml: este clon no tiene el historial y todas las páginas "
+                 "saldrían con la misma fecha.\n  Ejecuta antes: git fetch --unshallow origin main")
+
+
 def main() -> None:
+    require_history()
     files = collect_html_files()
     print(f"Found {len(files)} HTML files to index:")
     for f in files:

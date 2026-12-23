@@ -104,6 +104,14 @@ def telefonos(s):
     return malos
 
 
+def repetidas(s):
+    """Palabras dobles en inglés («what what», «in in»): casi siempre delatan una frase calcada del español."""
+    for f in s.todas:
+        for m in re.finditer(r'\b([a-z]+) \1\b(?! week)', texto_md(s.texto(f))):   # «Try this this week» es un rótulo
+            t = m.string
+            avisos.append(f'en {f}: relee «…{t[max(0, m.start() - 40):m.end() + 30]}…»')
+
+
 def descripciones(s):
     return [f'{s.idioma} {f}: la metadescripción tiene {len(s.pagina(f)["descripcion"])} caracteres (máximo 160)'
             for f in s.todas if len(s.pagina(f)['descripcion']) > 160]
@@ -323,6 +331,8 @@ def main():
         for s in series:
             apartado(f'teléfonos de ayuda ({s.idioma.upper()})', telefonos(s))
             apartado(f'metadescripciones ({s.idioma.upper()})', descripciones(s))
+            if s.idioma == 'en':
+                repetidas(s)
         if '--textos' in op:
             sin_mirar.append('las páginas (solo se han mirado los textos)')
         else:

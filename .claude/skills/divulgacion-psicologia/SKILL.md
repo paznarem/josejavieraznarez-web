@@ -148,6 +148,8 @@ Cómo se lee su respuesta:
 
 **Paso 3 — Aplicar** los cambios aprobados con un script que compruebe que cada frase original aparece una sola vez antes de sustituirla, y que al final solo faltan del original las frases que él aceptó cambiar.
 
+Si al aplicar hace falta **retocar algo que no estaba en el documento** (una frase que deja de encajar, un término que sobra), se le enseña: en el mensaje a Pablo va una lista para reenviar, con la frase de antes y la de ahora. No basta con decir que se ha retocado. La maqueta no se para por eso, pero la PR dice qué frases no ha visto todavía.
+
 **Paso 4 — Control de publicación** (G) y **precedentes** (J).
 
 **Paso 5 — Parar y avisar.** Lo que sigue (maquetar y traducir) es de otro modelo, según «Qué modelo usar» de `guia-del-proyecto.md`. **Para siempre aquí, aunque Pablo haya dicho «publícalo»**, y dile en una línea a qué modelo y esfuerzo cambiar. Antes de parar, deja hecho lo que el siguiente modelo no debe tener que decidir:

@@ -48,6 +48,20 @@ Los textos que generan los scripts (marcador de lectura, tiempo de lectura, men�
 - **Términos técnicos: siempre del glosario.** Si un término no está, usa la traducción estándar de la literatura de CBS/ACT en inglés, apúntalo para el informe y añádelo al glosario (Paso 8).
 - Nunca se simplifica la terminología técnica (*psychological flexibility*, *defusion*, *relational frames*…): se mantiene visible donde lo está en español, y las siglas (ACT, RFT, PBT…) solo donde el español las trae.
 
+### Relectura del inglés, sin el español delante
+
+Al terminar de traducir y **antes de maquetar**, relee cada parte entera en inglés, sin volver al español, como la leería alguien que no sabe que es una traducción. Donde te pares, reescribe la frase. Después, vuelve al español solo para comprobar que las frases reescritas dicen lo mismo, con sus negritas y sus términos.
+
+Lo que suele fallar:
+- «Para qué te sirve lo que haces» calcado: «what what you do is for» → «what purpose the things you do serve», «what this does for you».
+- Subordinadas en el orden del español: «the evening is when the empty house is felt most» → «evenings are when the house feels emptiest».
+- «That…» como sujeto: «That it hurts again isn't going backwards» → «Hurting again isn't going backwards».
+- «Ella» por «la persona»: en inglés es «them», no «her», si no se sabe quién es.
+- Infinitivo donde va gerundio: «accepting is to stop fighting» → «accepting means no longer fighting».
+- Oficios y trámites sin equivalente («gestoría»): se dice para qué se va, no se traduce el nombre.
+
+`comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo. En el informe se dice qué partes se han releído así.
+
 ## Paso 4 — Ajustes técnicos
 
 - `<html lang="en">`.
@@ -101,6 +115,7 @@ Si el título inglés ha cambiado en una página que ya tenía imagen, pásale e
 - [ ] Cada enlace a un artículo sin versión inglesa lleva el comentario TODO.
 - [ ] `js/tema.js`, `css/comun.css` y `js/comun.js` enlazados; ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')"` → nada).
 - [ ] Términos técnicos según el glosario.
+- [ ] Releído entero en inglés, sin el español delante (Paso 3).
 - [ ] Mismo número de `scenario-block`, `infobox`, `practice-block`, `h2`, `h3`, listas, tablas, `strong`, `em`, enlaces y anclas que la página española.
 - [ ] Teléfonos con «in Spain» y la alternativa para quien está fuera.
 - [ ] Tarjeta o entrada de serie en `en/blog/index.html`, con el enlace funcionando.

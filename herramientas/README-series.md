@@ -8,7 +8,7 @@ python3 herramientas/maquetar-serie.py  borradores/<serie> es
 python3 herramientas/maquetar-serie.py  borradores/<serie> en
 node update-nav.js
 python3 herramientas/imagenes-compartir.py blog/<…>.html en/blog/<…>.html
-python3 generate_sitemap.py
+python3 generate_sitemap.py            # después del commit; necesita el historial (git fetch --unshallow origin main)
 python3 herramientas/comprobar-serie.py borradores/<serie>            # todo, también los botones en el móvil
 ```
 
@@ -102,7 +102,7 @@ José Javier
 
 - **Páginas vecinas aparte de `anterior` y `siguiente`:** la frase que remite a la serie nueva desde otros artículos se añade a mano, en ES y EN.
 - **Tarjetas sueltas y redirecciones** de los artículos que la serie sustituye. El script avisa si sigue la tarjeta.
-- **«Anterior» en `blog/que-ocurre-en-cada-sesion.html`:** la página española no tiene ese enlace; sale como aviso.
+- **Releer el inglés sin el español delante:** el comprobador solo avisa de las palabras dobles («what what»).
 - Que el inglés suene natural y que los teléfonos y recursos estén al día: lo mira una persona.
 
 ## Cómo se probó (22-12-2026)
