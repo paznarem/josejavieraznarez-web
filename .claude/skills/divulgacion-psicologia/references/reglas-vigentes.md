@@ -77,6 +77,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Sin términos técnicos ni fuente, aunque los traiga el original** (58, 76 — norma). Lo mismo en la parte de una serie larga dirigida a quien vive con miedo a otra persona; la excepción es «control coercitivo», que le sirve para pedir orientación (101).
 - «¿Te está pasando ahora? Abrir las tarjetas» al principio de cada lectura del botiquín; la serie larga remite al botiquín (59).
 - Los teléfonos y el rastro que deja cada indicación: `SKILL.md`, C, regla 8 (56, 96, 100, 102, 103). Si una frase del lector la puede escribir quien piensa en morir («que acabe el día»), el 024 va detrás de ella, además de al final (107).
+- Un registro o autoobservación se acota a un momento del día y se presenta como autoanálisis funcional (regla, conducta, patrón, consecuencias a corto, medio y largo plazo), distinto de vigilarse: observarse no debe impedir vivir (114).
 - En una indicación con varios pasos: pedir compañía va antes de apartar el teléfono, y guardar una prueba, antes de pedir que la borren (113).
 
 ## 6. Coherencia: lo que más se ha tenido que corregir
