@@ -1,32 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Google tag (gtag.js) — solo se carga si el usuario acepta las cookies de análisis -->
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    window.loadGA = function() {
-        if (window.__gaLoaded) return;
-        window.__gaLoaded = true;
-        var s = document.createElement('script');
-        s.async = true;
-        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-B6YNTT8HL4';
-        document.head.appendChild(s);
-        gtag('js', new Date());
-        gtag('config', 'G-B6YNTT8HL4');
-    };
-    try { if (localStorage.getItem('cookie-consent') === 'accepted') window.loadGA(); } catch (e) {}
-    </script>
+    <!-- Esta página la monta herramientas/lecturas.js. A mano, solo el título, el subtítulo, el texto y los datos para Google. -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tristeza tras tener un bebé, en la edad mayor o a solas</title>
     <meta name="description" content="Duodécima parte: cuando «deberías» estar bien —tras un bebé, en la edad mayor o sin nadie con quien hablar—, cómo pedir y recibir compañía.">
-    <!-- Canonical & hreflang -->
     <link rel="canonical" href="https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad-12.html">
     <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad-12.html">
     <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/la-tristeza-y-la-inactividad-12.html">
     <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad-12.html">
-
     <meta property="og:title" content="«Debería estar bien y no lo estoy»: ¿cómo pido compañía después de un bebé, en la edad mayor o cuando no tengo con quién hablar? — José Javier Aznárez">
     <meta property="og:description" content="Duodécima parte: cuando «deberías» estar bien —tras un bebé, en la edad mayor o sin nadie con quien hablar—, cómo pedir y recibir compañía.">
     <meta property="og:type" content="article">
@@ -35,7 +18,6 @@
     <meta property="og:image:alt" content="«Debería estar bien y no lo estoy»: ¿cómo pido compañía después de un bebé, en la edad mayor o cuando no tengo con quién hablar?">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -65,1560 +47,97 @@
       }
     }
     </script>
-
-    <link rel="icon" type="image/png" href="../favicon-32.png">
+    <link rel="stylesheet" href="/css/comun.css?v=bc8b414145">
+    <link rel="stylesheet" href="/css/articulo.css?v=c2f61c441b">
+    <script src="/js/tema.js?v=a2098b5edc"></script>
+    <link rel="icon" type="image/png" href="/favicon-32.png">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-    <link rel="preload" href="/fuentes/work-sans-v24.woff2" as="font" type="font/woff2" crossorigin>
-
-    <style>
-        /* ==================== VARIABLES ==================== */
-        :root {
-            --sage: #6B7F5E;
-            --sage-light: #8A9E7C;
-            --sage-dark: #4A5B3F;
-            --cream: #F9F4EB;
-            --cream-dark: #EDE7DD;
-            --warm: #C4A882;
-            --warm-light: #D4BFA3;
-            --terracotta: #A85F49;
-            --text-primary: #2C2C2C;
-            --text-secondary: #5A5A5A;
-            --text-light: #6E6E6E;
-            --white: #FDFBF7;
-            --whatsapp: #25D366;
-        }
-
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; font-size: 16px; }
-        body { font-family: 'Work Sans', sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; }
-        body::before {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 1;
-            opacity: 0.045;
-            mix-blend-mode: multiply;
-            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.9 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
-            background-size: 220px 220px;
-        }
-
-        body.dark-mode::before {
-            opacity: 0.05;
-            mix-blend-mode: screen;
-        }
-
-        section, footer, .article-header, .article-body, .back-to-blog, .article-cta, .related, .page-header, .category-section, .cta-section, .trust-bar {
-            position: relative;
-            z-index: 2;
-        }
-
-
-        nav { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 0.7rem 2rem; background: rgba(254,253,251,0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); }
-        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
-        .nav-brand { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
-        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
-        .nav-links li { display: flex; align-items: center; }
-        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
-        .nav-links a:hover { color: var(--sage-dark); }
-        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
-        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
-        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
-        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
-        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
-
-        .article-header { padding: 8rem 2rem 4rem; background: linear-gradient(165deg, var(--cream) 0%, var(--white) 100%); text-align: center; }
-        .article-header-inner { max-width: 680px; margin: 0 auto; }
-        .article-category { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107,127,94,0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
-        .article-header h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.5rem; color: var(--text-primary); }
-        .article-meta { font-size: 0.9rem; color: var(--text-light); font-weight: 300; }
-        .article-meta a { color: var(--sage); text-decoration: none; }
-
-        .back-to-blog { max-width: 680px; margin: 0 auto; padding: 2rem 2rem 0; }
-        .back-to-blog a { font-size: 0.88rem; color: var(--sage); text-decoration: none; transition: color 0.3s; }
-        .back-to-blog a:hover { color: var(--sage-dark); }
-
-        .article-body { max-width: 680px; margin: 0 auto; padding: 3rem 2.5rem 5rem; }
-
-        .article-body {
-            font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
-            font-kerning: normal;
-            text-rendering: optimizeLegibility;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        .article-body p,
-        .article-body li {
-            font-variant-numeric: oldstyle-nums;
-        }
-
-        .article-body h2,
-        .article-body h3 {
-            font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
-        }
-        .article-body p {font-size:1.05rem;line-height:1.9;color:#2C2C2C;margin-bottom:1.6rem;font-weight:400;}
-        .article-body h2 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.5rem; color: var(--text-primary); letter-spacing: -0.02em; margin-top: 3.5rem; margin-bottom: 1.2rem; line-height: 1.3; padding-top: 2rem; border-top: 1px solid var(--cream-dark);scroll-margin-top:80px;}
-        .article-body h2:first-of-type { border-top: none; padding-top: 0; margin-top: 2.5rem; }
-        .article-body h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.2rem; color: var(--text-primary); margin: 2rem 0 0.75rem;scroll-margin-top:80px;}
-        .article-body blockquote { border-left: 3px solid var(--sage-light); margin: 2.5rem 0; padding: 1rem 1.5rem; background: var(--cream); border-radius: 0 8px 8px 0; }
-        .article-body blockquote p { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.15rem; color: var(--text-primary); margin: 0; line-height: 1.6; }
-        .article-body ul, .article-body ol { margin: 1.5rem 0 1.5rem 1.5rem; color: var(--text-secondary); }
-        .article-body li {font-size:1.02rem;line-height:1.8;color:#2C2C2C;margin-bottom:0.5rem;font-weight:400;}
-        .article-body strong { color: var(--text-primary); font-weight: 600; }
-        .article-body em { font-style: italic; }
-        .article-body hr { border: none; border-top: 1px solid var(--cream-dark); margin: 3rem 0; }
-        .article-body a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
-        .article-body a:hover { color: var(--sage); }
-
-        .article-cta { max-width: 680px; margin: 0 auto; padding: 3rem 2rem 5rem; }
-        .article-cta-box {
-            background: var(--cream-dark);
-            border-radius: 1.5rem;
-            padding: 2rem 2.5rem;
-            text-align: center;
-            border: 1px solid var(--cream-dark);
-        }
-        .article-cta-box h3 { font-family: 'Playfair Display', serif; font-weight: 400; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 0.8rem; }
-        .article-cta-box p { color: var(--text-secondary); font-size: 0.95rem; margin-bottom: 1.5rem; max-width: 480px; margin-left: auto; margin-right: auto; }
-        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; text-decoration: none; padding: 0.75rem 1.8rem; border-radius: 100px; font-weight: 500; font-size: 0.95rem; transition: transform 0.2s, box-shadow 0.2s; }
-        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(37,211,102,0.35); }
-
-        .related { background: var(--cream); padding: 4rem 2rem; }
-        .related-inner { max-width: 1000px; margin: 0 auto; }
-        .related h2 { font-family: 'Playfair Display', serif; font-weight: 300; font-size: 1.8rem; color: var(--text-primary); margin-bottom: 2rem; text-align: center; }
-        .related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
-        .related-card { background: var(--white); border-radius: 12px; padding: 1.5rem; text-decoration: none; transition: transform 0.3s, box-shadow 0.3s; }
-        .related-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.08); }
-        .related-card-category { font-size: 0.72rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase; color: var(--sage); margin-bottom: 0.6rem; }
-        .related-card h3 { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); line-height: 1.4; }
-
-        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
-        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
-        .footer-brand { font-family: 'Playfair Display', serif; font-size: 1.1rem; color: rgba(255,255,255,0.8); }
-        .footer-links { display: flex; gap: 2rem; }
-        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
-        .footer-links a:hover { color: var(--white); }
-        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
-
-        .instagram-float { position: fixed; bottom: 2rem; left: 2rem; z-index: 999; width: 60px; height: 60px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(188,24,136,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
-        .instagram-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(188,24,136,0.5); }
-        .instagram-float svg { width: 28px; height: 28px; stroke: white; fill: none; }
-        .tiktok-float { position: fixed; bottom: calc(2rem + 76px); left: 2rem; z-index: 999; width: 60px; height: 60px; background: #000; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(0,0,0,0.35); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
-        .tiktok-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(0,0,0,0.5); }
-        .tiktok-float svg { width: 24px; height: 24px; fill: white; }
-        body.dark-mode .tiktok-float { box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4); }
-        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 56px; height: 56px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
-        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
-        .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
-
-        .share-bar { max-width: 680px; margin: 3rem auto 2rem; padding: 0 2rem; display: flex; align-items: center; gap: 1.2rem; }
-        .share-bar-label { font-size: 0.68rem; font-weight: 500; color: var(--sage); text-transform: uppercase; letter-spacing: 0.13em; flex-shrink: 0; }
-        .share-icons { display: flex; align-items: center; gap: 0.85rem; }
-        .share-icon { display: inline-flex; align-items: center; justify-content: center; color: var(--sage); text-decoration: none; transition: color 0.2s; background: none; border: none; cursor: pointer; padding: 0; line-height: 1; }
-        .share-icon:hover { color: var(--sage-dark); }
-        .share-icon svg { display: block; }
-        .share-copy-tooltip { font-size: 0.68rem; font-weight: 500; color: var(--sage); letter-spacing: 0.05em; opacity: 0; transition: opacity 0.25s; pointer-events: none; white-space: nowrap; }
-        .share-copy-tooltip.visible { opacity: 1; }
-        .share-bar-sep { width: 1px; height: 1.1rem; background: var(--cream-dark); flex-shrink: 0; }
-        .share-btn-pdf { font-family: 'Work Sans', sans-serif; font-size: 0.78rem; font-weight: 500; color: var(--sage); background: none; border: none; cursor: pointer; padding: 0; text-decoration: none; transition: color 0.2s; flex-shrink: 0; display: inline-flex; align-items: center; gap: 0.3rem; }
-        .share-btn-pdf:hover { color: var(--sage-dark); }
-
-        @media (max-width: 900px) {
-            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254,253,251,0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
-            .nav-links.open { display: flex; }
-            .hamburger { display: flex; }
-            .related-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
-        }
-        @media (max-width: 900px) and (min-width: 601px) {
-            .article-body p { font-size: 1.02rem; line-height: 1.85; }
-            .article-body li { font-size: 1rem; line-height: 1.75; }
-        }
-
-        @media (max-width: 600px) {
-            .article-body { padding: 2rem 1.5rem 4rem; }
-            .article-cta { padding: 2.5rem 1.5rem 4rem; }
-            .back-to-blog { padding: 0 1.5rem 2rem; }
-            .series-nav-bar { padding: 2rem 1.5rem 0; flex-direction: column; }
-            .series-nav-link { max-width: 100%; }
-            .series-nav-next { text-align: left; margin-left: 0; }
-            .share-bar { padding: 0 1.5rem; flex-wrap: wrap; gap: 0.9rem; }
-            .article-body p {
-                line-height: 1.8;
-                font-size: 1rem;
-            }
-
-            .article-body li {
-                line-height: 1.7;
-                font-size: 0.98rem;
-            }
-
-            .article-body h2 {
-                font-size: 1.3rem;
-                margin-top: 2.5rem;
-            }
-
-            .article-body h3 {
-                font-size: 1.1rem;
-            }
-
-            .emotional-block p,
-            .scenario-block p,
-            .dialog-block p,
-            .practice-block p,
-            .infobox p,
-            .collapsible-content p,
-            .case-box p,
-            .message-box p {
-                line-height: 1.8;
-            }
-        }
-        @media print {
-            nav, footer, .share-bar, .whatsapp-float, .instagram-float, .tiktok-float, .article-cta, .related, .back-to-blog, .series-nav-bar { display: none !important; }
-            body { background: white !important; color: #000 !important; font-size: 12pt; line-height: 1.6; }
-            .article-header { background: none !important; padding: 2rem 0 1rem !important; }
-            .article-header h1 { color: #000 !important; font-size: 22pt; }
-            .article-body { padding: 0 !important; max-width: 100% !important; }
-            .article-body p, .article-body li { color: #000 !important; }
-            .article-body h2, .article-body h3 { color: #000 !important; page-break-after: avoid;}
-            a { color: #000 !important; text-decoration: none; }
-        }
-
-        /* ==================== ARTICLE SUBTITLE ==================== */
-        /* Subtítulo que va bajo el h1 del header */
-        .article-subtitle {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.1rem;
-            font-style: italic;
-            font-weight: 300;
-            color: var(--text-secondary);
-            margin-bottom: 1.2rem;
-            line-height: 1.5;
-        }
-
-        /* ==================== SERIES BADGE ==================== */
-        .series-badge {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            background: rgba(107,127,94,0.12);
-            color: var(--sage-dark);
-            border: 1px solid rgba(107,127,94,0.25);
-            padding: 0.35rem 1rem;
-            border-radius: 100px;
-            font-size: 0.78rem;
-            font-weight: 500;
-            letter-spacing: 0.04em;
-            margin-bottom: 1rem;
-        }
-
-        .series-badge::before {
-            content: "♡";
-            font-size: 0.9em;
-            opacity: 0.7;
-        }
-
-        /* ==================== SERIES INDEX ==================== */
-        .series-index { margin-bottom: 1rem; text-align: center; }
-        .series-index-toggle { background: none; border: none; cursor: pointer; font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 500; color: var(--sage-dark); padding: 0; letter-spacing: 0.02em; display: inline-flex; align-items: center; gap: 0.3rem; }
-        .series-index-toggle:hover { text-decoration: underline; }
-        .series-index-arrow { transition: transform 0.2s; display: inline-block; }
-        .series-index.open .series-index-arrow { transform: rotate(180deg); }
-        .series-index-list { display: none; margin: 0.6rem 0 0 0; padding: 0.75rem 1.2rem; background: rgba(107,127,94,0.07); border-radius: 8px; border: 1px solid rgba(107,127,94,0.15); list-style: none; text-align: left; }
-        .series-index.open .series-index-list { display: block; }
-        .series-index-list li { padding: 0.25rem 0; font-size: 0.84rem; line-height: 1.4; }
-        .series-index-list li a { color: var(--sage-dark); text-decoration: none; }
-        .series-index-list li a:hover { text-decoration: underline; }
-        .series-index-list li.series-index-current { font-weight: 600; color: var(--text-primary); }
-
-        /* ==================== ARTICLE INTRO ==================== */
-        .article-intro {
-            font-style: italic;
-            color: var(--text-secondary) !important;
-            font-size: 1rem !important;
-            border-left: 3px solid var(--cream-dark);
-            padding-left: 1.2rem;
-            margin-bottom: 2.5rem !important;
-        }
-
-        /* ==================== SERIES NAV ==================== */
-        .series-nav-bar {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 2rem 2rem 2.5rem;
-            display: flex;
-            justify-content: space-between;
-            gap: 1.5rem;
-            border-top: 1px solid var(--cream-dark);
-        }
-
-        .series-nav-link {
-            display: flex;
-            flex-direction: column;
-            gap: 0.2rem;
-            text-decoration: none;
-            max-width: 45%;
-            transition: opacity 0.3s;
-        }
-
-        .series-nav-link:hover .series-nav-title { color: var(--sage-dark); }
-        .series-nav-next { text-align: right; margin-left: auto; }
-
-        .series-nav-label {
-            font-size: 0.72rem;
-            color: var(--sage);
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-        }
-
-        .series-nav-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 0.95rem;
-            color: var(--text-primary);
-            line-height: 1.3;
-        }
-
-        .reading-time {
-            font-size: 0.82rem;
-            color: var(--sage);
-            display: inline-flex;
-            align-items: center;
-            gap: 0.35rem;
-        }
-        .reading-time::before {
-            content: '·';
-            color: var(--warm);
-        }
-
-        /* ==================== RICH COMPONENTS ==================== */
-        .emotional-block {
-            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.05) 100%);
-            border-radius: 12px;
-            padding: 1.5rem 1.8rem;
-            margin: 1.5rem 0;
-            border-left: 3px solid var(--warm);
-        }
-        .emotional-block p { margin-bottom: 1rem; color: var(--text-primary); font-size: 1.02rem; line-height: 1.85; }
-        .emotional-block p:last-child { margin-bottom: 0; }
-
-        .closing-block {
-            text-align: center;
-            padding: 2.5rem 2rem;
-            margin: 2rem 0;
-            background: linear-gradient(135deg, var(--cream) 0%, var(--cream-dark) 100%);
-            border-radius: 16px;
-        }
-        .closing-block p {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.15rem;
-            font-style: italic;
-            color: var(--text-primary);
-            line-height: 1.75;
-            max-width: 560px;
-            margin: 0 auto;
-        }
-
-        .collapsible-note {
-            margin: 2.5rem 0;
-            border: 1px solid var(--cream-dark);
-            border-radius: 12px;
-            overflow: hidden;
-        }
-        .collapsible-note summary {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 1.1rem 1.5rem;
-            cursor: pointer;
-            background: var(--cream);
-            list-style: none;
-            user-select: none;
-            transition: background 0.2s;
-        }
-        .collapsible-note summary::-webkit-details-marker { display: none; }
-        .collapsible-note summary:hover { background: var(--cream-dark); }
-        .collapsible-note-label { display: flex; align-items: center; gap: 0.7rem; }
-        .collapsible-tag {
-            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.1em; text-transform: uppercase;
-            color: var(--sage); background: rgba(107,127,94,0.12); padding: 0.2rem 0.6rem; border-radius: 100px;
-        }
-        .collapsible-title { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 400; color: var(--text-primary); }
-        .collapsible-chevron { color: var(--text-light); transition: transform 0.3s; flex-shrink: 0; }
-        .collapsible-note[open] .collapsible-chevron { transform: rotate(180deg); }
-        .collapsible-content { padding: 1.5rem; border-top: 1px solid var(--cream-dark); }
-        .collapsible-content p { font-size: 0.95rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 1.2rem; }
-        .collapsible-content p:last-child { margin-bottom: 0; }
-
-        .practice-block {
-            background: linear-gradient(135deg, rgba(107,127,94,0.06) 0%, rgba(107,127,94,0.03) 100%);
-            border: 1px solid rgba(107,127,94,0.18);
-            border-radius: 12px;
-            padding: 2rem 2.2rem;
-            margin: 2.5rem 0;
-        }
-        .practice-block p { margin-bottom: 0.5rem; font-size: 1rem; line-height: 1.75; color: var(--text-secondary); }
-        .practice-block p:last-child { margin-bottom: 0; }
-        .infobox {
-            border-left: 3px solid var(--warm);
-            background: linear-gradient(135deg, rgba(196,168,130,0.10) 0%, rgba(196,168,130,0.04) 100%);
-            border-radius: 0 12px 12px 0;
-            padding: 1.2rem 1.6rem;
-            margin: 2rem 0;
-        }
-        .infobox-label {
-            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
-            color: var(--warm); margin-bottom: 0.5rem;
-        }
-        .infobox p { font-size: 0.98rem; color: var(--text-secondary); line-height: 1.8; margin-bottom: 0.8rem; }
-        .infobox p:last-child { margin-bottom: 0; }
-
-        .scenario-block {
-            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
-            border-left: 3px solid var(--warm-light);
-            border-radius: 0 12px 12px 0;
-            padding: 1.5rem 1.8rem;
-            margin: 2rem 0;
-        }
-        .scenario-block p { font-size: 1rem; color: #4A4A4A; line-height: 1.85; margin-bottom: 0.9rem; font-style: italic; }
-        .scenario-block p:last-child { margin-bottom: 0; }
-        .scenario-label {
-            font-size: 0.75rem; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
-            color: var(--warm); margin-bottom: 0.6rem; display: block;
-        }
-
-        .article-signature {
-            font-style: italic;
-            color: var(--text-light);
-            margin-top: 2.5rem;
-        }
-
-        .reading-progress {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 0%;
-            height: 3px;
-            background: var(--sage);
-            z-index: 1001;
-            transition: width 0.1s linear;
-            pointer-events: none;
-        }
-
-
-        /* ==================== DARK MODE TOGGLE ==================== */
-        .dark-toggle {
-            position: fixed;
-            top: 4.5rem;
-            right: 1.5rem;
-            z-index: 1001;
-            width: 42px;
-            height: 42px;
-            border-radius: 50%;
-            border: 1.5px solid var(--cream-dark);
-            background: var(--cream);
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background 0.3s, border-color 0.3s, opacity 0.3s, transform 0.3s;
-            opacity: 0.85;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-        }
-
-        .dark-toggle:hover {
-            opacity: 1;
-            border-color: var(--sage);
-            transform: scale(1.08);
-            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
-        }
-
-        .dark-toggle .moon { display: none; color: var(--sage); }
-        .dark-toggle .sun { display: block; color: var(--sage); }
-
-        .dark-toggle-tooltip {
-            position: fixed;
-            top: 4.7rem;
-            right: 4.5rem;
-            background: var(--cream);
-            color: var(--text-secondary);
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 400;
-            padding: 0.4rem 0.8rem;
-            border-radius: 0.5rem;
-            border: 1px solid var(--cream-dark);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-            white-space: nowrap;
-            opacity: 0;
-            transition: opacity 0.4s ease;
-            pointer-events: none;
-            z-index: 1001;
-        }
-        .dark-toggle-tooltip.visible { opacity: 0.9; }
-
-        body.dark-mode .dark-toggle-tooltip {
-            display: none;
-        }
-
-        @keyframes tooltip-appear {
-            to { opacity: 0.9; }
-        }
-
-        @keyframes tooltip-disappear {
-            from { opacity: 0.9; }
-            to { opacity: 0; visibility: hidden; }
-        }
-
-        @media (max-width: 600px) {
-            .dark-toggle-tooltip { top: 4.2rem; right: 4rem; font-size: 0.7rem; padding: 0.3rem 0.6rem; }
-            .dark-toggle { top: 4rem; right: 1rem; width: 38px; height: 38px; }
-        }
-
-        /* ==================== DARK MODE ==================== */
-        body.dark-mode {
-            --white: #1a1a1a;
-            --cream: #222222;
-            --cream-dark: #2a2a2a;
-            --text-primary: #e0ddd8;
-            --text-secondary: #b0ada6;
-            --text-light: #9B9893;
-            --sage: #8A9E7C;
-            --sage-light: #9DB38F;
-            --sage-dark: #8A9E7C;
-            --warm: #C4A882;
-            --warm-light: #D4BFA3;
-            --terracotta: #D4886E;
-        }
-
-        body.dark-mode {
-            background: #1a1a1a;
-        }
-
-        body.dark-mode .dark-toggle {
-            background: #2a2a2a;
-            border-color: #444;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
-        }
-
-        body.dark-mode .dark-toggle:hover {
-            border-color: var(--sage);
-        }
-
-        body.dark-mode .dark-toggle .moon { display: block; color: var(--sage-light); }
-        body.dark-mode .dark-toggle .sun { display: none; }
-
-        /* Nav */
-        body.dark-mode nav,
-        body.dark-mode nav.scrolled {
-            background: rgba(26, 26, 26, 0.95);
-        }
-
-        body.dark-mode .nav-brand {
-            color: var(--sage);
-        }
-
-        body.dark-mode .nav-links a {
-            color: var(--text-secondary);
-        }
-
-        body.dark-mode .nav-cta {
-            background: var(--sage);
-            color: #1a1a1a !important;
-        }
-        body.dark-mode .nav-links a:hover,
-        body.dark-mode .nav-links a.active { color: var(--sage-light); }
-        body.dark-mode .nav-links { background: rgba(26, 26, 26, 0.98); }
-        body.dark-mode .nav-cta:hover { background: var(--sage-light); }
-        body.dark-mode .hamburger span { background: var(--text-primary); }
-
-        /* Article header */
-        body.dark-mode .article-header {
-            background: linear-gradient(165deg, #1e1e1e 0%, #1a1a1a 100%);
-        }
-
-        body.dark-mode .article-category {
-            background: rgba(138, 158, 124, 0.15);
-            color: var(--sage);
-        }
-
-        /* Article body */
-        body.dark-mode .article-body {
-            background: #1a1a1a;
-        }
-
-        body.dark-mode .article-body p {
-            color: #d0cdc7;
-        }
-
-        body.dark-mode .article-body h2,
-        body.dark-mode .article-body h3 {
-            color: var(--text-primary);
-        }
-
-        body.dark-mode .article-body h2 {
-            border-top-color: #333;
-        }
-
-        body.dark-mode .article-body strong {
-            color: var(--text-primary);
-        }
-
-        body.dark-mode .article-body em {
-            color: var(--sage);
-        }
-
-        body.dark-mode .article-body a {
-            color: var(--sage);
-            text-decoration-color: rgba(138, 158, 124, 0.4);
-        }
-
-        body.dark-mode .article-body blockquote {
-            background: #222222;
-            border-left-color: var(--sage);
-            color: var(--text-secondary);
-        }
-
-        body.dark-mode .article-body li {
-            color: #d0cdc7;
-        }
-
-        body.dark-mode .article-body hr {
-            border-top-color: #333;
-        }
-
-        /* Narrative blocks */
-        body.dark-mode .emotional-block {
-            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
-            border-left-color: var(--warm);
-        }
-
-        body.dark-mode .emotional-block p {
-            color: var(--text-primary);
-        }
-
-        body.dark-mode .closing-block {
-            background: linear-gradient(135deg, #222 0%, #262626 100%);
-        }
-
-        body.dark-mode .closing-block p {
-            color: var(--text-primary);
-        }
-
-        body.dark-mode .infobox {
-            background: linear-gradient(135deg, rgba(196,168,130,0.08) 0%, rgba(196,168,130,0.03) 100%);
-            border-left-color: var(--warm);
-        }
-
-        body.dark-mode .infobox p {
-            color: var(--text-secondary);
-        }
-
-        body.dark-mode .scenario-block {
-            background: linear-gradient(135deg, rgba(196,168,130,0.06) 0%, rgba(196,168,130,0.02) 100%);
-            border-left-color: var(--warm-light);
-        }
-
-        body.dark-mode .scenario-block p {
-            color: #c0bdb7;
-        }
-
-
-        /* ==================== DIALOG ==================== */
-        /* Diálogos terapeuta/paciente. Usar con .dialog-m o .dialog-jj en los <p> */
-        .dialog-block {
-            background: var(--cream);
-            border-left: 3px solid var(--sage-light);
-            border-radius: 0 10px 10px 0;
-            padding: 1.5rem 1.8rem;
-            margin: 2.5rem 0;
-        }
-        .dialog-block p { margin-bottom: 0.6rem; font-size: 1rem; line-height: 1.65; }
-        .dialog-block p:last-child { margin-bottom: 0; }
-
-        .dialog-m { color: var(--text-secondary); }
-        .dialog-jj { color: var(--sage-dark); }
-
-        .speaker {
-            font-family: 'Work Sans', sans-serif;
-            font-weight: 600;
-            font-size: 0.82rem;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            margin-right: 0.4rem;
-        }
-        .dialog-m .speaker { color: var(--terracotta); }
-        .dialog-jj .speaker { color: var(--sage-dark); }
-
-        /* Línea de acotación (itálica tenue) dentro del diálogo */
-        .dialog-stage,
-        .dialog-line {
-            font-style: italic;
-            color: var(--text-secondary) !important;
-            font-size: 0.93rem !important;
-            margin: 0.4rem 0 !important;
-        }
-
-        /* Nota contextual dentro del diálogo */
-        .dialog-note {
-            font-size: 0.92rem;
-            color: var(--text-secondary);
-            background: rgba(107,127,94,0.06);
-            border-radius: 6px;
-            padding: 0.6rem 1rem;
-            margin-bottom: 0.8rem !important;
-        }
-
-        body.dark-mode .dialog-block {
-            background: #222;
-            border-left-color: var(--sage);
-        }
-
-        body.dark-mode .dialog-jj {
-            color: var(--sage);
-        }
-
-        body.dark-mode .dialog-m {
-            color: var(--text-secondary);
-        }
-
-        body.dark-mode .dialog-note {
-            background: rgba(138, 158, 124, 0.08);
-            color: var(--text-secondary);
-        }
-
-        body.dark-mode .practice-block {
-            background: linear-gradient(135deg, rgba(138,158,124,0.08) 0%, rgba(138,158,124,0.03) 100%);
-            border-color: rgba(138,158,124,0.2);
-        }
-
-        body.dark-mode .practice-block p {
-            color: var(--text-secondary);
-        }
-
-        body.dark-mode .practice-instruction-key {
-            color: var(--sage) !important;
-        }
-
-        body.dark-mode .case-box {
-            background: #222;
-            border-left-color: var(--warm);
-        }
-
-        body.dark-mode .dafo-block {
-            background: rgba(138, 158, 124, 0.06);
-            border-color: rgba(138,158,124,0.15);
-        }
-
-        body.dark-mode .dafo-block h3 {
-            color: var(--sage);
-        }
-
-        body.dark-mode .message-box--hijos {
-            background: rgba(138, 158, 124, 0.08);
-            border-left-color: var(--sage);
-        }
-
-        body.dark-mode .message-box--padres {
-            background: rgba(196, 168, 130, 0.08);
-            border-left-color: var(--warm);
-        }
-
-        body.dark-mode .style-card.negative {
-            background: #2a2220;
-            border-left-color: var(--terracotta);
-        }
-
-        body.dark-mode .style-card.positive {
-            background: #202622;
-            border-left-color: var(--sage);
-        }
-
-        body.dark-mode .principles-box {
-            background: linear-gradient(135deg, #222 0%, #262626 100%);
-        }
-
-        body.dark-mode .act-tools {
-            background: linear-gradient(135deg, #222 0%, #262626 100%);
-        }
-
-        body.dark-mode .stage-card {
-            background: #222;
-            border-top-color: var(--sage);
-        }
-
-        body.dark-mode .collapsible-note {
-            border-color: #333;
-        }
-
-        body.dark-mode .collapsible-note summary {
-            background: #222;
-        }
-
-        body.dark-mode .collapsible-note summary:hover {
-            background: #2a2a2a;
-        }
-
-        body.dark-mode .collapsible-content {
-            border-top-color: #333;
-        }
-
-        body.dark-mode .collapsible-tag {
-            background: rgba(138,158,124,0.15);
-            color: var(--sage);
-        }
-
-        body.dark-mode .checklist li {
-            border-bottom-color: #333;
-            color: var(--text-secondary);
-        }
-
-        body.dark-mode .article-intro {
-            border-left-color: #444;
-            color: var(--text-secondary) !important;
-        }
-
-        /* Series */
-        body.dark-mode .series-badge {
-            background: rgba(138,158,124,0.15);
-            border-color: rgba(138,158,124,0.3);
-            color: var(--sage);
-        }
-
-        body.dark-mode .series-index-list {
-            background: rgba(138,158,124,0.08);
-            border-color: rgba(138,158,124,0.15);
-        }
-
-        body.dark-mode .series-nav {
-            background: #222;
-            border-left-color: var(--sage);
-        }
-
-        body.dark-mode .series-ref-block {
-            background: #222;
-            border-left-color: var(--sage);
-        }
-
-        body.dark-mode .series-nav-bar {
-            border-top-color: #333;
-        }
-
-        /* Share bar */
-        body.dark-mode .share-bar-sep {
-            background: #333;
-        }
-
-        body.dark-mode .share-icon {
-            color: var(--sage);
-        }
-
-        body.dark-mode .share-btn-pdf {
-            color: var(--sage);
-        }
-
-        /* Article nav */
-        body.dark-mode .article-nav {
-            border-top-color: #333;
-        }
-
-        /* CTA box */
-        body.dark-mode .article-cta-box {
-            background: #222;
-            border-color: #333;
-        }
-
-        body.dark-mode .article-cta-box h3 {
-            color: var(--text-primary);
-        }
-
-        body.dark-mode .article-cta-box p {
-            color: var(--text-secondary);
-        }
-
-        /* Related */
-        body.dark-mode .related {
-            background: #1e1e1e;
-        }
-
-        body.dark-mode .related-card {
-            background: #222;
-        }
-
-        body.dark-mode .related-card:hover {
-            border-color: rgba(138,158,124,0.2);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.3);
-        }
-
-        /* Footer */
-        body.dark-mode footer {
-            background: #111;
-        }
-
-        /* Reading progress */
-        body.dark-mode .reading-progress {
-            background: rgba(138, 158, 124, 0.55);
-        }
-
-        /* Back link */
-        body.dark-mode .back-to-blog a {
-            color: var(--sage);
-        }
-
-        /* Images */
-        body.dark-mode .article-body img {
-            border-radius: 1rem;
-            opacity: 0.92;
-        }
-        html.dark-mode { background: #1a1a1a; }
-
-    
-        @keyframes toggle-pulse {
-            0%   { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 0 rgba(107,127,94,0.45); }
-            60%  { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 8px rgba(107,127,94,0); }
-            100% { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 0 rgba(107,127,94,0); }
-        }
-        .dark-toggle.toggle-pulse,
-        .immersive-toggle.toggle-pulse { animation: toggle-pulse 1s ease-out 1.2s 1; }
-</style>
-    <script src="/js/tema.js?v=b8a622ef2e"></script>
-
-    <style>
-        .article-body p, .article-body li,
-        .emotional-block p, .scenario-block p, .dialog-block p,
-        .practice-block p, .infobox p {
-            transition: line-height 0.5s ease, letter-spacing 0.5s ease, font-weight 0.5s ease;
-        }
-        body.night-reading .article-body p {
-            line-height: 1.95;
-            letter-spacing: 0.005em;
-        }
-        body.night-reading .article-body li {
-            line-height: 1.85;
-        }
-        body.night-reading.dark-mode .article-body p {
-            font-weight: 450;
-        }
-        body.night-reading.dark-mode .article-body li {
-            font-weight: 450;
-        }
-        body.night-reading .emotional-block p,
-        body.night-reading .scenario-block p,
-        body.night-reading .dialog-block p,
-        body.night-reading .practice-block p,
-        body.night-reading .infobox p {
-            line-height: 1.9;
-        }
-    </style>
-
-    <style>
-        .article-header--intense {
-            background: linear-gradient(165deg, var(--cream) 0%, rgba(196,168,130,0.15) 50%, var(--cream-dark) 100%);
-        }
-        body.dark-mode .article-header--intense {
-            background: linear-gradient(165deg, #1e1e1e 0%, rgba(196,168,130,0.06) 50%, #1a1a1a 100%);
-        }
-        .intensity-note {
-            max-width: 680px;
-            margin: 0 auto 0.5rem;
-            padding: 0.8rem 2.5rem;
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.85rem;
-            font-style: italic;
-            color: var(--warm);
-            line-height: 1.6;
-            opacity: 0.85;
-        }
-        body.dark-mode .intensity-note {
-            color: var(--warm-light);
-            opacity: 0.8;
-        }
-        @media (max-width: 600px) {
-            .intensity-note {
-                padding: 0.8rem 1.5rem;
-                font-size: 0.82rem;
-            }
-        }
-    </style>
-
-    <style>
-        .series-transition {
-            max-width: 680px;
-            margin: 3rem auto;
-            padding: 2.5rem 2rem;
-        }
-        .series-transition-context {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 1.5rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid var(--cream-dark);
-        }
-        .series-transition-label {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            color: var(--sage);
-        }
-        .series-transition-progress {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            color: var(--text-light);
-        }
-        .series-transition-cards {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-        }
-        .series-card {
-            display: flex;
-            flex-direction: column;
-            gap: 0.4rem;
-            padding: 1.5rem;
-            background: var(--cream);
-            border-radius: 10px;
-            text-decoration: none;
-            transition: background 0.3s, transform 0.2s;
-        }
-        .series-card:hover {
-            background: var(--cream-dark);
-            transform: translateY(-2px);
-        }
-        .series-card-direction {
-            font-size: 0.72rem;
-            font-weight: 500;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            color: var(--sage);
-        }
-        .series-card-title {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.05rem;
-            font-weight: 400;
-            color: var(--text-primary);
-            line-height: 1.4;
-        }
-        .series-card-summary {
-            font-size: 0.85rem;
-            color: var(--text-secondary);
-            line-height: 1.6;
-            font-style: italic;
-        }
-        .series-card-prev { text-align: left; }
-        .series-card-next { text-align: right; }
-        .series-card:only-child {
-            grid-column: 1 / -1;
-            max-width: 50%;
-        }
-        .series-card-next:only-child {
-            margin-left: auto;
-        }
-        @media (max-width: 600px) {
-            .series-transition-cards {
-                grid-template-columns: 1fr;
-            }
-            .series-card:only-child {
-                max-width: 100%;
-            }
-        }
-        body.dark-mode .series-card {
-            background: #222;
-        }
-        body.dark-mode .series-card:hover {
-            background: #2a2a2a;
-        }
-        body.dark-mode .series-card-title {
-            color: var(--text-primary);
-        }
-    </style>
-    <!-- Tipografia editorial: Lora como cuerpo + escala jerarquica recalibrada -->
-    <style>
-        .article-body p,
-        .article-body li,
-        .article-body blockquote,
-        .article-body blockquote p,
-        .article-intro,
-        .emotional-block p,
-        .scenario-block p,
-        .closing-block p,
-        .infobox p,
-        .practice-block p,
-        .case-box p {
-            font-family: 'Lora', Georgia, 'Times New Roman', serif;
-        }
-
-        .article-body p {
-            font-size: 1.1rem;
-            line-height: 1.8;
-        }
-
-        .article-body li {
-            font-size: 1.08rem;
-            line-height: 1.72;
-        }
-
-        .article-body blockquote {
-            font-size: 1.12rem;
-            line-height: 1.7;
-        }
-
-        .article-intro {
-            font-size: 1.08rem !important;
-            line-height: 1.7 !important;
-        }
-
-        .article-body h2 {
-            font-size: 1.75rem;
-            line-height: 1.25;
-            margin-top: 4rem;
-            letter-spacing: -0.02em;
-        }
-
-        .article-body h2:first-of-type {
-            margin-top: 2.5rem;
-        }
-
-        .article-body h3 {
-            font-size: 1.35rem;
-            line-height: 1.3;
-            margin-top: 2.8rem;
-            letter-spacing: -0.015em;
-        }
-
-        @media (max-width: 600px) {
-            .article-body p { font-size: 1.06rem; line-height: 1.75; }
-            .article-body li { font-size: 1.04rem; line-height: 1.68; }
-            .article-body h2 { font-size: 1.5rem; margin-top: 3rem; }
-            .article-body h3 { font-size: 1.22rem; margin-top: 2.2rem; }
-        }
-    </style>
-    <!-- Papel calido + vignette sutil (atmosfera de lectura) -->
-    <style>
-        :root {
-            --white: #FDFBF7;
-            --cream: #F8F3EA;
-            --cream-dark: #EFE7D8;
-        }
-
-body::after {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 1;
-            background: radial-gradient(ellipse at center, transparent 40%, rgba(196,168,130,0.04) 100%);
-        }
-
-        body.dark-mode::after {
-            background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.25) 100%);
-        }
-    </style>
-    <!-- Sistema de figuras con captions consistentes -->
-    <style>
-        .article-figure {
-            margin: 2.5rem 0;
-        }
-
-        .article-figure img {
-            display: block;
-            width: 100%;
-            border-radius: 10px;
-            margin: 0;
-        }
-
-        .article-figure figcaption {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.82rem;
-            line-height: 1.55;
-            color: var(--text-light);
-            margin-top: 0.7rem;
-            text-align: center;
-            font-style: italic;
-            letter-spacing: 0.01em;
-        }
-
-        .article-figure .figure-credit {
-            display: block;
-            margin-top: 0.25rem;
-            font-size: 0.74rem;
-            font-style: normal;
-            opacity: 0.75;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
-        }
-
-        /* Variante: full-bleed (sale de la columna 680px hasta 880px en desktop) */
-        .article-figure--wide img {
-            max-width: 880px;
-            width: 880px;
-            margin-left: calc(50% - 440px);
-        }
-
-        .article-figure--wide figcaption {
-            max-width: 880px;
-            margin-left: calc(50% - 440px);
-        }
-
-        /* Variantes flotadas (reemplazan .img-float-*) */
-        .article-figure--float-right,
-        .article-figure--float-left {
-            width: 32%;
-            max-width: 200px;
-            clear: both;
-            margin: 0.3rem 0 1.5rem 0;
-        }
-
-        .article-figure--float-right {
-            float: right;
-            margin-left: 2rem;
-        }
-
-        .article-figure--float-left {
-            float: left;
-            margin-right: 2rem;
-        }
-
-        .article-figure--float-right img,
-        .article-figure--float-left img {
-            max-height: 320px;
-            object-fit: cover;
-        }
-
-        .article-figure--float-right figcaption,
-        .article-figure--float-left figcaption {
-            text-align: left;
-            font-size: 0.78rem;
-            margin-top: 0.5rem;
-        }
-
-        /* Alias retro-compatibilidad: .img-float-* se comporta como antes pero
-           se recomienda migrar a <figure class="article-figure article-figure--float-*"> */
-        .img-float-right + figcaption,
-        .img-float-left + figcaption {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            color: var(--text-light);
-            font-style: italic;
-            margin-top: 0.5rem;
-            margin-bottom: 1rem;
-        }
-
-        @media (max-width: 900px) {
-            .article-figure--float-right,
-            .article-figure--float-left {
-                float: none;
-                width: 100%;
-                max-width: 100%;
-                margin: 2rem 0;
-            }
-            .article-figure--float-right img,
-            .article-figure--float-left img {
-                max-height: none;
-            }
-            .article-figure--float-right figcaption,
-            .article-figure--float-left figcaption {
-                text-align: center;
-            }
-            .article-figure--wide img,
-            .article-figure--wide figcaption {
-                max-width: 100%;
-                width: 100%;
-                margin-left: 0;
-            }
-        }
-
-        body.dark-mode .article-figure img {
-            opacity: 0.92;
-        }
-    </style>
-    <!-- Header cream + body cream con back-to-blog integrado, hoja 680px sobre cream -->
-    <style>
-        body {
-            background: var(--cream) !important;
-        }
-        body::before, body::after { display: none !important; }
-        .article-body { overflow: hidden; }
-        .article-body::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            z-index: 0;
-            opacity: 0.045;
-            mix-blend-mode: multiply;
-            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.9 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
-            background-size: 220px 220px;
-        }
-        .article-body > * { position: relative; z-index: 1; }
-        body.dark-mode .article-body::before {
-            opacity: 0.05;
-            mix-blend-mode: screen;
-        }
-        .article-header {
-            background: linear-gradient(to bottom, var(--white) 0%, var(--cream) 60%, var(--cream) 100%) !important;
-            padding-top: 7rem !important;
-            position: relative;
-            overflow: hidden;
-        }
-        .article-header .back-to-blog {
-            max-width: 680px;
-            margin: 0 auto 2rem !important;
-            padding: 0 !important;
-            text-align: left;
-            position: relative;
-            z-index: 2;
-        }
-        .article-header-inner {
-            position: relative;
-            z-index: 2;
-        }
-        .article-header .back-to-blog a,
-        .article-header .article-category,
-        .article-header .article-meta,
-        .article-header .article-meta a,
-        .article-header .reading-time {
-            color: var(--sage-dark) !important;
-        }
-        .article-body {
-            max-width: 680px;
-            margin-left: auto;
-            margin-right: auto;
-            background: #FFFDF8;
-        }
-        body.dark-mode {
-            background: #222 !important;
-        }
-        body.dark-mode .article-header {
-            background: linear-gradient(to bottom, #222 0%, #1a1a1a 60%, #222 100%) !important;
-        }
-        body.dark-mode .article-header .back-to-blog a,
-        body.dark-mode .article-header .article-category,
-        body.dark-mode .article-header .article-meta,
-        body.dark-mode .article-header .article-meta a,
-        body.dark-mode .article-header .reading-time {
-            color: var(--sage-light) !important;
-        }
-        body.dark-mode .article-body {
-            background: #1c1c1c;
-        }
-    </style>
-    <!-- Ajustes de accesibilidad y contraste -->
-    <style>
-        @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
-            html { scroll-behavior: auto !important; }
-            .reveal { opacity: 1 !important; transform: none !important; }
-        }
-        .section-label { color: var(--sage-dark); }
-        body.dark-mode .section-label { color: var(--sage-light); }
-        .method .section-label { color: #E8DCC6; }
-        .footer-links a { color: rgba(255,255,255,0.75); }
-        .footer-legal { color: rgba(255,255,255,0.75); }
-        .blog-card-badge, .libro-badge { background: #9C5540; }
-        body.dark-mode .blog-card-badge, body.dark-mode .libro-badge { background: var(--terracotta); color: #1a1a1a; }
-        button.hamburger { background: none; border: 0; padding: 0; }
-        @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
-    </style>
-    <link rel="stylesheet" href="/css/comun.css?v=5be4ccd0d3">
-    <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
-<body>
+<body class="lectura">
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
-    <div class="reading-progress" id="reading-progress"></div>
+    <div class="avance" aria-hidden="true"></div>
 
-    <style>
-        .immersive-toggle {
-            position: fixed;
-            top: 7.5rem;
-            right: 1.5rem;
-            z-index: 1001;
-            width: 42px;
-            height: 42px;
-            border-radius: 50%;
-            border: 1.5px solid var(--cream-dark);
-            background: var(--cream);
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background 0.3s, border-color 0.3s, opacity 0.3s, transform 0.3s;
-            opacity: 0.85;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-            padding: 0;
-        }
-        .immersive-toggle:hover {
-            opacity: 1;
-            border-color: var(--sage);
-            transform: scale(1.08);
-            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
-        }
-        .immersive-toggle .icon-open { display: block; color: var(--sage); }
-        .immersive-toggle .icon-close { display: none; color: var(--sage); }
-        body.immersive-mode .immersive-toggle .icon-open { display: none; }
-        body.immersive-mode .immersive-toggle .icon-close { display: block; }
-        body.dark-mode .immersive-toggle {
-            background: #2a2a2a;
-            border-color: #444;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
-        }
-        body.dark-mode .immersive-toggle:hover { border-color: var(--sage); }
-        body.dark-mode .immersive-toggle .icon-open,
-        body.dark-mode .immersive-toggle .icon-close { color: var(--sage-light); }
-
-        .immersive-tooltip {
-            position: fixed;
-            top: 7.7rem;
-            right: 4.5rem;
-            background: var(--cream);
-            color: var(--text-secondary);
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 400;
-            padding: 0.4rem 0.8rem;
-            border-radius: 0.5rem;
-            border: 1px solid var(--cream-dark);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-            white-space: nowrap;
-            opacity: 0;
-            pointer-events: none;
-            transition: opacity 0.3s ease;
-            z-index: 1001;
-        }
-        .immersive-tooltip.visible { opacity: 0.9; }
-        body.dark-mode .immersive-tooltip {
-            background: #2a2a2a;
-            border-color: #444;
-            color: var(--text-secondary);
-        }
-
-        /* Immersive mode hides */
-        #navbar, .whatsapp-float, .instagram-float, .tiktok-float, .share-bar, .article-cta, .back-to-blog {
-            transition: opacity 0.4s ease;
-        }
-        body.immersive-mode #navbar,
-        body.immersive-mode .whatsapp-float,
-        body.immersive-mode .instagram-float,
-        body.immersive-mode .tiktok-float,
-        body.immersive-mode .share-bar,
-        body.immersive-mode .article-cta,
-        body.immersive-mode .back-to-blog {
-            opacity: 0;
-            pointer-events: none;
-        }
-        body.immersive-mode.immersive-hidden #navbar,
-        body.immersive-mode.immersive-hidden .whatsapp-float,
-        body.immersive-mode.immersive-hidden .instagram-float,
-        body.immersive-mode.immersive-hidden .tiktok-float,
-        body.immersive-mode.immersive-hidden .share-bar,
-        body.immersive-mode.immersive-hidden .article-cta,
-        body.immersive-mode.immersive-hidden .back-to-blog {
-            visibility: hidden;
-        }
-        body { transition: padding-top 0.4s ease; }
-        body.immersive-mode { padding-top: 1rem; }
-
-        @media (max-width: 600px) {
-            .immersive-toggle { top: 6.5rem; right: 1rem; width: 38px; height: 38px; }
-            .immersive-tooltip { top: 6.7rem; right: 4rem; font-size: 0.7rem; padding: 0.3rem 0.6rem; }
-        }
-    </style>
-    <button class="dark-toggle" id="dark-toggle" role="switch" aria-checked="false" aria-label="Modo oscuro">
-        <svg class="dark-toggle-icon sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
-        <svg class="dark-toggle-icon moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-    </button>
-    <span class="dark-toggle-tooltip">Modo lectura nocturna</span>
-    <button class="immersive-toggle" id="immersive-toggle" aria-pressed="false" aria-label="Lectura inmersiva">
-        <svg class="icon-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6.5C5.5 5 8.5 5 12 7c3.5-2 6.5-2 10-0.5v12c-3.5-1.5-6.5-1.5-10 0.5-3.5-2-6.5-2-10-0.5v-12z"/><path d="M12 7v12"/></svg>
-        <svg class="icon-close" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4.5h18v15H3z"/><path d="M3 4.5l9 4 9-4"/></svg>
-    </button>
-    <span class="immersive-tooltip" id="immersive-tooltip">Lectura inmersiva</span>
-
-
-    <!-- NAV -->
     <nav id="navbar">
         <div class="nav-inner">
-            <a href="../index.html" class="nav-brand"><img src="../logo-nav.png" alt="" width="32" height="32" style="vertical-align:middle;margin-right:0.5rem;border-radius:4px;">José Javier Aznárez</a>
+            <a href="../index.html" class="nav-brand"><img src="/logo-nav.png" alt="" width="32" height="32">José Javier Aznárez</a>
             <ul class="nav-links">
                 <li><a href="../como-trabajo.html">Cómo trabajo</a></li>
                 <li><a href="../sobre-mi.html">Sobre mí</a></li>
                 <li><a href="../index.html#servicios">Servicios</a></li>
                 <li><a href="index.html" class="active">Blog</a></li>
-                <li><a href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
-                <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
-                <li><a href="../en/blog/la-tristeza-y-la-inactividad-12.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">EN</a></li>
+                <li><a class="red" href="https://www.instagram.com/jjaznarez.psicologo/" target="_blank" rel="noopener" aria-label="Instagram"><i class="ico ico-ig" aria-hidden="true"></i></a></li>
+                <li><a class="red" href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok"><i class="ico ico-tt" aria-hidden="true"></i></a></li>
+                <li><a class="idioma" href="../en/blog/la-tristeza-y-la-inactividad-12.html" hreflang="en" lang="en" aria-label="English version">EN</a></li>
                 <li><a href="../index.html#contacto" class="nav-cta">Contactar</a></li>
             </ul>
-            <button class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false">
-                <span></span><span></span><span></span>
-            </button>
+            <button type="button" class="hamburger" id="hamburger-btn" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
         </div>
     </nav>
 
-    <!-- ARTICLE HEADER -->
+    <link rel="preload" href="/fuentes/playfair-400-v40.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fuentes/lora-v37.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="/fuentes/work-sans-v24.woff2" as="font" type="font/woff2" crossorigin>
     <header class="article-header">
-        <div class="back-to-blog">
-        <a href="index.html">← Volver al blog</a>
-    </div>
-        <div class="article-header-inner">
+        <div class="ancho">
+        <div class="miga">
             <a class="article-category" href="index.html#tristeza">Tristeza y desgana</a>
-            <span class="series-badge">Serie: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida · Artículo 12 de 14</span>
-            <div class="series-index">
-                <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
-                <ul class="series-index-list">
-                    <li><a href="la-tristeza-y-la-inactividad.html">1. «Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-2.html">2. «Estoy mal, pero no sé qué me pasa»: ¿qué cambia cuando miras por separado la pena, las ganas y el disfrute?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-3.html">3. «Cumplo con todo, pero por dentro estoy vacío»: ¿qué se ha ido quedando fuera de mis días?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-4.html">4. «Antes lo hacía sin pensar y ahora me cuesta»: ¿cómo se va estrechando la vida cuando la tristeza se queda?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-5.html">5. «Cancelo, me quedo en el sofá y ya no propongo nada»: ¿cómo dejo de perder ocasiones sin obligarme a todo?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-6.html">6. «Para qué, si yo soy así»: ¿qué hago con lo que me digo cuando estoy triste?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-7.html">7. «No quiero que me vean así»: ¿cómo dejo que me acompañen sin tener que explicarlo todo?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-8.html">8. «Cuando me apetezca, vuelvo»: ¿cómo empiezo si las ganas no llegan?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-9.html">9. «Me apunto a todo, no disfruto nada y, si voy, vuelvo peor»: ¿cómo vuelvo a tener ocasiones a mi medida?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-10.html">10. «Duermo mal, hay horas en que no puedo y ya tomo medicación»: ¿qué hago con el cuerpo, la hora y la medicación?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-11.html">11. «Quiero estar con los míos, pero me aparto»: ¿cómo recupero sitio con mis amigos, mi pareja y mis hijos?</a></li>
-                    <li class="series-index-current">12. «Debería estar bien y no lo estoy»: ¿cómo pido compañía después de un bebé, en la edad mayor o cuando no tengo con quién hablar?</li>
-                    <li><a href="la-tristeza-y-la-inactividad-13.html">13. «Tengo miedo de volver atrás»: ¿cómo sostengo lo que he recuperado y noto a tiempo que vuelve a costarme?</a></li>
-                    <li><a href="la-tristeza-y-la-inactividad-14.html">14. «Esto ya me supera»: ¿cómo pido ayuda, y qué hago mientras sigo con pocas ganas?</a></li>
-                </ul>
-            </div>
-            <h1 id="contenido">«Debería estar bien y no lo estoy»: ¿cómo pido compañía después de un bebé, en la edad mayor o cuando no tengo con quién hablar?</h1>
-            <p class="article-subtitle">Cuando la tristeza llega justo donde «deberías» estar bien</p>
-            <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">15 min de lectura</span>
-            </p>
+            <button type="button" class="aa" id="aa" aria-expanded="false" aria-controls="ajustes" aria-label="Tamaño de letra, apariencia y lectura inmersiva">Aa</button>
+        </div>
+        <div class="ajustes" id="ajustes" hidden>
+            <p>Tamaño de la letra</p><div><button type="button" data-letra="1">Normal</button><button type="button" data-letra="1.12">Grande</button><button type="button" data-letra="1.25">Mayor</button></div>
+            <p>Apariencia</p><div><button type="button" data-modo="auto">Auto</button><button type="button" data-modo="claro">Claro</button><button type="button" data-modo="oscuro">Oscuro</button></div>
+            <button type="button" class="inmersiva" id="immersive-toggle" aria-pressed="false" data-salir="Salir de la lectura inmersiva">Lectura inmersiva</button>
+        </div>
+        <details class="serie" id="indice-serie"><summary><span class="serie-linea"><span>Serie «Últimamente todo me cuesta»</span><b>12 de 14</b><i class="mas"></i></span><span class="barra" aria-hidden="true"><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="es"></i><i></i><i></i></span></summary><ol><li><a href="la-tristeza-y-la-inactividad.html">1. «Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio?</a></li><li><a href="la-tristeza-y-la-inactividad-2.html">2. «Estoy mal, pero no sé qué me pasa»: ¿qué cambia cuando miras por separado la pena, las ganas y el disfrute?</a></li><li><a href="la-tristeza-y-la-inactividad-3.html">3. «Cumplo con todo, pero por dentro estoy vacío»: ¿qué se ha ido quedando fuera de mis días?</a></li><li><a href="la-tristeza-y-la-inactividad-4.html">4. «Antes lo hacía sin pensar y ahora me cuesta»: ¿cómo se va estrechando la vida cuando la tristeza se queda?</a></li><li><a href="la-tristeza-y-la-inactividad-5.html">5. «Cancelo, me quedo en el sofá y ya no propongo nada»: ¿cómo dejo de perder ocasiones sin obligarme a todo?</a></li><li><a href="la-tristeza-y-la-inactividad-6.html">6. «Para qué, si yo soy así»: ¿qué hago con lo que me digo cuando estoy triste?</a></li><li><a href="la-tristeza-y-la-inactividad-7.html">7. «No quiero que me vean así»: ¿cómo dejo que me acompañen sin tener que explicarlo todo?</a></li><li><a href="la-tristeza-y-la-inactividad-8.html">8. «Cuando me apetezca, vuelvo»: ¿cómo empiezo si las ganas no llegan?</a></li><li><a href="la-tristeza-y-la-inactividad-9.html">9. «Me apunto a todo, no disfruto nada y, si voy, vuelvo peor»: ¿cómo vuelvo a tener ocasiones a mi medida?</a></li><li><a href="la-tristeza-y-la-inactividad-10.html">10. «Duermo mal, hay horas en que no puedo y ya tomo medicación»: ¿qué hago con el cuerpo, la hora y la medicación?</a></li><li><a href="la-tristeza-y-la-inactividad-11.html">11. «Quiero estar con los míos, pero me aparto»: ¿cómo recupero sitio con mis amigos, mi pareja y mis hijos?</a></li><li><b aria-current="page">12. Estás aquí</b></li><li><a href="la-tristeza-y-la-inactividad-13.html">13. «Tengo miedo de volver atrás»: ¿cómo sostengo lo que he recuperado y noto a tiempo que vuelve a costarme?</a></li><li><a href="la-tristeza-y-la-inactividad-14.html">14. «Esto ya me supera»: ¿cómo pido ayuda, y qué hago mientras sigo con pocas ganas?</a></li></ol></details>
+        <h1 id="contenido">«Debería estar bien y no lo estoy»<span class="sep">: </span><span class="resto">¿cómo pido compañía después de un bebé, en la edad mayor o cuando no tengo con quién hablar?</span></h1>
+        <p class="article-subtitle">Cuando la tristeza llega justo donde «deberías» estar bien</p>
+        <div class="quien"><img src="/autor.webp" alt="" width="52" height="52" loading="lazy"><div><a href="../sobre-mi.html">José Javier Aznárez Barrio</a><span>Psicólogo colegiado · <span class="reading-time">15 min de lectura</span></span><span>Última revisión: 2026</span></div></div>
+        <details class="indice-movil"><summary>En esta lectura<i class="mas"></i></summary><ol><li><a href="#a1">«Acabo de tener un bebé. Debería estar feliz»</a></li><li><a href="#a2">«A mi edad, ¿para qué?»</a></li><li><a href="#a3">«Toda mi vida fue mi trabajo y mis hijos. Ahora no sé qué me gusta»</a></li><li><a href="#a4">Cuándo pedir ayuda</a></li><li><a href="#a5">Lo que viene</a></li></ol></details>
         </div>
     </header>
 
-    <!-- ARTICLE BODY -->
+    <main>
+    <div class="cuerpo">
+    <nav class="indice" aria-label="En esta lectura"><div><ol><li><a href="#a1">«Acabo de tener un bebé. Debería estar feliz»</a></li><li><a href="#a2">«A mi edad, ¿para qué?»</a></li><li><a href="#a3">«Toda mi vida fue mi trabajo y mis hijos. Ahora no sé qué me gusta»</a></li><li><a href="#a4">Cuándo pedir ayuda</a></li><li><a href="#a5">Lo que viene</a></li></ol></div></nav>
     <article class="article-body">
 
         <p class="article-intro">En la <a href="la-tristeza-y-la-inactividad-11.html">parte anterior</a> comprendimos que no hace falta explicarlo todo para volver a escribir, que hacerlo todo por alguien puede dejarle sin ocasiones de elegir y que un hijo que se encierra pide cercanía sin examen. Respondimos con una frase corta, con desmontar una tarea y con una sola pregunta y tiempo para contestarla. Aquí seguimos con otras etapas de la vida.</p>
 
-        <h2>«Acabo de tener un bebé. Debería estar feliz»</h2>
+        <h2 id="a1">«Acabo de tener un bebé. Debería estar feliz»</h2>
 
         <p>Todo el mundo te da la enhorabuena. Tú lloras en la ducha sin saber por qué. Y piensas que algo falla en ti, porque deberías estar feliz.</p>
 
         <div class="scenario-block">
-            <p>Una madre de treinta y dos años y un padre de treinta y cuatro tienen una niña de tres semanas. Ella llora a ratos sin saber por qué; a veces, cuando la niña se duerme, sigue en vilo. «La quiero con locura. ¿Por qué estoy así?». Él cada vez habla menos en casa, y dos días se quedó en el trabajo más de lo previsto: «No sé qué hacer». Ninguno de los dos se lo ha contado al otro.</p>
+            <span class="scenario-label" data-auto>Escena cotidiana</span>
+            <p>Una madre de treinta y dos años y un padre de treinta y cuatro tienen una niña de tres semanas. Ella llora a ratos sin saber por qué; a veces, cuando la niña se duerme, sigue en vilo.</p>
+            <p>«La quiero con locura. ¿Por qué estoy así?». Él cada vez habla menos en casa, y dos días se quedó en el trabajo más de lo previsto: «No sé qué hacer». Ninguno de los dos se lo ha contado al otro.</p>
         </div>
 
-        <p>Tener un bebé se parece a mudarte de golpe a otro país: otro horario, otro idioma, otras normas. Hay muchas cosas nuevas a la vez, y puedes necesitar tiempo y ayuda para manejarte. Sentirte perdida en un sitio nuevo no dice nada malo de ti. Si sientes que deberías estar feliz, puede darte vergüenza decir cómo estás, y callarlo te deja sola con tu malestar. Las dos cosas pueden ir juntas: «Quiero a mi hija, y estoy agotada y triste». La tristeza y el cansancio no te hacen peor madre ni peor padre.</p>
+        <p>Tener un bebé se parece a mudarte de golpe a otro país: otro horario, otro idioma, otras normas. Hay muchas cosas nuevas a la vez, y puedes necesitar tiempo y ayuda para manejarte. Sentirte perdida en un sitio nuevo no dice nada malo de ti.</p>
+
+        <p>Si sientes que deberías estar feliz, puede darte vergüenza decir cómo estás, y callarlo te deja sola con tu malestar. Las dos cosas pueden ir juntas: «Quiero a mi hija, y estoy agotada y triste». La tristeza y el cansancio no te hacen peor madre ni peor padre.</p>
 
         <p>Y no son solo de quien da a luz. También aparecen en padres y en la otra madre, y a veces se muestran de otra forma: irritabilidad, trabajar más, apartarse. Él contó que se quedaba en el trabajo porque allí sabía qué hacer. Ella le dijo que esas tardes necesitaba tener a alguien en casa. Contar lo que vive cada uno abre algo que se puede acordar.</p>
 
-        <p><strong>Lo frecuente y lo que pide valoración.</strong> En los primeros días puede haber llanto fácil o cambios de ánimo que se van atenuando, y puedes contarlo desde el primer momento. Si el malestar es intenso, va a más, te preocupa o te dificulta cuidarte o cuidar al bebé, contacta con tu matrona, tu centro de salud o un profesional de la psicología. Si aparece de golpe confusión, o oyes o ves cosas que otros no perciben, busca atención sanitaria urgente. Pedir ayuda pronto también es cuidar al bebé.</p>
+        <p><strong>Lo frecuente y lo que pide valoración.</strong> En los primeros días puede haber llanto fácil o cambios de ánimo que se van atenuando, y puedes contarlo desde el primer momento.</p>
 
-        <p><strong>Herramienta: una frase y un relevo.</strong> Muchas veces el primer paso es una sola frase a una persona de confianza: «Lloro y no sé por qué. Estoy muy cansada y me da vergüenza decirlo». Y si necesitas que te escuchen: «¿Puedes quedarte un momento? Me cuesta hablar de esto». Después, un relevo de verdad. Una visita en la que das instrucciones y recoges mientras otro sostiene al bebé no es descanso: solo cambias de tarea. Un relevo tiene quién, cuándo y de qué se encarga: «¿Puedes quedarte con ella de doce a doce y media? Necesito comer sentada». O una tarea entera: «¿Puedes encargarte hoy de la cena, desde la compra hasta recoger?». Ese rato, aunque sea corto, es recuperar un poco de tu vida dentro de la vida nueva. Con las noches pasa igual: según cómo alimentéis al bebé, otra persona puede cambiar el pañal, calmarlo después de la toma o encargarse del desayuno al día siguiente, para que haya algún rato en que puedas dejar de estar pendiente.</p>
+        <p>Si el malestar es intenso, va a más, te preocupa o te dificulta cuidarte o cuidar al bebé, contacta con tu matrona, tu centro de salud o un profesional de la psicología. Si aparece de golpe confusión, o oyes o ves cosas que otros no perciben, busca atención sanitaria urgente. Pedir ayuda pronto también es cuidar al bebé.</p>
 
-        <p>Ella se lo dijo a la matrona: «Lloro y no sé por qué». Él le dijo a ella: «Me quedo en el trabajo porque allí sé qué hacer». El martes él salió a su hora y se encargó de la compra y de la cena. Ella pudo comer sin organizarlo. Le contó a la matrona que seguía teniendo tardes de llanto, y acordaron volver a hablar el martes siguiente. Otras familias encontraron su forma de pedir. Un padre de veintinueve: «Pensaba que eso no les pasaba a los hombres. Se lo conté a mi hermano y me dijo que a él también». Una madre de cuarenta y uno, por adopción: «Llevábamos años esperando. Me sentía culpable por estar triste. Se lo dije a la psicóloga del grupo de familias». Una abuela de sesenta y uno: «Me ofrecí dos tardes y le dije a mi hija: “Duerme, que yo estoy”. Me pidió que volviera el jueves para ir tranquila a su cita».</p>
+        <p><strong>Herramienta: una frase y un relevo.</strong> Muchas veces el primer paso es una sola frase a una persona de confianza: «Lloro y no sé por qué. Estoy muy cansada y me da vergüenza decirlo». Y si necesitas que te escuchen: «¿Puedes quedarte un momento? Me cuesta hablar de esto». Después, un relevo de verdad. Una visita en la que das instrucciones y recoges mientras otro sostiene al bebé no es descanso: solo cambias de tarea.</p>
 
-        <p>Si una amiga te contara que llora a escondidas con su bebé en brazos, no le dirías que es una desagradecida. Puedes decirte lo mismo que le dirías a ella, y dar un paso: «Tiene sentido que me cueste. Voy a decirle a mi hermana qué necesito para poder comer hoy». Cada familia es distinta: hay quien cría sola, quien no tiene a nadie cerca, quien tiene un bebé ingresado o gemelos. Si te dicen «es normal» y te sigue preocupando, puedes insistir. Si no tienes a nadie cerca, puedes decirle a tu matrona: «Estoy sola casi todo el día y me está costando cuidarme. ¿Con quién puedo hablar para buscar apoyo?». Nadie tiene que sostenerlo todo sin ayuda.</p>
+        <p>Un relevo tiene quién, cuándo y de qué se encarga: «¿Puedes quedarte con ella de doce a doce y media? Necesito comer sentada». O una tarea entera: «¿Puedes encargarte hoy de la cena, desde la compra hasta recoger?». Ese rato, aunque sea corto, es recuperar un poco de tu vida dentro de la vida nueva.</p>
+
+        <p>Con las noches pasa igual: según cómo alimentéis al bebé, otra persona puede cambiar el pañal, calmarlo después de la toma o encargarse del desayuno al día siguiente, para que haya algún rato en que puedas dejar de estar pendiente.</p>
+
+        <p>Ella se lo dijo a la matrona: «Lloro y no sé por qué». Él le dijo a ella: «Me quedo en el trabajo porque allí sé qué hacer». El martes él salió a su hora y se encargó de la compra y de la cena. Ella pudo comer sin organizarlo. Le contó a la matrona que seguía teniendo tardes de llanto, y acordaron volver a hablar el martes siguiente. Otras familias encontraron su forma de pedir.</p>
+
+        <p>Un padre de veintinueve: «Pensaba que eso no les pasaba a los hombres. Se lo conté a mi hermano y me dijo que a él también». Una madre de cuarenta y uno, por adopción: «Llevábamos años esperando. Me sentía culpable por estar triste. Se lo dije a la psicóloga del grupo de familias».</p>
+
+        <p>Una abuela de sesenta y uno: «Me ofrecí dos tardes y le dije a mi hija: “Duerme, que yo estoy”. Me pidió que volviera el jueves para ir tranquila a su cita».</p>
+
+        <p>Si una amiga te contara que llora a escondidas con su bebé en brazos, no le dirías que es una desagradecida. Puedes decirte lo mismo que le dirías a ella, y dar un paso: «Tiene sentido que me cueste. Voy a decirle a mi hermana qué necesito para poder comer hoy».</p>
+
+        <p>Cada familia es distinta: hay quien cría sola, quien no tiene a nadie cerca, quien tiene un bebé ingresado o gemelos. Si te dicen «es normal» y te sigue preocupando, puedes insistir. Si no tienes a nadie cerca, puedes decirle a tu matrona: «Estoy sola casi todo el día y me está costando cuidarme. ¿Con quién puedo hablar para buscar apoyo?». Nadie tiene que sostenerlo todo sin ayuda.</p>
 
         <p><strong>Si quieres ayudar a una familia que acaba de tener un bebé,</strong> «disfrútalo, que pasa muy rápido» puede hacer más difícil decir que cuesta. Ofrece algo concreto: «¿Qué te vendría mejor esta semana: que me quede con el bebé un rato o que te traiga la comida?». Y acepta si prefieren no recibir visitas: la comida se puede dejar en la puerta.</p>
 
@@ -1628,169 +147,149 @@ body::after {
             <p>Di cómo estás: «Me está costando más de lo que cuento. ¿Puedes escucharme un momento?». Pide que alguien se haga cargo de algo concreto, de principio a fin. Si no tienes a nadie cerca, cuéntalo a tu matrona o en tu centro de salud. Después mira qué pasó: ¿pudiste dejar de estar pendiente?, ¿pudiste contar cómo estabas?, ¿qué sigue necesitando atención? Puedes consultar a la vez que pides apoyo.</p>
         </div>
 
-        <h2>«A mi edad, ¿para qué?»</h2>
+        <h2 id="a2">«A mi edad, ¿para qué?»</h2>
 
         <p>Antes sabías dónde te sentabas los jueves. Ahora llega la tarde y cuesta encontrar una razón para salir. Y cuando alguien te anima, contestas: «A mi edad, ¿para qué?».</p>
 
         <div class="scenario-block">
-            <p>Una mujer de setenta y nueve años, jubilada hace tiempo, ha dejado la partida de los jueves, el grupo de paseo y las visitas. «¿Para qué? Ya he hecho lo que tenía que hacer». El paseo ahora sale de más lejos. En las cartas, con el ruido, pierde el hilo y le da apuro pedir que le repitan. Su hija le insiste en que salga. Ella querría que entendiera lo que le cuesta: «Con la tele puesta, no me entero de la mitad».</p>
+            <span class="scenario-label" data-auto>Escena cotidiana</span>
+            <p>Una mujer de setenta y nueve años, jubilada hace tiempo, ha dejado la partida de los jueves, el grupo de paseo y las visitas. «¿Para qué? Ya he hecho lo que tenía que hacer». El paseo ahora sale de más lejos.</p>
+            <p>En las cartas, con el ruido, pierde el hilo y le da apuro pedir que le repitan. Su hija le insiste en que salga. Ella querría que entendiera lo que le cuesta: «Con la tele puesta, no me entero de la mitad».</p>
         </div>
 
-        <p>Con los años cambia lo que resulta fácil y cómo te organizas para hacerlo. Hay cosas que se dejan y otras que se ajustan. Pero la tristeza, el malestar y la pérdida de interés no son una parte obligada de envejecer: merecen atención a cualquier edad. «A mi edad» puede funcionar como una señal de prohibido el paso: te hace descartar algo antes de averiguar qué lo dificulta. A veces el obstáculo está ahí; otras se puede cambiar. «Hoy me cuesta» y «ya no es para mí» no son lo mismo. Quedarte en casa puede evitarte el esfuerzo de llegar y el apuro de pedir que te repitan algo, y ese día quizá descanses. Si más tarde echas de menos la partida, puedes mirar qué te ayudaría a estar allí.</p>
+        <p>Con los años cambia lo que resulta fácil y cómo te organizas para hacerlo. Hay cosas que se dejan y otras que se ajustan. Pero la tristeza, el malestar y la pérdida de interés no son una parte obligada de envejecer: merecen atención a cualquier edad. «A mi edad» puede funcionar como una señal de prohibido el paso: te hace descartar algo antes de averiguar qué lo dificulta.</p>
 
-        <p>A veces lo que se echa de menos es un papel: la que traía la baraja, el que arreglaba lo que se rompía, la que enseñaba a cocinar. Y a veces es otra cosa: jugar, hablar con una amiga, tener un rato en que sentarte a gusto. Todo eso cuenta. Y a veces lo que pesa, más que la edad, es el ruido, oír peor, el transporte, las escaleras, el dolor o no saber cómo entrar en un grupo que ya se conoce. Muchas de esas cosas se pueden consultar o cambiar. Si te preocupa que cada vez te cueste más oír, puedes consultarlo. Puedes pedir otra mesa, que alguien te acerque o quedar más cerca de casa.</p>
+        <p>A veces el obstáculo está ahí; otras se puede cambiar. «Hoy me cuesta» y «ya no es para mí» no son lo mismo. Quedarte en casa puede evitarte el esfuerzo de llegar y el apuro de pedir que te repitan algo, y ese día quizá descanses. Si más tarde echas de menos la partida, puedes mirar qué te ayudaría a estar allí.</p>
 
-        <p><strong>Herramienta: pedir el cambio y elegir tú.</strong> Puedes pedir que te acerquen y decidir tú qué haces al llegar. Ser mayor no te convierte en alguien a quien hay que llevar de un sitio a otro: «Llévame el jueves, si puedes. Quiero entrar yo y preguntar si hay sitio. Cuando termine, te llamo para la vuelta». Y si aparece «no quiero ser una carga», esa idea puede llevarte a no pedir y a no aceptar invitaciones. Puedes hacer una petición concreta y dejar que la otra persona te diga si puede. No hace falta ser útil para merecer compañía.</p>
+        <p>A veces lo que se echa de menos es un papel: la que traía la baraja, el que arreglaba lo que se rompía, la que enseñaba a cocinar. Y a veces es otra cosa: jugar, hablar con una amiga, tener un rato en que sentarte a gusto. Todo eso cuenta.</p>
 
-        <p>A ella la llamó Pili, su compañera de partida: «Si vienes el jueves, trae tu baraja, que la nuestra está vieja». Pidió sentarse en la mesa del fondo, lejos de la tele. Una vez pidió que le repitieran algo y pudo seguir. Perdió, se rio y volvió cansada. La semana siguiente no fue. Habrá jueves en que no te apetezca o no puedas, y eso no borra lo recuperado: «Hoy no voy. Avisadme para el próximo jueves, por favor». Faltar un día no es dejarlo. Otros encontraron su manera de estar con los demás. Un hombre de ochenta y tres: «Era el que arreglaba los relojes del barrio. Una vecina me trajo uno. Ahora tengo cola». Una mujer de ochenta y dos: «No juego. Me gusta sentarme a ver la partida y comentar las jugadas». Un hombre de setenta y uno: «Dejé de conducir y dejé el huerto. Le pedí a un vecino que me avisara cuando fuera. Vuelvo a repartir semillas». Estar, mirar o comentar también es participar.</p>
+        <p>Y a veces lo que pesa, más que la edad, es el ruido, oír peor, el transporte, las escaleras, el dolor o no saber cómo entrar en un grupo que ya se conoce. Muchas de esas cosas se pueden consultar o cambiar. Si te preocupa que cada vez te cueste más oír, puedes consultarlo. Puedes pedir otra mesa, que alguien te acerque o quedar más cerca de casa.</p>
+
+        <p><strong>Herramienta: pedir el cambio y elegir tú.</strong> Puedes pedir que te acerquen y decidir tú qué haces al llegar. Ser mayor no te convierte en alguien a quien hay que llevar de un sitio a otro: «Llévame el jueves, si puedes. Quiero entrar yo y preguntar si hay sitio. Cuando termine, te llamo para la vuelta».</p>
+
+        <p>Y si aparece «no quiero ser una carga», esa idea puede llevarte a no pedir y a no aceptar invitaciones. Puedes hacer una petición concreta y dejar que la otra persona te diga si puede. No hace falta ser útil para merecer compañía.</p>
+
+        <p>A ella la llamó Pili, su compañera de partida: «Si vienes el jueves, trae tu baraja, que la nuestra está vieja». Pidió sentarse en la mesa del fondo, lejos de la tele. Una vez pidió que le repitieran algo y pudo seguir.</p>
+
+        <p>Perdió, se rio y volvió cansada. La semana siguiente no fue. Habrá jueves en que no te apetezca o no puedas, y eso no borra lo recuperado: «Hoy no voy. Avisadme para el próximo jueves, por favor». Faltar un día no es dejarlo.</p>
+
+        <p>Otros encontraron su manera de estar con los demás. Un hombre de ochenta y tres: «Era el que arreglaba los relojes del barrio. Una vecina me trajo uno. Ahora tengo cola». Una mujer de ochenta y dos: «No juego. Me gusta sentarme a ver la partida y comentar las jugadas».</p>
+
+        <p>Un hombre de setenta y uno: «Dejé de conducir y dejé el huerto. Le pedí a un vecino que me avisara cuando fuera. Vuelvo a repartir semillas». Estar, mirar o comentar también es participar.</p>
 
         <p><strong>Si eres tú quien insiste,</strong> pregúntale qué le apetecería compartir: «Mamá, ¿me enseñas a hacer las croquetas como las hacías tú? ¿El domingo por la mañana?». Si dice que no, respétalo, y deja hablado si le apetece que se lo propongas otro día.</p>
 
         <div class="infobox">
             <div class="infobox-label">Prueba esto esta semana</div>
 
-            <p>Elige una ocasión y pregúntate qué echas de menos de ella. Señala qué te la pone difícil hoy: el ruido, llegar hasta allí, el cansancio, que hace mucho que no ves a nadie del grupo. Pide un cambio o pregunta por otra ocasión: «Me gustaría volver el jueves. ¿Podemos sentarnos en la mesa del fondo?». Después mira qué pasó: ¿pudiste jugar, hablar o estar como querías?, ¿qué necesitarías para volver? Puede que vivas sola, en una residencia o con tus hijos; que te cueste moverte o que el pueblo se haya quedado vacío. La pregunta sigue sirviendo: con las fuerzas que tienes hoy, ¿qué rato con alguien te apetecería, y qué ayuda necesitarías para que fuera posible?</p>
+            <p>Elige una ocasión y pregúntate qué echas de menos de ella. Señala qué te la pone difícil hoy: el ruido, llegar hasta allí, el cansancio, que hace mucho que no ves a nadie del grupo. Pide un cambio o pregunta por otra ocasión: «Me gustaría volver el jueves. ¿Podemos sentarnos en la mesa del fondo?».</p>
+
+            <p>Después mira qué pasó: ¿pudiste jugar, hablar o estar como querías?, ¿qué necesitarías para volver? Puede que vivas sola, en una residencia o con tus hijos; que te cueste moverte o que el pueblo se haya quedado vacío. La pregunta sigue sirviendo: con las fuerzas que tienes hoy, ¿qué rato con alguien te apetecería, y qué ayuda necesitarías para que fuera posible?</p>
         </div>
 
-        <h2>«Toda mi vida fue mi trabajo y mis hijos. Ahora no sé qué me gusta»</h2>
+        <h2 id="a3">«Toda mi vida fue mi trabajo y mis hijos. Ahora no sé qué me gusta»</h2>
 
         <p>El teléfono suena. Es para preguntarte si el jueves puedes recoger a los niños. Te alegra que cuenten contigo. Al colgar te das cuenta de que hace tiempo que nadie te llama para saber cómo te va.</p>
 
         <div class="scenario-block">
-            <p>Una mujer de sesenta y cuatro años acaba de jubilarse. Durante años trabajó a turnos en una fábrica y los fue ajustando para llevar a sus hijos a clase, cubrir a una compañera o acompañar a su madre, y aún sacaba tiempo para ayudar en el comedor social del barrio. Ahora vive sola. No le apetece quedar. Va al gimnasio, ve series y mira el móvil hasta tarde. Algunas noches sueña que se queda sola. «Siempre le decía a Marisa que quedaríamos cuando tuviera más tiempo. Ahora me da apuro llamarla».</p>
+            <span class="scenario-label" data-auto>Escena cotidiana</span>
+            <p>Una mujer de sesenta y cuatro años acaba de jubilarse. Durante años trabajó a turnos en una fábrica y los fue ajustando para llevar a sus hijos a clase, cubrir a una compañera o acompañar a su madre, y aún sacaba tiempo para ayudar en el comedor social del barrio.</p>
+            <p>Ahora vive sola. No le apetece quedar. Va al gimnasio, ve series y mira el móvil hasta tarde. Algunas noches sueña que se queda sola. «Siempre le decía a Marisa que quedaríamos cuando tuviera más tiempo. Ahora me da apuro llamarla».</p>
         </div>
 
-        <p>Detrás hay una manera de vivir que le sirvió mucho tiempo. «En mi casa se daba por hecho que, si podías, estudiabas y te abrías camino. Luego querías que tus hijos tuvieran más oportunidades. Yo hacía turnos, les ayudaba con lo suyo y, cuando mi madre empezó a necesitarme, iba a verla. A mis amigas les decía: “Cuando pase esto, quedamos”». Primero los demás; lo mío, cuando haya tiempo. Esa regla le permitió sostener mucho durante años. También fue dejando para después lo suyo. Ahora hay tiempo y no sabe por dónde empezar.</p>
+        <p>Detrás hay una manera de vivir que le sirvió mucho tiempo. «En mi casa se daba por hecho que, si podías, estudiabas y te abrías camino. Luego querías que tus hijos tuvieran más oportunidades. Yo hacía turnos, les ayudaba con lo suyo y, cuando mi madre empezó a necesitarme, iba a verla. A mis amigas les decía: “Cuando pase esto, quedamos”».</p>
+
+        <p>Primero los demás; lo mío, cuando haya tiempo. Esa regla le permitió sostener mucho durante años. También fue dejando para después lo suyo. Ahora hay tiempo y no sabe por dónde empezar.</p>
 
         <p>Las llamadas siguen siendo para organizar algo. Su hija la llama por lo del jueves; hablan de a qué hora recoge a los niños. A ella le gustaría contarle algo de su semana, y cuelgan antes de que lo diga. Sus hijos la quieren y tienen sus propias cargas. Lo que ella echa de menos es otra cosa: un rato en que le pregunten cómo está. Que cuenten contigo y que te pregunten cómo estás son cosas distintas.</p>
 
-        <p>Es como una barca sin rumbo: no se hunde, se deja llevar. Le falta una dirección: lo que en <a href="la-tristeza-y-la-inactividad-8.html">la octava parte</a> llamábamos valores. Las series, el móvil y el gimnasio llenan la tarde, y no son el problema. Cuando apaga la pantalla quedan la tristeza, el cansancio y una pregunta: «¿Y lo mío, con quién lo comparto?». Llorar por lo que se acabó tiene sentido: es pena por algo que importaba. Llenar el día no es lo mismo que tener con quién compartirlo. A veces vuelven a la memoria las personas que te hicieron sitio: una compañera de los primeros años, una vecina, una amiga que se mudó. Cuando piensa en Marisa, se reprocha haber dejado pasar tantos años, y vuelve a aplazar la llamada. También recuerda lo a gusto que estaba con ella. El reproche aplaza la llamada; lo que echas de menos puede acercarla.</p>
+        <p>Es como una barca sin rumbo: no se hunde, se deja llevar. Le falta una dirección: lo que en <a href="la-tristeza-y-la-inactividad-8.html">la octava parte</a> llamábamos valores. Las series, el móvil y el gimnasio llenan la tarde, y no son el problema. Cuando apaga la pantalla quedan la tristeza, el cansancio y una pregunta: «¿Y lo mío, con quién lo comparto?». Llorar por lo que se acabó tiene sentido: es pena por algo que importaba.</p>
 
-        <p><strong>Herramienta: una carta que no hace falta enviar.</strong> Escribe tres frases a alguien que dejaste: «Me acuerdo de…», «echo de menos…», «hoy me gustaría…». A ella le salió: «Me acuerdo de los cafés al salir del turno de noche, cuando nos reíamos de todo. Echo de menos hablar contigo sin mirar el reloj. Hoy me gustaría saber cómo estás». Luego eliges: guardarla, o enviar algo más breve. Y si siempre has sido tú quien ofrecía compañía, pedirla puede costar. Puedes ensayarlo: «Me alegra que cuentes conmigo para recoger a los niños. Me gustaría que tomáramos un café un día, tú y yo». La respuesta puede ser un sí, un no u otra propuesta.</p>
+        <p>Llenar el día no es lo mismo que tener con quién compartirlo. A veces vuelven a la memoria las personas que te hicieron sitio: una compañera de los primeros años, una vecina, una amiga que se mudó. Cuando piensa en Marisa, se reprocha haber dejado pasar tantos años, y vuelve a aplazar la llamada. También recuerda lo a gusto que estaba con ella. El reproche aplaza la llamada; lo que echas de menos puede acercarla.</p>
 
-        <p>Escribió la carta y no la envió. Días después le mandó a Marisa un mensaje: «Me acordé de ti. Si te apetece, me gustaría saber cómo estás». Marisa contestó y hablaron un domingo. Después pasaron semanas sin noticias. Con una mujer del gimnasio tomó un café; no volvió a llamarla. Se apuntó a un grupo que camina los martes a las diez: allí la esperan, aunque nadie la llame. Otros pidieron compañía a su manera. Un conductor de autobús de sesenta y seis: «Tomé un café con un vecino y no volvió a proponerlo. Ahora ayudo los martes en la biblioteca del barrio, y allí siempre hay alguien». Un padre de setenta que crio solo a sus hijos: «Mi hijo me llamaba para organizar. Le dije que me gustaría verle sin más. Ahora comemos juntos un sábado al mes». Una maestra de sesenta y cinco: «Me sentía culpable por las amigas que dejé. Escribí a una, y me contestó que ella también lo había sentido».</p>
+        <p><strong>Herramienta: una carta que no hace falta enviar.</strong> Escribe tres frases a alguien que dejaste: «Me acuerdo de…», «echo de menos…», «hoy me gustaría…». A ella le salió: «Me acuerdo de los cafés al salir del turno de noche, cuando nos reíamos de todo. Echo de menos hablar contigo sin mirar el reloj. Hoy me gustaría saber cómo estás».</p>
 
-        <p><strong>Cuando quedas y no te vuelve a llamar.</strong> Tomas un café con alguien, lo pasáis bien, y después nada. Aparece la idea: «Ves, no hay nadie para mí», y con ella las ganas de no volver a intentarlo. Puede que la otra persona tenga la vida llena, que esté esperando que llames tú o que no sepa que te gustaría repetir. Puedes proponerlo una vez más, de forma concreta: «Me gustó el café. ¿Repetimos el jueves?». Si no llega respuesta, no es un veredicto sobre ti. Duele, y no decide si mereces compañía.</p>
+        <p>Luego eliges: guardarla, o enviar algo más breve. Y si siempre has sido tú quien ofrecía compañía, pedirla puede costar. Puedes ensayarlo: «Me alegra que cuentes conmigo para recoger a los niños. Me gustaría que tomáramos un café un día, tú y yo». La respuesta puede ser un sí, un no u otra propuesta.</p>
 
-        <p><strong>Cuando de verdad no tienes a quién llamar.</strong> A veces no hay una Marisa. No hay nadie a quien contarle cómo estás, y la tarde se hace larga sabiendo que el teléfono no va a sonar. Eso duele, y es real. Lo que dice es que hoy te falta compañía, no que no la merezcas. Por eso conviene buscar sitios donde el encuentro se repite cada semana, sin depender de que alguien te llame: un grupo de paseo, un taller, un voluntariado con horario fijo. Donde te esperan a una hora, no hace falta que nadie se acuerde de llamarte. No hace falta haber tenido muchas amistades para empezar hoy.</p>
+        <p>Escribió la carta y no la envió. Días después le mandó a Marisa un mensaje: «Me acordé de ti. Si te apetece, me gustaría saber cómo estás». Marisa contestó y hablaron un domingo. Después pasaron semanas sin noticias. Con una mujer del gimnasio tomó un café; no volvió a llamarla. Se apuntó a un grupo que camina los martes a las diez: allí la esperan, aunque nadie la llame. Otros pidieron compañía a su manera.</p>
+
+        <p>Un conductor de autobús de sesenta y seis: «Tomé un café con un vecino y no volvió a proponerlo. Ahora ayudo los martes en la biblioteca del barrio, y allí siempre hay alguien».</p>
+
+        <p>Un padre de setenta que crio solo a sus hijos: «Mi hijo me llamaba para organizar. Le dije que me gustaría verle sin más. Ahora comemos juntos un sábado al mes». Una maestra de sesenta y cinco: «Me sentía culpable por las amigas que dejé. Escribí a una, y me contestó que ella también lo había sentido».</p>
+
+        <p><strong>Cuando quedas y no te vuelve a llamar.</strong> Tomas un café con alguien, lo pasáis bien, y después nada. Aparece la idea: «Ves, no hay nadie para mí», y con ella las ganas de no volver a intentarlo.</p>
+
+        <p>Puede que la otra persona tenga la vida llena, que esté esperando que llames tú o que no sepa que te gustaría repetir. Puedes proponerlo una vez más, de forma concreta: «Me gustó el café. ¿Repetimos el jueves?». Si no llega respuesta, no es un veredicto sobre ti. Duele, y no decide si mereces compañía.</p>
+
+        <p><strong>Cuando de verdad no tienes a quién llamar.</strong> A veces no hay una Marisa. No hay nadie a quien contarle cómo estás, y la tarde se hace larga sabiendo que el teléfono no va a sonar. Eso duele, y es real. Lo que dice es que hoy te falta compañía, no que no la merezcas.</p>
+
+        <p>Por eso conviene buscar sitios donde el encuentro se repite cada semana, sin depender de que alguien te llame: un grupo de paseo, un taller, un voluntariado con horario fijo. Donde te esperan a una hora, no hace falta que nadie se acuerde de llamarte. No hace falta haber tenido muchas amistades para empezar hoy.</p>
 
         <p><strong>Si eres su hijo o su hija,</strong> quizá casi siempre la llamas para organizar algo. Puedes proponerle otra cosa: «Mamá, casi siempre te llamo para organizar algo. ¿Te apetece que el jueves nos veamos un rato y me cuentes cómo estás?».</p>
 
         <div class="infobox">
             <div class="infobox-label">Prueba esto esta semana</div>
 
-            <p>Piensa en una relación: ¿de qué habláis?, ¿qué te gustaría poder compartir? Ponlo en una frase: «Hablamos mucho de los niños. Echo de menos que nos contemos cómo estamos». Propón algo que la otra persona pueda aceptar, cambiar o rechazar. Si hace años que no habláis: «Me acordé de ti». Después mira qué pasó. Si no hubo respuesta, puedes proponerlo una vez más; si sigue sin llegar, busca un sitio donde el encuentro se repita. Y si la tristeza o los sueños de quedarte sola te quitan el descanso, cuéntalo en tu centro de salud o a un profesional de la psicología.</p>
+            <p>Piensa en una relación: ¿de qué habláis?, ¿qué te gustaría poder compartir? Ponlo en una frase: «Hablamos mucho de los niños. Echo de menos que nos contemos cómo estamos». Propón algo que la otra persona pueda aceptar, cambiar o rechazar. Si hace años que no habláis: «Me acordé de ti».</p>
+
+            <p>Después mira qué pasó. Si no hubo respuesta, puedes proponerlo una vez más; si sigue sin llegar, busca un sitio donde el encuentro se repita. Y si la tristeza o los sueños de quedarte sola te quitan el descanso, cuéntalo en tu centro de salud o a un profesional de la psicología.</p>
         </div>
 
         <p>Algunos días, descansar o pedir que lo hagan por ti también es lo que te cuida.</p>
 
-        <h2>Cuándo pedir ayuda</h2>
+        <section class="pedir-ayuda" data-auto><h2 id="a4">Cuándo pedir ayuda</h2>
 
-        <p>Si la tristeza, el malestar, el cansancio o la desgana te impiden vivir la vida que quieres vivir, puedes pedir ayuda en cualquier momento; no hace falta llegar al límite. Tras un nacimiento, cuéntalo a tu matrona o en tu centro de salud, y busca atención urgente si aparece confusión o percibes cosas que otros no perciben. En la edad mayor, el apagamiento no es «lo normal»: también merece consulta. Puedes empezar en tu centro de salud o con un profesional de la psicología, o hacer las dos cosas. Si te preocupa alguien cercano, escúchale sin juzgar y ofrécete a acompañarle. Si piensas en hacerte daño o en suicidarte, llama al 024; si temes por tu seguridad o la de otra persona, al 112.</p>
+        <p>Si la tristeza, el malestar, el cansancio o la desgana te impiden vivir la vida que quieres vivir, puedes pedir ayuda en cualquier momento; no hace falta llegar al límite. Tras un nacimiento, cuéntalo a tu matrona o en tu centro de salud, y busca atención urgente si aparece confusión o percibes cosas que otros no perciben.</p>
 
-        <h2>Lo que viene</h2>
+        <p>En la edad mayor, el apagamiento no es «lo normal»: también merece consulta. Puedes empezar en tu centro de salud o con un profesional de la psicología, o hacer las dos cosas. Si te preocupa alguien cercano, escúchale sin juzgar y ofrécete a acompañarle. Si piensas en hacerte daño o en suicidarte, llama al <a href="tel:024" data-auto>024</a>; si temes por tu seguridad o la de otra persona, al <a href="tel:112" data-auto>112</a>.</p>
+
+            <div class="telefonos" data-auto>
+                <div><a href="tel:112"><b>112</b>Emergencias</a><a href="tel:024"><b>024</b>Si piensas en quitarte la vida</a></div>
+            </div></section>
+
+        <h2 id="a5">Lo que viene</h2>
 
         <p>En la <a href="la-tristeza-y-la-inactividad-13.html">siguiente parte</a> veremos cómo sostener lo que has recuperado en los días malos y cómo notar a tiempo que vuelve a costarte.</p>
 
         <p class="article-signature">José Javier</p>
 
     </article>
-
-    <!-- SERIES NAVIGATION -->
-    <div class="article-nav series-transition">
-        <div class="series-transition-context">
-            <span class="series-transition-label">SERIE: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida</span>
-            <span class="series-transition-progress">Artículo 12 de 14</span>
-        </div>
-        <div class="series-transition-cards">
-        <a href="la-tristeza-y-la-inactividad-11.html" class="series-card series-card-prev">
-            <span class="series-card-direction">← Anterior</span>
-            <span class="series-card-title">«Quiero estar con los míos, pero me aparto»: ¿cómo recupero sitio con mis amigos, mi pareja y mis hijos?</span>
-            <span class="series-card-summary"></span>
-        </a>
-        <a href="la-tristeza-y-la-inactividad-13.html" class="series-card series-card-next">
-            <span class="series-card-direction">Siguiente →</span>
-            <span class="series-card-title">«Tengo miedo de volver atrás»: ¿cómo sostengo lo que he recuperado y noto a tiempo que vuelve a costarme?</span>
-            <span class="series-card-summary"></span>
-        </a>
-        </div>
     </div>
 
-    <!-- SHARE BAR -->
-    <div class="share-bar">
-        <span class="share-bar-label">Compartir</span>
-        <div class="share-icons">
-            <a class="share-icon" id="share-whatsapp" href="#" target="_blank" rel="noopener" aria-label="Compartir en WhatsApp">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            </a>
-            <a class="share-icon" id="share-twitter" href="#" target="_blank" rel="noopener" aria-label="Compartir en Twitter/X">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.748l7.73-8.835L1.254 2.25H8.08l4.259 5.63 5.905-5.63Zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-            </a>
-            <a class="share-icon" id="share-facebook" href="#" target="_blank" rel="noopener" aria-label="Compartir en Facebook">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
-            </a>
-            <button class="share-icon" id="share-copy" aria-label="Copiar enlace">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
-            </button>
-            <span class="share-copy-tooltip" id="copy-tooltip">¡Copiado!</span>
-        </div>
-        <div class="share-bar-sep"></div>
-        <button class="share-btn-pdf" id="share-pdf" aria-label="Descargar como PDF">↓ Descargar PDF</button>
-    </div>
+    <section class="serie-final" aria-label="La serie">
+            <div class="serie-linea"><span>Serie «Últimamente todo me cuesta»</span><b>12 de 14</b></div>
+            <span class="barra" aria-hidden="true"><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="ya"></i><i class="es"></i><i></i><i></i></span>
+            <a class="siguiente" href="la-tristeza-y-la-inactividad-13.html"><small>Siguiente lectura · 10 min</small><span class="titulo">«Tengo miedo de volver atrás»</span><span class="resto">¿Cómo sostengo lo que he recuperado y noto a tiempo que vuelve a costarme?</span><u>Seguir leyendo</u></a>
+            <details><summary>Ver las 14 lecturas de la serie<i class="mas"></i></summary><ol><li><a href="la-tristeza-y-la-inactividad.html">1. «Estoy triste y no sé si esto es normal»: ¿cuándo deja la tristeza de ser una señal y se convierte en un sitio?</a></li><li><a href="la-tristeza-y-la-inactividad-2.html">2. «Estoy mal, pero no sé qué me pasa»: ¿qué cambia cuando miras por separado la pena, las ganas y el disfrute?</a></li><li><a href="la-tristeza-y-la-inactividad-3.html">3. «Cumplo con todo, pero por dentro estoy vacío»: ¿qué se ha ido quedando fuera de mis días?</a></li><li><a href="la-tristeza-y-la-inactividad-4.html">4. «Antes lo hacía sin pensar y ahora me cuesta»: ¿cómo se va estrechando la vida cuando la tristeza se queda?</a></li><li><a href="la-tristeza-y-la-inactividad-5.html">5. «Cancelo, me quedo en el sofá y ya no propongo nada»: ¿cómo dejo de perder ocasiones sin obligarme a todo?</a></li><li><a href="la-tristeza-y-la-inactividad-6.html">6. «Para qué, si yo soy así»: ¿qué hago con lo que me digo cuando estoy triste?</a></li><li><a href="la-tristeza-y-la-inactividad-7.html">7. «No quiero que me vean así»: ¿cómo dejo que me acompañen sin tener que explicarlo todo?</a></li><li><a href="la-tristeza-y-la-inactividad-8.html">8. «Cuando me apetezca, vuelvo»: ¿cómo empiezo si las ganas no llegan?</a></li><li><a href="la-tristeza-y-la-inactividad-9.html">9. «Me apunto a todo, no disfruto nada y, si voy, vuelvo peor»: ¿cómo vuelvo a tener ocasiones a mi medida?</a></li><li><a href="la-tristeza-y-la-inactividad-10.html">10. «Duermo mal, hay horas en que no puedo y ya tomo medicación»: ¿qué hago con el cuerpo, la hora y la medicación?</a></li><li><a href="la-tristeza-y-la-inactividad-11.html">11. «Quiero estar con los míos, pero me aparto»: ¿cómo recupero sitio con mis amigos, mi pareja y mis hijos?</a></li><li><b aria-current="page">12. Estás aquí</b></li><li><a href="la-tristeza-y-la-inactividad-13.html">13. «Tengo miedo de volver atrás»: ¿cómo sostengo lo que he recuperado y noto a tiempo que vuelve a costarme?</a></li><li><a href="la-tristeza-y-la-inactividad-14.html">14. «Esto ya me supera»: ¿cómo pido ayuda, y qué hago mientras sigo con pocas ganas?</a></li></ol></details>
+    </section>
 
-    <script>
-    (function(){
-        var url = window.location.href;
-        var title = document.title;
-        var eu = encodeURIComponent(url);
-        var et = encodeURIComponent(title);
-        document.getElementById('share-whatsapp').href = 'https://wa.me/?text=' + et + '%20' + eu;
-        document.getElementById('share-twitter').href = 'https://twitter.com/intent/tweet?text=' + et + '&url=' + eu;
-        document.getElementById('share-facebook').href = 'https://www.facebook.com/sharer/sharer.php?u=' + eu;
-        document.getElementById('share-copy').addEventListener('click', function(){
-            navigator.clipboard.writeText(url).then(function(){
-                var t = document.getElementById('copy-tooltip');
-                t.classList.add('visible');
-                setTimeout(function(){ t.classList.remove('visible'); }, 2000);
-            });
-        });
-        document.getElementById('share-pdf').addEventListener('click', function(){
-            window.print();
-        });
-    })();
-    </script>
-
-    <!-- CTA BOX -->
-    <div class="article-cta">
-        <div class="article-cta-box">
-            <h3>¿Te ha resonado este artículo?</h3>
+    <aside class="autor" id="autor">
+        <div>
+            <img src="/autor.webp" alt="José Javier Aznárez, psicólogo contextual" width="200" height="200" loading="lazy">
+            <h2>¿Te ha resonado este artículo?</h2>
             <p>Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente.</p>
-            <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" class="btn-whatsapp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Escríbeme por WhatsApp</a>
+            <a class="btn-whatsapp" href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." target="_blank" rel="noopener"><i class="ico ico-wa" aria-hidden="true"></i>Escríbeme por WhatsApp</a>
+            <p class="menor">Escribir no implica iniciar terapia. Si decides empezar, la primera sesión es por videollamada: 60 minutos, 63€. <a href="../como-trabajo.html">Cómo trabajo</a></p>
+            <p class="cred">Soy José Javier Aznárez Barrio, psicólogo colegiado (COP-N-02089), con Máster en Terapias Contextuales y miembro de la ACBS. <a href="../sobre-mi.html">Conóceme</a></p>
         </div>
-    </div>
+    </aside>
 
-    <!-- RELATED ARTICLES -->
-    <section class="related">
-        <div class="related-inner">
-            <h2>Más artículos de la serie</h2>
-            <div class="related-grid">
-                <a href="la-tristeza-y-la-inactividad-11.html" class="related-card">
-                    <div class="related-card-category">Serie: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida</div>
-                    <h3>«Quiero estar con los míos, pero me aparto»: ¿cómo recupero sitio con mis amigos, mi pareja y mis hijos?</h3>
-                </a>
-                <a href="la-tristeza-y-la-inactividad-13.html" class="related-card">
-                    <div class="related-card-category">Serie: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida</div>
-                    <h3>«Tengo miedo de volver atrás»: ¿cómo sostengo lo que he recuperado y noto a tiempo que vuelve a costarme?</h3>
-                </a>
-                <a href="la-tristeza-y-la-inactividad-14.html" class="related-card">
-                    <div class="related-card-category">Serie: Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida</div>
-                    <h3>«Esto ya me supera»: ¿cómo pido ayuda, y qué hago mientras sigo con pocas ganas?</h3>
-                </a>
-            </div>
+    <section class="otras">
+        <h2>Si lo tuyo va por otro lado</h2>
+        <div>
+            <a href="botiquin-oleada-tristeza.html"><small>Tristeza y desgana · 18 min</small><span class="titulo">«Se me saltan las lágrimas y no puedo parar»: ¿qué hago en los primeros minutos de una oleada de tristeza?</span></a>
+            <a href="no-puedo-dejar-de-darle-vueltas.html"><small>Darle vueltas a todo · 20 min</small><span class="titulo">«No paro de darle vueltas a lo que me dijeron»: ¿cómo sé si pensar me ayuda o solo doy vueltas?</span></a>
+            <a href="hay-dolores-que-no-podemos-evitar.html"><small>Pérdidas y duelo · 17 min</small><span class="titulo">«Lo que pasó no se puede cambiar y me sigue doliendo»: ¿cómo vivir con una pérdida?</span></a>
         </div>
     </section>
 
-    <!-- FOOTER -->
+    <section class="compartir">
+        <p>¿Le vendría bien a alguien que conoces?</p>
+        <div><a class="boton" id="share-whatsapp" href="https://wa.me/?text=%C2%ABDeber%C3%ADa%20estar%20bien%20y%20no%20lo%20estoy%C2%BB%3A%20%C2%BFc%C3%B3mo%20pido%20compa%C3%B1%C3%ADa%20despu%C3%A9s%20de%20un%20beb%C3%A9%2C%20en%20la%20edad%20mayor%20o%20cuando%20no%20tengo%20con%20qui%C3%A9n%20hablar%3F%20https%3A%2F%2Fjosejavieraznarez.com%2Fblog%2Fla-tristeza-y-la-inactividad-12.html" target="_blank" rel="noopener">Enviar por WhatsApp</a><button type="button" class="boton" id="share-copy" data-url="https://josejavieraznarez.com/blog/la-tristeza-y-la-inactividad-12.html" data-listo="Enlace copiado">Copiar enlace</button><button type="button" class="boton" id="share-pdf">Guardar en PDF</button></div>
+        <output aria-live="polite"></output>
+    </section>
+    </main>
+
     <footer>
         <div class="footer-inner">
             <div class="footer-brand">José Javier Aznárez Barrio<span class="footer-colegiado">Psicólogo colegiado · COP-N-02089</span></div>
@@ -1799,476 +298,12 @@ body::after {
                 <a href="../aviso-legal.html#politica-privacidad">Política de Privacidad</a>
                 <a href="../consentimiento-tarifas.html">Consentimiento y Tarifas</a>
             </div>
-            <div class="footer-legal">
-                Mis servicios no constituyen atención clínica ni sanitaria, y no incluyen diagnóstico ni tratamiento de trastornos o patologías psicológicas, conforme a la Ley 44/2003 de Ordenación de las Profesiones Sanitarias y al Código Deontológico del Psicólogo en España.
-            </div>
+            <div class="footer-legal">Mis servicios no constituyen atención clínica ni sanitaria, y no incluyen diagnóstico ni tratamiento de trastornos o patologías psicológicas, conforme a la Ley 44/2003 de Ordenación de las Profesiones Sanitarias y al Código Deontológico del Psicólogo en España.</div>
         </div>
     </footer>
 
-    <!-- FLOATING INSTAGRAM -->
-    <a href="https://www.instagram.com/jjaznarez.psicologo/" class="instagram-float" target="_blank" aria-label="Seguir en Instagram">
-        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
-    </a>
-    <!-- FLOATING TIKTOK -->
-    <a href="https://www.tiktok.com/@jjaznarez.psicologo" class="tiktok-float" target="_blank" rel="noopener" aria-label="Seguir en TikTok">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-    </a>
-    <!-- FLOATING WHATSAPP -->
-    <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." class="whatsapp-float" target="_blank" aria-label="Contactar por WhatsApp">
-        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-    </a>
+    <a href="https://wa.me/34628301511?text=Hola%20Jos%C3%A9%20Javier%2C%20vengo%20desde%20tu%20web%20y%20me%20gustar%C3%ADa%20hacerte%20una%20consulta." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><i class="ico ico-wa" aria-hidden="true"></i></a>
 
-<script>
-document.addEventListener("DOMContentLoaded", function() {
-  var btn = document.getElementById("hamburger-btn");
-  var navLinks = document.querySelector(".nav-links");
-  if (!btn || !navLinks) return;
-  btn.addEventListener("click", function(e) {
-    e.stopPropagation();
-    navLinks.classList.toggle("open");
-    btn.setAttribute("aria-expanded", navLinks.classList.contains("open") ? "true" : "false");
-  });
-  document.addEventListener("click", function(e) {
-    if (navLinks.classList.contains("open") && !navLinks.contains(e.target) && !btn.contains(e.target)) {
-      navLinks.classList.remove("open");
-      btn.setAttribute("aria-expanded", "false");
-    }
-  });
-  document.addEventListener("touchstart", function(e) {
-    if (navLinks.classList.contains("open") && !navLinks.contains(e.target) && !btn.contains(e.target)) {
-      navLinks.classList.remove("open");
-      btn.setAttribute("aria-expanded", "false");
-    }
-  });
-});
-</script>
-    <script>
-    (function() {
-        var bar = document.getElementById('reading-progress');
-        var article = document.querySelector('.article-body');
-        if (!bar || !article) return;
-
-        var WEIGHTS = {
-            'practice-block': 2.0,
-            'case-box': 1.5,
-            'infobox': 1.3,
-            'emotional-block': 1.2,
-            'scenario-block': 0.9,
-            'dialog-block': 0.7
-        };
-        var SECONDS_PER_UNIT = 15;
-
-        function weightOf(el) {
-            for (var cls in WEIGHTS) {
-                if (el.classList && el.classList.contains(cls)) return WEIGHTS[cls];
-            }
-            if (el.tagName === 'DETAILS' || (el.classList && el.classList.contains('collapsible-note'))) {
-                return el.open ? 1.0 : 0.0;
-            }
-            var tag = el.tagName;
-            if (tag === 'P') return 1.0;
-            if (tag === 'H2' || tag === 'H3') return 0.3;
-            if (tag === 'IMG') return 0.5;
-            if (tag === 'UL' || tag === 'OL') {
-                var lis = el.querySelectorAll(':scope > li').length;
-                return Math.max(0.5, lis * 0.3);
-            }
-            if (tag === 'BLOCKQUOTE') return 1.0;
-            if (tag === 'FIGURE') return 0.5;
-            return 0.5;
-        }
-
-        var blocks = [];
-        function rebuild() {
-            blocks = [];
-            var children = article.children;
-            for (var i = 0; i < children.length; i++) {
-                var c = children[i];
-                if (c.id === 'reading-progress') continue;
-                var w = weightOf(c);
-                if (w > 0) blocks.push({ el: c, weight: w });
-            }
-        }
-        rebuild();
-
-        function totalWeight() {
-            var t = 0;
-            for (var i = 0; i < blocks.length; i++) t += blocks[i].weight;
-            return t || 1;
-        }
-
-        var ticking = false;
-        function update() {
-            ticking = false;
-            var vh = window.innerHeight;
-            var threshold = vh * 0.5;
-            var passed = 0;
-            var total = totalWeight();
-            for (var i = 0; i < blocks.length; i++) {
-                var b = blocks[i];
-                var rect = b.el.getBoundingClientRect();
-                var blockHeight = rect.height || 1;
-                var topRel = rect.top;
-                var bottomRel = rect.bottom;
-                if (bottomRel <= threshold) {
-                    passed += b.weight;
-                } else if (topRel < threshold) {
-                    var visiblePast = threshold - topRel;
-                    var frac = Math.max(0, Math.min(1, visiblePast / blockHeight));
-                    passed += b.weight * frac;
-                }
-            }
-            var pct = Math.max(0, Math.min(100, (passed / total) * 100));
-            var docBottom = (window.scrollY + vh) >= (document.documentElement.scrollHeight - 2);
-            if (docBottom) pct = 100;
-            bar.style.width = pct + '%';
-        }
-
-        function onScroll() {
-            if (!ticking) {
-                ticking = true;
-                requestAnimationFrame(update);
-            }
-        }
-        window.addEventListener('scroll', onScroll, { passive: true });
-        window.addEventListener('resize', onScroll);
-        update();
-
-        article.addEventListener('toggle', function(e) {
-            if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
-                rebuild();
-                update();
-            }
-        }, true);
-    })();
-    </script>
-
-
-    <script>
-    (function() {
-        var toggle = document.getElementById('dark-toggle');
-        if (!toggle) return;
-        // Apariencia (claro, oscuro o automático): js/tema.js
-        // Tooltip on first visit (per device)
-        var darkTip = document.querySelector('.dark-toggle-tooltip');
-        if (darkTip) {
-            var DARK_TIP_KEY = 'dark-tooltip-shown';
-            var darkShown = false;
-            try { darkShown = localStorage.getItem(DARK_TIP_KEY) === '1'; } catch (e) {}
-            if (!darkShown && !document.body.classList.contains('dark-mode')) {
-                var ddur = window.matchMedia && window.matchMedia('(max-width: 600px)').matches ? 1500 : 4000;
-                setTimeout(function() {
-                    darkTip.classList.add('visible');
-                    try { localStorage.setItem(DARK_TIP_KEY, '1'); } catch (e) {}
-                    setTimeout(function() { darkTip.classList.remove('visible'); }, ddur);
-                }, 800);
-            }
-        }
-        // Subtle pulse once per page load on both toggles
-        setTimeout(function() {
-            toggle.classList.add('toggle-pulse');
-            var imm = document.getElementById('immersive-toggle');
-            if (imm) imm.classList.add('toggle-pulse');
-            setTimeout(function() {
-                toggle.classList.remove('toggle-pulse');
-                if (imm) imm.classList.remove('toggle-pulse');
-            }, 2400);
-        }, 600);
-    })();
-    </script>
-
-    <style>
-        .reading-bookmark {
-            position: fixed;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: var(--cream-dark);
-            border-top: 1px solid var(--cream-dark);
-            padding: 0.9rem 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 1rem;
-            z-index: 1000;
-            opacity: 0;
-            transition: opacity 0.4s ease;
-            box-shadow: 0 -2px 8px rgba(0,0,0,0.04);
-        }
-        .reading-bookmark.visible { opacity: 1; }
-        .reading-bookmark-text {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.88rem;
-            color: var(--sage-dark);
-            margin: 0;
-        }
-        .reading-bookmark-continue {
-            font-family: 'Work Sans', sans-serif;
-            background: var(--sage);
-            color: var(--white);
-            border: none;
-            border-radius: 6px;
-            padding: 0.4rem 1.2rem;
-            font-size: 0.88rem;
-            cursor: pointer;
-            transition: background 0.2s ease;
-        }
-        .reading-bookmark-continue:hover { background: var(--sage-dark); }
-        .reading-bookmark-close {
-            background: none;
-            border: none;
-            color: var(--text-light);
-            font-size: 1.3rem;
-            cursor: pointer;
-            line-height: 1;
-            padding: 0 0.3rem;
-        }
-        .reading-bookmark-close:hover { color: var(--text-secondary); }
-        .reading-section-highlight {
-            background: rgba(107,127,94,0.08);
-            transition: background 2s ease;
-        }
-        body.dark-mode .reading-bookmark {
-            background: #222;
-            border-top: 1px solid #333;
-        }
-        body.dark-mode .reading-bookmark-text { color: var(--text-secondary); }
-        body.dark-mode .reading-bookmark-continue {
-            background: var(--sage);
-            color: var(--white);
-        }
-        body.dark-mode .reading-bookmark-continue:hover { background: var(--sage-light, #8a9d7d); }
-        @media (max-width: 600px) {
-            .reading-bookmark {
-                padding: 0.8rem 1.2rem;
-                font-size: 0.82rem;
-                flex-wrap: wrap;
-            }
-            .reading-bookmark-text { font-size: 0.82rem; flex: 1 1 100%; text-align: center; }
-            .reading-bookmark-continue { flex: 1 1 auto; width: 100%; }
-            .reading-bookmark-close { position: absolute; top: 0.4rem; right: 0.6rem; }
-        }
-    </style>
-    <script>
-    (function() {
-        var article = document.querySelector('.article-body');
-        if (!article || !('IntersectionObserver' in window)) return;
-        var isEN = document.documentElement.lang === 'en';
-        var i18n = {
-            bookmarkAria: isEN ? 'Resume reading' : 'Retomar lectura',
-            bookmarkText: isEN ? 'Resume where you left off' : 'Retomar donde lo dejaste',
-            bookmarkBtn: isEN ? 'Continue' : 'Continuar',
-            bookmarkClose: isEN ? 'Close' : 'Cerrar'
-        };
-        var slug = window.location.pathname;
-        var storageKey = 'reading-pos-' + slug;
-        var THIRTY_DAYS = 30 * 24 * 60 * 60 * 1000;
-        var SCROLL_THRESHOLD_PCT = 0.10;
-        var END_SELECTOR = '.article-cta, .share-bar';
-        var heads = article.querySelectorAll('h2');
-        heads.forEach(function(h, i) {
-            if (!h.id) h.id = 'reading-section-' + i;
-        });
-        var stored = null;
-        try {
-            var raw = localStorage.getItem(storageKey);
-            if (raw) {
-                stored = JSON.parse(raw);
-                if (!stored || !stored.timestamp || (Date.now() - stored.timestamp) > THIRTY_DAYS) {
-                    localStorage.removeItem(storageKey);
-                    stored = null;
-                }
-            }
-        } catch (e) { stored = null; }
-        var dismissed = false;
-        var bannerShown = false;
-        var initialScrollY = window.scrollY;
-        function showBanner() {
-            if (dismissed || bannerShown || !stored) return;
-            var target = document.getElementById(stored.sectionId);
-            if (!target) return;
-            bannerShown = true;
-            var banner = document.createElement('div');
-            banner.className = 'reading-bookmark';
-            banner.setAttribute('role', 'dialog');
-            banner.setAttribute('aria-label', i18n.bookmarkAria);
-            banner.innerHTML = '<span class="reading-bookmark-text">' + i18n.bookmarkText + '</span>' +
-                '<button type="button" class="reading-bookmark-continue">' + i18n.bookmarkBtn + '</button>' +
-                '<button type="button" class="reading-bookmark-close" aria-label="' + i18n.bookmarkClose + '">&times;</button>';
-            document.body.appendChild(banner);
-            requestAnimationFrame(function() { banner.classList.add('visible'); });
-            banner.querySelector('.reading-bookmark-continue').addEventListener('click', function() {
-                target.scrollIntoView({ block: 'start' });
-                target.classList.add('reading-section-highlight');
-                setTimeout(function() {
-                    target.style.background = 'transparent';
-                    setTimeout(function() {
-                        target.classList.remove('reading-section-highlight');
-                        target.style.background = '';
-                    }, 2000);
-                }, 100);
-                dismissBanner();
-            });
-            banner.querySelector('.reading-bookmark-close').addEventListener('click', dismissBanner);
-            function dismissBanner() {
-                dismissed = true;
-                banner.classList.remove('visible');
-                setTimeout(function() {
-                    if (banner.parentNode) banner.parentNode.removeChild(banner);
-                }, 400);
-            }
-            window._dismissReadingBanner = dismissBanner;
-        }
-        if (stored) {
-            setTimeout(showBanner, 1000);
-            window.addEventListener('scroll', function onScroll() {
-                if (!bannerShown || dismissed) return;
-                if (Math.abs(window.scrollY - initialScrollY) > 200) {
-                    if (window._dismissReadingBanner) window._dismissReadingBanner();
-                    window.removeEventListener('scroll', onScroll);
-                }
-            });
-        }
-        var observer = new IntersectionObserver(function(entries) {
-            entries.forEach(function(entry) {
-                if (!entry.isIntersecting) return;
-                var articleHeight = article.offsetHeight;
-                var scrolled = window.scrollY - article.offsetTop;
-                if (articleHeight <= 0 || scrolled / articleHeight < SCROLL_THRESHOLD_PCT) return;
-                try {
-                    localStorage.setItem(storageKey, JSON.stringify({
-                        sectionId: entry.target.id,
-                        scrollY: window.scrollY,
-                        timestamp: Date.now()
-                    }));
-                } catch (e) {}
-            });
-        }, { threshold: 0.5 });
-        heads.forEach(function(h) { observer.observe(h); });
-        var endEls = document.querySelectorAll(END_SELECTOR);
-        if (endEls.length && 'IntersectionObserver' in window) {
-            var endObs = new IntersectionObserver(function(entries) {
-                entries.forEach(function(entry) {
-                    if (entry.isIntersecting) {
-                        try { localStorage.removeItem(storageKey); } catch (e) {}
-                    }
-                });
-            }, { threshold: 0.1 });
-            endEls.forEach(function(el) { endObs.observe(el); });
-        }
-    })();
-    </script>
-
-
-    <script>
-    (function() {
-        var btn = document.getElementById('immersive-toggle');
-        if (!btn) return;
-        var tooltip = document.getElementById('immersive-tooltip');
-        var body = document.body;
-        var SESSION_KEY = 'immersive-mode';
-        var TOOLTIP_SHOWN_KEY = 'immersive-tooltip-shown';
-        var hideTimer = null;
-
-        function activate() {
-            body.classList.add('immersive-mode');
-            btn.setAttribute('aria-pressed', 'true');
-            if (hideTimer) clearTimeout(hideTimer);
-            hideTimer = setTimeout(function() {
-                body.classList.add('immersive-hidden');
-            }, 400);
-            try { sessionStorage.setItem(SESSION_KEY, '1'); } catch (e) {}
-        }
-        function deactivate() {
-            body.classList.remove('immersive-hidden');
-            requestAnimationFrame(function() {
-                body.classList.remove('immersive-mode');
-            });
-            btn.setAttribute('aria-pressed', 'false');
-            if (hideTimer) clearTimeout(hideTimer);
-            try { sessionStorage.removeItem(SESSION_KEY); } catch (e) {}
-        }
-        function toggle() {
-            if (body.classList.contains('immersive-mode')) deactivate();
-            else activate();
-        }
-
-        try {
-            if (sessionStorage.getItem(SESSION_KEY) === '1') activate();
-        } catch (e) {}
-
-        btn.addEventListener('click', toggle);
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && body.classList.contains('immersive-mode')) deactivate();
-        });
-
-        if (tooltip) {
-            var shown = false;
-            try { shown = localStorage.getItem(TOOLTIP_SHOWN_KEY) === '1'; } catch (e) {}
-            if (!shown) {
-                var dur = window.matchMedia && window.matchMedia('(max-width: 600px)').matches ? 1500 : 4000;
-                setTimeout(function() {
-                    tooltip.classList.add('visible');
-                    try { localStorage.setItem(TOOLTIP_SHOWN_KEY, '1'); } catch (e) {}
-                    setTimeout(function() { tooltip.classList.remove('visible'); }, dur);
-                }, 800);
-            }
-        }
-
-        var cta = document.querySelector('.article-cta');
-        if (cta && 'IntersectionObserver' in window) {
-            var endObs = new IntersectionObserver(function(entries) {
-                entries.forEach(function(entry) {
-                    if (entry.isIntersecting && body.classList.contains('immersive-mode')) {
-                        deactivate();
-                    }
-                });
-            }, { threshold: 0.1 });
-            endObs.observe(cta);
-        }
-    })();
-    </script>
-
-
-    <script>
-    (function() {
-        if (!document.querySelector('.article-body')) return;
-        var body = document.body;
-        var mq = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
-        function update() {
-            var h = new Date().getHours();
-            var night = (h >= 21 || h < 6);
-            var sysDark = mq && mq.matches;
-            if (sysDark && (h >= 19 || h < 8)) night = true;
-            body.classList.toggle('night-reading', night);
-        }
-        update();
-        setInterval(update, 30 * 60 * 1000);
-        if (mq && mq.addEventListener) mq.addEventListener('change', update);
-    })();
-    </script>
-
-    <style>
-        .cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1002; background: var(--cream, #F9F4EB); border-top: 1px solid rgba(107,127,94,0.25); box-shadow: 0 -4px 20px rgba(0,0,0,0.08); padding: 1rem 1.5rem; display: none; font-family: 'Work Sans', sans-serif; }
-        .cookie-banner.visible { display: block; }
-        .cookie-banner-inner { max-width: 900px; margin: 0 auto; display: flex; align-items: center; gap: 1.2rem; flex-wrap: wrap; }
-        .cookie-banner p { margin: 0; flex: 1 1 300px; font-size: 0.88rem; color: var(--text-secondary, #5A5A5A); line-height: 1.5; }
-        .cookie-banner a { color: var(--sage-dark, #4A5B3F); text-decoration: underline; }
-        .cookie-banner-actions { display: flex; gap: 0.6rem; }
-        .cookie-banner button { font-family: 'Work Sans', sans-serif; font-size: 0.88rem; padding: 0.55rem 1.3rem; border-radius: 100px; cursor: pointer; }
-        .cookie-accept { background: var(--sage, #6B7F5E); color: #fff; border: 1.5px solid var(--sage, #6B7F5E); }
-        .cookie-accept:hover { background: var(--sage-dark, #4A5B3F); border-color: var(--sage-dark, #4A5B3F); }
-        .cookie-reject { background: transparent; color: var(--text-secondary, #5A5A5A); border: 1.5px solid rgba(0,0,0,0.25); }
-        .cookie-reject:hover { border-color: var(--sage, #6B7F5E); color: var(--sage-dark, #4A5B3F); }
-        body.dark-mode .cookie-banner { background: #222; border-top-color: rgba(255,255,255,0.12); }
-        body.dark-mode .cookie-banner p { color: #b0ada6; }
-        body.dark-mode .cookie-banner a { color: #9DB38F; }
-        body.dark-mode .cookie-reject { color: #b0ada6; border-color: #555; }
-        @media (max-width: 600px) {
-            .cookie-banner-inner { flex-direction: column; align-items: stretch; text-align: center; }
-            .cookie-banner-actions { justify-content: center; }
-        }
-    </style>
     <div class="cookie-banner" id="cookie-banner" role="dialog" aria-live="polite" aria-label="Aviso de cookies">
         <div class="cookie-banner-inner">
             <p>Uso cookies de análisis (Google Analytics) para entender qué contenidos resultan más útiles. Solo se activan si las aceptas; si las rechazas, la web funciona exactamente igual. <a href="/aviso-legal.html#cookies">Más información</a></p>
@@ -2278,23 +313,8 @@ document.addEventListener("DOMContentLoaded", function() {
             </div>
         </div>
     </div>
-    <script>
-    (function() {
-        var KEY = 'cookie-consent';
-        var banner = document.getElementById('cookie-banner');
-        if (!banner) return;
-        var choice = null;
-        try { choice = localStorage.getItem(KEY); } catch (e) {}
-        if (choice === 'accepted' || choice === 'rejected') return;
-        banner.classList.add('visible');
-        function close(value) {
-            try { localStorage.setItem(KEY, value); } catch (e) {}
-            banner.classList.remove('visible');
-            if (value === 'accepted' && window.loadGA) window.loadGA();
-        }
-        document.getElementById('cookie-accept').addEventListener('click', function() { close('accepted'); });
-        document.getElementById('cookie-reject').addEventListener('click', function() { close('rejected'); });
-    })();
-    </script>
+
+    <script src="/js/articulo.js?v=7a7a870470" defer></script>
+    <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </body>
 </html>

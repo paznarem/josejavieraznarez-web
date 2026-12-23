@@ -6,7 +6,7 @@
  *   - la última parte (o la última que hay en ese idioma) y los artículos sueltos llevan a su
  *     serie relacionada: la primera de «relacionadas» que exista en ese idioma.
  *
- * Aquí está solo la lógica. El HTML lo escribe update-nav.js.
+ * Aquí está solo la lógica. El HTML lo escribe lecturas.js.
  */
 const fs = require('fs'), path = require('path');
 const RAIZ = path.join(__dirname, '..');
@@ -18,7 +18,7 @@ const limpio = h => h.replace(/<!--[\s\S]*?-->/g, '').replace(/<br\s*\/?>/g, ' '
 /**
  * { [lectura]: { serie, titulo, parte, partes, anterior, siguiente, estado, relacionada } }
  *   titulo      el h1, en HTML
- *   serie       el nombre que la serie lleva en sus páginas; null en un artículo suelto
+ *   serie       el nombre de la serie, en HTML (datos.json); null en un artículo suelto
  *   anterior, siguiente   una lectura, o null
  *   estado      'sigue' · 'completa' (última parte) · 'sin-traducir' (faltan partes en este idioma) · 'suelto'
  *   relacionada { lectura, titulo, serie: true|false }, solo si no hay siguiente
@@ -29,9 +29,14 @@ function navegacion(idioma) {
     const pagina = l => {
         if (paginas[l]) return paginas[l];
         const h = fs.readFileSync(path.join(dir, l + '.html'), 'utf8');
-        const h1 = h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/), insignia = h.match(/<span class="series-badge">(?:Serie|Series): ([\s\S]*?) (?:·|&middot;) (?:Artículo|Article) \d+/);
+        const h1 = h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);
         if (!h1) throw new Error(`${DIR[idioma]}/${l}.html: sin título`);
-        return paginas[l] = { titulo: limpio(h1[1]), serie: insignia ? limpio(insignia[1]) : null };
+        return paginas[l] = { titulo: limpio(h1[1]) };
+    };
+    const html = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    const nombre = s => {
+        if (!s[idioma]) throw new Error(`datos.json: a «${s.id}» le falta el nombre en ${idioma.toUpperCase()}`);
+        return html(s[idioma].nombre);
     };
     const porId = Object.fromEntries(D.series.map(s => [s.id, s]));
     const hay = s => s.lecturas.filter(existe);
@@ -39,16 +44,8 @@ function navegacion(idioma) {
         const r = (s.relacionadas || []).map(x => porId[x]).find(x => x && hay(x).length);
         if (!r) throw new Error(`datos.json: «${s.id}» no tiene ninguna relacionada publicada en ${idioma.toUpperCase()}`);
         const l = hay(r)[0], serie = r.lecturas.length > 1;
-        if (serie && !pagina(l).serie) throw new Error(`${DIR[idioma]}/${l}.html: sin el nombre de su serie (series-badge)`);
-        return { lectura: l, titulo: serie ? pagina(l).serie : pagina(l).titulo, serie };
+        return { lectura: l, titulo: serie ? nombre(r) : pagina(l).titulo, serie };
     };
-
-    // Una serie se llama igual en la página del blog (datos.json) y en sus artículos (la insignia)
-    const html = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    D.series.filter(s => s.lecturas.length > 1).forEach(s => hay(s).forEach(l => {
-        const n = (s[idioma] || {}).nombre || '';
-        if (pagina(l).serie !== html(n)) throw new Error(`${DIR[idioma]}/${l}.html: la serie se llama «${pagina(l).serie}» y en datos.json, «${n}»`);
-    }));
 
     const r = {};
     D.series.forEach(s => {
@@ -57,7 +54,7 @@ function navegacion(idioma) {
             const siguiente = ls[i + 1] || null;
             const estado = partes === 1 ? 'suelto' : siguiente ? 'sigue' : l === s.lecturas[partes - 1] && ls.length === partes ? 'completa' : 'sin-traducir';
             r[l] = {
-                ...pagina(l), parte: s.lecturas.indexOf(l) + 1, partes, anterior: ls[i - 1] || null, siguiente, estado,
+                ...pagina(l), serie: partes > 1 ? nombre(s) : null, parte: s.lecturas.indexOf(l) + 1, partes, anterior: ls[i - 1] || null, siguiente, estado,
                 relacionada: siguiente ? null : relacionada(s),
             };
         });
