@@ -85,6 +85,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Un registro o autoobservación se acota a un momento del día y se presenta como autoanálisis funcional (regla, conducta, patrón, consecuencias a corto, medio y largo plazo), distinto de vigilarse: observarse no debe impedir vivir (114).
 - En una indicación con varios pasos: pedir compañía va antes de apartar el teléfono, y guardar una prueba, antes de pedir que la borren (113).
 - En textos sobre violencia o amenazas, nada va «antes de protegerte»: el contexto se mira para decidir cómo, no cuándo (115).
+- Si la norma general de seguridad se está cuestionando, no va como recuadro largo: una frase corta con los casos de riesgo, antes del primer párrafo (122).
 
 ## 6. Coherencia: lo que más se ha tenido que corregir
 
