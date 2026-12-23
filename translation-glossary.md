@@ -190,6 +190,14 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Aseo (lavar a alguien que se cuida) | Washing them / helping them wash (nunca «the washing», que es la colada) |
 | Plaza (de trabajo) | Position (nunca «post») |
 | Horario | Schedule |
+| Condena (sobre uno mismo, sobre toda la persona) | Verdict (nunca «sentence» a secas: se lee como «frase») |
+| Residencia (de mayores) | Nursing home |
+| Primer piso / segundo piso | Second floor / third floor; «planta baja», ground floor |
+| Equipo sanitario | Health care team |
+| Modo amenaza | Threat mode |
+| Tu versión compasiva | Your compassionate self |
+| Régimen de visitas | Visitation arrangements |
+| Ayuntamiento (que presta un local o arregla algo) | City council |
 | Móvil | Phone |
 | Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
@@ -231,6 +239,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Para empezar, puede bastar una frase: «…» | One sentence may be enough to get started: "…" |
 | Algunos movimientos para practicar lo que has leído. Son voluntarios: elige uno, o ninguno por hoy | A few moves to put what you've read into practice. They're optional: pick one, or none today |
 | Para llevarlo a tu situación (rótulo) | In your own situation |
+| Si te preocupa alguien cercano, … | If you're worried about someone close to you, … |
+| Para quien lo vive: «…» | And for the person living through it: "…" |
 | Preguntar directamente y sin juicio —«¿estás pensando en quitarte la vida?»— abre la conversación, y las revisiones disponibles no encuentran que aumente el riesgo | Asking directly and without judgment—"are you thinking about taking your own life?"—opens up the conversation, and the research reviews available have not found that it increases the risk |
 | Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona que haya sufrido un delito, aunque no haya denunciado | The Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito) offer free help to anyone who has been the victim of a crime, even if they haven't reported it |
 | Si eres menor de edad, la Fundación ANAR atiende en el 116 111 y en el 900 20 20 10, gratis y a cualquier hora | If you're under 18, in Spain you can call the ANAR Foundation at 116 111 or 900 20 20 10, free of charge and at any hour |
