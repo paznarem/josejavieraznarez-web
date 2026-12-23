@@ -2327,7 +2327,7 @@
                     gridObserver.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.1 });
+        }, { threshold: 0, rootMargin: '0px 0px -40px 0px' });
 
         document.querySelectorAll('.blog-grid').forEach(grid => gridObserver.observe(grid));
 
