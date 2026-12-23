@@ -20,6 +20,7 @@ import functools, html, http.server, json, os, re, sys, threading
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from serie_comun import RAIZ, ErrorDeTexto, Serie, bloques, firma, leer
+from datos_estructurados import poner
 
 SITIO = 'https://josejavieraznarez.com/'
 fallos, avisos, sin_mirar, bien = [], [], [], []
@@ -168,6 +169,11 @@ def paginas(s):
             if idi != 'en' or hay_en:
                 esperado['hreflang ' + idi] = (h and h[1], f'{SITIO}{d}/{f}.html')
         r['metadatos'] += [f'{quien}: {k}: «{x}»' for k, (x, y) in esperado.items() if x != y]
+        try:
+            if poner(ruta, 'articulo', t) != t:
+                r['metadatos'].append(f'{quien}: datos estructurados sin poner al día (datos_estructurados.py)')
+        except ValueError as e:
+            r['metadatos'].append(f'{quien}: {e}')
         if len(re.findall(r'<h1[ >]', t)) != 1:
             r['metadatos'].append(f'{quien}: no hay un solo h1')
         if f'<html lang="{s.idioma}">' not in t:
