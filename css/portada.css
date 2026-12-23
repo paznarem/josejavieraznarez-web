@@ -149,3 +149,21 @@ html.mov .faq-item[open]::details-content { height: auto; }
 
 /* --- «¿Te está pasando ahora mismo?», en una sola línea en el móvil, también en inglés */
 @media (max-width: 600px) { .blog-ahora a { font-size: min(.94rem, 4.4vw); } }
+
+/* --- La línea que dice qué es y con qué trabaja, bajo el título ----------- */
+.hero-oficio { margin: 0 0 1rem; font-weight: 500; font-size: 1rem; line-height: 1.5; color: var(--sage-ink,#596C4D); text-wrap: balance; animation: fadeInUp .8s ease .2s both; }
+body.dark-mode .hero-oficio { color: #9DB38F; }
+
+/* --- Los tres pasos para pedir cita, encima del botón de WhatsApp --------- */
+.cta-inner h2 { text-wrap: balance; }
+.pasos { list-style: none; counter-reset: paso; margin: 0 auto 2.2rem; padding: 0; max-width: 30rem; text-align: left; display: grid; gap: 1.3rem; }
+.pasos li { counter-increment: paso; position: relative; padding-left: 3.1rem; color: var(--text-secondary); font-size: 1rem; line-height: 1.6; }
+.pasos li::before { content: counter(paso); position: absolute; left: 0; top: .1rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1.5px solid #6B7F5E; color: #4A5B3F; font: 400 1.15rem/2.05rem 'Playfair Display',Georgia,serif; text-align: center; font-variant-numeric: lining-nums; }
+.pasos b { display: block; font: 400 1.2rem/1.35 'Playfair Display',Georgia,serif; color: var(--text-primary); margin-bottom: .2rem; }
+body.dark-mode .pasos li::before { color: #B4C7A6; border-color: #9DB38F; }
+@media (min-width: 860px) {
+    .cta-inner:has(.pasos) { max-width: 1000px; }
+    .cta-inner:has(.pasos) h2 { max-width: 700px; margin-left: auto; margin-right: auto; }
+    .pasos { max-width: none; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 2.4rem; }
+    .pasos li { padding: 3rem 0 0; }
+}
