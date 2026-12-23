@@ -27,10 +27,10 @@ Todo va por rama y PR, con los commits en español. Cada comprobación se hace u
 - `<title>`, `meta description`, `og:title`, `og:description`.
 - ld+json: no se traduce a mano; lo genera `herramientas/datos_estructurados.py` a partir de la página inglesa (Paso 6).
 - Menú: Cómo trabajo → How I work, Sobre mí → About me, Servicios → Services, Blog, Contactar → Contact; `aria-label` del botón del menú.
-- Categoría (Crianza y familia → Parenting and family, Música y miedo escénico → Music and stage fright, Vida cotidiana → Everyday life; comprueba cómo la traducen los demás artículos ingleses y usa la misma).
+- Tema (etiqueta de encima del título): no se traduce a mano. Lo escribe `node herramientas/indice-blog.js`, con el nombre inglés de `herramientas/blog/datos.json` (los 13, en `translation-glossary.md`).
 - Serie: nombre traducido en `<title>`, meta, ld+json, insignia («Series: <Name> · Article N of M»), índice («See all articles in the series»), `series-transition` («SERIES:», «Article X of Y», «← Previous», «Next →») y relacionados. **Nada en español.**
 - Títulos de las otras partes de la serie y de los relacionados.
-- «Por» → «By»; «N min de lectura» → «N min read»; «Volver al blog» → «Back to blog».
+- «Por» → «By»; «N min de lectura» → «N min read» (el número lo pone `indice-blog.js`, contando el texto inglés); «Volver al blog» → «Back to blog».
 - Todo el cuerpo: párrafos, `h2`, `h3`, rótulos de los bloques (infobox, scenario, practice…), diálogos, cierre. Se mantiene la estructura exacta de párrafos y bloques, las negritas y las cursivas. La firma sigue siendo `José Javier`.
 - Barra de compartir: «Compartir» → «Share», «¡Copiado!» → «Copied!», «Descargar PDF» → «Download PDF», y sus `aria-label`.
 - CTA: título («Did this article resonate with you?»), texto y botón «Message me on WhatsApp»; el mensaje del enlace de WhatsApp en inglés, como en los demás artículos ingleses.
@@ -39,7 +39,7 @@ Todo va por rama y PR, con los commits en español. Cada comprobación se hace u
 - Botones y avisos: apariencia (`aria-label="Dark mode"`, tooltip «Night reading mode»), lectura inmersiva («Immersive reading»), aviso de cookies (`aria-label="Cookie notice"` y su texto), `aria-label` de los flotantes.
 - Nota de intensidad, si la hay.
 
-Los textos que generan los scripts (marcador de lectura, tiempo de lectura, menú de apariencia) ya detectan el idioma por `lang`: no se tocan.
+Los textos que generan los scripts (marcador de lectura, menú de apariencia) ya detectan el idioma por `lang`: no se tocan.
 
 ## Paso 3 — Tono
 

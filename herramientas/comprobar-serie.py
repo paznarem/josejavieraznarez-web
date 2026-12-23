@@ -122,7 +122,7 @@ def descripciones(s):
 def sin_lo_suyo(t, nombre):
     """La página sin lo que cambia de una parte a otra: lo que queda debe ser igual que en la base."""
     for p in (r'<title>.*?</title>', r'<meta (?:name="description"|property="og:(?:title|description|image:alt)")[^>]*>',
-              r'<script type="application/ld\+json">.*?</script>', r'<span class="article-category">.*?</span>',
+              r'<script type="application/ld\+json">.*?</script>', r'<a class="article-category".*?</a>',
               r'<span class="series-badge">.*?</span>', r'<ul class="series-index-list">.*?</ul>', r'<h1.*?</h1>',
               r'<p class="article-subtitle">.*?</p>', r'<span class="reading-time">\d+',
               r'<article class="article-body">.*?</article>', r'<div class="article-nav series-transition">.*?(?=<!-- SHARE BAR -->)',
@@ -244,7 +244,7 @@ def paginas(s):
 
 def pagina_del_blog():
     """Datos, frases cotidianas, página del blog y buscador: lo comprueban sus propias herramientas."""
-    for nombre, orden in (('página del blog, temas y frases del buscador', ['node', 'herramientas/indice-blog.js', '--comprobar']),
+    for nombre, orden in (('página del blog, portada, tema y minutos de cada lectura, y frases del buscador', ['node', 'herramientas/indice-blog.js', '--comprobar']),
                           ('buscador: ayuda en crisis y violencia, y búsquedas', ['node', 'herramientas/probar-buscador.js'])):
         try:
             x = subprocess.run(orden, capture_output=True, text=True)

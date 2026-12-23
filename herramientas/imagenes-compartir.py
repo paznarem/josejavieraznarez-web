@@ -10,7 +10,7 @@ Uso, desde la raíz del repo:
     python3 herramientas/imagenes-compartir.py --todas    # rehace todas
     python3 herramientas/imagenes-compartir.py blog/colecho-1.html   # una o varias
 
-Se ejecuta al publicar un artículo nuevo o al cambiar un título.
+Se ejecuta al publicar un artículo nuevo o al cambiar un título o un tema.
 Necesita Pillow (pip install pillow). Las fuentes están en herramientas/fuentes/.
 """
 import glob, html, os, re, sys
@@ -113,8 +113,8 @@ def imagen(ruta, t):
         pie_logo_solo(img, draw, 96, H - 64 - 64)
         return img
 
-    # Artículos: la categoría; páginas: su etiqueta.
-    kicker = buscar(t, r'class="article-category">(.*?)</span>') or buscar(t, r'class="page-tag">(.*?)</div>')
+    # Artículos: su tema; páginas: su etiqueta.
+    kicker = buscar(t, r'class="article-category"[^>]*>(.*?)</a>') or buscar(t, r'class="page-tag">(.*?)</div>')
     titulo = buscar(t, r'<h1[^>]*>(.*?)</h1>')
     ancho = W - 96 * 2
     y = 72

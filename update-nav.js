@@ -21,9 +21,14 @@ function getH1(html) {
   return m ? stripTags(m[1]) : '';
 }
 
-function getArticleCategory(html) {
-  const m = html.match(/<span class="article-category">([\s\S]*?)<\/span>/);
-  return m ? stripTags(m[1]) : '';
+// El tema de cada artículo suelto, de herramientas/blog/datos.json. Vacío si no tiene.
+function temas() {
+  const datos = JSON.parse(fs.readFileSync(DATOS_PATH, 'utf8')), r = {};
+  datos.series.filter(s => s.lecturas.length === 1).forEach(s => {
+    const t = datos.temas.find(x => x.id === s.tema);
+    r[s.lecturas[0] + '.html'] = t ? t.es.nombre : '';
+  });
+  return r;
 }
 
 // El orden sale de herramientas/blog/datos.json: los artículos sueltos (una sola lectura),
@@ -36,13 +41,13 @@ function parseArticleOrder() {
 function updateNavigation() {
   const order = parseArticleOrder();
 
-  // Precarga título y categoría de cada artículo
-  const meta = {};
+  // Precarga título y tema de cada artículo
+  const meta = {}, temaDe = temas();
   for (const href of order) {
     const filePath = path.join(BLOG_DIR, href);
     if (!fs.existsSync(filePath)) continue;
     const html = fs.readFileSync(filePath, 'utf8');
-    meta[href] = { title: getH1(html), category: getArticleCategory(html) };
+    meta[href] = { title: getH1(html), tema: temaDe[href] };
   }
 
   let updated = 0;
@@ -56,7 +61,7 @@ function updateNavigation() {
     }
 
     let html = fs.readFileSync(filePath, 'utf8');
-    const currentCat = meta[href]?.category || '';
+    const temaActual = meta[href]?.tema || '';
 
     const prevHref = i > 0 ? order[i - 1] : null;
     const nextHref = i < order.length - 1 ? order[i + 1] : null;
@@ -64,8 +69,8 @@ function updateNavigation() {
     let navInner = '';
 
     if (prevHref && meta[prevHref]) {
-      const crossCat = meta[prevHref].category !== currentCat;
-      const label = crossCat ? `← ${meta[prevHref].category}` : '← Anterior';
+      const otroTema = meta[prevHref].tema && meta[prevHref].tema !== temaActual;
+      const label = otroTema ? `← ${meta[prevHref].tema}` : '← Anterior';
       navInner += `
             <a href="${prevHref}" class="article-nav-prev">
                 <span class="article-nav-label">${label}</span>
@@ -81,8 +86,8 @@ function updateNavigation() {
     }
 
     if (nextHref && meta[nextHref]) {
-      const crossCat = meta[nextHref].category !== currentCat;
-      const label = crossCat ? `Siguiente → ${meta[nextHref].category}` : 'Siguiente →';
+      const otroTema = meta[nextHref].tema && meta[nextHref].tema !== temaActual;
+      const label = otroTema ? `Siguiente → ${meta[nextHref].tema}` : 'Siguiente →';
       navInner += `
             <a href="${nextHref}" class="article-nav-next">
                 <span class="article-nav-label">${label}</span>
