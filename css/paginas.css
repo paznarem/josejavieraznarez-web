@@ -1,0 +1,252 @@
+/* ==========================================================================
+   «Cómo trabajo» y «Sobre mí» (ES y EN) — josejavieraznarez.com
+   Diciembre de 2026, aprobado por José Javier y Pablo. Pensado para servir
+   también a las páginas de servicio que vengan después (ACT, pareja y familia).
+
+   Cómo está hecho (igual que css/portada.css):
+   - El estado normal de cada pieza es el FINAL: sin JavaScript, o con «reducir
+     movimiento», la página se ve entera y quieta.
+   - html.mov = se puede mover: solo entonces se esconde lo que entra. La clase
+     la pone una línea del <head>; si js/paginas.js no carga, se quita.
+   - Cada movimiento ocurre una vez y dura poco. Nada cambia solo.
+   DESPUÉS DE CAMBIAR ESTE ARCHIVO (o js/paginas.js), ejecuta
+   python3 herramientas/version-recursos.py
+   ========================================================================== */
+
+/* --- Colores: los de la web, y los que faltaban --------------------------- */
+body {
+    --salvia: #4A5B3F;      /* texto y enlaces */
+    --hoja: #8A9E7C;        /* dibujos */
+    --linea: #E2DAC9;
+    --tarjeta: #FFFFFF;
+    --verde-claro: #DFE8D5;
+    --panel: #4A5B3F;       /* fondo de «En la práctica» */
+}
+body.dark-mode {
+    --salvia: #B4C7A6;
+    --hoja: #7D9270;
+    --linea: #3B3E38;
+    --tarjeta: #262826;
+    --verde-claro: #323D2B;
+    --panel: #2C3A26;
+}
+
+/* --- Medidas y letra ------------------------------------------------------ */
+.ancho { max-width: 1080px; margin-inline: auto; padding-inline: 22px; }
+.ancho.lectura { max-width: 720px; }
+.cab, .pag { font-size: 1.03rem; line-height: 1.7; }
+.cab h1, .pag h2, .pag h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 400; letter-spacing: -.012em; text-wrap: balance; color: var(--text-primary); }
+.pag h2 { font-size: clamp(1.6rem,5.6vw,2.15rem); line-height: 1.22; margin-bottom: 18px; }
+.pag ul, .pag ol { list-style: none; }
+.pag img, .cab img { display: block; }
+.enlace { color: var(--salvia); font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.enlace:hover { color: var(--text-primary); }
+.junto { white-space: nowrap; }
+.boton-linea { display: inline-flex; align-items: center; min-height: 48px; padding: 11px 22px; border: 1.5px solid var(--linea); border-radius: 99px; color: var(--text-primary); text-decoration: none; transition: border-color .25s; }
+.boton-linea:hover { border-color: var(--salvia); }
+
+/* --- Cabecera ------------------------------------------------------------- */
+.cab { position: relative; z-index: 2; overflow: hidden; background: var(--cream); }
+.cab .ancho { position: relative; display: grid; gap: 26px; align-items: center; padding-block: 96px 48px; }
+.cab h1 { font-size: clamp(2.4rem,9vw,3.9rem); line-height: 1.08; }
+.cab .lema { font-size: 1.18rem; line-height: 1.55; color: var(--text-secondary); margin: 14px 0 22px; max-width: 34em; }
+.cab-botones { display: flex; flex-wrap: wrap; gap: 12px 22px; align-items: center; }
+.cab-botones .enlace { display: inline-block; padding: 10px 0; }
+.cab-foto img { width: 100%; height: auto; object-fit: cover; border-radius: 26px; box-shadow: 0 24px 50px rgba(74,91,63,.18); }
+body.dark-mode .cab-foto img { box-shadow: 0 24px 50px rgba(0,0,0,.4); }
+.rama { display: none; }
+@media (max-width: 859px) {
+    .cab.retrato .cab-foto { order: -1; }
+    .cab.retrato .cab-foto img { aspect-ratio: 1/1; object-position: 50% 8%; max-width: 430px; margin: auto; }
+}
+@media (min-width: 860px) {
+    .cab .ancho { grid-template-columns: 1.1fr .9fr; gap: 60px; padding-block: 128px 72px; }
+    .cab.retrato .cab-foto img { aspect-ratio: 4/5; object-position: 50% 20%; max-width: 430px; margin: auto; }
+}
+@media (min-width: 1100px) {
+    .rama { display: block; position: absolute; left: -60px; bottom: -60px; width: 230px; opacity: .35; transform: scaleX(-1); overflow: visible; }
+}
+.rama .tallito { fill: none; stroke: var(--hoja); stroke-width: 2.2; stroke-linecap: round; }
+.rama .hojita { fill: var(--hoja); transform-box: fill-box; transform-origin: 0 50%; }
+html.mov .rama .tallito { stroke-dasharray: 1; transition: stroke-dashoffset 2.2s ease-out .3s; }
+html.mov .rama .hojita { transition: transform .7s cubic-bezier(.2,.9,.3,1.15); }
+html.mov .rama:not(.on) .tallito { stroke-dashoffset: 1; }
+html.mov .rama:not(.on) .hojita { transform: scale(0); }
+
+/* --- «En esta página»: en el ordenador se queda bajo el menú --------------- */
+.en-pagina { position: relative; z-index: 20; background: var(--white); border-bottom: 1px solid var(--linea); }
+.en-pagina .ancho { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; padding-block: 9px; }
+.en-pagina .ancho::-webkit-scrollbar { display: none; }
+.en-pagina a { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 15px; border: 1px solid var(--linea); border-radius: 99px; color: var(--text-primary); text-decoration: none; font-size: .93rem; }
+.en-pagina a:hover { border-color: var(--hoja); }
+@media (min-width: 860px) and (min-height: 600px) { .en-pagina { position: sticky; top: var(--alto-menu,58px); } }
+
+/* --- Franjas de contenido -------------------------------------------------- */
+.franja { padding: 60px 0; scroll-margin-top: 50px; background: var(--white); }
+.franja.crema { background: var(--cream); }
+.franja.seguida { padding-top: 0; }
+.franja p + p, .entradilla + p, .entradilla + ul { margin-top: 1em; }
+.tallo + p { margin-top: 34px; }
+.lectura p { max-width: 38em; }
+.entradilla { font-size: 1.2rem; line-height: 1.6; }
+.medida { max-width: 720px; }
+@media (min-width: 860px) and (min-height: 600px) { .franja { scroll-margin-top: 112px; } }
+/* En pantalla ancha, el título se queda a la izquierda y acompaña al texto */
+@media (min-width: 980px) {
+    .franja .ancho.lectura { max-width: 1080px; display: grid; grid-template-columns: 290px minmax(0,640px); column-gap: 70px; }
+    .franja .ancho.lectura > * { grid-column: 2; }
+    .franja .ancho.lectura > h2 { grid-column: 1; grid-row: 1/span 60; position: sticky; top: 140px; align-self: start; font-size: 1.95rem; }
+    .franja .ancho.lectura.libre { display: block; }
+    .franja .ancho.lectura.libre > * { max-width: none; }
+}
+.ancho + .ancho.lectura { margin-top: 60px; }
+@media (min-width: 980px) { .ancho + .ancho.lectura { margin-top: 84px; } }
+.ancho + .ancho.lectura.libre { margin-top: 26px; }
+
+/* Lista con brotes */
+.brotes { display: grid; gap: 12px; margin: 22px 0; }
+.brotes li { position: relative; padding-left: 38px; line-height: 1.55; }
+.brotes svg { position: absolute; left: 0; top: 2px; width: 25px; }
+.brotes .tr { fill: none; stroke: var(--hoja); stroke-width: 2.2; stroke-linecap: round; }
+.brotes .hj { fill: var(--hoja); }
+@media (min-width: 760px) { .brotes { grid-template-columns: 1fr 1fr; gap: 16px 30px; } }
+
+/* --- Desplegables ---------------------------------------------------------- */
+.pag summary { list-style: none; cursor: pointer; }
+.pag summary::-webkit-details-marker { display: none; }
+.mas { position: relative; flex: none; width: 22px; height: 22px; }
+.mas::before, .mas::after { content: ''; position: absolute; inset: 10px 3px; background: var(--salvia); border-radius: 2px; transition: transform .3s; }
+.mas::after { transform: rotate(90deg); }
+details[open] > summary .mas::after { transform: none; }
+html.mov .pag details { interpolate-size: allow-keywords; }
+html.mov .pag details::details-content { height: 0; overflow: clip; transition: height .35s ease, content-visibility .35s allow-discrete; }
+html.mov .pag details[open]::details-content { height: auto; }
+
+.plegable { border-bottom: 1px solid var(--linea); }
+.plegable:first-of-type { border-top: 1px solid var(--linea); }
+.plegable summary { display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 68px; padding: 8px 0; font-weight: 500; font-size: 1.06rem; line-height: 1.4; }
+.plegable > div { padding: 4px 0 26px; }
+.plegable strong { font-weight: 600; }
+.plegable ul { margin: 14px 0; }
+.plegable li { position: relative; margin-bottom: 12px; padding-left: 20px; }
+.plegable li::before { content: ''; position: absolute; left: 0; top: .62em; width: 9px; height: 9px; border-radius: 50% 0 50% 0; background: var(--hoja); }
+p + .plegable { margin-top: 26px; }
+
+/* --- Las ocho situaciones --------------------------------------------------- */
+.situaciones { display: grid; gap: 10px; margin: 26px 0 20px; }
+.situaciones details { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 18px; }
+.situaciones details:hover, .situaciones details[open] { border-color: var(--hoja); }
+.situaciones summary { display: grid; grid-template-columns: 34px 1fr 22px; gap: 14px; align-items: center; min-height: 74px; padding: 15px 18px; }
+.situaciones h3 { font-size: 1.14rem; line-height: 1.32; }
+.situaciones summary > svg { width: 34px; fill: none; stroke: var(--salvia); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.situaciones .dentro { padding: 0 18px 20px; }
+.situaciones .dentro p { line-height: 1.65; }
+.situaciones .dentro .enlace { display: block; width: fit-content; padding: 10px 0; margin-bottom: -6px; }
+.situaciones .dentro p + .enlace { margin-top: 8px; }
+@media (min-width: 860px) { .situaciones { grid-template-columns: 1fr 1fr; gap: 14px; align-items: start; } }
+
+/* --- El tallo que une los pasos --------------------------------------------- */
+.tallo { position: relative; padding-left: 52px; margin-top: 34px; }
+.tallo::before, .tallo::after { content: ''; position: absolute; left: 15px; top: 8px; bottom: 8px; width: 3px; border-radius: 3px; background: var(--linea); }
+.tallo::after { background: var(--hoja); transform-origin: top; }
+.nudo { position: relative; padding-bottom: 34px; }
+.nudo:last-child { padding-bottom: 4px; }
+.nudo > svg { position: absolute; z-index: 1; left: -49px; top: -1px; width: 27px; height: 26px; overflow: visible; }
+.nudo > svg circle { fill: var(--white); stroke: var(--hoja); stroke-width: 2.5; }
+.nudo > svg path { fill: var(--hoja); transform-origin: 14px 13px; }
+.nudo h3 { font-size: 1.32rem; line-height: 1.3; margin-bottom: 8px; }
+html.mov .tallo::after { transform: scaleY(var(--p,0)); }
+html.mov .nudo > svg path { transition: transform .7s cubic-bezier(.2,.9,.3,1.15); }
+html.mov .nudo:not(.on) > svg path { transform: scale(0); }
+
+/* --- «En la práctica»: qué pasa antes, qué haces, qué ocurre después --------- */
+.practica { background: var(--panel); color: #fff; border-radius: 26px; padding: 30px 24px; margin-top: 40px; }
+.practica h3 { font-size: 1.5rem; margin-bottom: 10px; color: #fff; }
+.practica p { max-width: 44em; color: #EEF1E8; }
+.tres { display: grid; margin-bottom: 22px; text-align: center; }
+.tres span { border: 1.5px solid #C9D8BD; border-radius: 99px; padding: 12px 18px; font: 400 1.12rem 'Playfair Display',Georgia,serif; }
+.tres i { width: 3px; height: 26px; margin: auto; background: #C9D8BD; }
+@media (min-width: 760px) {
+    .practica { padding: 44px; }
+    .tres { grid-template-columns: 1fr 60px 1fr 60px 1fr; align-items: center; }
+    .tres i { width: 100%; height: 3px; }
+}
+
+/* --- Los tres pasos para empezar ---------------------------------------------- */
+.pasos { counter-reset: paso; display: grid; gap: 14px; margin: 26px 0; }
+.pasos li { counter-increment: paso; background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 22px; padding: 24px; }
+.pasos li::before { content: counter(paso); display: grid; place-items: center; width: 42px; height: 42px; margin-bottom: 14px; border-radius: 50%; background: #596C4D; color: #fff; font: 400 1.25rem 'Playfair Display',Georgia,serif; font-variant-numeric: lining-nums; }
+.pasos h3 { font-size: 1.3rem; margin-bottom: 8px; }
+.pasos p { font-size: 1rem; line-height: 1.62; }
+.precios { margin-bottom: 22px; }
+@media (min-width: 860px) { .pasos { grid-template-columns: repeat(3,1fr); gap: 20px; } }
+
+/* --- Bienestar y malestar ------------------------------------------------------ */
+.dos-caras { display: grid; gap: 14px; margin: 24px 0; }
+.dos-caras > div { border-radius: 22px; padding: 26px 24px; background: var(--cream-dark); }
+.dos-caras > .bien { background: var(--verde-claro); }
+.dos-caras h3 { font-size: 1.6rem; margin-bottom: 8px; }
+@media (min-width: 760px) { .dos-caras { grid-template-columns: 1fr 1fr; gap: 20px; } }
+
+/* --- «Sobre mí»: los datos bajo la foto ------------------------------------------ */
+.datos { background: var(--white); border-bottom: 1px solid var(--linea); }
+.datos ul { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 20px 18px; padding-block: 28px; font-size: .95rem; line-height: 1.45; color: var(--text-secondary); }
+.datos b { display: block; font: 400 1.5rem/1.2 'Playfair Display',Georgia,serif; font-variant-numeric: lining-nums; color: var(--text-primary); margin-bottom: 3px; }
+@media (min-width: 860px) { .datos ul { grid-template-columns: repeat(4,1fr); gap: 30px; } }
+@media (max-width: 380px) { .datos b { font-size: 1.32rem; } }
+
+/* Frases que marcan un giro */
+.lectura .giro { font: 400 clamp(1.5rem,5.6vw,2.05rem)/1.36 'Playfair Display',Georgia,serif; color: var(--salvia); margin: 1.5em 0; max-width: 22em; text-wrap: balance; }
+.lectura .giro + p, .lectura .giro + .tallo { margin-top: 0; }
+.frases { display: grid; gap: 14px; }
+.lectura .frases p { margin: 0; font: 400 1.32rem/1.42 'Playfair Display',Georgia,serif; max-width: 26em; }
+
+/* Fotos a todo lo ancho */
+.foto { position: relative; z-index: 2; height: min(74vh,640px); overflow: hidden; background: #33402B; }
+.foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.foto.camino img { object-position: 50% 72%; }
+.foto.montana { height: auto; }
+.foto.montana::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(30,34,40,.36),rgba(26,30,34,.8)); }
+.foto.montana .ancho { position: relative; z-index: 1; padding-block: 170px 56px; color: #fff; }
+.foto.montana h2 { font-size: clamp(2.2rem,9vw,3.6rem); color: #fff; }
+.foto.montana p { max-width: 36em; font-size: 1.08rem; }
+.foto.montana p + p { margin-top: .9em; }
+
+/* El rosal */
+.rosal { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin: 34px 0 14px; }
+.rosal img { width: 100%; height: auto; aspect-ratio: 3/4; object-fit: cover; border-radius: 16px; }
+.pie-foto { font-size: .97rem; color: var(--text-secondary); }
+@media (min-width: 760px) { .rosal { gap: 16px; } .rosal img { aspect-ratio: 4/3; } }
+
+/* «Mi experiencia como padre» */
+.padre { display: grid; gap: 26px; }
+.marco { overflow: hidden; border-radius: 24px; }
+.marco img { width: 100%; height: auto; }
+.con-enlace { margin-top: 22px; }
+@media (min-width: 900px) { .padre { grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; } .marco { position: sticky; top: 100px; } }
+
+/* Formación y libro */
+.formacion { display: grid; gap: 30px; }
+.formacion h3 { font-size: 1.35rem; margin-bottom: 8px; }
+.formacion li { padding: 12px 0; border-bottom: 1px solid var(--linea); line-height: 1.5; }
+@media (min-width: 760px) { .formacion { grid-template-columns: 1fr 1fr; gap: 56px; } }
+.libro { background: var(--cream-dark); border-radius: 26px; padding: 30px 24px; }
+.libro .etiqueta { display: inline-block; margin-bottom: 14px; padding: 5px 14px; border-radius: 99px; background: #96503B; color: #fff; font-weight: 500; font-size: .875rem; }
+@media (min-width: 760px) { .libro { padding: 44px; } }
+
+/* --- La llamada final ------------------------------------------------------------- */
+.llamada { background: var(--cream); padding: 64px 0; text-align: center; scroll-margin-top: 50px; }
+.llamada h2 { max-width: 20em; margin: 0 auto 14px; }
+.llamada p { max-width: 48ch; margin: 0 auto 14px; color: var(--text-secondary); }
+.llamada .cta-buttons { margin: 24px 0 18px; }
+.llamada .llamada-precio { font-size: .95rem; }
+.llamada .llamada-precio .enlace { display: inline-block; padding: 8px 0; margin: -8px 0; }
+
+/* --- El movimiento: cada pieza entra una vez, al llegar ----------------------------- */
+html.mov .entra { transition: opacity .7s, translate .7s, border-color .25s; }
+html.mov .entra:not(.on) { opacity: 0; translate: 0 14px; }
+html.mov .asienta img { transition: scale 1.8s cubic-bezier(.2,.6,.2,1), opacity .5s ease; }
+html.mov .asienta:not(.on) img { scale: 1.07; opacity: 0; }
+@media print {
+    html.mov .entra, html.mov .asienta img { opacity: 1 !important; translate: none !important; scale: none !important; }
+}

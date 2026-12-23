@@ -45,36 +45,14 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&display=swap" rel="stylesheet">
 
+    <!-- Menú, pie, botones y apariencia. Lo propio de la página está en css/paginas.css -->
     <style>
-        :root {
-            --sage: #6B7F5E;
-            --sage-light: #8A9E7C;
-            --sage-dark: #4A5B3F;
-            --cream: #F9F4EB;
-            --cream-dark: #EDE7DD;
-            --warm: #C4A882;
-            --warm-light: #D4BFA3;
-            --terracotta: #A85F49;
-            --text-primary: #2C2C2C;
-            --text-secondary: #5A5A5A;
-            --text-light: #6E6E6E;
-            --white: #FDFBF7;
-            --whatsapp: #25D366;
-        }
-
+        :root { --sage: #6B7F5E; --sage-light: #8A9E7C; --sage-dark: #4A5B3F; --cream: #F9F4EB; --cream-dark: #EDE7DD; --warm: #C4A882; --warm-light: #D4BFA3; --terracotta: #A85F49; --text-primary: #2C2C2C; --text-secondary: #5A5A5A; --text-light: #6E6E6E; --white: #FDFBF7; --whatsapp: #25D366; }
         * { margin: 0; padding: 0; box-sizing: border-box; }
-
         html { scroll-behavior: smooth; font-size: 16px; }
-
-        body {
-            font-family: 'Work Sans', sans-serif;
-            color: var(--text-primary);
-            background: var(--white);
-            line-height: 1.7;
-            overflow-x: hidden;
-        }
+        body { font-family: "Work Sans", sans-serif; color: var(--text-primary); background: var(--white); line-height: 1.7; overflow-x: hidden; }
         body::before {
-            content: '';
+            content: "";
             position: fixed;
             inset: 0;
             pointer-events: none;
@@ -84,1130 +62,101 @@
             background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 0.9 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
             background-size: 220px 220px;
         }
-
-        body.dark-mode::before {
-            opacity: 0.05;
-            mix-blend-mode: screen;
-        }
-
-        section, footer, .article-header, .article-body, .back-to-blog, .article-cta, .related, .page-header, .category-section, .cta-section, .trust-bar {
-            position: relative;
-            z-index: 2;
-        }
-
-
-        /* ==================== NAV ==================== */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            z-index: 1000;
-            padding: 1rem 2rem;
-            transition: all 0.4s ease;
-            background: transparent;
-        }
-
-        nav.scrolled {
-            background: rgba(254, 253, 251, 0.95);
-            backdrop-filter: blur(20px);
-            box-shadow: 0 1px 20px rgba(0,0,0,0.06);
-            padding: 0.7rem 2rem;
-        }
-
-        .nav-inner {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .nav-brand {
-            font-family: 'Playfair Display', serif;
-            font-weight: 400;
-            font-size: 1.1rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            letter-spacing: -0.02em;
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2.5rem;
-            list-style: none;
-            align-items: center;
-        }
-
-        .nav-links li {
-            display: flex;
-            align-items: center;
-        }
-
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-secondary);
-            font-size: 0.93rem;
-            font-weight: 400;
-            letter-spacing: 0.02em;
-            transition: color 0.3s;
-        }
-
+        body.dark-mode::before { opacity: 0.05; mix-blend-mode: screen; }
+        section, footer { position: relative; z-index: 2; }
+        #navbar { position: fixed; top: 0; width: 100%; z-index: 1000; padding: 1rem 2rem; transition: all 0.4s ease; background: transparent; }
+        #navbar.scrolled { background: rgba(254, 253, 251, 0.95); backdrop-filter: blur(20px); box-shadow: 0 1px 20px rgba(0,0,0,0.06); padding: 0.7rem 2rem; }
+        .nav-inner { max-width: 1200px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; }
+        .nav-brand { font-family: "Playfair Display", serif; font-weight: 400; font-size: 1.1rem; color: var(--sage-dark); text-decoration: none; letter-spacing: -0.02em; }
+        .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
+        .nav-links li { display: flex; align-items: center; }
+        .nav-links a { text-decoration: none; color: var(--text-secondary); font-size: 0.93rem; font-weight: 400; letter-spacing: 0.02em; transition: color 0.3s; }
         .nav-links a:hover { color: var(--sage-dark); }
-
-        .nav-links a.active {
-            color: var(--sage-dark);
-            font-weight: 500;
-        }
-
-        .nav-cta {
-            background: var(--sage);
-            color: var(--white) !important;
-            padding: 0.5rem 1.3rem;
-            border-radius: 100px;
-            font-weight: 500;
-            transition: background 0.3s, transform 0.2s !important;
-        }
-
-        .nav-cta:hover {
-            background: var(--sage-dark);
-            transform: translateY(-1px);
-        }
-
-        .hamburger {
-            display: none;
-            flex-direction: column;
-            cursor: pointer;
-            gap: 5px;
-        }
-        .hamburger span {
-            width: 24px;
-            height: 2px;
-            background: var(--text-primary);
-            transition: 0.3s;
-        }
-
-        /* ==================== PAGE HEADER ==================== */
-        .page-header {
-            padding: 9rem 2rem 5rem;
-            background: linear-gradient(165deg, var(--white) 0%, var(--cream) 60%, var(--cream) 100%);
-            text-align: center;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .page-header::before {
-            content: '';
-            position: absolute;
-            top: -20%;
-            right: -10%;
-            width: 50vw;
-            height: 50vw;
-            border-radius: 50%;
-            background: radial-gradient(circle, rgba(107,127,94,0.07) 0%, transparent 70%);
-            pointer-events: none;
-        }
-
-        .page-header-inner {
-            max-width: 680px;
-            margin: 0 auto;
-            position: relative;
-            z-index: 2;
-        }
-
-        .page-tag {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: rgba(107,127,94,0.1);
-            color: var(--sage-dark);
-            padding: 0.4rem 1rem;
-            border-radius: 100px;
-            font-size: 0.8rem;
-            font-weight: 500;
-            letter-spacing: 0.05em;
-            margin-bottom: 1.5rem;
-        }
-
-        .page-tag::before {
-            content: '';
-            width: 6px;
-            height: 6px;
-            background: var(--sage);
-            border-radius: 50%;
-        }
-
-        .page-header h1 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(2.4rem, 5vw, 3.8rem);
-            font-weight: 300;
-            line-height: 1.15;
-            letter-spacing: -0.03em;
-            margin-bottom: 1.2rem;
-            color: var(--text-primary);
-        }
-
-        .page-header .subtitle {
-            font-size: 1.15rem;
-            color: var(--text-secondary);
-            font-weight: 300;
-            font-style: italic;
-            max-width: 540px;
-            margin: 0 auto;
-        }
-
-        /* ==================== CONTENT ==================== */
-        .content-wrapper {
-            max-width: 680px;
-            margin: 0 auto;
-            padding: 5rem 2.5rem 4rem;
-            
-            
-        }
-
-        .content-block {
-            margin-bottom: 4.5rem;
-            font-feature-settings: "kern" 1, "liga" 1, "calt" 1;
-            font-kerning: normal;
-            text-rendering: optimizeLegibility;
-            -webkit-font-smoothing: antialiased;
-            -moz-osx-font-smoothing: grayscale;
-        }
-
-        .content-block p,
-        .content-block li {
-            font-variant-numeric: oldstyle-nums;
-        }
-
-        .content-block h2 {
-            font-feature-settings: "kern" 1, "liga" 1, "dlig" 1;
-        }
-
-        .content-block h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.5rem, 3vw, 2rem);
-            font-weight: 400;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: 1.5rem;
-            padding-bottom: 0.8rem;
-            border-bottom: 1px solid var(--cream-dark);
-        }
-
-        .content-block p {
-            font-size: 1.05rem;
-            color: #2C2C2C;
-            font-weight: 400;
-            margin-bottom: 1.2rem;
-            line-height: 1.9;
-        }
-
-        .content-block p:last-child { margin-bottom: 0; }
-
-        /* ==================== H3 AREAS ==================== */
-        .area-item {
-            margin-bottom: 1.8rem;
-            padding-left: 1.2rem;
-            border-left: 2px solid var(--cream-dark);
-            transition: border-color 0.3s;
-        }
-
-        .area-item:hover,
-        .area-item.in-view {
-            border-left-color: var(--sage-light);
-        }
-
-        .area-item h3 {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 1rem;
-            font-weight: 500;
-            color: var(--text-primary);
-            margin-bottom: 0.4rem;
-        }
-
-        .area-item p {
-            font-size: 1.05rem;
-            color: #2C2C2C;
-            line-height: 1.9;
-            margin-bottom: 0;
-        }
-
-        /* ==================== SESIONES PRINCIPIOS ==================== */
-        .principios {
-            margin: 1.5rem 0 2rem;
-            display: flex;
-            flex-direction: column;
-            gap: 1.2rem;
-        }
-
-        .principio-item {
-            background: var(--cream-dark);
-            border-radius: 8px;
-            padding: 1.3rem 1.5rem;
-        }
-
-        .principio-item strong {
-            display: block;
-            font-size: 0.95rem;
-            font-weight: 500;
-            color: var(--sage-dark);
-            margin-bottom: 0.5rem;
-        }
-
-        .principio-item p {
-            font-size: 1.05rem;
-            color: #2C2C2C;
-            line-height: 1.9;
-            margin-bottom: 0;
-        }
-
-        .sesion-practica {
-            background: var(--cream-dark);
-            border-radius: 8px;
-            padding: 1.5rem 1.8rem;
-            margin: 1.5rem 0 1.2rem;
-        }
-
-        .sesion-practica strong {
-            display: block;
-            font-size: 0.95rem;
-            font-weight: 500;
-            color: var(--sage-dark);
-            margin-bottom: 0.7rem;
-        }
-
-        .sesion-practica p {
-            font-size: 1.05rem;
-            color: #2C2C2C;
-            line-height: 1.9;
-            margin-bottom: 0;
-        }
-
-        /* ==================== BLOCKQUOTES ==================== */
-        .blockquote-pair {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1.5rem;
-            margin: 0.5rem 0 1.8rem;
-        }
-
-        .content-block blockquote {
-            padding: 1.8rem 2rem;
-            background: rgba(107,127,94,0.13);
-            border-left: 3px solid var(--sage-dark);
-            border-radius: 0 12px 12px 0;
-        }
-
-        .content-block blockquote strong {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.05rem;
-            font-weight: 400;
-            color: var(--sage-dark);
-            display: block;
-            margin-bottom: 0.75rem;
-        }
-
-        .content-block blockquote p {
-            font-size: 1rem;
-            color: #2C2C2C;
-            font-weight: 400;
-            line-height: 1.8;
-            margin-bottom: 0;
-        }
-
-        /* ==================== QUÉ NO ES ==================== */
-        .no-list {
-            list-style: none;
-            padding: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .no-list li {
-            font-size: 1.05rem;
-            color: #2C2C2C;
-            font-weight: 400;
-            line-height: 1.9;
-        }
-
-        .no-list li strong {
-            font-weight: 500;
-            color: var(--text-primary);
-        }
-
-        /* ==================== HERRAMIENTAS ==================== */
-        .herramientas-section {
-            background: var(--cream-dark);
-            border-radius: 12px;
-            padding: 3rem 3rem 2.5rem;
-            margin-bottom: 4.5rem;
-        }
-
-        .herramientas-section h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.4rem, 2.5vw, 1.8rem);
-            font-weight: 400;
-            color: var(--text-primary);
-            letter-spacing: -0.02em;
-            margin-bottom: 0.8rem;
-        }
-
-        .herramientas-intro {
-            font-size: 1rem;
-            color: #2C2C2C;
-            font-weight: 400;
-            margin-bottom: 2rem;
-            line-height: 1.7;
-        }
-
-        .herramientas-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 1rem;
-            margin-bottom: 1.8rem;
-        }
-
-        .herramienta-card {
-            background: var(--white);
-            border-radius: 8px;
-            padding: 1.2rem 1.3rem;
-            border: 1px solid rgba(107,127,94,0.12);
-        }
-
-        .herramienta-card .acronimo {
-            font-family: 'Playfair Display', serif;
-            font-size: 1.3rem;
-            font-weight: 400;
-            color: var(--sage);
-            margin-bottom: 0.2rem;
-        }
-
-        .herramienta-card .nombre-completo {
-            font-size: 0.78rem;
-            font-weight: 500;
-            color: var(--text-primary);
-            margin-bottom: 0.5rem;
-            line-height: 1.4;
-        }
-
-        .herramienta-card .descripcion {
-            font-size: 0.82rem;
-            color: #2C2C2C;
-            font-weight: 300;
-            line-height: 1.6;
-        }
-
-        .herramientas-nota {
-            font-size: 0.88rem;
-            color: var(--text-secondary);
-            font-style: italic;
-            line-height: 1.7;
-        }
-
-        /* ==================== EXPANDIBLE SESIÓN ==================== */
-        .sesion-expand {
-            border: 1px solid var(--cream-dark);
-            border-radius: 12px;
-            margin: 2.5rem 0;
-        }
-
-        .sesion-expand-btn {
-            width: 100%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.3rem 1.8rem;
-            background: var(--cream-dark);
-            border: none;
-            border-radius: 12px;
-            cursor: pointer;
-            font-family: 'Work Sans', sans-serif;
-            font-size: 1rem;
-            font-weight: 500;
-            line-height: 1.4;
-            color: var(--sage-dark);
-            text-align: left;
-            transition: background 0.3s;
-        }
-
-        .sesion-expand-btn:hover {
-            background: var(--cream-dark);
-        }
-
-        .sesion-arrow {
-            flex-shrink: 0;
-            transition: transform 0.3s ease;
-            color: var(--sage);
-        }
-
-        .sesion-expand-btn[aria-expanded="true"] .sesion-arrow {
-            transform: rotate(180deg);
-        }
-
-        .sesion-expand-btn[aria-expanded="true"] {
-            border-radius: 12px 12px 0 0;
-        }
-
-        .sesion-expand-body {
-            display: none;
-            padding: 1.8rem;
-            background: var(--white);
-            border-radius: 0 0 12px 12px;
-        }
-
-        .sesion-expand-body p {
-            font-size: 1.05rem;
-            color: #2C2C2C;
-            font-weight: 400;
-            line-height: 1.85;
-            margin-bottom: 1.1rem;
-        }
-
-        .sesion-expand-body p:last-of-type {
-            margin-bottom: 1.3rem;
-        }
-
-        .sesion-expand-body strong {
-            font-weight: 500;
-            color: var(--text-primary);
-        }
-
-        .sesion-expand-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.3rem;
-            color: var(--sage);
-            text-decoration: none;
-            font-size: 0.9rem;
-            font-weight: 500;
-            transition: gap 0.25s;
-        }
-
-        .sesion-expand-link:hover {
-            gap: 0.6rem;
-        }
-
-        /* ==================== CTA ==================== */
-        .cta-section {
-            padding: 7rem 2rem;
-            background: var(--white);
-            text-align: center;
-        }
-
-        .cta-inner { max-width: 650px; margin: 0 auto; }
-
-        .section-label {
-            display: inline-block;
-            font-size: 0.75rem;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            color: var(--sage);
-            margin-bottom: 1rem;
-        }
-
-        .cta-section h2 {
-            font-family: 'Playfair Display', serif;
-            font-size: clamp(1.8rem, 3.5vw, 2.8rem);
-            font-weight: 300;
-            line-height: 1.3;
-            margin-bottom: 1.2rem;
-            letter-spacing: -0.02em;
-        }
-
-        .cta-section p {
-            color: var(--text-secondary);
-            font-size: 1.05rem;
-            margin-bottom: 0.8rem;
-            font-weight: 300;
-        }
-
-        .cta-section .note {
-            font-size: 0.88rem;
-            color: var(--text-secondary);
-            font-style: italic;
-            margin-bottom: 2.5rem;
-        }
-
-        .cta-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
-
-        .btn-whatsapp {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.6rem;
-            background: var(--whatsapp);
-            color: white;
-            padding: 1.1rem 2.2rem;
-            border-radius: 100px;
-            text-decoration: none;
-            font-weight: 500;
-            font-size: 1rem;
-            transition: all 0.3s;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.3);
-        }
-
-        .btn-whatsapp:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 30px rgba(37,211,102,0.4);
-        }
-
-        .btn-email {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            background: transparent;
-            color: var(--text-secondary);
-            padding: 1.1rem 2.2rem;
-            border-radius: 100px;
-            text-decoration: none;
-            font-size: 0.95rem;
-            border: 1px solid rgba(0,0,0,0.12);
-            transition: all 0.3s;
-        }
-
-        .btn-email:hover {
-            border-color: var(--sage);
-            color: var(--sage-dark);
-        }
-
-        /* ==================== FOOTER ==================== */
-        footer {
-            background: var(--sage-dark);
-            color: rgba(255,255,255,0.6);
-            padding: 3rem 2rem;
-        }
-
-        .footer-inner {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-        }
-
-        .footer-brand {
-            font-family: 'Playfair Display', serif;
-            font-size: 1rem;
-            color: rgba(255,255,255,0.85);
-        }
-
+        .nav-links a.active { color: var(--sage-dark); font-weight: 500; }
+        .nav-cta { background: var(--sage); color: var(--white) !important; padding: 0.5rem 1.3rem; border-radius: 100px; font-weight: 500; transition: background 0.3s, transform 0.2s !important; }
+        .nav-cta:hover { background: var(--sage-dark); transform: translateY(-1px); }
+        .hamburger { display: none; flex-direction: column; cursor: pointer; gap: 5px; }
+        .hamburger span { width: 24px; height: 2px; background: var(--text-primary); transition: 0.3s; }
+        .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+        .btn-whatsapp { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--whatsapp); color: white; padding: 1.1rem 2.2rem; border-radius: 100px; text-decoration: none; font-weight: 500; font-size: 1rem; transition: all 0.3s; box-shadow: 0 4px 20px rgba(37,211,102,0.3); }
+        .btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(37,211,102,0.4); }
+        .btn-email { display: inline-flex; align-items: center; gap: 0.5rem; background: transparent; color: var(--text-secondary); padding: 1.1rem 2.2rem; border-radius: 100px; text-decoration: none; font-size: 0.95rem; border: 1px solid rgba(0,0,0,0.12); transition: all 0.3s; }
+        .btn-email:hover { border-color: var(--sage); color: var(--sage-dark); }
+        footer { background: var(--sage-dark); color: rgba(255,255,255,0.6); padding: 3rem 2rem; }
+        .footer-inner { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; }
+        .footer-brand { font-family: "Playfair Display", serif; font-size: 1rem; color: rgba(255,255,255,0.85); }
         .footer-links { display: flex; gap: 2rem; }
-
-        .footer-links a {
-            color: rgba(255,255,255,0.5);
-            text-decoration: none;
-            font-size: 0.82rem;
-            transition: color 0.3s;
-        }
-
+        .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 0.82rem; transition: color 0.3s; }
         .footer-links a:hover { color: rgba(255,255,255,0.85); }
-
-        .footer-legal {
-            width: 100%;
-            text-align: center;
-            font-size: 0.75rem;
-            color: rgba(255,255,255,0.3);
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255,255,255,0.06);
-            line-height: 1.7;
-        }
-
-        /* ==================== FLOATING WHATSAPP ==================== */
-        .instagram-float {
-            position: fixed;
-            bottom: 2rem;
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(188,24,136,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .instagram-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(188,24,136,0.5);
-        }
-        .instagram-float svg {
-            width: 28px;
-            height: 28px;
-            stroke: white;
-            fill: none;
-        }
-        .tiktok-float {
-            position: fixed;
-            bottom: calc(2rem + 76px);
-            left: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: #000;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(0,0,0,0.35);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-        .tiktok-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(0,0,0,0.5);
-        }
-        .tiktok-float svg {
-            width: 24px;
-            height: 24px;
-            fill: white;
-        }
-        body.dark-mode .tiktok-float {
-            box-shadow: 0 0 0 1px rgba(255,255,255,0.25), 0 4px 20px rgba(0,0,0,0.4);
-        }
-
-        .whatsapp-float {
-            position: fixed;
-            bottom: 2rem;
-            right: 2rem;
-            z-index: 999;
-            width: 60px;
-            height: 60px;
-            background: var(--whatsapp);
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            box-shadow: 0 4px 20px rgba(37,211,102,0.4);
-            transition: transform 0.3s, box-shadow 0.3s;
-            text-decoration: none;
-        }
-
-        .whatsapp-float:hover {
-            transform: scale(1.1);
-            box-shadow: 0 6px 30px rgba(37,211,102,0.5);
-        }
-
+        .footer-legal { width: 100%; text-align: center; font-size: 0.75rem; color: rgba(255,255,255,0.3); margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.06); line-height: 1.7; }
+        .whatsapp-float { position: fixed; bottom: 2rem; right: 2rem; z-index: 999; width: 60px; height: 60px; background: var(--whatsapp); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); transition: transform 0.3s, box-shadow 0.3s; text-decoration: none; }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 6px 30px rgba(37,211,102,0.5); }
         .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
-
-        /* ==================== ANIMATIONS ==================== */
-        .reveal {
-            opacity: 0;
-            transform: translateY(40px);
-            transition: opacity 0.8s ease, transform 0.8s ease;
-        }
-
-        .reveal.visible { opacity: 1; transform: translateY(0); }
-
-        /* ==================== RESPONSIVE ==================== */
         @media (max-width: 900px) {
-            .nav-links {
-                display: none;
-                position: absolute;
-                top: 100%;
-                left: 0;
-                right: 0;
-                background: rgba(254, 253, 251, 0.98);
-                flex-direction: column;
-                padding: 1.5rem 2rem;
-                gap: 1rem;
-                box-shadow: 0 10px 30px rgba(0,0,0,0.08);
-            }
-
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; right: 0; background: rgba(254, 253, 251, 0.98); flex-direction: column; padding: 1.5rem 2rem; gap: 1rem; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
             .nav-links.open { display: flex; }
-
             .hamburger { display: flex; }
-
-            .blockquote-pair { grid-template-columns: 1fr; }
-
-            .herramientas-grid { grid-template-columns: repeat(2, 1fr); }
-
-            .herramientas-section { padding: 2rem 1.8rem; }
         }
-
         @media (max-width: 600px) {
-            .content-wrapper { padding: 3rem 1.25rem 3rem; }
-
-            .herramientas-grid { grid-template-columns: 1fr; }
-
             .footer-inner { flex-direction: column; text-align: center; }
-
             .footer-links { flex-wrap: wrap; justify-content: center; gap: 1.2rem; }
         }
-
-        /* ==================== DARK TOGGLE ==================== */
-        .dark-toggle {
-            position: fixed;
-            top: 4.5rem;
-            right: 1.5rem;
-            z-index: 1001;
-            width: 42px;
-            height: 42px;
-            border-radius: 50%;
-            border: 1.5px solid var(--cream-dark);
-            background: var(--cream);
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: background 0.3s, border-color 0.3s, opacity 0.3s, transform 0.3s;
-            opacity: 0.85;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-        }
-        .dark-toggle:hover {
-            opacity: 1;
-            border-color: var(--sage);
-            transform: scale(1.08);
-            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
-        }
+        .dark-toggle { position: fixed; top: 4.5rem; right: 1.5rem; z-index: 1001; width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid var(--cream-dark); background: var(--cream); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: background 0.3s, border-color 0.3s, opacity 0.3s, transform 0.3s; opacity: 0.85; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
+        .dark-toggle:hover { opacity: 1; border-color: var(--sage); transform: scale(1.08); box-shadow: 0 3px 12px rgba(0,0,0,0.1); }
         .dark-toggle .moon { display: none; color: var(--sage); }
         .dark-toggle .sun { display: block; color: var(--sage); }
-        .dark-toggle-tooltip {
-            position: fixed;
-            top: 4.7rem;
-            right: 4.5rem;
-            background: var(--cream);
-            color: var(--text-secondary);
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.78rem;
-            font-weight: 400;
-            padding: 0.4rem 0.8rem;
-            border-radius: 0.5rem;
-            border: 1px solid var(--cream-dark);
-            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
-            white-space: nowrap;
-            opacity: 0;
-            transition: opacity 0.4s ease;
-            pointer-events: none;
-            z-index: 1001;
-        }
+        .dark-toggle-tooltip { position: fixed; top: 4.7rem; right: 4.5rem; background: var(--cream); color: var(--text-secondary); font-family: "Work Sans", sans-serif; font-size: 0.78rem; font-weight: 400; padding: 0.4rem 0.8rem; border-radius: 0.5rem; border: 1px solid var(--cream-dark); box-shadow: 0 2px 8px rgba(0,0,0,0.06); white-space: nowrap; opacity: 0; transition: opacity 0.4s ease; pointer-events: none; z-index: 1001; }
         .dark-toggle-tooltip.visible { opacity: 0.9; }
         body.dark-mode .dark-toggle-tooltip { display: none; }
-        @keyframes tooltip-appear { to { opacity: 0.9; } }
-        @keyframes tooltip-disappear { to { opacity: 0; } }
         @media (max-width: 600px) {
             .dark-toggle-tooltip { top: 4.2rem; right: 4rem; font-size: 0.7rem; padding: 0.3rem 0.6rem; }
             .dark-toggle { top: 4rem; right: 1rem; width: 38px; height: 38px; }
         }
-
-        /* ==================== DARK MODE ==================== */
-        body.dark-mode {
-            --white: #1a1a1a;
-            --cream: #222222;
-            --cream-dark: #2a2a2a;
-            --text-primary: #e0ddd8;
-            --text-secondary: #b0ada6;
-            --text-light: #9B9893;
-            --sage: #8A9E7C;
-            --sage-light: #9DB38F;
-            --sage-dark: #8A9E7C;
-            --warm: #C4A882;
-            --warm-light: #D4BFA3;
-            --terracotta: #D4886E;
-        }
+        body.dark-mode { --white: #1a1a1a; --cream: #222222; --cream-dark: #2a2a2a; --text-primary: #e0ddd8; --text-secondary: #b0ada6; --text-light: #9B9893; --sage: #8A9E7C; --sage-light: #9DB38F; --sage-dark: #8A9E7C; --warm: #C4A882; --warm-light: #D4BFA3; --terracotta: #D4886E; }
         body.dark-mode { background: #1a1a1a; }
-        body.dark-mode .dark-toggle {
-            background: #2a2a2a;
-            border-color: #444;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.3);
-        }
+        body.dark-mode .dark-toggle { background: #2a2a2a; border-color: #444; box-shadow: 0 2px 8px rgba(0,0,0,0.3); }
         body.dark-mode .dark-toggle:hover { border-color: var(--sage); }
         body.dark-mode .dark-toggle .moon { display: block; color: var(--sage-light); }
         body.dark-mode .dark-toggle .sun { display: none; }
-
-        body.dark-mode nav,
-        body.dark-mode nav.scrolled { background: rgba(26, 26, 26, 0.95); }
+        body.dark-mode #navbar, body.dark-mode #navbar.scrolled { background: rgba(26, 26, 26, 0.95); }
         body.dark-mode .nav-brand { color: var(--sage); }
         body.dark-mode .nav-links a { color: var(--text-secondary); }
-        body.dark-mode .nav-links a:hover,
-        body.dark-mode .nav-links a.active { color: var(--sage-light); }
+        body.dark-mode .nav-links a:hover, body.dark-mode .nav-links a.active { color: var(--sage-light); }
         body.dark-mode .nav-cta { background: var(--sage); color: #1a1a1a !important; }
         body.dark-mode .nav-cta:hover { background: var(--sage-light); }
         body.dark-mode .hamburger span { background: var(--text-primary); }
         body.dark-mode footer { background: #111; }
-
-        body.dark-mode .page-header {
-            background: linear-gradient(165deg, #1e1e1e 0%, #1a1a1a 60%, #222 100%);
-        }
-        body.dark-mode .page-header h1 { color: var(--text-primary); }
-        body.dark-mode .page-tag {
-            color: var(--sage-light);
-            border-color: var(--sage);
-        }
-        body.dark-mode .page-header .subtitle { color: var(--text-secondary); }
-
-        body.dark-mode .content-block h2 {
-            color: var(--text-primary);
-            border-bottom-color: #333;
-        }
-        body.dark-mode .content-block p { color: #d0cdc7; }
-        body.dark-mode .content-block strong { color: var(--text-primary); }
-        body.dark-mode .content-block em { color: var(--text-primary); opacity: 0.9; }
-        body.dark-mode .content-block a { color: var(--sage-light); }
-
-        body.dark-mode .section-label { color: var(--sage-light); }
-
-        body.dark-mode .principio-item { background: #2a2a2a; }
-        body.dark-mode .principio-item strong { color: var(--text-primary); }
-        body.dark-mode .principio-item p { color: #d0cdc7; }
-
-        body.dark-mode .area-item { border-left-color: #444; }
-        body.dark-mode .area-item:hover,
-        body.dark-mode .area-item.in-view { border-left-color: var(--sage); }
-        body.dark-mode .area-item strong { color: var(--text-primary); }
-
-        body.dark-mode .sesion-expand { border-color: #333; }
-        body.dark-mode .sesion-expand-btn {
-            background: #2a2a2a;
-            color: var(--text-primary);
-        }
-        body.dark-mode .sesion-expand-btn:hover { background: #333; }
-        body.dark-mode .sesion-expand-body { background: #222; }
-        body.dark-mode .sesion-expand-body p { color: var(--text-secondary); }
-        body.dark-mode .sesion-expand-body strong { color: var(--text-primary); }
-        body.dark-mode .sesion-expand-link { color: var(--sage-light); }
-        body.dark-mode .sesion-arrow { color: var(--text-light); }
-
-        body.dark-mode .sesion-practica { background: #2a2a2a; }
-        body.dark-mode .sesion-practica strong { color: var(--sage-light); }
-
-        body.dark-mode .content-block blockquote {
-            background: rgba(138,158,124,0.10);
-            border-left-color: var(--sage);
-        }
-        body.dark-mode .content-block blockquote strong { color: var(--sage-light); }
-        body.dark-mode .content-block blockquote p { color: var(--text-secondary); }
-
-        body.dark-mode .no-list li { color: var(--text-secondary); }
-
-        body.dark-mode .note { color: var(--text-light); }
-
-        body.dark-mode .cta-section { background: #1a1a1a; }
-        body.dark-mode .cta-section h2 { color: var(--text-primary); }
-        body.dark-mode .cta-section p { color: var(--text-secondary); }
-        body.dark-mode .cta-section .note { color: var(--text-light); }
-        body.dark-mode .btn-email {
-            color: var(--text-secondary);
-            border-color: #444;
-        }
-        body.dark-mode .btn-email:hover {
-            border-color: var(--sage);
-            color: var(--sage-light);
-        }
-
+        body.dark-mode .btn-email { color: var(--text-secondary); border-color: #444; }
+        body.dark-mode .btn-email:hover { border-color: var(--sage); color: var(--sage-light); }
         body.dark-mode .whatsapp-float { box-shadow: 0 4px 20px rgba(0,0,0,0.4); }
-        body.dark-mode .instagram-float { box-shadow: 0 4px 20px rgba(0,0,0,0.4); }
-
         body.dark-mode img { opacity: 0.92; }
-
         body.dark-mode .nav-links { background: rgba(26, 26, 26, 0.98); }
         html.dark-mode { background: #1a1a1a; }
-    
         @keyframes toggle-pulse {
-            0%   { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 0 rgba(107,127,94,0.45); }
-            60%  { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 8px rgba(107,127,94,0); }
-            100% { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 0 rgba(107,127,94,0); }
-        }
-        .dark-toggle.toggle-pulse,
-        .immersive-toggle.toggle-pulse { animation: toggle-pulse 1s ease-out 1.2s 1; }
-</style>
-    <script src="/js/tema.js?v=b8a622ef2e"></script>
-    <!-- Papel calido + vignette sutil (atmosfera de lectura) -->
-    <style>
-        :root {
-            --white: #FDFBF7;
-            --cream: #F8F3EA;
-            --cream-dark: #EFE7D8;
-        }
+                    0%   { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 0 rgba(107,127,94,0.45); }
+                    60%  { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 8px rgba(107,127,94,0); }
+                    100% { box-shadow: 0 2px 8px rgba(0,0,0,0.06), 0 0 0 0 rgba(107,127,94,0); }
+                }
+        .dark-toggle.toggle-pulse { animation: toggle-pulse 1s ease-out 1.2s 1; }
+        :root { --white: #FDFBF7; --cream: #F8F3EA; --cream-dark: #EFE7D8; }
+        body::after { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 1; background: radial-gradient(ellipse at center, transparent 40%, rgba(196,168,130,0.04) 100%); }
+        body.dark-mode::after { background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.25) 100%); }
 
-        .article-body {
-            background: var(--white);
-        }
 
-        body::after {
-            content: '';
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 1;
-            background: radial-gradient(ellipse at center, transparent 40%, rgba(196,168,130,0.04) 100%);
-        }
-
-        body.dark-mode::after {
-            background: radial-gradient(ellipse at center, transparent 40%, rgba(0,0,0,0.25) 100%);
-        }
-    </style>
-    <!-- Bloque legal colapsable (What this therapy is NOT) — patrón unificado con .sesion-expand -->
-    <style>
-        .legal-disclosure {
-            border: 1px solid var(--cream-dark);
-            border-radius: 12px;
-            margin: 2.5rem 0;
-        }
-        .legal-disclosure summary {
-            cursor: pointer;
-            list-style: none;
-            padding: 1.3rem 1.8rem;
-            background: var(--cream-dark);
-            border-radius: 12px;
-            font-family: 'Work Sans', sans-serif;
-            font-size: 1rem;
-            font-weight: 500;
-            line-height: 1.4;
-            color: var(--sage-dark);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 0.5rem;
-            transition: background 0.3s;
-        }
-        .legal-disclosure summary::-webkit-details-marker { display: none; }
-        .legal-disclosure summary::after {
-            content: "";
-            width: 18px;
-            height: 18px;
-            flex-shrink: 0;
-            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%236B7F5E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>");
-            background-size: contain;
-            background-repeat: no-repeat;
-            transition: transform 0.3s ease;
-        }
-        .legal-disclosure[open] summary {
-            border-radius: 12px 12px 0 0;
-        }
-        .legal-disclosure[open] summary::after {
-            transform: rotate(180deg);
-        }
-        .legal-disclosure-body {
-            padding: 1.8rem;
-            background: var(--white);
-            border-radius: 0 0 12px 12px;
-        }
-        .legal-disclosure-body p {
-            font-size: 1rem;
-            color: #2C2C2C;
-            line-height: 1.7;
-            margin-bottom: 0.9rem;
-        }
-        .legal-disclosure-body ul {
-            list-style: none;
-            padding-left: 0;
-            margin: 0.8rem 0;
-        }
-        .legal-disclosure-body li {
-            margin-bottom: 0.7rem;
-            padding-left: 1.2rem;
-            position: relative;
-            font-size: 0.95rem;
-            color: #2C2C2C;
-            line-height: 1.6;
-        }
-        .legal-disclosure-body li::before {
-            content: "—";
-            position: absolute;
-            left: 0;
-            color: var(--sage);
-        }
-        .legal-disclosure-body strong {
-            font-weight: 600;
-            color: var(--text-primary);
-        }
-        body.dark-mode .legal-disclosure { border-color: #333; }
-        body.dark-mode .legal-disclosure summary {
-            background: #2a2a2a;
-            color: var(--sage);
-        }
-        body.dark-mode .legal-disclosure summary::after {
-            background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='18' height='18' viewBox='0 0 24 24' fill='none' stroke='%238A9E7C' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='6 9 12 15 18 9'/></svg>");
-        }
-        body.dark-mode .legal-disclosure-body {
-            background: #1c1c1c;
-        }
-        body.dark-mode .legal-disclosure-body p,
-        body.dark-mode .legal-disclosure-body li {
-            color: var(--text-secondary);
-        }
-        body.dark-mode .legal-disclosure-body li::before {
-            color: var(--sage-light);
-        }
-    </style>
-
-    <!-- Mid-page CTA: alineado visualmente al article-cta-box, jerarquía sutil -->
-    <style>
-        .mid-cta {
-            max-width: 540px;
-            margin: 3.5rem auto;
-            padding: 2rem 2.5rem;
-            background: var(--cream);
-            border-radius: 1.5rem;
-            border: 1px solid var(--cream-dark);
-            text-align: center;
-        }
-        .mid-cta p {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.95rem;
-            color: var(--text-secondary);
-            margin: 0 0 1.2rem;
-            line-height: 1.65;
-        }
-        .mid-cta a {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.4rem;
-            color: var(--sage-dark);
-            text-decoration: none;
-            font-size: 0.93rem;
-            font-weight: 500;
-            border-bottom: 1.5px solid var(--sage);
-            padding-bottom: 0.18rem;
-            transition: color 0.3s, border-color 0.3s, gap 0.25s;
-        }
-        .mid-cta a:hover {
-            color: var(--sage);
-            border-bottom-color: var(--sage-dark);
-            gap: 0.65rem;
-        }
-        body.dark-mode .mid-cta {
-            background: #222;
-            border-color: #333;
-        }
-        body.dark-mode .mid-cta p { color: var(--text-secondary); }
-        body.dark-mode .mid-cta a { color: var(--sage-light); border-bottom-color: var(--sage); }
-    </style>
-    <!-- Ajustes de accesibilidad y contraste -->
-    <style>
         @media (prefers-reduced-motion: reduce) {
-            *, *::before, *::after {
-                animation-duration: 0.01ms !important;
-                animation-iteration-count: 1 !important;
-                transition-duration: 0.01ms !important;
-            }
+            *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
             html { scroll-behavior: auto !important; }
-            .reveal { opacity: 1 !important; transform: none !important; }
         }
-        .section-label { color: var(--sage-dark); }
-        body.dark-mode .section-label { color: var(--sage-light); }
-        .method .section-label { color: #E8DCC6; }
         .footer-links a { color: rgba(255,255,255,0.75); }
         .footer-legal { color: rgba(255,255,255,0.75); }
-        .blog-card-badge, .libro-badge { background: #9C5540; }
-        body.dark-mode .blog-card-badge, body.dark-mode .libro-badge { background: var(--terracotta); color: #1a1a1a; }
         button.hamburger { background: none; border: 0; padding: 0; }
-        @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
+    <script src="/js/tema.js?v=b8a622ef2e"></script>
     <link rel="stylesheet" href="/css/comun.css?v=6a7ccade04">
+    <link rel="stylesheet" href="/css/paginas.css?v=f06ef16dba">
+    <script>(function(c){c.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)c.add('mov')})(document.documentElement.classList)</script>
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
+    <script src="/js/paginas.js?v=ac961ec6f3" defer onerror="document.documentElement.classList.remove('js','mov')"></script>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Skip to content</a>
@@ -1223,10 +172,10 @@
         <div class="nav-inner">
             <a href="index.html" class="nav-brand"><img src="../logo-nav.png" alt="" width="32" height="32" style="vertical-align:middle;margin-right:0.5rem;border-radius:4px;">José Javier Aznárez</a>
             <ul class="nav-links">
-                <li><a href="como-trabajo.html" class="active">How I Work</a></li>
+                <li><a href="como-trabajo.html" class="active" aria-current="page">How I Work</a></li>
                 <li><a href="sobre-mi.html">About Me</a></li>
                 <li><a href="index.html#servicios">Services</a></li>
-                <li><a href="../blog/index.html">Blog</a></li>
+                <li><a href="blog/index.html">Blog</a></li>
                 <li><a href="https://www.instagram.com/jjaznarez.psychologist/" target="_blank" aria-label="Instagram" style="display:inline-flex;align-items:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a></li>
                 <li><a href="https://www.tiktok.com/@jjaznarez.psicologo" target="_blank" rel="noopener" aria-label="TikTok" style="display:inline-flex;align-items:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a></li>
                 <li><a href="../como-trabajo.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">ES</a></li>
@@ -1238,207 +187,230 @@
         </div>
     </nav>
 
-    <!-- PAGE HEADER -->
-    <header class="page-header">
-        <div class="page-header-inner">
-            <div class="page-tag">How I Work</div>
-            <h1 id="contenido">How I Work</h1>
-            <p class="subtitle">Contextual, personalised, and evidence-based support</p>
+    <!-- CABECERA -->
+    <header class="cab" id="cabecera">
+        <svg class="rama" viewBox="0 0 220 300" aria-hidden="true"><path class="tallito" pathLength="1" d="M190 300C170 230 185 190 140 150S90 70 60 20"/><path class="tallito" pathLength="1" d="M160 190C190 170 200 140 205 110"/><path class="tallito" pathLength="1" d="M128 140C95 145 70 135 45 115"/><g transform="translate(150 165) rotate(20)"><path class="hojita" style="transition-delay:0.80s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(172 215) rotate(-150)"><path class="hojita" style="transition-delay:0.95s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(198 140) rotate(-20)"><path class="hojita" style="transition-delay:1.10s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(118 118) rotate(-20)"><path class="hojita" style="transition-delay:1.25s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(205 112) rotate(-95)"><path class="hojita" style="transition-delay:1.40s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(85 138) rotate(-120)"><path class="hojita" style="transition-delay:1.55s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(95 75) rotate(-165)"><path class="hojita" style="transition-delay:1.70s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(50 118) rotate(-170)"><path class="hojita" style="transition-delay:1.85s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(75 45) rotate(-10)"><path class="hojita" style="transition-delay:2.00s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g><g transform="translate(60 22) rotate(-100)"><path class="hojita" style="transition-delay:2.15s" d="M0 0C8-13 26-13 36 0C26 9 8 9 0 0"/></g></svg>
+        <div class="ancho">
+            <div>
+                <h1 id="contenido">How I Work</h1>
+                <p class="lema">Contextual, personalised, and evidence-based support</p>
+                <div class="cab-botones">
+                    <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." class="btn-whatsapp" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Message me on WhatsApp</a>
+                    <a class="enlace" href="#empezar">How to get started</a>
+                </div>
+            </div>
+            <div class="cab-foto">
+                <img src="/jj-lago-1000.webp" srcset="/jj-lago-600.webp 600w, /jj-lago-1000.webp 1000w" sizes="(max-width: 859px) calc(100vw - 44px), 440px" width="1000" height="933" alt="José Javier Aznárez smiling beside a lake" fetchpriority="high" decoding="async">
+            </div>
         </div>
     </header>
 
-    <!-- CONTENT -->
-    <main class="content-wrapper">
+    <!-- EN ESTA PÁGINA -->
+    <div class="en-pagina" role="navigation" aria-label="On this page"><div class="ancho"><a href="#ayudarte">How I can help you</a><a href="#sesiones">The sessions</a><a href="#empezar">How to get started</a><a href="#enfoque">The approach</a><a href="#limites">Limits</a></div></div>
 
-        <!-- Block 1: My approach -->
-        <div class="content-block reveal">
-            <h2>My approach</h2>
-            <p>I am a psychologist specialising in contextual therapies. I work with people who, despite their efforts, feel trapped in anxiety, distress, or recurring patterns of response.</p>
-            <p>There is something important to understand from the start: what is happening to you makes sense given your history and the context you live in, and many of the strategies you use provide short-term relief but, over time, can limit your life.</p>
-            <p>In session, we do not seek to label or diagnose; instead, we analyse what is happening in your daily life and what maintains it, so you can respond more flexibly even when distress is still present.</p>
-            <p>I work with you so that you can:</p>
-            <ul class="no-list" style="margin: 0.2rem 0 1.2rem;">
-                <li>Understand what you do when you feel bad and why it persists</li>
-                <li>Stop getting trapped by thoughts, emotions, or automatic reactions</li>
-                <li>Act more consistently with what matters to you, even when distress shows up</li>
-                <li>Regain direction and room for action in your life</li>
-            </ul>
-            <p>I work from an evidence-based contextual approach, focused on psychological processes that have been shown to be key to change.</p>
-            <p>It is not about eliminating what you feel, but about learning to relate to it in a way that does not limit your life.</p>
-        </div>
+    <main class="pag">
 
-        <!-- Block 2: How I can help you -->
-        <div class="content-block reveal">
-            <h2>How I can help you</h2>
-            <p>I work with people whose distress is beginning to influence the way they live, make decisions, and relate to others. We do not address isolated "problems," but rather response patterns that have been built up over time and that now limit your life.</p>
-            <p>These are some of the most common situations I work with:</p>
-
-            <div style="margin-top: 1.8rem;">
-                <div class="area-item">
-                    <h3>Anxiety and sustained activation</h3>
-                    <p style="margin-bottom: 0.6rem;">When your alarm system stays switched on — constant worry, anticipation, tension — and your behaviour starts to organise itself around avoiding, controlling, or reducing that activation.</p>
-                    <p>We work so that you can act with greater freedom even when activation is present, expanding your range of response rather than shrinking your life.</p>
-                </div>
-
-                <div class="area-item">
-                    <h3>Self-criticism, shame, and rigid self-evaluation</h3>
-                    <p style="margin-bottom: 0.6rem;">When the way you talk to yourself, compare yourself, or evaluate yourself starts to drive what you do, limiting your behaviour and narrowing your options.</p>
-                    <p>We intervene on how those judgments function in your behaviour, so they stop governing your decisions and you can move with greater psychological flexibility.</p>
-                </div>
-
-                <div class="area-item">
-                    <h3>Experiential avoidance, over-control, and paralysis</h3>
-                    <p style="margin-bottom: 0.6rem;">When you try not to feel, control what is happening inside, or do everything "perfectly," and that ends up generating more rigidity, more exhaustion, or more paralysis.</p>
-                    <p>We analyse what function that control serves in your context and develop alternatives that allow you to act without depending on eliminating what you feel.</p>
-                </div>
-
-                <div class="area-item">
-                    <h3>Sadness, disconnection, and inactivity</h3>
-                    <p style="margin-bottom: 0.6rem;">When discouragement, apathy, or loss of energy reduce your activity and pull you away from what is important to you.</p>
-                    <p>We work on the progressive recovery of movement and contact with activities that can restore energy and direction, without forcing it or waiting to "feel better" before starting.</p>
-                </div>
-
-                <div class="area-item">
-                    <h3>Relationship difficulties</h3>
-                    <p style="margin-bottom: 0.6rem;">When repeated conflicts, misunderstandings, distance, or interaction patterns recur and deteriorate the relationship.</p>
-                    <p>We intervene on how you respond in those contexts, identifying interaction loops (attack, defence, withdrawal, over-adaptation) and expanding more attuned ways of relating.</p>
-                </div>
-
-                <div class="area-item">
-                    <h3>Decision-making, life direction, and paralysis</h3>
-                    <p style="margin-bottom: 0.6rem;">When you constantly doubt, postpone decisions, or feel you have lost direction.</p>
-                    <p>We work to clarify what is important to you in practice and to act in that direction, even amid uncertainty or fear.</p>
-                </div>
-
-                <div class="area-item">
-                    <h3>Parenting support</h3>
-                    <p style="margin-bottom: 0.6rem;">For mothers and fathers who want to understand what is happening in the relationship with their children and respond more effectively, even in moments of high activation.</p>
-                    <p>We work on co-regulation, boundaries in context, functional analysis of what is happening at home, and ways of responding that nurture the relationship without losing direction.</p>
-                </div>
-
-                <div class="area-item">
-                    <h3>Performance anxiety and exposure (musicians, artists, professionals)</h3>
-                    <p style="margin-bottom: 0.6rem;">When activation shows up in evaluation or exposure situations — on stage, in exams, during presentations — and starts to interfere with your performance.</p>
-                    <p>The work does not focus on reducing nerves, but on relating differently to that activation so you can perform with presence, stability, and effectiveness.</p>
-                </div>
-            </div>
-
-            <p style="margin-top: 1rem;">If you do not see yourself reflected exactly in these eight areas, we can assess your situation individually.</p>
-        </div>
-
-        <!-- Block 3: What sessions look like -->
-        <div class="content-block reveal">
-            <h2>What sessions look like</h2>
-            <p>Each person arrives with a different history and with ways of responding that have been shaped by their context. That is why the work is always tailored to what is happening for you: there are no recipes, no rigid protocols, no fixed instructions.</p>
-            <p>The process is organised around three principles:</p>
-
-            <div class="principios">
-                <div class="principio-item">
-                    <strong>What you feel makes sense in your history</strong>
-                    <p>Difficult emotions — fear, sadness, insecurity, uncertainty — are not errors or signs that something is wrong with you. They are responses that have developed in your history and serve a function. The first step is not to eliminate them, but to understand how they operate in your current life.</p>
-                </div>
-
-                <div class="principio-item">
-                    <strong>What you do is not random: it serves a function</strong>
-                    <p>Your ways of responding — avoiding, controlling, demanding of yourself, disconnecting — do not appear at random. They have been useful at some point and that is why they persist. In session, we analyse what function they serve today, what their short- and long-term consequences are, and what room there is to respond differently.</p>
-                </div>
-
-                <div class="principio-item">
-                    <strong>Change is oriented toward how you want to live</strong>
-                    <p>The goal is not to feel better so you can start living, but to be able to live differently even when distress shows up. We work to clarify what is important in your life and develop ways of acting that are more consistent with it, expanding your options rather than reducing them.</p>
-                </div>
-            </div>
-
-            <div class="sesion-practica">
-                <strong>In practice</strong>
-                <p>Each session is an active workspace. We talk about what is happening to you in specific situations. We analyse what happens before, what you do, and what happens afterwards. We observe what maintains it in the present. We try out new ways of responding in session. Not from theory, but from what is happening here and now.</p>
-            </div>
-        </div>
-
-        <!-- Mid-page CTA -->
-        <aside class="mid-cta reveal">
-            <p>Does what you're reading resonate? If you'd like to share without commitment, a short message is enough.</p>
-            <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." target="_blank">Message me on WhatsApp →</a>
-        </aside>
-
-        <!-- Block 4: Scientific framework -->
-        <div class="content-block reveal">
-            <h2>Scientific framework</h2>
-            <p>My work is grounded in Contextual Behavioral Science (CBS), an approach that studies how what you think, feel, and do is shaped by your history and the context you live in.</p>
-            <p>From this framework, models such as Acceptance and Commitment Therapy (ACT), Functional Analytic Psychotherapy (FAP), and Relational Frame Theory (RFT) have been developed, alongside other approaches such as Dialectical Behavior Therapy (DBT), Behavioral Activation (BA), Compassion-Focused Therapy (CFT), Integrative Behavioral Couple Therapy in its contextual and functional version, and Mindful Self-Compassion (MSC) programmes.</p>
-            <p>All of them can be integrated from the same foundation: analysing what is happening in your case, what maintains it, and what can be changed in the context you live in.</p>
-            <p>Rather than focusing on labels or applying specific techniques, the work is oriented toward understanding how your response patterns function and expanding your options so you can act more flexibly.</p>
-            <p>This approach aligns with the current developments of Process-Based Therapy (PBT), which allows the work to be tailored to each person with precision. This means I do not apply a particular therapy; instead, I work on what is happening in your case and how it is maintained.</p>
-        </div>
-
-        <!-- Block 6: Well-being and distress -->
-        <div class="content-block reveal">
-            <h2>Well-being and distress — a different way of understanding them</h2>
-
-            <div class="blockquote-pair">
-                <blockquote>
-                    <strong>Well-being</strong>
-                    <p>It does not mean the absence of pain. It means the capacity to live a meaningful life in harmony with your values, despite the inevitable presence of painful thoughts, difficult emotions, and adverse circumstances. It involves fully accepting your internal experiences and committing to actions that reflect what is truly important to you.</p>
-                </blockquote>
-
-                <blockquote>
-                    <strong>Distress</strong>
-                    <p>It is not what you feel, but what happens when you struggle against what you feel. When you try to control, avoid, or suppress pain, fear, or uncertainty, that resistance consumes energy and pulls you away from the life you want to live. Suffering does not come from pain itself — it comes from the futile struggle against it.</p>
-                </blockquote>
-            </div>
-
-            <p>This distinction is central to my work. I do not ask you to stop feeling distress. I support you in changing your relationship with it, so you can act in the direction you choose, even when difficult emotions are present.</p>
-        </div>
-
-        <!-- Block 7: What this therapy is NOT (collapsible to avoid interrupting flow) -->
-        <details class="legal-disclosure reveal">
-            <summary>What this therapy is NOT (service limits)</summary>
-            <div class="legal-disclosure-body">
-                <p>I want to be clear about what I offer and what I do not:</p>
-                <ul>
-                    <li><strong>It is not clinical or healthcare services.</strong> I do not diagnose or treat psychological disorders or pathologies. My work falls under psychological consulting and support, in accordance with Spanish Law 44/2003 on the Regulation of Health Professions.</li>
-                    <li><strong>It is not the same as seeing a psychiatrist or clinical psychologist.</strong> These professionals are responsible for diagnosing and treating mental illness, often with pharmacological interventions. My approach is different and complementary.</li>
-                    <li><strong>It is not open-ended therapy.</strong> It is oriented toward resolving difficulties and overcoming barriers within a reasonable timeframe, avoiding dependence on prolonged processes.</li>
-                    <li><strong>It is not a motivational talk or an advice session.</strong> It is a structured teaching and learning process, grounded in scientific evidence, where you practise new behaviours and I guide you through that process.</li>
+        <!-- Mi enfoque -->
+        <section class="franja">
+            <div class="ancho lectura">
+                <h2>My approach</h2>
+                <p class="entradilla">I am a psychologist specialising in contextual therapies. I work with people who, despite their efforts, feel trapped in anxiety, distress, or recurring patterns of response.</p>
+                <p>There is something important to understand from the start: what is happening to you makes sense given your history and the context you live in, and many of the strategies you use provide short-term relief but, over time, can limit your life.</p>
+                <p>In session, we do not seek to label or diagnose; instead, we analyse what is happening in your daily life and what maintains it, so you can respond more flexibly even when distress is still present.</p>
+                <p>I work with you so that you can:</p>
+                <ul class="brotes">
+                    <li class="entra"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="tr" d="M17 29V15"/><path class="hj" d="M17 17C17 8 10 3 1 3c0 9 7 14 16 14zM17 13c0-7 6-12 16-12 0 8-7 13-16 12z"/></svg>Understand what you do when you feel bad and why it persists</li>
+                    <li class="entra"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="tr" d="M17 29V15"/><path class="hj" d="M17 17C17 8 10 3 1 3c0 9 7 14 16 14zM17 13c0-7 6-12 16-12 0 8-7 13-16 12z"/></svg>Stop getting trapped by thoughts, emotions, or automatic reactions</li>
+                    <li class="entra"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="tr" d="M17 29V15"/><path class="hj" d="M17 17C17 8 10 3 1 3c0 9 7 14 16 14zM17 13c0-7 6-12 16-12 0 8-7 13-16 12z"/></svg>Act more consistently with what matters to you, even when distress shows up</li>
+                    <li class="entra"><svg viewBox="0 0 34 30" aria-hidden="true"><path class="tr" d="M17 29V15"/><path class="hj" d="M17 17C17 8 10 3 1 3c0 9 7 14 16 14zM17 13c0-7 6-12 16-12 0 8-7 13-16 12z"/></svg>Regain direction and room for action in your life</li>
                 </ul>
-                <p>If your situation requires clinical or healthcare attention, I will tell you honestly and refer you to the appropriate professional.</p>
+                <p>I work from an evidence-based contextual approach, focused on psychological processes that have been shown to be key to change.</p>
+                <p>It is not about eliminating what you feel, but about learning to relate to it in a way that does not limit your life.</p>
             </div>
-        </details>
+        </section>
 
-        <!-- EXPANDABLE: WHAT HAPPENS IN EACH SESSION -->
-        <div class="sesion-expand reveal">
-            <button class="sesion-expand-btn" onclick="toggleSesion(this)" aria-expanded="false">
-                See in detail what happens in each session
-                <svg class="sesion-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-            </button>
-            <div class="sesion-expand-body" id="sesion-detail">
-                <p>In each session, we explore together the <strong>private events</strong> you experience: intrusive thoughts, intense emotions, impulses, and physical sensations. Rather than fighting against them or trying to suppress them, we learn to make room for them and to understand the function they serve in your daily life.</p>
-                <p>We work on <strong>self-knowledge in action</strong>: observing with curiosity and without judgment how your internal language, beliefs, and behavioural patterns relate to what is happening around you. We also explore bodily sensations — tension, fatigue, palpitations — as valuable information connected to your emotions, not as enemies to be eliminated.</p>
-                <p>We identify your <strong>strengths, values, and genuine desires</strong> — not the ones your environment expects of you — and use them as a compass. We analyse the <strong>functional meaning of each behaviour</strong>: which patterns still work, which ones pull you away from the life you want, and what alternatives you can build step by step.</p>
-                <p>The result is not a to-do list, but your own repertoire of tools for responding with greater flexibility and coherence, session by session, at your own pace.</p>
-                <a href="blog/que-ocurre-en-cada-sesion.html" class="sesion-expand-link">Read the full article →</a>
+        <!-- En qué puedo ayudarte -->
+        <section class="franja crema" id="ayudarte">
+            <div class="ancho">
+                <h2>How I can help you</h2>
+                <div class="medida">
+                    <p>I work with people whose distress is beginning to influence the way they live, make decisions, and relate to others. We do not address isolated "problems," but rather response patterns that have been built up over time and that now limit your life.</p>
+                    <p>These are some of the most common situations I work with:</p>
+                </div>
+                <div class="situaciones">
+                    <details class="entra">
+                        <summary><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M3 18h7l3-9 5 19 4-14 3 6h6"/></svg><h3>Anxiety and sustained activation</h3><i class="mas"></i></summary>
+                        <div class="dentro">
+                            <p>When your alarm system stays switched on — constant worry, anticipation, tension — and your behaviour starts to organise itself around avoiding, controlling, or reducing that activation.</p>
+                            <p>We work so that you can act with greater freedom even when activation is present, expanding your range of response rather than shrinking your life.</p>
+                            <a class="enlace" href="blog/index.html#ansiedad">Readings on anxiety and stress →</a>
+                        </div>
+                    </details>
+                    <details class="entra">
+                        <summary><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 29S5 22 5 13a6.5 6.5 0 0112-3.4A6.5 6.5 0 0129 13c0 9-12 16-12 16z"/><path d="M13 15h8"/></svg><h3>Self-criticism, shame, and rigid self-evaluation</h3><i class="mas"></i></summary>
+                        <div class="dentro">
+                            <p>When the way you talk to yourself, compare yourself, or evaluate yourself starts to drive what you do, limiting your behaviour and narrowing your options.</p>
+                            <p>We intervene on how those judgments function in your behaviour, so they stop governing your decisions and you can move with greater psychological flexibility.</p>
+                            <a class="enlace" href="blog/index.html#autoestima">Readings on self-esteem and comparison →</a>
+                        </div>
+                    </details>
+                    <details class="entra">
+                        <summary><svg viewBox="0 0 34 34" aria-hidden="true"><rect x="7" y="15" width="20" height="14" rx="3"/><path d="M11 15v-4a6 6 0 0112 0v4M17 21v3"/></svg><h3>Experiential avoidance, over-control, and paralysis</h3><i class="mas"></i></summary>
+                        <div class="dentro">
+                            <p>When you try not to feel, control what is happening inside, or do everything "perfectly," and that ends up generating more rigidity, more exhaustion, or more paralysis.</p>
+                            <p>We analyse what function that control serves in your context and develop alternatives that allow you to act without depending on eliminating what you feel.</p>
+                            <a class="enlace" href="blog/index.html#dolor">Readings on living with pain →</a>
+                        </div>
+                    </details>
+                    <details class="entra">
+                        <summary><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M10 25a7 7 0 01-.5-14A9 9 0 0127 13a6 6 0 01-1 12z"/><path d="M13 29v1M18 29v2M23 29v1"/></svg><h3>Sadness, disconnection, and inactivity</h3><i class="mas"></i></summary>
+                        <div class="dentro">
+                            <p>When discouragement, apathy, or loss of energy reduce your activity and pull you away from what is important to you.</p>
+                            <p>We work on the progressive recovery of movement and contact with activities that can restore energy and direction, without forcing it or waiting to "feel better" before starting.</p>
+                            <a class="enlace" href="blog/index.html#tristeza">Readings on sadness and listlessness →</a>
+                        </div>
+                    </details>
+                    <details class="entra">
+                        <summary><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M5 8h16v11H12l-5 4v-4H5z"/><path d="M25 13h4v11h-2v4l-5-4h-7v-2"/></svg><h3>Relationship difficulties</h3><i class="mas"></i></summary>
+                        <div class="dentro">
+                            <p>When repeated conflicts, misunderstandings, distance, or interaction patterns recur and deteriorate the relationship.</p>
+                            <p>We intervene on how you respond in those contexts, identifying interaction loops (attack, defence, withdrawal, over-adaptation) and expanding more attuned ways of relating.</p>
+                            <a class="enlace" href="blog/index.html#relaciones">Readings on relationships, family and trust →</a>
+                        </div>
+                    </details>
+                    <details class="entra">
+                        <summary><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M17 30V5M17 8h9l3 3-3 3h-9M17 16H8l-3 3 3 3h9"/></svg><h3>Decision-making, life direction, and paralysis</h3><i class="mas"></i></summary>
+                        <div class="dentro">
+                            <p>When you constantly doubt, postpone decisions, or feel you have lost direction.</p>
+                            <p>We work to clarify what is important to you in practice and to act in that direction, even amid uncertainty or fear.</p>
+                            <a class="enlace" href="blog/index.html#proyecto">Readings on your life project →</a>
+                            <a class="enlace" href="blog/index.html#aplazar">Readings on putting off what matters →</a>
+                        </div>
+                    </details>
+                    <details class="entra">
+                        <summary><svg viewBox="0 0 34 34" aria-hidden="true"><circle cx="12" cy="10" r="4"/><circle cx="24" cy="15" r="3"/><path d="M5 29v-5a7 7 0 0114 0v5M19 29v-3a5 5 0 0110 0v3"/></svg><h3>Parenting support</h3><i class="mas"></i></summary>
+                        <div class="dentro">
+                            <p>For mothers and fathers who want to understand what is happening in the relationship with their children and respond more effectively, even in moments of high activation.</p>
+                            <p>We work on co-regulation, boundaries in context, functional analysis of what is happening at home, and ways of responding that nurture the relationship without losing direction.</p>
+                            <a class="enlace" href="blog/index.html#crianza">Readings on parenting →</a>
+                        </div>
+                    </details>
+                    <details class="entra">
+                        <summary><svg viewBox="0 0 34 34" aria-hidden="true"><path d="M13 26V8l14-3v18"/><circle cx="9.5" cy="26" r="3.5"/><circle cx="23.5" cy="23" r="3.5"/></svg><h3>Performance anxiety and exposure (musicians, artists, professionals)</h3><i class="mas"></i></summary>
+                        <div class="dentro">
+                            <p>When activation shows up in evaluation or exposure situations — on stage, in exams, during presentations — and starts to interfere with your performance.</p>
+                            <p>The work does not focus on reducing nerves, but on relating differently to that activation so you can perform with presence, stability, and effectiveness.</p>
+                            <a class="enlace" href="blog/index.html#musica">Readings on stage fright and music →</a>
+                        </div>
+                    </details>
+                </div>
+                <p>If you do not see yourself reflected exactly in these eight areas, we can assess your situation individually.</p>
             </div>
-        </div>
+        </section>
 
+        <!-- Cómo son las sesiones -->
+        <section class="franja" id="sesiones">
+            <div class="ancho lectura">
+                <h2>What sessions look like</h2>
+                <p>Each person arrives with a different history and with ways of responding that have been shaped by their context. That is why the work is always tailored to what is happening for you: there are no recipes, no rigid protocols, no fixed instructions.</p>
+                <p>The process is organised around three principles:</p>
+                <div class="tallo">
+                    <div class="nudo"><svg viewBox="0 0 28 26" aria-hidden="true"><circle cx="14" cy="13" r="11"/><path d="M14 20C14 12 10 8 5 8c0 6 3 9 9 9zM14 14c0-5 3-8 9-8 0 5-3 8-9 8z"/></svg><h3>What you feel makes sense in your history</h3><p>Difficult emotions — fear, sadness, insecurity, uncertainty — are not errors or signs that something is wrong with you. They are responses that have developed in your history and serve a function. The first step is not to eliminate them, but to understand how they operate in your current life.</p></div>
+                    <div class="nudo"><svg viewBox="0 0 28 26" aria-hidden="true"><circle cx="14" cy="13" r="11"/><path d="M14 20C14 12 10 8 5 8c0 6 3 9 9 9zM14 14c0-5 3-8 9-8 0 5-3 8-9 8z"/></svg><h3>What you do is not random: it serves a function</h3><p>Your ways of responding — avoiding, controlling, demanding of yourself, disconnecting — do not appear at random. They have been useful at some point and that is why they persist. In session, we analyse what function they serve today, what their short- and long-term consequences are, and what room there is to respond differently.</p></div>
+                    <div class="nudo"><svg viewBox="0 0 28 26" aria-hidden="true"><circle cx="14" cy="13" r="11"/><path d="M14 20C14 12 10 8 5 8c0 6 3 9 9 9zM14 14c0-5 3-8 9-8 0 5-3 8-9 8z"/></svg><h3>Change is oriented toward how you want to live</h3><p>The goal is not to feel better so you can start living, but to be able to live differently even when distress shows up. We work to clarify what is important in your life and develop ways of acting that are more consistent with it, expanding your options rather than reducing them.</p></div>
+                </div>
+            </div>
+            <div class="ancho">
+                <div class="practica entra">
+                    <div class="tres" aria-hidden="true"><span>What happens before</span><i></i><span>What you do</span><i></i><span>What happens afterwards</span></div>
+                    <h3>In practice</h3>
+                    <p>Each session is an active workspace. We talk about what is happening to you in specific situations. We analyse what happens before, what you do, and what happens afterwards. We observe what maintains it in the present. We try out new ways of responding in session. Not from theory, but from what is happening here and now.</p>
+                </div>
+            </div>
+            <div class="ancho lectura libre">
+                <details class="plegable">
+                    <summary>See in detail what happens in each session<i class="mas"></i></summary>
+                    <div>
+                        <p>In each session, we explore together the <strong>private events</strong> you experience: intrusive thoughts, intense emotions, impulses, and physical sensations. Rather than fighting against them or trying to suppress them, we learn to make room for them and to understand the function they serve in your daily life.</p>
+                        <p>We work on <strong>self-knowledge in action</strong>: observing with curiosity and without judgment how your internal language, beliefs, and behavioural patterns relate to what is happening around you. We also explore bodily sensations — tension, fatigue, palpitations — as valuable information connected to your emotions, not as enemies to be eliminated.</p>
+                        <p>We identify your <strong>strengths, values, and genuine desires</strong> — not the ones your environment expects of you — and use them as a compass. We analyse the <strong>functional meaning of each behaviour</strong>: which patterns still work, which ones pull you away from the life you want, and what alternatives you can build step by step.</p>
+                        <p>The result is not a to-do list, but your own repertoire of tools for responding with greater flexibility and coherence, session by session, at your own pace.</p>
+                        <p><a class="enlace" href="blog/que-ocurre-en-cada-sesion.html">Read the full article →</a></p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Cómo empezar: los mismos pasos que en la portada -->
+        <section class="franja crema" id="empezar">
+            <div class="ancho">
+                <h2>How to get started</h2>
+                <ol class="pasos">
+                    <li class="entra"><h3>You message me</h3><p>A short message is enough. I'll reply to answer your questions and see with you whether what I offer fits what you're looking for.</p></li>
+                    <li class="entra"><h3>We arrange the first session</h3><p>It's by video call, in Spanish. Before it, I'll send you the informed consent form, so you can read it at your own pace and sign it. Payment is also made before the session.</p></li>
+                    <li class="entra"><h3>We meet</h3><p>It lasts 60 minutes and is an open conversation where you tell me what is happening to you, what you have tried, and what you hope for. If we see that the work is a good fit, we plan the next steps.</p></li>
+                </ol>
+                <p class="precios">First individual session: €63 · Couples or family: €95 · <a class="enlace" href="consentimiento-tarifas.html#honorarios">See fees and terms</a></p>
+                <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." class="btn-whatsapp" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Message me on WhatsApp</a>
+            </div>
+        </section>
+
+        <!-- Bienestar y malestar, y marco científico -->
+        <section class="franja" id="enfoque">
+            <div class="ancho">
+                <h2>Well-being and distress — a different way of understanding them</h2>
+                <div class="dos-caras">
+                    <div class="bien entra"><h3>Well-being</h3><p>It does not mean the absence of pain. It means the capacity to live a meaningful life in harmony with your values, despite the inevitable presence of painful thoughts, difficult emotions, and adverse circumstances. It involves fully accepting your internal experiences and committing to actions that reflect what is truly important to you.</p></div>
+                    <div class="entra"><h3>Distress</h3><p>It is not what you feel, but what happens when you struggle against what you feel. When you try to control, avoid, or suppress pain, fear, or uncertainty, that resistance consumes energy and pulls you away from the life you want to live. Suffering does not come from pain itself — it comes from the futile struggle against it.</p></div>
+                </div>
+                <p class="medida">This distinction is central to my work. I do not ask you to stop feeling distress. I support you in changing your relationship with it, so you can act in the direction you choose, even when difficult emotions are present.</p>
+            </div>
+            <div class="ancho lectura">
+                <h2>Scientific framework</h2>
+                <p>My work is grounded in Contextual Behavioral Science (CBS), an approach that studies how what you think, feel, and do is shaped by your history and the context you live in.</p>
+                <p>From this framework, models such as Acceptance and Commitment Therapy (ACT), Functional Analytic Psychotherapy (FAP), and Relational Frame Theory (RFT) have been developed, alongside other approaches such as Dialectical Behavior Therapy (DBT), Behavioral Activation (BA), Compassion-Focused Therapy (CFT), Integrative Behavioral Couple Therapy in its contextual and functional version, and Mindful Self-Compassion (MSC) programmes.</p>
+                <details class="plegable">
+                    <summary>Keep reading about the scientific framework<i class="mas"></i></summary>
+                    <div>
+                        <p>All of them can be integrated from the same foundation: analysing what is happening in your case, what maintains it, and what can be changed in the context you live in.</p>
+                        <p>Rather than focusing on labels or applying specific techniques, the work is oriented toward understanding how your response patterns function and expanding your options so you can act more flexibly.</p>
+                        <p>This approach aligns with the current developments of Process-Based Therapy (PBT), which allows the work to be tailored to each person with precision. This means I do not apply a particular therapy; instead, I work on what is happening in your case and how it is maintained.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <!-- Qué NO es esta terapia -->
+        <section class="franja crema" id="limites">
+            <div class="ancho lectura libre">
+                <details class="plegable">
+                    <summary>What this therapy is NOT (service limits)<i class="mas"></i></summary>
+                    <div>
+                        <p>I want to be clear about what I offer and what I do not:</p>
+                        <ul>
+                            <li><strong>It is not clinical or healthcare services.</strong> I do not diagnose or treat psychological disorders or pathologies. My work falls under psychological consulting and support, in accordance with Spanish Law 44/2003 on the Regulation of Health Professions.</li>
+                            <li><strong>It is not the same as seeing a psychiatrist or clinical psychologist.</strong> These professionals are responsible for diagnosing and treating mental illness, often with pharmacological interventions. My approach is different and complementary.</li>
+                            <li><strong>It is not open-ended therapy.</strong> It is oriented toward resolving difficulties and overcoming barriers within a reasonable timeframe, avoiding dependence on prolonged processes.</li>
+                            <li><strong>It is not a motivational talk or an advice session.</strong> It is a structured teaching and learning process, grounded in scientific evidence, where you practise new behaviours and I guide you through that process.</li>
+                        </ul>
+                        <p>If your situation requires clinical or healthcare attention, I will tell you honestly and refer you to the appropriate professional.</p>
+                    </div>
+                </details>
+            </div>
+        </section>
     </main>
 
-    <!-- CTA -->
-    <section class="cta-section">
-        <div class="cta-inner reveal">
-            <span class="section-label">Take the first step</span>
+    <!-- CONTACTO -->
+    <section class="llamada pag" id="contacto">
+        <div class="ancho entra">
             <h2>Not sure if this approach is right for you?</h2>
             <p>Write me and let's talk about it. A short message is enough to start exploring whether this kind of support fits what you need.</p>
-            <p class="note">Writing does not mean starting therapy. It is just a first conversation.</p>
+            <p>Writing does not mean starting therapy. It is just a first conversation.</p>
             <div class="cta-buttons">
-                <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." class="btn-whatsapp" target="_blank">
-                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-                    Message me on WhatsApp
-                </a>
-                <a href="mailto:psicologo_terapiacontextual@josejavieraznarez.com" class="btn-email">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>
-                    Email me
-                </a>
+                <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." class="btn-whatsapp" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>Message me on WhatsApp</a>
+                <a class="btn-email" href="mailto:psicologo_terapiacontextual@josejavieraznarez.com"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewbox="0 0 24 24" width="18"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 6-10 7L2 6"></path></svg>Email me</a>
             </div>
+            <p class="llamada-precio">First session by video call, in Spanish: <span class="junto">60 minutes, €63.</span> <a class="enlace junto" href="consentimiento-tarifas.html#honorarios">See fees and terms</a></p>
         </div>
     </section>
 
@@ -1457,16 +429,8 @@
         </div>
     </footer>
 
-    <!-- FLOATING INSTAGRAM -->
-    <a href="https://www.instagram.com/jjaznarez.psychologist/" class="instagram-float" target="_blank" aria-label="Follow on Instagram">
-        <svg viewBox="0 0 24 24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="white" stroke="none"/></svg>
-    </a>
-    <!-- FLOATING TIKTOK -->
-    <a href="https://www.tiktok.com/@jjaznarez.psicologo" class="tiktok-float" target="_blank" rel="noopener" aria-label="Follow on TikTok">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
-    </a>
     <!-- FLOATING WHATSAPP -->
-    <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." class="whatsapp-float" target="_blank" aria-label="Contact via WhatsApp">
+    <a href="https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Contact via WhatsApp">
         <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
 
@@ -1475,32 +439,6 @@
         window.addEventListener('scroll', () => {
             navbar.classList.toggle('scrolled', window.scrollY > 50);
         });
-
-        const observer = new IntersectionObserver((entries, obs) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    obs.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
-
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-        const areaObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                entry.target.classList.toggle('in-view', entry.isIntersecting);
-            });
-        }, { rootMargin: '-25% 0px -25% 0px' });
-
-        document.querySelectorAll('.area-item').forEach(el => areaObserver.observe(el));
-
-        function toggleSesion(btn) {
-            const body = document.getElementById('sesion-detail');
-            const expanded = btn.getAttribute('aria-expanded') === 'true';
-            btn.setAttribute('aria-expanded', String(!expanded));
-            body.style.display = expanded ? 'none' : 'block';
-        }
     </script>
 <script>
 document.addEventListener("DOMContentLoaded", function() {
