@@ -1941,7 +1941,7 @@ body::after {
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
 <body>
@@ -2082,10 +2082,10 @@ body::after {
         <a href="index.html">← Back to blog</a>
     </div>
         <div class="article-header-inner">
-            <span class="article-category">Parenting and family</span>
+            <a class="article-category" href="index.html#crianza">Parenting</a>
             <h1 id="contenido">The key to healthy parenting: the compassionate balance between giving and receiving</h1>
             <p class="article-meta">By <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">9 min read</span>
+                <span class="reading-time">20 min read</span>
             </p>
         </div>
     </header>
@@ -2399,11 +2399,11 @@ body::after {
             <h2>Keep reading</h2>
             <div class="related-grid">
                 <a href="sin-traumas-1.html" class="related-card">
-                    <div class="related-card-category">Parenting and family</div>
+                    <div class="related-card-category">Parenting</div>
                     <h3>A parenting without generational traumas, or a parenting without rigid transmission of patterns? (4-part series)</h3>
                 </a>
                 <a href="../../blog/acompanar-validar-confiar-crianza-identidad-fortaleza-emocional.html" class="related-card"><!-- TODO: update link when EN version exists -->
-                    <div class="related-card-category">Parenting and family</div>
+                    <div class="related-card-category">Parenting</div>
                     <h3>Accompany, validate, trust: the parenting that builds identity and emotional strength</h3>
                 </a>
                 <a href="la-autoestima-dependiente-una-conducta-aprendida.html" class="related-card">
@@ -2522,27 +2522,6 @@ document.addEventListener("DOMContentLoaded", function() {
             return t || 1;
         }
 
-        function updateMeta() {
-            var meta = document.querySelector('.reading-time');
-            if (!meta) return;
-            var total = totalWeight();
-            var seconds = total * SECONDS_PER_UNIT;
-            var minutes = Math.max(1, Math.round(seconds / 60));
-            var hasPractice = false;
-            for (var i = 0; i < blocks.length; i++) {
-                if (blocks[i].el.classList && blocks[i].el.classList.contains('practice-block')) {
-                    hasPractice = true; break;
-                }
-            }
-            var isEnglish = document.documentElement.lang === 'en';
-            if (isEnglish) {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min slow read' : ' min read');
-            } else {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min de lectura pausada' : ' min de lectura');
-            }
-        }
-        updateMeta();
-
         var ticking = false;
         function update() {
             ticking = false;
@@ -2583,7 +2562,6 @@ document.addEventListener("DOMContentLoaded", function() {
         article.addEventListener('toggle', function(e) {
             if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
                 rebuild();
-                updateMeta();
                 update();
             }
         }, true);

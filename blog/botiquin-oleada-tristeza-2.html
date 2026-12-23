@@ -1429,7 +1429,7 @@ body::after {
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
 <body>
@@ -1570,7 +1570,7 @@ body::after {
         <a href="index.html">← Volver al blog</a>
     </div>
         <div class="article-header-inner">
-            <span class="article-category">Vida cotidiana</span>
+            <a class="article-category" href="index.html#tristeza">Tristeza y desgana</a>
             <span class="series-badge">Serie: Botiquín para una oleada de tristeza: qué hacer cuando la tristeza te desborda · Artículo 2 de 4</span>
             <div class="series-index">
                 <button class="series-index-toggle" onclick="this.parentElement.classList.toggle('open')">Ver todos los artículos de la serie <span class="series-index-arrow">▼</span></button>
@@ -1584,7 +1584,7 @@ body::after {
             <h1 id="contenido">«Esta vez no baja»: ¿qué hago mientras dura la oleada, y cómo vuelvo después?</h1>
             <p class="article-subtitle">Cuando la oleada no baja, vuelve a la misma hora o necesitas ayuda ya</p>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">22 min de lectura</span>
+                <span class="reading-time">19 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1976,27 +1976,6 @@ document.addEventListener("DOMContentLoaded", function() {
             return t || 1;
         }
 
-        function updateMeta() {
-            var meta = document.querySelector('.reading-time');
-            if (!meta) return;
-            var total = totalWeight();
-            var seconds = total * SECONDS_PER_UNIT;
-            var minutes = Math.max(1, Math.round(seconds / 60));
-            var hasPractice = false;
-            for (var i = 0; i < blocks.length; i++) {
-                if (blocks[i].el.classList && blocks[i].el.classList.contains('practice-block')) {
-                    hasPractice = true; break;
-                }
-            }
-            var isEnglish = /read/i.test(meta.textContent);
-            if (isEnglish) {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min slow read' : ' min read');
-            } else {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min de lectura pausada' : ' min de lectura');
-            }
-        }
-        updateMeta();
-
         var ticking = false;
         function update() {
             ticking = false;
@@ -2037,7 +2016,6 @@ document.addEventListener("DOMContentLoaded", function() {
         article.addEventListener('toggle', function(e) {
             if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
                 rebuild();
-                updateMeta();
                 update();
             }
         }, true);

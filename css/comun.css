@@ -305,3 +305,9 @@ body.dark-mode .perfil-foto img{box-shadow:0 16px 40px rgba(0,0,0,.4)}
  .nav-links a{font-size:.84rem}
  .nav-brand{font-size:1.1rem}
 }
+
+/* ===== Tema de cada artículo: enlaza a su tema en la página del blog. Lo escribe herramientas/indice-blog.js ===== */
+a.article-category{position:relative;display:inline-flex;align-items:center;padding:.4rem 1rem;font-size:.8rem;letter-spacing:.05em;text-transform:none;text-decoration:none;transition:background .2s}
+a.article-category::after{content:'';position:absolute;inset:-7px 0}   /* zona táctil de 44 px */
+a.article-category:hover{background:rgba(107,127,94,.2);text-decoration:underline;text-underline-offset:3px}
+body.dark-mode a.article-category:hover{background:rgba(138,158,124,.28)}

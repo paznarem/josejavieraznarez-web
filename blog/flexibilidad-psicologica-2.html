@@ -1214,7 +1214,7 @@ body::after {
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
 <body>
@@ -1353,7 +1353,7 @@ body::after {
         <a href="index.html">← Volver al blog</a>
     </div>
         <div class="article-header-inner">
-            <span class="article-category">Vida cotidiana</span>
+            <a class="article-category" href="index.html#proyecto">Proyecto de vida</a>
             <div>
                 <span class="series-badge">Serie: Flexibilidad psicológica · Artículo 2 de 3</span>
             </div>
@@ -1370,7 +1370,7 @@ body::after {
             <h1 id="contenido">Cuando la vida se reduce y parece que no puedes salir</h1>
             <p class="article-meta">
                 Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">10 min de lectura</span>
+                <span class="reading-time">9 min de lectura</span>
             </p>
         </div>
     </header>
@@ -1551,11 +1551,11 @@ body::after {
             <h2>Sigue leyendo</h2>
             <div class="related-grid">
                 <a href="flexibilidad-psicologica-1.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
+                    <div class="related-card-category">Proyecto de vida</div>
                     <h3>Cuando dejar de intentar sentirte mejor te permite empezar a vivir mejor</h3>
                 </a>
                 <a href="flexibilidad-psicologica-3.html" class="related-card">
-                    <div class="related-card-category">Vida cotidiana</div>
+                    <div class="related-card-category">Proyecto de vida</div>
                     <h3>Cuando sabes que no es peligroso… pero aun así no puedes hacerlo</h3>
                 </a>
                 <a href="la-tristeza-y-la-inactividad.html" class="related-card">
@@ -1696,27 +1696,6 @@ body::after {
             return t || 1;
         }
 
-        function updateMeta() {
-            var meta = document.querySelector('.reading-time');
-            if (!meta) return;
-            var total = totalWeight();
-            var seconds = total * SECONDS_PER_UNIT;
-            var minutes = Math.max(1, Math.round(seconds / 60));
-            var hasPractice = false;
-            for (var i = 0; i < blocks.length; i++) {
-                if (blocks[i].el.classList && blocks[i].el.classList.contains('practice-block')) {
-                    hasPractice = true; break;
-                }
-            }
-            var isEnglish = /read/i.test(meta.textContent);
-            if (isEnglish) {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min slow read' : ' min read');
-            } else {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min de lectura pausada' : ' min de lectura');
-            }
-        }
-        updateMeta();
-
         var ticking = false;
         function update() {
             ticking = false;
@@ -1757,7 +1736,6 @@ body::after {
         article.addEventListener('toggle', function(e) {
             if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
                 rebuild();
-                updateMeta();
                 update();
             }
         }, true);

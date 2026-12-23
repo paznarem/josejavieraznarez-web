@@ -1941,7 +1941,7 @@ body::after {
         button.hamburger { background: none; border: 0; padding: 0; }
         @media (max-width: 768px) { .instagram-float, .tiktok-float { display: none; } }
     </style>
-    <link rel="stylesheet" href="/css/comun.css?v=68e9fb04fd">
+    <link rel="stylesheet" href="/css/comun.css?v=91009a4d9f">
     <script src="/js/comun.js?v=cf3556cae8" defer></script>
 </head>
 <body>
@@ -2082,10 +2082,10 @@ body::after {
         <a href="index.html">← Volver al blog</a>
     </div>
         <div class="article-header-inner">
-            <span class="article-category">Crianza y familia</span>
+            <a class="article-category" href="index.html#crianza">Crianza</a>
             <h1 id="contenido">La clave de una crianza saludable: el equilibrio compasivo entre dar y recibir</h1>
             <p class="article-meta">Por <a href="../sobre-mi.html">José Javier Aznárez Barrio</a>
-                <span class="reading-time">9 min de lectura</span>
+                <span class="reading-time">20 min de lectura</span>
             </p>
         </div>
     </header>
@@ -2326,7 +2326,7 @@ body::after {
     <div class="article-nav">
         <div class="article-nav-inner">
             <a href="la-metafora-del-rosal.html" class="article-nav-prev">
-                <span class="article-nav-label">← Vida cotidiana</span>
+                <span class="article-nav-label">← Proyecto de vida</span>
                 <span class="article-nav-title">La metáfora del rosal: tu vida en constante crecimiento</span>
             </a>
             <a href="acompanar-validar-confiar-crianza-identidad-fortaleza-emocional.html" class="article-nav-next">
@@ -2399,11 +2399,11 @@ body::after {
             <h2>Sigue leyendo</h2>
             <div class="related-grid">
                 <a href="sin-traumas-1.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
+                    <div class="related-card-category">Crianza</div>
                     <h3>¿Una crianza sin traumas generacionales o una crianza sin transmisión rígida de patrones? (serie de 4)</h3>
                 </a>
                 <a href="acompanar-validar-confiar-crianza-identidad-fortaleza-emocional.html" class="related-card">
-                    <div class="related-card-category">Crianza y familia</div>
+                    <div class="related-card-category">Crianza</div>
                     <h3>Acompañar, validar, confiar: la crianza que construye identidad y fortaleza emocional</h3>
                 </a>
                 <a href="la-autoestima-dependiente-una-conducta-aprendida.html" class="related-card">
@@ -2522,27 +2522,6 @@ document.addEventListener("DOMContentLoaded", function() {
             return t || 1;
         }
 
-        function updateMeta() {
-            var meta = document.querySelector('.reading-time');
-            if (!meta) return;
-            var total = totalWeight();
-            var seconds = total * SECONDS_PER_UNIT;
-            var minutes = Math.max(1, Math.round(seconds / 60));
-            var hasPractice = false;
-            for (var i = 0; i < blocks.length; i++) {
-                if (blocks[i].el.classList && blocks[i].el.classList.contains('practice-block')) {
-                    hasPractice = true; break;
-                }
-            }
-            var isEnglish = /read/i.test(meta.textContent);
-            if (isEnglish) {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min slow read' : ' min read');
-            } else {
-                meta.textContent = '~' + minutes + (hasPractice ? ' min de lectura pausada' : ' min de lectura');
-            }
-        }
-        updateMeta();
-
         var ticking = false;
         function update() {
             ticking = false;
@@ -2583,7 +2562,6 @@ document.addEventListener("DOMContentLoaded", function() {
         article.addEventListener('toggle', function(e) {
             if (e.target && (e.target.tagName === 'DETAILS' || e.target.classList.contains('collapsible-note'))) {
                 rebuild();
-                updateMeta();
                 update();
             }
         }, true);
