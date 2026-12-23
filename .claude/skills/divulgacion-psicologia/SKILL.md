@@ -162,7 +162,7 @@ Si al aplicar hace falta **retocar algo que no estaba en el documento** (una fra
 Si el texto es largo o un borrador con varios temas y se piden **varios archivos**, la división se propone en la ronda (paso 2) y no se hace hasta que él la apruebe.
 1. **Propuesta de división** antes de reescribir: cuántos archivos, qué cubre cada uno, dónde van los cortes, título tentativo y cómo encaja la serie (qué va primero, qué hilo las une, qué no repetir). Esperar visto bueno.
 2. **Tras validar**, cada pieza como artículo independiente, con el método completo (D) y el control (G). Lo repetido se dice una vez y en las demás se remite.
-3. **Entrega a la maqueta**: un `.md` por parte en `borradores/<serie>/es/`, con el nombre de su dirección en la web, y un `meta.json` con títulos, subtítulos y metadescripciones.
+3. **Entrega a la maqueta**: un `.md` por parte en `borradores/<serie>/es/`, con el nombre de su dirección en la web, y un `meta.json` con títulos, `titulo_google` (lo que sale en Google, máximo 60 caracteres; lo aprueba Pablo; formato en `herramientas/README-series.md`), subtítulos y metadescripciones.
 
 **Referencia de la web para proponer cortes** (dato, no regla): las partes de las series publicadas tienen casi siempre entre 1.300 y 2.900 palabras, y la última puede llegar a 4.000; los artículos sueltos, entre 1.500 y 5.000. Si cada parte responde a una sola pregunta, se respetan los cortes del autor. Cortar es reorganizar, nunca resumir: si para que quepa hay que quitar contenido, eso se propone y lo decide José Javier.
 

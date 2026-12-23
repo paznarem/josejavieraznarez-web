@@ -137,6 +137,9 @@ def paginas(s):
     base = leer(f'{s.dir}/{s.conf["pagina_base"]}.html')
     lineas_base = sin_lo_suyo(base, s.conf['pagina_base'])
     indice, sitemap = leer(f'{s.dir}/index.html'), leer('sitemap.xml')
+    google = titulos_google.leer_archivo()
+    if s.es:
+        r['metadatos'] += titulos_google.repetidos()
     for f in s.todas:
         ruta, m = f'{s.dir}/{f}.html', s.pagina(f)
         if not os.path.exists(ruta):
@@ -153,12 +156,20 @@ def paginas(s):
         ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)[1])
         serie = s.serie_de(f)[0]['nombre']
         visible = lambda p: html.unescape(re.search(p, t, re.S)[1])
+        if s.es:
+            en_title, en_meta = google['titulos'].get(ruta), google['descripciones'].get(ruta, m['descripcion'])
+            if not en_title:
+                r['metadatos'].append(f'{quien}: sin título para Google en herramientas/titulos-google.txt')
+            elif len(en_title) > titulos_google.MAXIMO:
+                r['metadatos'].append(f'{quien}: el título para Google tiene {len(en_title)} caracteres')
+        else:
+            en_title, en_meta = f'{m["titulo"]} — José Javier Aznárez | {PUESTO["en"]}', m['descripcion']
         esperado = {
-            'title': (visible(r'<title>(.*?)</title>').split(' — José Javier')[0], m['titulo']),
+            'title': (visible(r'<title>(.*?)</title>'), en_title),
             'h1': (visible(r'<h1[^>]*>(.*?)</h1>'), m['titulo']),
             'headline': (ld['headline'], m['titulo']), 'description del ld+json': (ld['description'], m['descripcion']),
             'serie del ld+json': (ld['isPartOf']['name'], serie),
-            'description': (visible(r'name="description" content="([^"]*)"'), m['descripcion']),
+            'description': (visible(r'name="description" content="([^"]*)"'), en_meta),
             'og:description': (visible(r'property="og:description" content="([^"]*)"'), m['descripcion']),
             'og:title': (visible(r'property="og:title" content="([^"]*)"').split(' — José Javier')[0], m['titulo']),
             'canónica': (visible(r'rel="canonical" href="([^"]*)"'), url),

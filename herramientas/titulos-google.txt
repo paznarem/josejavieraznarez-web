@@ -1,0 +1,278 @@
+# Títulos y descripciones para Google de las páginas en español (aprobados por Pablo, 23-12-2026).
+# Es lo que va en <title> y en la meta descripción. Cada línea: archivo | texto.
+# Se aplica con: python3 herramientas/titulos_google.py
+
+## Títulos
+
+sobre-mi.html | José Javier Aznárez Barrio, psicólogo colegiado · Sobre mí
+como-trabajo.html | Terapias contextuales online (ACT, CFT, FAP): cómo trabajo
+consentimiento-tarifas.html | Tarifas y consentimiento informado · Psicólogo online
+blog/index.html | Blog de psicología contextual: ansiedad, autoestima, duelo
+blog/flexibilidad-psicologica-1.html | Flexibilidad psicológica: dejar de luchar con el malestar
+blog/flexibilidad-psicologica-2.html | Evitación: por qué cada vez haces menos y cómo cambiarlo
+blog/flexibilidad-psicologica-3.html | Ansiedad y evitación: sé que no hay peligro y no puedo
+blog/autocompasion-autoestima-genuina.html | Autocompasión: qué es y sus dos caras, tierna y firme
+blog/autocompasion-2.html | Por qué evitar lo que duele te agota y no lo resuelve
+blog/autocompasion-3.html | Cómo practicar la autocompasión: un primer gesto
+blog/humanidad-compartida.html | «Solo me pasa a mí»: vergüenza y humanidad compartida
+blog/humanidad-compartida-2.html | Vergüenza a hablar: qué hacer cuando prefieres callarte
+blog/humanidad-compartida-3.html | Dar un paso con vergüenza, sin esperar a encontrarte bien
+blog/aceptamos-y-no-nos-resignamos.html | Aceptar no es resignarse ni aguantar: en qué se diferencia
+blog/aceptamos-y-no-nos-resignamos-2.html | «No soy capaz»: qué hacer con un pensamiento que no se va
+blog/aceptamos-y-no-nos-resignamos-3.html | Aceptación: cómo notar un cambio aunque sigas sintiéndolo
+blog/sesgo-de-negatividad-narrativa-personal.html | Sesgo de negatividad: por qué recuerdas más lo malo
+blog/sesgo-de-negatividad-narrativa-personal-2.html | Pensar siempre en lo peor: por qué cuesta dejar de hacerlo
+blog/sesgo-de-negatividad-narrativa-personal-3.html | «Va a salir mal»: cómo no obedecer a lo que te dices
+blog/sesgo-de-negatividad-narrativa-personal-4.html | Lo que aplazas por miedo en tus relaciones y tu trabajo
+blog/la-autoestima-dependiente-una-conducta-aprendida.html | Autoestima dependiente: qué es y de dónde viene
+blog/la-autoestima-dependiente-una-conducta-aprendida-2.html | Por qué me afectan tanto las críticas y me exijo más
+blog/la-autoestima-dependiente-una-conducta-aprendida-3.html | Miedo a ser una carga: amistades en las que solo das
+blog/la-autoestima-dependiente-una-conducta-aprendida-4.html | Me alegro por ti y me duele: compararte con quien quieres
+blog/la-autoestima-dependiente-una-conducta-aprendida-5.html | Cómo dejar de justificarte: pasos para empezar hoy
+blog/de-una-autoestima-dependiente-a-una-autoestima-genuina.html | Autoestima genuina: cómo empezar algo aunque tengas dudas
+blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-2.html | Miedo a decir una tontería: cómo hablar aunque dudes
+blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-3.html | Vergüenza y miedo que no se van: qué puedes hacer
+blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-4.html | «Yo siempre he sido así»: cómo salir de esa etiqueta
+blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-5.html | «¿Valgo para esto?»: trabajo, valores y reconocimiento
+blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-6.html | Inseguridad: qué paso dar aunque todavía dudes de ti
+blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html | Cómo tratarte cuando te equivocas o no te entienden
+blog/la-tirania-de-la-comparacion-social.html | Compararse con los demás: cuándo orienta y cuándo daña
+blog/la-tirania-de-la-comparacion-social-2.html | Me cuesta alegrarme del éxito de otros: qué puedo hacer
+blog/la-tirania-de-la-comparacion-social-3.html | Sentirse menos que los demás: cómo no castigarte
+blog/la-tirania-de-la-comparacion-social-4.html | Evitar grupos y redes para no compararte: qué te pierdes
+blog/la-tirania-de-la-comparacion-social-5.html | Miedo a molestar: cómo pedir ayuda y ocupar tu lugar
+blog/la-tirania-de-la-comparacion-social-6.html | El qué dirán: cómo elegir sin vivir pendiente de otros
+blog/la-tirania-de-la-comparacion-social-7.html | Cómo hablar de lo tuyo aunque alguien pueda juzgarte
+blog/mi-humildad-barrera-autoestima.html | Por qué me quito mérito: cuándo la humildad te borra
+blog/mi-humildad-barrera-autoestima-2.html | Cómo aceptar una felicitación sin sentir que presumes
+blog/mi-humildad-barrera-autoestima-3.html | Por qué una corrección me sienta como un ataque: el orgullo
+blog/mi-humildad-barrera-autoestima-4.html | Por qué cuesta admitir un error y cómo reconocerlo
+blog/mi-humildad-barrera-autoestima-5.html | Conductas narcisistas: cómo reconocerlas y poner límites
+blog/mi-humildad-barrera-autoestima-6.html | Qué responder si te culpan, te presionan o lo niegan todo
+blog/mi-humildad-barrera-autoestima-7.html | Cuándo tomar distancia de alguien a quien aprecias
+blog/nuestra-procrastinacion-nuestra-companera.html | Procrastinación: por qué aplazas lo que más te importa
+blog/nuestra-procrastinacion-nuestra-companera-2.html | Por qué procrastinar alivia hoy y qué te cuesta después
+blog/nuestra-procrastinacion-nuestra-companera-3.html | Formas de procrastinar que no parecen procrastinación
+blog/nuestra-procrastinacion-nuestra-companera-4.html | Procrastinar no es pereza: qué hay detrás y qué hacer
+blog/nuestra-procrastinacion-nuestra-companera-5.html | Cómo volver a una tarea cuando temes hacerla mal
+blog/nuestra-procrastinacion-nuestra-companera-6.html | Cómo empezar sin ganas: cinco minutos para no aplazar
+blog/nuestra-procrastinacion-nuestra-companera-7.html | Mensajes y conversaciones que aplazas: cómo retomarlos
+blog/nuestra-procrastinacion-nuestra-companera-8.html | El maratón de tu vida: seguir con dudas y cansancio
+blog/la-tristeza-y-la-inactividad.html | Tristeza: cuándo es normal y cuándo estrecha tu vida
+blog/la-tristeza-y-la-inactividad-2.html | Estoy mal y no sé qué me pasa: pena, desgana o cansancio
+blog/la-tristeza-y-la-inactividad-3.html | Vacío por dentro aunque cumplas con todo: qué hacer
+blog/la-tristeza-y-la-inactividad-4.html | Todo me cuesta más que antes: por qué sigue la tristeza
+blog/la-tristeza-y-la-inactividad-5.html | Cancelar planes por tristeza: cómo no perder ocasiones
+blog/la-tristeza-y-la-inactividad-6.html | Qué hacer con lo que te dices cuando estás triste
+blog/la-tristeza-y-la-inactividad-7.html | No quiero que me vean triste: cómo dejarte acompañar
+blog/la-tristeza-y-la-inactividad-8.html | Sin ganas de nada: cómo empezar si las ganas no llegan
+blog/la-tristeza-y-la-inactividad-9.html | No disfruto de nada: cómo volver a hacer planes a tu medida
+blog/la-tristeza-y-la-inactividad-10.html | Tristeza, sueño y medicación: qué hacer cuando pesan
+blog/la-tristeza-y-la-inactividad-11.html | Me aparto de los míos por la tristeza: cómo volver
+blog/la-tristeza-y-la-inactividad-12.html | Tristeza tras tener un bebé, en la edad mayor o a solas
+blog/la-tristeza-y-la-inactividad-13.html | Miedo a que vuelva la tristeza: cómo notarlo a tiempo
+blog/la-tristeza-y-la-inactividad-14.html | Cómo pedir ayuda cuando la tristeza te supera
+blog/botiquin-oleada-tristeza.html | No puedo parar de llorar: qué hacer en los primeros minutos
+blog/botiquin-oleada-tristeza-2.html | Llevo una hora llorando: qué hacer y cuándo pedir ayuda
+blog/botiquin-oleada-tristeza-3.html | No lloro, pero no consigo empezar nada: qué hacer ahora
+blog/botiquin-oleada-tristeza-4.html | Tarjeta para una oleada de tristeza: qué hacer ahora mismo
+blog/cuando-el-estres-se-convierte-en-barrera.html | Estrés o ansiedad: cómo distinguirlos y qué hacer
+blog/cuando-el-estres-se-convierte-en-barrera-2.html | No llego a todo: qué hacer cuando la carga te supera
+blog/cuando-el-estres-se-convierte-en-barrera-3.html | Agotamiento por exigirte siempre el máximo: qué ajustar
+blog/cuando-el-estres-se-convierte-en-barrera-4.html | Nervios antes de algo importante: cómo ir aunque sigan
+blog/cuando-el-estres-se-convierte-en-barrera-5.html | Miedo a una entrevista o a un examen: cómo prepararte
+blog/cuando-el-estres-se-convierte-en-barrera-6.html | Tengo ansiedad y digo que no a todo: qué puedes probar
+blog/cuando-el-estres-se-convierte-en-barrera-7.html | Cómo dejar de repasar una reunión o charla que ya pasó
+blog/cuando-el-estres-se-convierte-en-barrera-8.html | Ponerse rojo y que se noten los nervios: qué hacer
+blog/cuando-el-estres-se-convierte-en-barrera-9.html | Móvil o alcohol para desconectar: ¿te ayudan a descansar?
+blog/cuando-el-estres-se-convierte-en-barrera-10.html | Estudio y sigo con inseguridad: ¿me preparo o me calmo?
+blog/cuando-el-estres-se-convierte-en-barrera-11.html | Ya no disfruto de mis aficiones: qué puedo hacer
+blog/cuando-el-estres-se-convierte-en-barrera-12.html | ¿Dejar el trabajo o la oposición? Cómo decidir sin prisa
+blog/cuando-el-estres-se-convierte-en-barrera-13.html | Vivir una prueba en secreto: cuándo callar o contarlo
+blog/cuando-el-estres-se-convierte-en-barrera-14.html | Cómo ayudar a alguien que sufre sin decidir en su lugar
+blog/cuando-el-estres-se-convierte-en-barrera-15.html | A mi hijo le duele la cabeza antes del colegio: qué hacer
+blog/cuando-el-estres-se-convierte-en-barrera-16.html | Mi hijo no empieza los deberes: cuánta ayuda darle
+blog/cuando-el-estres-se-convierte-en-barrera-17.html | Culpa en la crianza: cómo decidir aunque no se vaya
+blog/cuando-el-estres-se-convierte-en-barrera-18.html | Grito a mis hijos por estrés: qué aprenden y cómo reparar
+blog/cuando-el-estres-se-convierte-en-barrera-19.html | Agotamiento del cuidador: cómo cuidar durante años
+blog/cuando-el-estres-se-convierte-en-barrera-20.html | Sigo con ansiedad: cómo saber si estoy avanzando
+blog/cuando-el-estres-se-convierte-en-barrera-21.html | Pastillas para los nervios o para dormir: para qué las tomas
+blog/botiquin-crisis-de-ansiedad.html | Ataque de ansiedad: qué hacer mientras ocurre
+blog/botiquin-crisis-de-ansiedad-2.html | Miedo a que se repita una crisis de ansiedad: qué hacer
+blog/botiquin-crisis-de-ansiedad-3.html | Siento que me da un infarto: cuándo llamar al 112
+blog/botiquin-crisis-de-ansiedad-4.html | Náuseas, sudor e irrealidad en una crisis de ansiedad
+blog/botiquin-crisis-de-ansiedad-5.html | Intento calmarme y me pongo peor: ¿me quedo o salgo?
+blog/botiquin-crisis-de-ansiedad-6.html | Crisis de ansiedad y gritos: cómo parar y reparar después
+blog/botiquin-crisis-de-ansiedad-7.html | Cómo ayudar a alguien con un ataque de ansiedad
+blog/botiquin-crisis-de-ansiedad-8.html | Después de una crisis de ansiedad: cómo volver a tu vida
+blog/botiquin-crisis-de-ansiedad-9.html | Tarjetas para una crisis de ansiedad: qué hacer ahora mismo
+blog/tengo-miedo-y-no-se-que-hacer-con-el.html | Tengo miedo y no sé si es para tanto: cómo distinguirlo
+blog/tengo-miedo-y-no-se-que-hacer-con-el-2.html | Miedo después de un susto: por qué aparece y cómo volver
+blog/tengo-miedo-y-no-se-que-hacer-con-el-3.html | Miedo a algo que nunca te ha pasado: de dónde viene
+blog/tengo-miedo-y-no-se-que-hacer-con-el-4.html | Preocuparse por lo que aún no ha pasado: qué hacer
+blog/tengo-miedo-y-no-se-que-hacer-con-el-5.html | Cancelo planes por miedo: por qué alivia y cómo cambiarlo
+blog/tengo-miedo-y-no-se-que-hacer-con-el-6.html | Por qué compruebo las cosas tantas veces y qué hacer
+blog/tengo-miedo-y-no-se-que-hacer-con-el-7.html | Respuestas de seguridad: por qué voy y sigo con miedo
+blog/tengo-miedo-y-no-se-que-hacer-con-el-8.html | ¿El miedo me protege o me encierra? Tres preguntas
+blog/tengo-miedo-y-no-se-que-hacer-con-el-9.html | Mi hijo tiene miedo: cómo acompañarle sin resolverlo todo
+blog/tengo-miedo-y-no-se-que-hacer-con-el-10.html | Presión del grupo: por qué cuesta tanto decir que no
+blog/tengo-miedo-y-no-se-que-hacer-con-el-11.html | Miedo a pedir en el trabajo: cómo hacerlo y protegerte
+blog/tengo-miedo-y-no-se-que-hacer-con-el-12.html | Miedo a equivocarme al decidir: cómo tomar una decisión
+blog/tengo-miedo-y-no-se-que-hacer-con-el-13.html | Miedo después de una pérdida o una caída: cómo seguir
+blog/tengo-miedo-y-no-se-que-hacer-con-el-14.html | Lo que hice por miedo: cómo reconocerlo y repararlo
+blog/tengo-miedo-y-no-se-que-hacer-con-el-15.html | El miedo ha vuelto después de avanzar: qué hacer
+blog/botiquin-cuando-aparece-el-miedo.html | Miedo en el último momento: qué hacer antes de cancelar
+blog/botiquin-cuando-aparece-el-miedo-2.html | Cómo prepararte para no echarte atrás por miedo
+blog/botiquin-cuando-aparece-el-miedo-3.html | Me eché atrás por miedo: qué hacer esa misma noche
+blog/botiquin-cuando-aparece-el-miedo-4.html | No pude moverme ni hablar por miedo: por qué ocurre
+blog/botiquin-cuando-aparece-el-miedo-5.html | Miedo por un peligro real: qué hacer para protegerte
+blog/botiquin-cuando-aparece-el-miedo-6.html | Los días después de pasar mucho miedo: cómo cuidarte
+blog/botiquin-cuando-aparece-el-miedo-7.html | Tarjeta para el miedo: qué hacer ahora mismo
+blog/no-puedo-dejar-de-darle-vueltas.html | Rumiación: cómo saber si pensar ayuda o solo das vueltas
+blog/no-puedo-dejar-de-darle-vueltas-2.html | Buscar por qué me hizo esto: cuando entender no alivia
+blog/no-puedo-dejar-de-darle-vueltas-3.html | No puedo olvidar lo que me hicieron: cómo protegerme
+blog/no-puedo-dejar-de-darle-vueltas-4.html | Me machaco tras un error: cómo hacerme cargo sin atacarme
+blog/no-puedo-dejar-de-darle-vueltas-5.html | Un comentario y repaso toda mi vida: cómo volver a hoy
+blog/no-puedo-dejar-de-darle-vueltas-6.html | Ensayo conversaciones en mi cabeza: cómo pasar a hablar
+blog/no-puedo-dejar-de-darle-vueltas-7.html | Estoy con mis hijos y pienso en otra cosa: cómo volver
+blog/no-puedo-dejar-de-darle-vueltas-8.html | Cuento mi problema a todos y sigo igual: qué puedo pedir
+blog/no-puedo-dejar-de-darle-vueltas-9.html | Me despierto de madrugada dándole vueltas a todo: qué hacer
+blog/no-puedo-dejar-de-darle-vueltas-10.html | Darle vueltas a todo: qué hacer cuando te das cuenta
+blog/no-puedo-dejar-de-darle-vueltas-11.html | Vuelvo a darle vueltas después de estar mejor: qué hacer
+blog/no-puedo-dejar-de-darle-vueltas-12.html | Hacer lo que te importa mientras sigues dándole vueltas
+blog/cuando-me-enfado.html | Ira: cómo defender lo que te importa sin gritar
+blog/cuando-me-enfado-2.html | Por qué estoy tan irritable y salto por todo
+blog/cuando-me-enfado-3.html | Solo me hacen caso cuando grito: cómo pedirlo de otro modo
+blog/cuando-me-enfado-4.html | ¿Falta de respeto o un no que duele? Cómo distinguirlo
+blog/cuando-me-enfado-5.html | Cómo decir que no a tiempo en vez de callar y enfadarte
+blog/cuando-me-enfado-6.html | Pago mi enfado con quien no tiene la culpa: qué hacer
+blog/cuando-me-enfado-7.html | Pierdo la paciencia con quien cuido: límites sin gritar
+blog/cuando-me-enfado-8.html | Vivo pendiente de su enfado: cómo buscar apoyo
+blog/cuando-me-enfado-9.html | La discusión terminó y la rabia sigue: qué hacer con ella
+blog/cuando-me-enfado-10.html | Rabia por lo que ya no puedo cambiar: cómo seguir
+blog/cuando-me-enfado-11.html | Cómo decir lo que te molesta sin atacar
+blog/cuando-me-enfado-12.html | Grité e hice daño: cómo reparar y cuándo pedir ayuda
+blog/botiquin-de-la-ira.html | Voy a estallar: qué hacer ahora para no hacer daño
+blog/botiquin-de-la-ira-2.html | Me da miedo cuando se enfada: cómo protegerme ahora
+blog/botiquin-de-la-ira-3.html | Tarjetas: si vas a estallar o si te da miedo su enfado
+blog/hay-dolores-que-no-podemos-evitar.html | Cómo vivir con una pérdida que no se puede cambiar
+blog/hay-dolores-que-no-podemos-evitar-2.html | Un hijo o un hermano que se aleja: cómo vivir esa pérdida
+blog/hay-dolores-que-no-podemos-evitar-3.html | Aceptar una pérdida no es aprobarla ni resignarse
+blog/hay-dolores-que-no-podemos-evitar-4.html | Lo he intentado todo: cuándo seguir y cuándo parar
+blog/hay-dolores-que-no-podemos-evitar-5.html | Un día muy difícil: cómo atravesarlo y pedir compañía
+blog/hay-dolores-que-no-podemos-evitar-6.html | He dejado de ir a sitios: ¿me aíslo o me cuido?
+blog/hay-dolores-que-no-podemos-evitar-7.html | Necesito saber por qué pasó: cuándo seguir buscando
+blog/hay-dolores-que-no-podemos-evitar-8.html | Cómo vivir el duelo y por qué vuelve a doler años después
+blog/hay-dolores-que-no-podemos-evitar-9.html | Duelo por un futuro que ya no llegará: cómo vivirlo
+blog/hay-dolores-que-no-podemos-evitar-10.html | Siempre estuve y se ha ido: relaciones sin reciprocidad
+blog/hay-dolores-que-no-podemos-evitar-11.html | Pérdida ambigua: cómo vivir sin saber qué ha ocurrido
+blog/hay-dolores-que-no-podemos-evitar-12.html | Duelo no reconocido: cuando dicen que no era para tanto
+blog/hay-dolores-que-no-podemos-evitar-13.html | Cómo pedir que se aclare un daño que no se puede deshacer
+blog/hay-dolores-que-no-podemos-evitar-14.html | Cómo vivir con una enfermedad y con la incertidumbre
+blog/hay-dolores-que-no-podemos-evitar-15.html | Acompañar a quien sigue aquí y ya no es como antes
+blog/hay-dolores-que-no-podemos-evitar-16.html | Cuidar a alguien sin relevo: cómo pedir un descanso
+blog/hay-dolores-que-no-podemos-evitar-17.html | Quizá me queda menos tiempo: cómo vivir esta etapa
+blog/hay-dolores-que-no-podemos-evitar-18.html | Me dicen que exagero: qué hacer si invalidan lo que sientes
+blog/hay-dolores-que-no-podemos-evitar-19.html | Cómo pedir ayuda antes de llegar al límite
+blog/hay-dolores-que-no-podemos-evitar-20.html | Me dicen que me calme: cómo hacer que me escuchen
+blog/hay-dolores-que-no-podemos-evitar-21.html | Miedo a poner un límite: cómo protegerte primero
+blog/hay-dolores-que-no-podemos-evitar-22.html | ¿Pude haberlo evitado? Separar culpa y responsabilidad
+blog/hay-dolores-que-no-podemos-evitar-23.html | Autocrítica: cómo hablarte sin insultarte tras un error
+blog/hay-dolores-que-no-podemos-evitar-24.html | Hay gente que está peor: ¿tengo derecho a pedir ayuda?
+blog/hay-dolores-que-no-podemos-evitar-25.html | Hice daño a alguien: cómo repararlo sin exigir perdón
+blog/hay-dolores-que-no-podemos-evitar-26.html | Autocompasión firme: cuidarte también es pedir cambios
+blog/hay-dolores-que-no-podemos-evitar-27.html | Qué decir a alguien en duelo y qué es mejor no decir
+blog/hay-dolores-que-no-podemos-evitar-28.html | Cómo ayudar quitando barreras, sin exigir más esfuerzo
+blog/hay-dolores-que-no-podemos-evitar-29.html | Ya no puedo hacer lo que me gustaba: cómo seguir
+blog/hay-dolores-que-no-podemos-evitar-30.html | Me sigue doliendo y no sé qué más hacer: cómo cuidarte
+blog/sanar-la-traicion.html | Me ha traicionado alguien cercano: qué hacer primero
+blog/sanar-la-traicion-2.html | ¿Cómo no me di cuenta? La culpa después de una traición
+blog/sanar-la-traicion-3.html | No me fío de nadie después de una traición: cómo cuidarme
+blog/sanar-la-traicion-4.html | Después de una traición: ¿perdonar, alejarme o confiar?
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html | Me equivoqué al criar a mis hijos: ¿fue un error?
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-2.html | Mi hijo llora y quiero que pare: cómo acompañarle
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-3.html | Mi hermano recuerda otra infancia: cómo mirar la mía
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-4.html | «Soy así por cómo me criaron»: cuánto explica la infancia
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-5.html | Culpa de madre o de padre: si mi hijo falla, ¿he fallado?
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-6.html | Ayudar para que me quieran: cómo dejar de ganarme el cariño
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-7.html | «Papá, tú me pegaste»: qué es hacer daño y cómo se repara
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-8.html | Hablar con tus padres o hijos adultos de lo que dolió
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-9.html | Mis padres opinan de mi vida: límites entre adultos
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-10.html | Agradecer a los padres sin sentir que es una deuda
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-11.html | Qué conservar y qué cambiar de cómo te criaron
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-12.html | Ayudar a los hijos adultos: hasta dónde y cómo hablarlo
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-13.html | Mis hijos solo me llaman si necesitan algo: qué hacer
+blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-14.html | Volver a hacer planes cuando tus hijos ya son adultos
+blog/que-ocurre-en-cada-sesion.html | Cómo es una sesión de psicoterapia contextual, paso a paso
+blog/la-metafora-del-rosal.html | La metáfora del rosal: espinas, brotes y flores de tu vida
+blog/la-clave-de-una-crianza-saludable.html | Crianza saludable: el equilibrio entre dar y recibir
+blog/acompanar-validar-confiar-crianza-identidad-fortaleza-emocional.html | Apego seguro y autoestima: acompañar, validar y confiar
+blog/crianza-contextual-funcional-1.html | ¿Soy buena madre? Por qué esa pregunta no te ayuda
+blog/crianza-contextual-funcional-2.html | Lo que tu hijo te enseña: la crianza es aprendizaje mutuo
+blog/crianza-contextual-funcional-3.html | Cómo hablas a tu hijo: así moldea el lenguaje el vínculo
+blog/crianza-contextual-funcional-4.html | Por qué reaccionas así cuando tu hijo llora: seis procesos
+blog/crianza-contextual-funcional-5.html | Co-regulación: lo que tu hijo aprende antes de hablar
+blog/crianza-contextual-funcional-6.html | El vínculo con tu hijo: qué lo sostiene tras un conflicto
+blog/crianza-contextual-funcional-7.html | Hijos, amigos y pantallas: qué puede dar la familia
+blog/colecho-1.html | Colecho: por qué tiene sentido dormir junto al bebé
+blog/colecho-2.html | Colecho por etapas: de los 0 meses a los 3 años
+blog/colecho-3.html | Colecho y cansancio: lo que nadie pregunta a quien cuida
+blog/colecho-4.html | ¿El colecho crea niños dependientes? Empatía y límites
+blog/sin-traumas-1.html | Heridas de la infancia: desde qué marco miras a tus padres
+blog/sin-traumas-2.html | Lo que duele no siempre daña: los límites en la crianza
+blog/sin-traumas-3.html | Transmisión intergeneracional: patrones, no daño
+blog/sin-traumas-4.html | Reciprocidad: tus hijos aprenden de cómo miras a tus padres
+
+## Descripciones
+
+como-trabajo.html | Cómo es la terapia contextual online: análisis funcional, sin diagnósticos ni protocolos rígidos, y práctica en tu vida diaria. Paso a paso.
+consentimiento-tarifas.html | Cuánto cuestan las sesiones online, cómo se pagan y se cancelan, y el consentimiento informado completo: derechos, confidencialidad y proceso.
+blog/flexibilidad-psicologica-1.html | Estás a punto de hacer algo importante y aparece la duda. Qué es la flexibilidad psicológica y cómo dejar de vivir para evitar el malestar.
+blog/humanidad-compartida.html | Dices «nada, todo bien» y crees que solo te pasa a ti. Por qué la vergüenza y el miedo a quedar mal te dejan a solas, y qué cambia al reconocerlo.
+blog/aceptamos-y-no-nos-resignamos.html | Esperas a sentirte mejor para hacer lo que te importa. Por qué aceptar no es aguantar ni resignarse, y cómo el alivio de hoy enseña a aplazar.
+blog/aceptamos-y-no-nos-resignamos-2.html | «No soy capaz», «no puedo dejar de pensarlo». Qué hacer con lo que te dices y cómo se acepta en una reunión, al comprobar o en un duelo.
+blog/aceptamos-y-no-nos-resignamos-3.html | Lo sigues sintiendo igual y crees que nada cambia. Cómo reconocer un cambio en lo que haces, cómo tratarte mientras tanto y un paso para esta semana.
+blog/sesgo-de-negatividad-narrativa-personal.html | Recuerdas lo que salió mal y olvidas lo bueno. Por qué lo malo se queda pegado y cómo un mensaje o un silencio pueden cambiarte la tarde.
+blog/sesgo-de-negatividad-narrativa-personal-2.html | Contestas por dentro a discusiones que no han pasado. Cómo se mantiene la historia que te cuentas y por qué cuesta dejar de anticipar lo peor.
+blog/sesgo-de-negatividad-narrativa-personal-3.html | «Esto va a salir mal» suena como una orden. Cómo dejar de obedecerla, mirar al otro sin tu historia y hacer sitio a lo que sientes.
+blog/sesgo-de-negatividad-narrativa-personal-4.html | Lo dejas para cuando tengas más tranquilidad. Mira qué has ido aplazando en tus relaciones, tu trabajo y tu dinero, y qué harías esta semana.
+blog/la-autoestima-dependiente-una-conducta-aprendida-2.html | Después de un error te dices «no estoy a la altura». Por qué una crítica puede paralizarte o hacer que te exijas más, en el trabajo y en el ocio.
+blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-3.html | La vergüenza o el miedo no se van y tienes que decidir. Por qué cancelar o prepararlo todo alivia hoy y pesa mañana, y qué puedes hacer.
+blog/la-tirania-de-la-comparacion-social.html | Siempre hay alguien con quien medirte. Para qué nos comparamos, cómo aprendemos a valorarnos y cuándo la comparación empieza a darte órdenes.
+blog/la-tirania-de-la-comparacion-social-2.html | A alguien cercano le va bien y le buscas una pega, o te la pones a ti. Qué consigues en ese momento, qué pasa después y cómo responder.
+blog/la-tirania-de-la-comparacion-social-3.html | Un ascenso o un aplauso ajeno te deja un veredicto sobre ti. Cómo separar lo que ha ocurrido de lo que concluyes y hablarte sin castigarte.
+blog/la-tirania-de-la-comparacion-social-7.html | Antes de hablar ya has decidido que lo tuyo cuenta poco. Qué hacer en la próxima conversación, reunión o petición de ayuda.
+blog/mi-humildad-barrera-autoestima.html | Te felicitan y contestas «bah, si no hice nada». Cuándo la humildad te abre a aprender, cuándo te borra y lo que te cuesta encogerte.
+blog/mi-humildad-barrera-autoestima-2.html | Te felicitan o te ofrecen algo y te encoges. Qué decir, cómo ocupar tu sitio y qué hacer con la vergüenza que viene contigo.
+blog/mi-humildad-barrera-autoestima-3.html | Te corrigen y lo vives como un ataque. El orgullo que te sostiene, el que aprendiste para que nadie te viera fallar y cómo distinguirlos.
+blog/mi-humildad-barrera-autoestima-4.html | Ganas la discusión y te quedas a solas. Por qué cuesta admitir un error y cómo reconocerlo, repararlo y discrepar sin atrincherarte.
+blog/mi-humildad-barrera-autoestima-5.html | Te deja en evidencia y dice que era broma. Cómo distinguir el baile de una pareja del desprecio, reconocer conductas narcisistas y poner un límite.
+blog/mi-humildad-barrera-autoestima-6.html | Te culpan, te presionan o niegan lo que pasó. Respuestas breves para ese momento, sin encogerte ni imponerte, y cuándo pedir ayuda.
+blog/mi-humildad-barrera-autoestima-7.html | Le debes mucho y te hace daño. Cuándo tomar distancia, por qué comprender no es justificar y qué hacer si el primer intento sale mal.
+blog/nuestra-procrastinacion-nuestra-companera-6.html | Esperas a tener ganas y no llegan. Cómo empezar con cinco minutos y con el malestar presente, tratándote como un entrenador y no como un árbitro.
+blog/nuestra-procrastinacion-nuestra-companera-7.html | El mensaje sin contestar y la conversación pendiente pesan más cada día. Cómo dar un primer paso y ayudar a quien lo deja todo para el final.
+blog/la-tristeza-y-la-inactividad.html | Estás triste y no sabes si es normal. Cuándo la tristeza es una señal con sentido, cuándo empieza a estrechar tu vida y un primer paso para hoy.
+blog/la-tristeza-y-la-inactividad-4.html | Te cuesta lo que antes hacías sin pensar. Cómo pesa lo que te dices y cuatro maneras de responder a la tristeza que van cerrando puertas.
+blog/la-tristeza-y-la-inactividad-7.html | La tristeza te lleva a esconderte de quien te quiere. Cómo dejarte cuidar a tu medida, hacerle sitio sin resignarte y volver con los tuyos.
+blog/la-metafora-del-rosal.html | Tu vida como un rosal en el que conviven espinas, ramas secas, brotes y flores. Un ejercicio para mirar lo que te ocurre sin elegir solo una parte.
+blog/crianza-contextual-funcional-1.html | Te preguntas si eres buena madre o buen padre. Otra pregunta más útil: qué organiza tu conducta cuando más te cuesta responder como querrías.
+blog/crianza-contextual-funcional-2.html | Lo que haces tú cambia lo que hace tu hijo, y al revés. Por qué ninguna conducta se entiende sin su contexto y qué aprende quien cría.
+blog/crianza-contextual-funcional-3.html | No es lo mismo «eres un desastre» que «no has recogido la habitación». Cómo tus palabras influyen en la forma en que tu hijo se hablará.
+blog/crianza-contextual-funcional-4.html | Tu hijo llora y respondes como no querías. No es falta de información: seis procesos, de la aceptación a los valores, que organizan lo que haces.
+blog/crianza-contextual-funcional-5.html | Antes de hablar, tu hijo ya aprende de cómo respondes. Qué es la co-regulación y cómo adaptarla a su manera de ser y a cada etapa.
+blog/crianza-contextual-funcional-6.html | Os habéis enfadado y te preocupa el vínculo. Qué lo sostiene con el tiempo: aceptación estable, restauración, reciprocidad y empatía compasiva.
+blog/crianza-contextual-funcional-7.html | Tu hijo crece también entre amigos, pantallas y escuela. Qué puede darle la familia que no le da nadie más y por qué competir le aleja.
+blog/colecho-1.html | Ha llegado el bebé y dudas si dormir con él. El colecho desde la psicología contextual: vínculo, regulación emocional y presencia de quien cuida.
+blog/colecho-2.html | Qué cambia en el colecho de 0 a 6 meses, de 6 a 18 y de 18 a 36: cercanía, lenguaje y paso progresivo a dormir en su cama.
+blog/colecho-3.html | Hay noches en que no puedes más. El colecho visto desde quien cuida: el entorno, la pareja, el malestar y por qué fallar una noche no rompe nada.
+blog/colecho-4.html | ¿Dormir con tu hijo le hará dependiente o tirano? Una respuesta desde el análisis funcional: empatía, límites y reciprocidad hasta los 3 años.
+blog/sin-traumas-1.html | Descubres una herida y buscas culpables en tu infancia. Cómo el marco desde el que miras a tus padres influye en lo que haces hoy con tus hijos.
+blog/sin-traumas-2.html | Tu hijo sufre con un límite y temes dañarle. Cómo distinguir el malestar inevitable de cualquier crianza del daño real, y por qué importa.
+blog/sin-traumas-3.html | Temes repetir con tus hijos lo que viviste. Lo que pasa de padres a hijos son patrones de respuesta, no daño: cuáles son y dónde se interrumpen.
+blog/sin-traumas-4.html | Tus hijos ven cómo tratas a tus padres. Qué aprenden de esa mirada sobre los vínculos y por qué la reciprocidad no es una deuda.
+
+## Descripción de los datos estructurados
+# Excepción: en esta página la meta descripción y og:description ya eran distintas.
+# datos_estructurados.py conserva aquí la que había.
+
+blog/la-metafora-del-rosal.html | Descubre cómo tu vida se parece a un rosal en constante evolución: una metáfora terapéutica para explorar la aceptación y la flexibilidad ante los desafíos cotidianos.

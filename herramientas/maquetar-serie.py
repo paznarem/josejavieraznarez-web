@@ -3,7 +3,8 @@
 
 Lee los Markdown de borradores/<serie>/es (o /en) y crea una página por parte,
 tomando como base una página de la serie publicada más reciente. Escribe también
-los enlaces de las dos páginas vecinas y apunta la serie en el archivo de datos
+los enlaces de las dos páginas vecinas, apunta los títulos para Google
+en herramientas/titulos-google.txt y apunta la serie en el archivo de datos
 del blog (herramientas/blog/datos.json).
 
 Uso, desde la raíz del repo:
@@ -20,6 +21,7 @@ import html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from serie_comun import RAIZ, CONTENEDORES, ErrorDeTexto, Serie, leer
 from datos_estructurados import PUESTO, SITIO, articulo as datos_articulo, escrito
+import titulos_google
 
 TXT = {
     'es': dict(serie='Serie', art='Artículo', de='de', SERIE='SERIE', ant='← Anterior', sig='Siguiente →',
@@ -51,6 +53,7 @@ class Maqueta:
     def __init__(self, serie):
         self.s, self.t = serie, TXT[serie.idioma]
         self.salidas, self.avisos = {}, []
+        self.google, self.apuntes = titulos_google.leer_archivo(), []
         self.base_nombre = serie.conf['pagina_base']
         if self.base_nombre in serie.todas:
             raise ErrorDeTexto('la página base no puede ser una de las que se van a crear')
@@ -171,6 +174,23 @@ class Maqueta:
         return temas[cual]
 
     # ---------- piezas de la página
+    def para_google(self, f, m):
+        """(<title>, meta descripción). En español, el título para Google sale de meta.json
+        («titulo_google») o de herramientas/titulos-google.txt, donde queda apuntado."""
+        if not self.s.es:
+            return f'{m["titulo"]} — José Javier Aznárez | {self.t["puesto"]}', m['descripcion']
+        ruta, textos = self.ruta(f), {}
+        for seccion, clave in (('titulos', 'titulo_google'), ('descripciones', 'descripcion_google')):
+            textos[seccion] = m.get(clave) or self.google[seccion].get(ruta)
+            if m.get(clave) and m[clave] != self.google[seccion].get(ruta):
+                self.apuntes.append((seccion, ruta, m[clave]))
+        titulo = textos['titulos']
+        if not titulo:
+            raise ErrorDeTexto(f'es/meta.json: falta «titulo_google» en «{f}» (hasta {titulos_google.MAXIMO} caracteres)')
+        if len(titulo) > titulos_google.MAXIMO:
+            raise ErrorDeTexto(f'es/meta.json: el «titulo_google» de «{f}» tiene {len(titulo)} caracteres')
+        return titulo, textos['descripciones'] or m['descripcion']
+
     def vecinas(self, f):
         cadena = [self.s.conf['anterior']] + self.s.todas + [self.s.conf['siguiente']]
         i = cadena.index(f)
@@ -216,8 +236,9 @@ class Maqueta:
         t = self.base
 
         # metadatos
-        t = una(r'<title>.*?</title>', lambda _: f'<title>{esc(titulo)} — José Javier Aznárez | {self.t["puesto"]}</title>', t, 'title')
-        for campo, valor in (('name="description"', desc), ('property="og:description"', desc),
+        en_title, en_meta = self.para_google(f, m)
+        t = una(r'<title>.*?</title>', lambda _: f'<title>{esc(en_title)}</title>', t, 'title')
+        for campo, valor in (('name="description"', en_meta), ('property="og:description"', desc),
                              ('property="og:title"', titulo + ' — José Javier Aznárez'), ('property="og:image:alt"', titulo)):
             t = una(rf'(<meta {campo} content=")[^"]*(")', lambda x: x[1] + attr(valor) + x[2], t, campo)
         ld = escrito(datos_articulo(self.s.idioma, f'{SITIO}{self.ruta(f)}', titulo, desc,
@@ -329,6 +350,8 @@ class Maqueta:
         for r, t in self.salidas.items():
             with open(r, 'w', encoding='utf-8') as fh:
                 fh.write(t)
+        for apunte in self.apuntes:
+            titulos_google.apuntar(*apunte)
 
 
 def main():

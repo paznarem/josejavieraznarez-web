@@ -44,7 +44,11 @@
          1. Copia este archivo y renómbralo (ej: la-autocompasion.html)
          2. Sustituye los {{PLACEHOLDER}}:
             - {{TITULO}}         → Título del artículo
-            - {{DESCRIPCION}}    → 1-2 frases para SEO (máx. 155 caracteres)
+            - {{DESCRIPCION}}    → 1-2 frases (máx. 155 caracteres), para og y datos estructurados
+            - {{TITULO_GOOGLE}}  → título para Google, solo en <title>: máx. 60 caracteres, con las
+                                   palabras que se buscan al principio, sin nombre ni sufijo
+            - {{DESCRIPCION_GOOGLE}} → meta descripción (máx. 150); normalmente, la misma que {{DESCRIPCION}}
+                                   Los dos se apuntan en herramientas/titulos-google.txt
             - {{TEMA}} y {{TEMA_ID}} → uno de los 13 temas del blog y su «id», de herramientas/blog/datos.json
             - {{SLUG}}           → URL del artículo (ej: "la-autocompasion")
             - {{TIEMPO_LECTURA}} → cualquier número: lo pone herramientas/indice-blog.js
@@ -131,8 +135,8 @@
 
          ============================================ -->
 
-    <title>{{TITULO}} — José Javier Aznárez | Psicólogo Contextual</title>
-    <meta name="description" content="{{DESCRIPCION}}">
+    <title>{{TITULO_GOOGLE}}</title>
+    <meta name="description" content="{{DESCRIPCION_GOOGLE}}">
     <meta property="og:title" content="{{TITULO}} — José Javier Aznárez">
     <meta property="og:description" content="{{DESCRIPCION}}">
     <meta property="og:type" content="article">
