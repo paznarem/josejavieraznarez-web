@@ -75,6 +75,12 @@ Lo que suele fallar:
 - «Reclamar» no es «claim» a secas: «pursue it», «press for an answer», «ask for». «Actuación» no es «action» suelta ni «actuation»: «something you can do».
 - «What is missing», «what is there», «what is lost» seguidos: di el sujeto («what you've lost», «what you still need»).
 - Palabras que en inglés dicen otra cosa: «the washing» es la colada; «cover» no es un relevo; «a post» no es una plaza.
+- «Sentence» por «condena» se lee como «frase», más aún donde se pide escribir frases: «a verdict on the whole person».
+- «Respondimos mirando…» en la entradilla: «We answered by looking at…» → «Our answer was to look at…».
+- «Aquí no se recomienda…», «se busca protección», «se nota la pregunta»: la pasiva impersonal, una detrás de otra, deja el texto sin nadie. En inglés se dice quién: «you», «we», «someone».
+- «Una persona…» al empezar una escena: «A person…» suena a caso clínico → «Someone…» o quien sea («A woman…»), con el mismo sujeto en toda la escena.
+- «Tell X from Y» con X larga obliga a leer dos veces («tell privacy that someone wants from…») → «separate X from Y» o dos frases.
+- Los pisos no coinciden: «primer piso» es «second floor».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo. En el informe se dice qué partes se han releído así.
 
