@@ -216,7 +216,7 @@ body.dark-mode .fees-summary .fs-cta{background:var(--sage,#6B7F5E);color:#1a1a1
 body.dark-mode .fees-summary .fs-cta:hover{background:#9DB38F}
 body.dark-mode .fees-summary .fs-mas{color:#9DB38F}
 
-/* Bloque «Más lecturas prácticas en Instagram» (portada y blog, solo en español) */
+/* Bloque «Más lecturas prácticas en Instagram» (página del blog, solo en español). El botón se usa también en la portada */
 .ig-lecturas{margin:2.5rem auto 0;max-width:760px;padding:1.6rem 1.6rem 1.4rem;border:1px solid rgba(107,127,94,.22);border-radius:16px;background:var(--cream,#F7F3ED);text-align:left}
 .ig-lecturas h3{font-family:'Playfair Display',serif;font-weight:400;font-size:1.35rem;line-height:1.3;color:var(--text-primary);margin:0 0 .5rem}
 .ig-lecturas p{font-size:.95rem;line-height:1.65;color:var(--text-secondary);margin:0 0 1.1rem;max-width:62ch}
@@ -311,3 +311,9 @@ a.article-category{position:relative;display:inline-flex;align-items:center;padd
 a.article-category::after{content:'';position:absolute;inset:-7px 0}   /* zona táctil de 44 px */
 a.article-category:hover{background:rgba(107,127,94,.2);text-decoration:underline;text-underline-offset:3px}
 body.dark-mode a.article-category:hover{background:rgba(138,158,124,.28)}
+
+/* ===== Al pasar de una página a otra, un fundido corto en lugar del corte.
+   Los navegadores que no lo conocen cambian de página como siempre. ===== */
+@media (prefers-reduced-motion: no-preference) {
+    @view-transition { navigation: auto; }
+}

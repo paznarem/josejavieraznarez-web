@@ -287,7 +287,7 @@ ${suena.map((l, i) => { const [p, q] = partes(L[l].titulo), c = idi === 'es' ? [
             <ul class="blog-temas">
 ${temas.map(t => `                <li><a href="blog/index.html#${t.id}"><b>${esc(t[idi].nombre)}</b>${t[idi].linea ? `<i>${esc(t[idi].linea)}</i>` : ''}</a></li>`).join('\n')}
             </ul>
-            <p class="blog-ahora"><a href="blog/index.html#ahora">${esc(T.ahora)} →</a></p>`,
+            <p class="blog-ahora"><a href="blog/index.html#ahora">${esc(T.ahora)}&nbsp;→</a></p>`,
     });
     articulos(idi, L);
 
