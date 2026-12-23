@@ -41,7 +41,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 | Reciprocidad | Los dos pueden pedir, ofrecer y decir que no; unida a la asertividad. Sin lenguaje de cuentas | 35, 62, 64 |
 | Reparar | Restaurar, «si es posible»: se repara un hecho; se restaura, con el tiempo, algo de la relación | 116 |
 | Un padre o una madre que cede por miedo | El miedo a perder el vínculo, distinto de cuidarlo: la sumisión debilita el diálogo y la confianza, y cuesta que el apego sea bidireccional en la edad adulta | 117 |
-| Apego y vínculo (padres e hijos) | No son sinónimos: se dice de quién hacia quién es el vínculo y se explica la diferencia; preguntarle al autor la definición antes de escribirla | 121 |
+| Apego y vínculo (padres e hijos) | No son sinónimos: se dice de quién hacia quién es el vínculo. En la crianza el apego es asimétrico (los padres son el refugio); entre adultos puede ser recíproco, y los hijos deciden si el vínculo sigue como vínculo, pasa a apego o ninguno de los dos | 121 |
 | Polarización | Debajo, la emoción de la serie; la afloja la unión empática | 64 |
 | Dignidad | Definida, y con lo que lleva a olvidarla | 63 |
 | Vergüenza | Sus dos caras (el juicio de fuera, la dureza de dentro) y la autocompasión como respuesta | 74 |
