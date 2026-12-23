@@ -9,7 +9,7 @@
    ========================================================================== */
 
 /* --- Fuentes, alojadas en la propia web (/fuentes/) ----------------------
-   Son los mismos archivos que servía Google Fonts, sin modificar. La versión
+   Son los archivos de Google Fonts, sin modificar. La versión de cada uno
    va en el nombre: si se cambia un archivo, se le pone un nombre nuevo, aquí
    y en el «preload» del <head> de las páginas. Work Sans y Lora son
    variables (un archivo, varios pesos); Playfair y la cursiva de Work Sans,
