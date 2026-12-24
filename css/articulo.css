@@ -112,14 +112,16 @@ html.dark-mode .barra .es { background: #DDE8D3; }
 .serie ol b, .serie-final ol b { font-weight: 600; color: var(--salvia); }
 .serie li + li { border-top: 1px solid var(--linea); }
 
-/* El título, la pregunta y la frase de debajo, centrados (Pablo, 24-12-2026). El texto y sus apartados, a la izquierda */
-h1 { margin: 12px 0 0; text-align: center; font-size: clamp(2.1rem, 8.8vw, 3.3rem); line-height: 1.12; overflow-wrap: break-word; }
+/* El título, la pregunta y la frase de debajo, centrados y llenando el ancho, sin dejar una palabra sola al
+   final (Pablo, 24-12-2026). El texto y sus apartados, a la izquierda */
+h1, h1 .resto, .article-subtitle { text-align: center; text-wrap: pretty; }
+h1 { margin: 12px 0 0; font-size: clamp(2.1rem, 8.8vw, 3.3rem); line-height: 1.12; overflow-wrap: break-word; }
 h1.largo { font-size: clamp(1.75rem, 7.2vw, 2.6rem); line-height: 1.17; }
 h1 .sep { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* los dos puntos: están, pero no se ven */
 h1 .resto { display: block; margin-top: 14px; font-size: .56em; line-height: 1.3; letter-spacing: 0; color: var(--salvia); }
 h1.largo .resto { font-size: .68em; }
 h1 .resto::first-letter { text-transform: uppercase; }
-.article-subtitle { max-width: 36em; margin: 16px auto 0; text-align: center; text-wrap: balance; font-size: 1.1rem; line-height: 1.55; color: var(--suave); }
+.article-subtitle { margin-top: 16px; font-size: 1.1rem; line-height: 1.55; color: var(--suave); }
 .quien { display: flex; align-items: center; justify-content: center; gap: 13px; margin-top: 22px; font-size: .94rem; line-height: 1.4; }
 .quien img { flex: none; width: 52px; height: 52px; border-radius: 50%; }
 .quien a { display: inline-block; font-weight: 500; text-decoration: none; }
