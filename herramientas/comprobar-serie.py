@@ -397,6 +397,7 @@ def main():
             formato(s)
             if s.idioma == 'en':
                 repetidas(s)
+                comillas(s)
         if '--textos' in op:
             sin_mirar.append('las páginas (solo se han mirado los textos)')
         else:

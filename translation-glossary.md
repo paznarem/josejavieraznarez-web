@@ -347,6 +347,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Quiero entender qué me pasa y aprender a responder de otra manera | I want to understand what's going on with me and learn to respond differently |
 | Escribo estas lecturas para quien necesita un acompañamiento y hoy no puede tenerlo con un psicólogo al lado. Son un proceso de enseñanza y aprendizaje, no un rato de lectura | I write these readings for people who need support and can't have a psychologist at their side today. They are a process of teaching and learning, not just something to read |
 
+**Puntuación:** el punto y la coma, dentro de las comillas (`"like this."`); los dos puntos y el punto y coma, fuera; detrás de `?` o `!`, sin punto.
+
 ## Términos musicales (serie MPA):
 
 | Español | English |

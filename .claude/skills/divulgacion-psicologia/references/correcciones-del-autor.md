@@ -617,3 +617,7 @@ Patrón reutilizable: amplía el precedente 118. En los artículos se escribe «
 ### 133. Prevención del suicidio: recomendaciones al día y una referencia breve (No sé qué quiero hacer con mi vida, 24-12-2026)
 Comentario del autor: los teléfonos y los consejos se ponen según las últimas recomendaciones de las organizaciones de prevención del suicidio, con alguna pequeña referencia a ellas. Dos frases nuevas (presentación y lectura sobre pedir ayuda), pendientes de su visto bueno.
 Patrón reutilizable: amplía el precedente 107. En una serie sobre malestar se comprueba qué recomiendan ese año el Ministerio de Sanidad y la Fundación Española para la Prevención del Suicidio, y se las cita una vez, en la presentación o donde se habla de pedir ayuda. Es una excepción a «autores, en ningún sitio»: son recursos de ayuda.
+
+### 134. «No sirve si…» no puede contradecir la lectura (Botiquín para una crisis de ansiedad 7, 24-12-2026)
+Original publicado: al principio, «Haberlo preparado es una ventaja, nunca una condición»; al final, «No sirve si no preparaste nada: entonces, empieza por una acción posible donde estés». Decisión del autor: vale la primera frase del texto; la del final se corrige.
+Patrón reutilizable: «No sirve si…» nombra el límite de la herramienta (peligro, urgencia, otra necesidad), nunca una falta de quien lee. Antes de cerrar una lectura se coteja con lo que dice el principio.
