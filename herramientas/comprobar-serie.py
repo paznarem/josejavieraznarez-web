@@ -154,6 +154,14 @@ def repetidas(s):
             avisos.append(f'en {f}: relee «…{t[max(0, m.start() - 40):m.end() + 30]}…»')
 
 
+def comillas(s):
+    """En inglés, el punto y la coma van dentro de las comillas («"like this."»); detrás de ? o !, el punto sobra."""
+    for f in s.todas:
+        t = texto_md(s.texto(f))
+        for m in re.finditer(r'(?<![?!])["”][.,](?=\s|$)|[?!]["”]\.(?=\s|$)', t):
+            avisos.append(f'en {f}: punto o coma fuera de las comillas en «…{t[max(0, m.start() - 40):m.end() + 10]}…»')
+
+
 def descripciones(s):
     return [f'{s.idioma} {f}: la metadescripción tiene {len(s.pagina(f)["descripcion"])} caracteres (máximo 160)'
             for f in s.todas if len(s.pagina(f)['descripcion']) > 160]
