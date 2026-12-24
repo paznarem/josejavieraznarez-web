@@ -222,6 +222,36 @@ blog/sin-traumas-1.html | Heridas de la infancia: desde qué marco miras a tus p
 blog/sin-traumas-2.html | Lo que duele no siempre daña: los límites en la crianza
 blog/sin-traumas-3.html | Transmisión intergeneracional: patrones, no daño
 blog/sin-traumas-4.html | Reciprocidad: tus hijos aprenden de cómo miras a tus padres
+blog/no-se-que-quiero-hacer-con-mi-vida.html | No sé qué hacer con mi vida: qué me pasa y cómo empezar
+blog/no-se-que-quiero-hacer-con-mi-vida-2.html | Vergüenza por no tener un proyecto de vida a mi edad
+blog/no-se-que-quiero-hacer-con-mi-vida-3.html | Tengo una vida estable y no me llena: qué puedo hacer
+blog/no-se-que-quiero-hacer-con-mi-vida-4.html | No sé cuál es el sentido de mi vida: vivir en automático
+blog/no-se-que-quiero-hacer-con-mi-vida-5.html | Siempre hice lo que esperaban de mí: cómo saber qué quiero
+blog/no-se-que-quiero-hacer-con-mi-vida-6.html | He conseguido lo que quería y me siento vacío: qué hacer
+blog/no-se-que-quiero-hacer-con-mi-vida-7.html | Mi vida no es la que esperaba a mi edad: no compararme más
+blog/no-se-que-quiero-hacer-con-mi-vida-8.html | Pienso qué hacer con mi vida y no hago nada: cómo empezar
+blog/no-se-que-quiero-hacer-con-mi-vida-9.html | Nada me apasiona ni sé qué me gusta: cómo encontrar sentido
+blog/no-se-que-quiero-hacer-con-mi-vida-10.html | Cómo saber qué es importante para mí, más allá de las metas
+blog/no-se-que-quiero-hacer-con-mi-vida-11.html | Miedo a cambiar de vida: cómo probar en pequeño
+blog/no-se-que-quiero-hacer-con-mi-vida-12.html | No sé qué decisión tomar: cómo decidir sin tener certeza
+blog/no-se-que-quiero-hacer-con-mi-vida-13.html | Elegir entre dos cosas que quiero: cómo decidir sin culpa
+blog/no-se-que-quiero-hacer-con-mi-vida-14.html | ¿Me equivoqué al elegir? Cuándo seguir y cuándo rectificar
+blog/no-se-que-quiero-hacer-con-mi-vida-15.html | Sé lo que quiero y no lo hago: cómo hacerle sitio
+blog/no-se-que-quiero-hacer-con-mi-vida-16.html | No me puedo permitir la vida que quiero: qué puedo hacer
+blog/no-se-que-quiero-hacer-con-mi-vida-17.html | No puedo comprarme una casa: cómo empezar a vivir ya
+blog/no-se-que-quiero-hacer-con-mi-vida-18.html | Quiero montar un negocio: cómo saber si es para mí
+blog/no-se-que-quiero-hacer-con-mi-vida-19.html | Mi pareja y yo no queremos lo mismo: cómo hablarlo
+blog/no-se-que-quiero-hacer-con-mi-vida-20.html | No sé si quiero tener hijos: cómo pensarlo sin presión
+blog/no-se-que-quiero-hacer-con-mi-vida-21.html | Estoy con mucha gente y me siento solo: qué puedo hacer
+blog/no-se-que-quiero-hacer-con-mi-vida-22.html | Lo di todo por mis hijos adultos: cómo pedir sin exigir
+blog/no-se-que-quiero-hacer-con-mi-vida-23.html | Mi hijo no quiere saber nada de mí: cómo seguir viviendo
+blog/no-se-que-quiero-hacer-con-mi-vida-24.html | Me tratan sin respeto en mi pareja o mi familia: qué hacer
+blog/no-se-que-quiero-hacer-con-mi-vida-25.html | Me exijo demasiado y no puedo más: cómo tratarme mejor
+blog/no-se-que-quiero-hacer-con-mi-vida-26.html | Cuido a todos menos a mí: cómo cuidarme si no llego
+blog/no-se-que-quiero-hacer-con-mi-vida-27.html | Me cuesta pedir ayuda: cómo empezar por algo pequeño
+blog/no-se-que-quiero-hacer-con-mi-vida-28.html | Lo que antes me llenaba ya no me llena: ¿sigo o lo dejo?
+blog/no-se-que-quiero-hacer-con-mi-vida-29.html | ¿Necesito ayuda psicológica? Cuándo pedirla y a quién
+blog/no-se-que-quiero-hacer-con-mi-vida-30.html | Sigo sin saber qué hacer con mi vida: nueve preguntas
 
 ## Descripciones
 

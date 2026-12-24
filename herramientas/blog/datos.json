@@ -132,7 +132,8 @@
       },
       "series": [
         "flexibilidad",
-        "rosal"
+        "rosal",
+        "no-se-que-quiero-hacer-con-mi-vida"
       ]
     },
     {
@@ -812,6 +813,56 @@
         "sin-traumas",
         "hay-dolores",
         "autoestima-dependiente"
+      ]
+    },
+    {
+      "id": "no-se-que-quiero-hacer-con-mi-vida",
+      "tipo": "serie",
+      "tema": "proyecto",
+      "es": {
+        "nombre": "No sé qué quiero hacer con mi vida: qué hacer cuando has perdido el rumbo, no encuentras tu proyecto de vida ni el sentido de tu vida, y cómo empezar a construir una vida que quieras vivir",
+        "descripcion": "Para cuando no sabes qué hacer con tu vida o te has quedado sin un para qué: distinguir qué te pasa, probar en pequeño, decidir sin certeza, contar con los demás y cuidarte mientras tanto."
+      },
+      "en": {
+        "nombre": "I don't know what I want to do with my life: what to do when you've lost your way, can't find your life plan or the meaning of your life, and how to start building a life you want to live",
+        "descripcion": "For when you don't know what to do with your life or are left without a purpose: telling what's happening, small experiments, deciding without certainty, leaning on others and self-care."
+      },
+      "lecturas": [
+        "no-se-que-quiero-hacer-con-mi-vida",
+        "no-se-que-quiero-hacer-con-mi-vida-2",
+        "no-se-que-quiero-hacer-con-mi-vida-3",
+        "no-se-que-quiero-hacer-con-mi-vida-4",
+        "no-se-que-quiero-hacer-con-mi-vida-5",
+        "no-se-que-quiero-hacer-con-mi-vida-6",
+        "no-se-que-quiero-hacer-con-mi-vida-7",
+        "no-se-que-quiero-hacer-con-mi-vida-8",
+        "no-se-que-quiero-hacer-con-mi-vida-9",
+        "no-se-que-quiero-hacer-con-mi-vida-10",
+        "no-se-que-quiero-hacer-con-mi-vida-11",
+        "no-se-que-quiero-hacer-con-mi-vida-12",
+        "no-se-que-quiero-hacer-con-mi-vida-13",
+        "no-se-que-quiero-hacer-con-mi-vida-14",
+        "no-se-que-quiero-hacer-con-mi-vida-15",
+        "no-se-que-quiero-hacer-con-mi-vida-16",
+        "no-se-que-quiero-hacer-con-mi-vida-17",
+        "no-se-que-quiero-hacer-con-mi-vida-18",
+        "no-se-que-quiero-hacer-con-mi-vida-19",
+        "no-se-que-quiero-hacer-con-mi-vida-20",
+        "no-se-que-quiero-hacer-con-mi-vida-21",
+        "no-se-que-quiero-hacer-con-mi-vida-22",
+        "no-se-que-quiero-hacer-con-mi-vida-23",
+        "no-se-que-quiero-hacer-con-mi-vida-24",
+        "no-se-que-quiero-hacer-con-mi-vida-25",
+        "no-se-que-quiero-hacer-con-mi-vida-26",
+        "no-se-que-quiero-hacer-con-mi-vida-27",
+        "no-se-que-quiero-hacer-con-mi-vida-28",
+        "no-se-que-quiero-hacer-con-mi-vida-29",
+        "no-se-que-quiero-hacer-con-mi-vida-30"
+      ],
+      "relacionadas": [
+        "procrastinacion",
+        "tristeza",
+        "comparacion-social"
       ]
     },
     {
