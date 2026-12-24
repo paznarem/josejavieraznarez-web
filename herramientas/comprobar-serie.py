@@ -8,10 +8,10 @@ Uso, desde la raíz del repo:
     …                                                  --sin-navegador    sin pulsar los botones
 
 Qué mira: que el español y el inglés tengan la misma estructura; que el texto
-de cada página sea el aprobado; metadatos, enlaces, anclas, restos de la página
-base o de español en el inglés; los teléfonos de ayuda; el índice, el sitemap y
+de cada página sea el aprobado; metadatos, enlaces, anclas, restos de la
+plantilla o de español en el inglés; que lo que rodea al texto esté al día; los teléfonos de ayuda; el índice, el sitemap y
 la imagen al compartir; la página del blog y su buscador; y, en un navegador con pantalla de móvil, que el menú,
-la lectura inmersiva y el selector de apariencia se abren al pulsarlos.
+la lectura inmersiva y los ajustes de lectura se abren al pulsarlos.
 
 Acaba diciendo qué ha fallado y qué no se ha comprobado. Sale con error si hay
 algún fallo. No cambia ningún archivo.
@@ -34,8 +34,17 @@ def apartado(nombre, encontrados):
         bien.append(nombre)
 
 
-def cuerpo(t):
-    return re.sub(r'<!--.*?-->', '', re.search(r'<article class="article-body">(.*?)</article>', t, re.S)[1], flags=re.S)
+textos = {}
+
+
+def cuerpo(ruta):
+    """El texto de una página, sin lo que añade lecturas.js (rótulos, teléfonos, anclas de los números)."""
+    if ruta not in textos:
+        x = subprocess.run(['node', 'herramientas/lectura-cuerpo.js', ruta], capture_output=True, text=True)
+        if x.returncode:
+            raise ErrorDeTexto(f'{ruta}: no se puede leer el texto: {x.stderr.strip()[-300:]}')
+        textos.update(json.loads(x.stdout))
+    return re.sub(r'<!--.*?-->', '', textos[ruta], flags=re.S)
 
 
 def limpio(h):
@@ -58,7 +67,7 @@ def texto_md(bs):
         else:
             out.append(b[1])
     s = re.sub(r'\[([^\]]+)\]\([^)]+\)', r'\1', ' '.join(out)).replace('*', '')
-    return ' '.join(s.split())
+    return ' '.join(s.replace('✦', '').split())      # el adorno de las escenas lo dibuja la hoja de estilos
 
 
 def marcas(t):
@@ -120,23 +129,8 @@ def descripciones(s):
 
 
 # ---------- páginas
-def sin_lo_suyo(t, nombre):
-    """La página sin lo que cambia de una parte a otra: lo que queda debe ser igual que en la base."""
-    for p in (r'<title>.*?</title>', r'<meta (?:name="description"|property="og:(?:title|description|image:alt)")[^>]*>',
-              r'<script type="application/ld\+json">.*?</script>', r'<a class="article-category".*?</a>',
-              r'<span class="series-badge">.*?</span>', r'<ul class="series-index-list">.*?</ul>', r'<h1.*?</h1>',
-              r'<p class="article-subtitle">.*?</p>', r'<span class="reading-time">\d+',
-              r'<article class="article-body">.*?</article>', r'<div class="article-nav series-transition">.*?(?=<!-- SHARE BAR -->)',
-              r'<div class="related-grid">.*?</section>'):
-        t = re.sub(p, '', t, flags=re.S)
-    t = re.sub(r'(?<![\w-])' + re.escape(nombre) + r'(?=\.(?:html|jpg))', '@', t)
-    return [x.strip() for x in t.split('\n') if x.strip()]
-
-
 def paginas(s):
-    r = {k: [] for k in ('texto aprobado', 'metadatos', 'restos', 'igual que la base', 'enlaces y anclas', 'imagen al compartir', 'índice y sitemap')}
-    base = leer(f'{s.dir}/{s.conf["pagina_base"]}.html')
-    lineas_base = sin_lo_suyo(base, s.conf['pagina_base'])
+    r = {k: [] for k in ('texto aprobado', 'metadatos', 'restos', 'enlaces y anclas', 'imagen al compartir', 'índice y sitemap')}
     indice, sitemap = leer(f'{s.dir}/index.html'), leer('sitemap.xml')
     google = titulos_google.leer_archivo()
     if s.es:
@@ -149,7 +143,7 @@ def paginas(s):
         t, url = leer(ruta), f'{SITIO}{s.dir}/{f}.html'
         quien = f'{s.idioma} {f}'
 
-        a, b = texto_md(s.texto(f)), limpio(cuerpo(t))
+        a, b = texto_md(s.texto(f)), limpio(cuerpo(ruta))
         if a != b:
             i = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
             r['texto aprobado'].append(f'{quien}: cambia en «…{a[max(0, i - 40):i + 40]}…» / «…{b[max(0, i - 40):i + 40]}…»')
@@ -167,18 +161,19 @@ def paginas(s):
             en_title, en_meta = f'{m["titulo"]} — José Javier Aznárez | {PUESTO["en"]}', m['descripcion']
         esperado = {
             'title': (visible(r'<title>(.*?)</title>'), en_title),
-            'h1': (visible(r'<h1[^>]*>(.*?)</h1>'), m['titulo']),
+            'h1': (html.unescape(re.sub(r'<[^>]+>', '', re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S)[1])), m['titulo']),
             'headline': (ld['headline'], m['titulo']), 'description del ld+json': (ld['description'], m['descripcion']),
-            'serie del ld+json': (ld['isPartOf']['name'], serie),
             'description': (visible(r'name="description" content="([^"]*)"'), en_meta),
             'og:description': (visible(r'property="og:description" content="([^"]*)"'), m['descripcion']),
             'og:title': (visible(r'property="og:title" content="([^"]*)"').split(' — José Javier')[0], m['titulo']),
             'canónica': (visible(r'rel="canonical" href="([^"]*)"'), url),
         }
+        if len(s.serie_de(f)[1]) > 1:
+            esperado['serie del ld+json'] = (ld.get('isPartOf', {}).get('name'), serie)
         for idi, d in (('es', 'blog'), ('en', 'en/blog'), ('x-default', 'blog')):
             h = re.search(rf'hreflang="{idi}" href="([^"]*)"', t)
             hay_en = os.path.exists(f'en/blog/{f}.html')
-            if idi != 'en' or hay_en:
+            if hay_en:      # sin versión inglesa no hay hreflang
                 esperado['hreflang ' + idi] = (h and h[1], f'{SITIO}{d}/{f}.html')
         r['metadatos'] += [f'{quien}: {k}: «{x}»' for k, (x, y) in esperado.items() if x != y]
         try:
@@ -192,30 +187,22 @@ def paginas(s):
             r['metadatos'].append(f'{quien}: lang')
 
         vis = t[t.index('<body'):]
-        c = cuerpo(t)
+        c = cuerpo(ruta)
         for que, hay in (('marcas de Markdown', '**' in c or ':::' in c or '](' in c), ('marcadores {{ }}', '{{' in t),
                          ('modo oscuro antiguo', "getItem('dark-mode')" in vis),
                          ('llamada a Google Fonts (las fuentes están en /fuentes/)', re.search(r'fonts\.(?:googleapis|gstatic)\.com', t)), ('notas de edición', re.search(r'BLOQUE PARA|Control de publicación|Informe de cambios', t)),
                          ('sin firma al final', not c.rstrip().endswith('<p class="article-signature">José Javier</p>'))):
             if hay:
                 r['restos'].append(f'{quien}: {que}')
-        nombre_base = s.conf['pagina_base']
-        if re.search(rf'(?<![\w-]){re.escape(nombre_base)}\.(html|jpg)', re.sub(re.escape(c), '', t)):
-            r['restos'].append(f'{quien}: queda la dirección de la página base')
         if s.idioma == 'en':
             v = re.sub(r'<script.*?</script>|<style.*?</style>|<!--.*?-->', '', vis, flags=re.S)
-            v = re.sub(r'<a href="\.\./\.\./blog/[^>]*>.*?</a>', '', v, flags=re.S)
+            v = re.sub(r'<a [^>]*href="\.\./\.\./blog/[^>]*>.*?</a>', '', v, flags=re.S)
             v = html.unescape(re.sub(r'<[^>]+>', ' ', v) + ' '.join(re.findall(r'(?:aria-label|alt|title)="([^"]*)"', v)))
             for nom in ('José', 'Aznárez', 'Música', 'Atención', 'Víctimas', 'Fundación'):
                 v = v.replace(nom, '')
             esp = set(re.findall(r'[^\s.,]*[¿¡«»ñ][^\s.,]*|\b(?:Artículo|Serie|Siguiente|Anterior|Volver|Compartir|también|porque|cuando|está)\b', v))
             if esp:
                 r['restos'].append(f'{quien}: parece que queda español: {sorted(esp)[:8]}')
-
-        otras = sin_lo_suyo(t, f)
-        if otras != lineas_base:
-            dif = [x for x in lineas_base if x not in otras][:2] + [x for x in otras if x not in lineas_base][:2]
-            r['igual que la base'].append(f'{quien}: fuera del texto hay {len(set(lineas_base) ^ set(otras))} líneas distintas: {[d[:90] for d in dif]}')
 
         if f'href="{f}.html"' not in indice:
             r['índice y sitemap'].append(f'{quien}: no está en {s.dir}/index.html (node herramientas/indice-blog.js)')
@@ -244,8 +231,8 @@ def paginas(s):
 
 def pagina_del_blog():
     """Datos, frases cotidianas, página del blog y buscador: lo comprueban sus propias herramientas."""
-    for nombre, orden in (('página del blog, portada, tema y minutos de cada lectura, y frases del buscador', ['node', 'herramientas/indice-blog.js', '--comprobar']),
-                          ('navegación: anterior, siguiente y serie relacionada de cada lectura (datos.json)', ['node', 'update-nav.js', '--comprobar']),
+    for nombre, orden in (('página del blog, portada y frases del buscador', ['node', 'herramientas/indice-blog.js', '--comprobar']),
+                          ('lo que rodea al texto: menú, tema, serie, minutos, índice, teléfonos, siguiente lectura y contacto', ['node', 'herramientas/lecturas.js', '--comprobar']),
                           ('buscador: ayuda en crisis y violencia, y búsquedas', ['node', 'herramientas/probar-buscador.js'])):
         try:
             x = subprocess.run(orden, capture_output=True, text=True)
@@ -261,7 +248,7 @@ def paridad_paginas(es, en):
     que = {'escenas': 'scenario-block"', 'recuadros': 'infobox"', 'ejercicios': 'practice-block"', 'diálogos': 'dialog-block"', 'h2': '<h2', 'h3': '<h3',
            'listas': '<[uo]l', 'puntos': '<li', 'tablas': '<table', 'negritas': '<strong', 'cursivas': '<em>', 'enlaces': '<a ', 'anclas': ' id="'}
     for f in es.todas:
-        a, b = (cuerpo(leer(f'{s.dir}/{f}.html')) for s in (es, en))
+        a, b = (cuerpo(f'{s.dir}/{f}.html') for s in (es, en))
         for k, p in que.items():
             x, y = len(re.findall(p, a)), len(re.findall(p, b))
             if x != y:
@@ -306,20 +293,23 @@ def navegador(series):
                     if f not in probar:
                         continue
                     pg.evaluate("""() => document.querySelectorAll('.cookie-banner, #cookie-banner').forEach(e => e.remove())""")
-                    for nombre, boton, abierto in (
-                            ('el menú', '#hamburger-btn', "document.getElementById('hamburger-btn').getAttribute('aria-expanded') === 'true'"),
-                            ('la apariencia', '#dark-toggle', "!!document.getElementById('menu-apariencia') && !document.getElementById('menu-apariencia').hidden"),
-                            ('la lectura inmersiva', '#immersive-toggle', "document.body.classList.contains('immersive-mode')")):
+                    ajustes = "!document.getElementById('ajustes').hidden"
+                    for nombre, botones_, abierto in (
+                            ('el menú', ['#hamburger-btn'], "document.getElementById('hamburger-btn').getAttribute('aria-expanded') === 'true'"),
+                            ('los ajustes de lectura', ['#aa'], ajustes),
+                            ('el modo oscuro', ['#aa', '[data-modo="oscuro"]'], "document.documentElement.classList.contains('dark-mode')"),
+                            ('la lectura inmersiva', ['#aa', '#immersive-toggle'], "document.body.classList.contains('immersive-mode')")):
                         try:
                             if pg.evaluate(abierto):
                                 botones.append(f'{donde[0]}: {nombre} ya estaba abierto antes de pulsar')
-                            pg.tap(boton, timeout=4000)
+                            for b in botones_:
+                                pg.tap(b, timeout=4000)
                             pg.wait_for_function(abierto, timeout=3000)
-                            if nombre != 'la lectura inmersiva':
-                                pg.keyboard.press('Escape')
-                                pg.reload(wait_until='domcontentloaded')
                         except Exception as e:
                             botones.append(f'{donde[0]}: {nombre} no se abre ({str(e).splitlines()[0][:90]})')
+                        pg.evaluate('sessionStorage.clear(); localStorage.clear()')
+                        pg.reload(wait_until='load')
+                        pg.evaluate("""() => document.querySelectorAll('#cookie-banner').forEach(e => e.remove())""")
                     pg.evaluate('sessionStorage.clear(); localStorage.clear()')
             nav.close()
     except Exception as e:
@@ -328,7 +318,7 @@ def navegador(series):
     finally:
         srv.shutdown()
     apartado('ancho en el móvil', anchos)
-    apartado('menú, apariencia y lectura inmersiva al pulsarlos (primera y última parte de cada serie)', botones)
+    apartado('menú, ajustes de lectura, modo oscuro y lectura inmersiva al pulsarlos (primera y última parte de cada serie)', botones)
     apartado('errores de los scripts', sorted(set(errores)))
 
 

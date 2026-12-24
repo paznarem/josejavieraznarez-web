@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """Maqueta una serie del blog a partir de sus textos aprobados.
 
-Lee los Markdown de borradores/<serie>/es (o /en) y crea una página por parte,
-tomando como base una página de la serie publicada más reciente. Apunta también
-los títulos para Google en herramientas/titulos-google.txt y la serie en el archivo
-de datos del blog (herramientas/blog/datos.json). Los enlaces del final de cada
-lectura los pone después update-nav.js.
+Lee los Markdown de borradores/<serie>/es (o /en) y crea una página por parte a
+partir de blog-template.html: datos para Google, título, subtítulo y texto. Apunta
+también los títulos para Google en herramientas/titulos-google.txt y la serie en el
+archivo de datos del blog (herramientas/blog/datos.json). Todo lo que rodea al texto
+(menú, serie, índice, siguiente lectura, contacto…) lo pone después lecturas.js.
 
 Uso, desde la raíz del repo:
     python3 herramientas/maquetar-serie.py borradores/<serie> es
@@ -23,12 +23,7 @@ from serie_comun import RAIZ, CONTENEDORES, ErrorDeTexto, Serie, leer
 from datos_estructurados import PUESTO, SITIO, articulo as datos_articulo, escrito
 import titulos_google
 
-TXT = {
-    'es': dict(serie='Serie', art='Artículo', de='de',
-               puesto=PUESTO['es']),
-    'en': dict(serie='Series', art='Article', de='of',
-               puesto=PUESTO['en']),
-}
+PLANTILLA = 'blog-template.html'
 DATOS = 'herramientas/blog/datos.json'
 PENDIENTE = '<!-- TODO: update link when EN version exists -->'
 
@@ -41,39 +36,16 @@ def attr(s):
     return esc(s).replace('"', '&quot;')
 
 
-def una(patron, nuevo, texto, que, flags=re.S):
-    """Sustituye y exige que haya exactamente una coincidencia."""
-    r, n = re.subn(patron, nuevo, texto, flags=flags)
-    if n != 1:
-        raise ErrorDeTexto(f'la página base no es como se esperaba: «{que}» aparece {n} veces')
-    return r
-
-
 class Maqueta:
     def __init__(self, serie):
-        self.s, self.t = serie, TXT[serie.idioma]
+        self.s = serie
         self.salidas, self.avisos = {}, []
         self.google, self.apuntes = titulos_google.leer_archivo(), []
-        self.base_nombre = serie.conf['pagina_base']
-        if self.base_nombre in serie.todas:
-            raise ErrorDeTexto('la página base no puede ser una de las que se van a crear')
-        self.base = self.leer_pagina(self.base_nombre)
+        self.base = re.sub(r'<!--.*?-->\n', '', leer(PLANTILLA), flags=re.S)
 
     # ---------- utilidades
     def ruta(self, f):
         return f'{self.s.dir}/{f}.html'
-
-    def leer_pagina(self, f):
-        r = self.ruta(f)
-        return self.salidas.get(r) or leer(r)
-
-    def titulo(self, f):
-        if f in self.s.todas:
-            return self.s.pagina(f)['titulo']
-        r = self.ruta(f)
-        if not os.path.exists(r) and not self.s.es:
-            r = f'blog/{f}.html'
-        return html.unescape(re.sub(r'<[^>]+>', '', re.search(r'<h1[^>]*>(.*?)</h1>', leer(r), re.S)[1])).strip()
 
     def enlace(self, u):
         """Dirección final de un enlace interno y, si no hay versión inglesa, el TODO."""
@@ -164,21 +136,12 @@ class Maqueta:
                 return i
         return None
 
-    def tema(self, s, ps):
-        """El tema del blog de una serie: el de serie.json o, si no lo trae, el que ya tiene en datos.json."""
-        d = json.loads(leer(DATOS))
-        ya = next((x['tema'] for x in d['series'] if ps[0] in x['lecturas']), None)
-        cual, temas = s.get('tema') or self.s.conf.get('tema') or ya, {x['id']: x for x in d['temas']}
-        if cual not in temas:
-            raise ErrorDeTexto(f'serie.json: falta «tema», o no es uno de los del blog: {", ".join(temas)}')
-        return temas[cual]
-
     # ---------- piezas de la página
     def para_google(self, f, m):
         """(<title>, meta descripción). En español, el título para Google sale de meta.json
         («titulo_google») o de herramientas/titulos-google.txt, donde queda apuntado."""
         if not self.s.es:
-            return f'{m["titulo"]} — José Javier Aznárez | {self.t["puesto"]}', m['descripcion']
+            return f'{m["titulo"]} — José Javier Aznárez | {PUESTO["en"]}', m['descripcion']
         ruta, textos = self.ruta(f), {}
         for seccion, clave in (('titulos', 'titulo_google'), ('descripciones', 'descripcion_google')):
             textos[seccion] = m.get(clave) or self.google[seccion].get(ruta)
@@ -191,69 +154,24 @@ class Maqueta:
             raise ErrorDeTexto(f'es/meta.json: el «titulo_google» de «{f}» tiene {len(titulo)} caracteres')
         return titulo, textos['descripciones'] or m['descripcion']
 
-    # El bloque de navegación va vacío: lo rellena update-nav.js, a partir de datos.json
-    NAVEGACION = '<div class="article-nav series-transition"></div>\n    '
-
-    def relacionados(self, f, ps, n):
-        N = len(ps)
-        rel = [p for p in ps[max(0, min(n - 3, N - 4)):][:4] if p != f][:3]
-        for _, otras in self.s.partes:        # si la serie es corta, se completa con la otra
-            if len(rel) < 3 and otras is not ps:
-                rel.append(otras[0])
-        return '\n'.join(
-            f'                <a href="{p}.html" class="related-card">\n'
-            f'                    <div class="related-card-category">{self.t["serie"]}: {esc(self.s.serie_de(p)[0]["nombre"])}</div>\n'
-            f'                    <h3>{esc(self.titulo(p))}</h3>\n'
-            f'                </a>' for p in rel)
-
     def construir(self, f):
         s, ps = self.s.serie_de(f)
-        n, N, m = ps.index(f) + 1, len(ps), self.s.pagina(f)
-        titulo, desc = m['titulo'], m['descripcion']
-        cuerpo = self.s.texto(f)
+        m, cuerpo = self.s.pagina(f), self.s.texto(f)
+        google, meta = self.para_google(f, m)
         t = self.base
-
-        # metadatos
-        en_title, en_meta = self.para_google(f, m)
-        t = una(r'<title>.*?</title>', lambda _: f'<title>{esc(en_title)}</title>', t, 'title')
-        for campo, valor in (('name="description"', en_meta), ('property="og:description"', desc),
-                             ('property="og:title"', titulo + ' — José Javier Aznárez'), ('property="og:image:alt"', titulo)):
-            t = una(rf'(<meta {campo} content=")[^"]*(")', lambda x: x[1] + attr(valor) + x[2], t, campo)
-        ld = escrito(datos_articulo(self.s.idioma, f'{SITIO}{self.ruta(f)}', titulo, desc,
-                              f'{SITIO}og/{self.s.dir}/{f}.jpg', s['nombre'], n))
-        t = una(r'<script type="application/ld\+json">.*?</script>', lambda _: ld, t, 'ld+json')
-        # el nombre de la base puede ser el principio de otro (…-2 y …-21): se exige que acabe ahí
-        t = re.sub(r'(?<![\w-])' + re.escape(self.base_nombre) + r'(?=\.(?:html|jpg))', f, t)
-
-        # cabecera
-        indice = '\n'.join(
-            f'                    <li class="series-index-current">{i}. {esc(self.titulo(p))}</li>' if p == f else
-            f'                    <li><a href="{p}.html">{i}. {esc(self.titulo(p))}</a></li>' for i, p in enumerate(ps, 1))
-        # aproximado: el exacto, el mismo que en la página del blog, lo pone después indice-blog.js
-        palabras = len(re.sub(r'\]\([^)]*\)|[#*:\[\]]', ' ', leer(self.s.ruta_texto(f))).split())
-        minutos = max(1, round(palabras / 200))
-        tema = self.tema(s, ps)
-        t = una(r'<a class="article-category"[^>]*>.*?</a>',
-                lambda _: f'<a class="article-category" href="index.html#{tema["id"]}">{esc(tema[self.s.idioma]["nombre"])}</a>', t, 'tema')
-        insignia = f'{self.t["serie"]}: {s["nombre"]} · {self.t["art"]} {n} {self.t["de"]} {N}'
-        t = una(r'(<span class="series-badge">).*?(</span>)', lambda x: x[1] + esc(insignia) + x[2], t, 'insignia')
-        t = una(r'(<ul class="series-index-list">\n).*?(\n                </ul>)', lambda x: x[1] + indice + x[2], t, 'índice de la serie')
-        t = una(r'(<h1 id="contenido">).*?(</h1>)', lambda x: x[1] + esc(titulo) + x[2], t, 'h1')
-        t = una(r'(<p class="article-subtitle">).*?(</p>)', lambda x: x[1] + esc(m['subtitulo']) + x[2], t, 'subtítulo')
-        t = una(r'(<span class="reading-time">)\d+', lambda x: x[1] + str(minutos), t, 'tiempo de lectura')
-
-        # cuerpo, navegación y relacionados
-        articulo = f'<article class="article-body">\n\n{self.pintar(cuerpo, 8, self.entrada(cuerpo))}\n\n    </article>'
-        t = una(r'<article class="article-body">.*?</article>', lambda _: articulo, t, 'cuerpo')
-        t = una(r'<div class="article-nav series-transition">.*?(?=<!-- SHARE BAR -->)', lambda _: self.NAVEGACION, t, 'navegación')
-        t = una(r'(<div class="related-grid">\n).*?(\n            </div>\n        </div>\n    </section>)',
-                lambda x: x[1] + self.relacionados(f, ps, n) + x[2], t, 'relacionados')
-
-        clases = set(re.findall(r'class="([\w-]+)"', articulo)) - {'speaker'}
-        estilo = ''.join(re.findall(r'<style.*?</style>', t, re.S))
-        sin = sorted(c for c in clases if f'.{c}' not in re.sub(r'(?:html|body)\.dark-mode[^{]*\{[^}]*\}', '', estilo))
-        if sin:
-            self.avisos.append(f'{f}: la página base no trae el CSS de {", ".join(sin)}: cópialo de blog-template.html a las páginas nuevas')
+        ld = escrito(datos_articulo(self.s.idioma, f'{SITIO}{self.ruta(f)}', m['titulo'], m['descripcion'],
+                                    f'{SITIO}og/{self.s.dir}/{f}.jpg',
+                                    *((s['nombre'], ps.index(f) + 1) if len(ps) > 1 else (None, None))))
+        t = t.replace('<script type="application/ld+json">{}</script>', ld)
+        for hueco, valor in {'IDIOMA': self.s.idioma, 'DIR': self.s.dir, 'SLUG': f,
+                             'TITULO_GOOGLE': esc(google), 'DESCRIPCION_GOOGLE': attr(meta),
+                             'DESCRIPCION': attr(m['descripcion']), 'SUBTITULO': esc(m['subtitulo']),
+                             'CONTENIDO': self.pintar(cuerpo, 8, self.entrada(cuerpo))}.items():
+            t = t.replace('{{%s}}' % hueco, valor)
+        # el título va en atributos, donde las comillas se escapan, y en el h1
+        t = re.sub(r'(<h1[^>]*>)\{\{TITULO\}\}', lambda x: x[1] + esc(m['titulo']), t).replace('{{TITULO}}', attr(m['titulo']))
+        if '{{' in t:
+            raise ErrorDeTexto(f'{f}: queda un hueco de {PLANTILLA} sin rellenar')
         self.salidas[self.ruta(f)] = t
 
     # ---------- archivo de datos
@@ -303,8 +221,8 @@ class Maqueta:
         if faltan:
             self.avisos.append(f'herramientas/blog/frases-{idioma}.json: escribe entre 10 y 20 frases cotidianas para cada una de estas '
                                f'{len(faltan)} lecturas (herramientas/README-blog.md): {", ".join(faltan)}')
-        self.avisos.append('la página del blog y el buscador se rehacen con «node herramientas/indice-blog.js», cuando estén las frases: también pone los minutos de cada lectura')
-        self.avisos.append('los enlaces del final de cada lectura están vacíos hasta que se ejecute «node update-nav.js», después de maquetar los dos idiomas')
+        self.avisos.append('faltan el menú, la serie, los minutos, el índice y todo lo que rodea al texto: los pone «node herramientas/lecturas.js», después de maquetar los dos idiomas')
+        self.avisos.append('la página del blog y el buscador se rehacen con «node herramientas/indice-blog.js», cuando estén las frases')
 
     def todo(self):
         for f in self.s.todas:

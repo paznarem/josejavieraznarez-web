@@ -34,6 +34,11 @@ def git(*a):
     return subprocess.run(['git', *a], capture_output=True, text=True, check=True).stdout
 
 
+def junto(t):
+    """Sin los cortes de los párrafos largos, que lecturas.js pone según lo que ocupa el texto."""
+    return re.sub(r'(?<=</p>)\s*(?=<p>)', '', t).replace('</p><p>', ' ')
+
+
 def etiquetas(t):
     """Las etiquetas, en orden, sin los atributos que son texto."""
     t = re.sub(r'<!--.*?-->', '', t, flags=re.S)
@@ -80,7 +85,7 @@ def main():
     paginas = [f for f in cambiados if f.startswith('en/') and f.endswith('.html')]
     seguridad, avisos, total = [], [], 0
     for f in paginas:
-        antes, ahora = git('show', f'{base}:{f}'), open(f, encoding='utf-8').read()
+        antes, ahora = junto(git('show', f'{base}:{f}')), junto(open(f, encoding='utf-8').read())
         e1, e2 = etiquetas(antes), etiquetas(ahora)
         if e1 != e2:
             d = [x for x in difflib.unified_diff(e1, e2, lineterm='', n=0) if x[:1] in '+-' and x[:3] not in ('+++', '---')]

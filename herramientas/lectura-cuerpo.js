@@ -200,4 +200,25 @@ function preparar(html, idioma, { botiquin = false } = {}) {
     return { html: escribir(ns), ahora, indice, plano: seguido };
 }
 
-module.exports = { preparar, botones, plano, TXT };
+// El cuerpo de una página: el <article> y, en un botiquín ya montado, el recuadro que subió arriba
+function cuerpoDe(pagina) {
+    const a = [...pagina.matchAll(/<article class="article-body">([\s\S]*?)<\/article>/g)], ahora = pagina.match(/<!-- ahora -->([\s\S]*?)<!-- \/ahora -->/);
+    if (a.length !== 1) throw new Error(`el texto aparece ${a.length} veces; tiene que haber uno`);
+    return (ahora ? '\n\n        ' + ahora[1] : '') + a[0][1];
+}
+
+// Minutos de lectura: los mismos en el artículo, en la página del blog y en el buscador
+const PALABRAS_POR_MINUTO = 200;
+const minutos = seguido => Math.max(1, Math.round(seguido.split(' ').length / PALABRAS_POR_MINUTO));
+
+// El cuerpo de una página sin nada de lo añadido, salvo que los párrafos largos siguen partidos
+const original = pagina => escribir(limpiar(leer(cuerpoDe(pagina))));
+
+module.exports = { preparar, botones, plano, cuerpoDe, minutos, original };
+
+// node herramientas/lectura-cuerpo.js <páginas>: su texto original, en JSON. Lo usa comprobar-serie.py
+if (require.main === module) {
+    const r = {};
+    process.argv.slice(2).forEach(f => { r[f] = original(require('fs').readFileSync(f, 'utf8')); });
+    process.stdout.write(JSON.stringify(r));
+}

@@ -21,10 +21,9 @@
  */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const { navegacion, DIR, RAIZ } = require('./navegacion.js');
-const { preparar, botones, plano } = require('./lectura-cuerpo.js');
+const { preparar, botones, plano, cuerpoDe, minutos } = require('./lectura-cuerpo.js');
 const comprobar = process.argv.includes('--comprobar');
 const SITIO = 'https://josejavieraznarez.com/';
-const PALABRAS_POR_MINUTO = 200;      // la misma medida que indice-blog.js
 
 const leer = r => fs.readFileSync(path.join(RAIZ, r), 'utf8');
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -90,7 +89,7 @@ function partes(ruta) {
         if (r.length !== 1) throw new Error(`${ruta}: ${que} aparece ${r.length} veces; tiene que haber uno`);
         return r[0][1];
     };
-    const sub = h.match(/<(p|h2) class="article-subtitle">([\s\S]*?)<\/\1>/), ahora = h.match(/<!-- ahora -->([\s\S]*?)<!-- \/ahora -->/);
+    const sub = h.match(/<(p|h2) class="article-subtitle">([\s\S]*?)<\/\1>/);
     const h1 = uno(/<h1[^>]*>([\s\S]*?)<\/h1>/g, 'el título');
     if (/<(?!span|\/span)/.test(h1)) throw new Error(`${ruta}: el título lleva etiquetas dentro`);
     return {
@@ -99,7 +98,7 @@ function partes(ruta) {
             .map(([k, a]) => [k, uno(new RegExp(`<meta ${a} content="([^"]*)"`, 'g'), a)])),
         ld: uno(/(<script type="application\/ld\+json">[\s\S]*?<\/script>)/g, 'el JSON-LD'),
         titulo: plano(h1), subtitulo: sub ? sub[2].trim() : '',
-        cuerpo: (ahora ? '\n\n        ' + ahora[1] : '') + uno(/<article class="article-body">([\s\S]*?)<\/article>/g, 'el texto'),
+        cuerpo: cuerpoDe(h),
     };
 }
 
@@ -279,7 +278,7 @@ for (const idioma of ['es', 'en']) {
         for (const l of Object.keys(nav)) {
             const p = partes(`${dir}/${l}.html`), serie = D.series.find(s => s.lecturas.includes(l));
             try { p.cuerpo = preparar(p.cuerpo, idioma, { botiquin: serie.tipo === 'botiquin' }); } catch (e) { throw new Error(`${dir}/${l}.html: ${e.message}`); }
-            p.minutos = Math.max(1, Math.round(p.cuerpo.plano.split(' ').length / PALABRAS_POR_MINUTO));
+            p.minutos = minutos(p.cuerpo.plano);
             L[l] = p;
         }
         for (const l of Object.keys(nav)) escribir[`${dir}/${l}.html`] = paginas[l] = montar(idioma, l, L, nav);

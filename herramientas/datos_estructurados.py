@@ -7,7 +7,7 @@ Uso, desde cualquier carpeta:
 
 Se puede repetir: solo cambia el bloque <script type="application/ld+json">.
 Los artículos toman todo de la propia página (h1, og:description, og:image,
-canónica, idioma e insignia de la serie). No se usan <title> ni la meta
+canónica e idioma) y de herramientas/blog/datos.json (la serie y su posición). No se usan <title> ni la meta
 descripción, que son solo para Google (titulos_google.py). Hay que ejecutarlo después de
 imagenes-compartir.py, que es quien pone la imagen de cada página.
 Sin fechas: la web solo muestra el año de la última revisión.
@@ -131,6 +131,19 @@ def paginas():
     return r
 
 
+def serie_de(ruta, idioma):
+    """(nombre de la serie, posición) de un artículo; (None, None) si va suelto."""
+    slug = os.path.basename(ruta)[:-5]
+    s = next((x for x in json.loads(leer('herramientas/blog/datos.json'))['series'] if slug in x['lecturas']), None)
+    if s is None:
+        raise ValueError(f'{ruta}: no está en herramientas/blog/datos.json')
+    if len(s['lecturas']) == 1:
+        return None, None
+    if idioma not in s:
+        raise ValueError(f'datos.json: a «{s["id"]}» le falta el nombre en {idioma.upper()}')
+    return s[idioma]['nombre'], s['lecturas'].index(slug) + 1
+
+
 def esperado(ruta, tipo, t):
     idioma = uno(r'<html[^>]*\blang="([a-z]+)"', t, ruta, 'lang')
     url = uno(r'<link rel="canonical" href="([^"]*)"', t, ruta, 'canónica')
@@ -140,13 +153,7 @@ def esperado(ruta, tipo, t):
         datos = sobre_mi(idioma, texto(uno(r'<meta property="og:title" content="([^"]*)"', t, ruta, 'og:title')))
     else:
         cuerpo = re.sub(r'<!--.*?-->', '', t, flags=re.S)
-        serie = posicion = None
-        insignia = re.findall(r'<span class="series-badge">(.*?)</span>', cuerpo, re.S)
-        if insignia:
-            m = re.fullmatch(r'(?:Serie|Series): (.+) · (?:Artículo|Article) (\d+) (?:de|of) \d+', texto(insignia[0]))
-            if not m:
-                raise ValueError(f'{ruta}: no se entiende la insignia de la serie: {texto(insignia[0])!r}')
-            serie, posicion = m[1], int(m[2])
+        serie, posicion = serie_de(ruta, idioma)
         imagen = uno(r'<meta property="og:image" content="([^"]*)"', t, ruta, 'og:image')
         if not imagen.startswith(SITIO) or not os.path.exists(os.path.join(RAIZ, imagen[len(SITIO):])):
             raise ValueError(f'{ruta}: la imagen no existe: {imagen}')
