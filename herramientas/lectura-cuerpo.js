@@ -18,11 +18,13 @@ const MAXIMO = 78, MINIMO = 22;      // palabras: a partir de cuántas se parte 
 const TXT = {
     es: { escena: 'Escena cotidiana', ayuda: /^Cuándo pedir ayuda$/, aprenderas: /^Aquí aprenderás/, nota: /^Este artículo describe cómo trabajo/,
           tel: { 112: 'Emergencias', '024': 'Si piensas en quitarte la vida', '016': 'Violencia contra la mujer' }, donde: '',
-          aviso016: 'El 016 no deja rastro en la factura; en el móvil puede quedar en el registro de llamadas, de donde se puede borrar.' },
+          aviso016: 'El 016 no deja rastro en la factura; en el móvil puede quedar en el registro de llamadas, de donde se puede borrar.',
+          corto016: 'La llamada al 016 puede quedar en el registro del móvil, de donde se puede borrar.' },
     en: { escena: 'Everyday scene', ayuda: /^When to ask for help$/, aprenderas: /^Here you'll learn/, nota: /^This article describes how I work/,
           tel: { 112: 'Emergencies', '024': "If you're thinking of ending your life", '016': 'Violence against women' },
           donde: 'These numbers work in Spain. Elsewhere, call your local emergency number.',
-          aviso016: "016 leaves no trace on the bill; the call may stay in your phone's call log, but you can delete it from there." },
+          aviso016: "016 leaves no trace on the bill; the call may stay in your phone's call log, but you can delete it from there.",
+          corto016: "A call to 016 may stay in your phone's call log, but you can delete it from there." },
 };
 
 // ---------- HTML ↔ árbol, conservando cada carácter
@@ -99,12 +101,12 @@ function partir(h, idioma) {
 
 // ---------- teléfonos
 const quedan = (n, h) => new RegExp(`(?<!\\d)${n}(?!\\d)`).test(plano(h));
-function botones(html, idioma, sangria = '        ', cuales = ['112', '024', '016']) {
+function botones(html, idioma, sangria = '        ', cuales = ['112', '024', '016'], aviso = 'aviso016') {
     const T = TXT[idioma], ns = cuales.filter(n => quedan(n, html));
     if (!ns.length) return '';
     const s = '\n' + sangria;
     return `<div class="telefonos" data-auto>${T.donde ? `${s}    <p>${T.donde}</p>` : ''}${s}    <div>${ns.map(n => `<a href="tel:${n}"><b>${n}</b>${T.tel[n]}</a>`).join('')}</div>`
-        + `${ns.includes('016') ? `${s}    <p>${T.aviso016}</p>` : ''}${s}</div>`;
+        + `${ns.includes('016') ? `${s}    <p>${T[aviso]}</p>` : ''}${s}</div>`;
 }
 // El 016 no se enlaza dentro del texto: su botón lleva al lado el aviso del registro de llamadas
 const SUELTOS = /(?<![\d.,])(112|024|900 20 20 10|116 111)(?!\d|[.,]\d)/g;

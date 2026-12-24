@@ -123,7 +123,7 @@ function montar(idioma, slug, L, nav) {
 
     // Arriba del todo, solo en los botiquines
     const urgente = botiquin ? `        <div class="urgente">
-            ${c.ahora ? `<!-- ahora -->${c.ahora}<!-- /ahora -->\n            ` : ''}${botones(c.ahora + c.html, idioma, '            ')}
+            ${c.ahora ? `<!-- ahora -->${c.ahora}<!-- /ahora -->\n            ` : ''}${botones(c.ahora + c.html, idioma, '            ', undefined, 'corto016')}
         </div>\n` : '';
 
     // El final: la serie y la siguiente lectura
