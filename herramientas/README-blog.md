@@ -23,7 +23,7 @@ El mismo script escribe además, **en las dos portadas**, la sección «Artícul
 | Botones: Aa, lectura inmersiva, retomar, compartir, PDF, cookies | `js/articulo.js` |
 | Tema, serie, orden y serie relacionada | `datos.json` |
 | La frase de contacto propia de una lectura | `contacto.json`: título y uno o dos párrafos; sin entrada, sale la general |
-| Año de «Contenido revisado» | `revision` en `datos.json`: `anio`, el general; en `revisadas`, las que se revisen otro año (`"2027": ["direccion"]`) |
+| Año de «Última revisión» | `revision` en `datos.json`: `anio`, el general; en `revisadas`, las que se revisen otro año (`"2027": ["direccion"]`) |
 | «Si lo tuyo va por otro lado» | la primera lectura de cada `relacionadas`; `otras`, en `datos.json`, si se quieren elegir a mano |
 | Rótulo «Escena cotidiana», teléfonos, anclas, párrafos largos | `herramientas/lectura-cuerpo.js`. Lo añadido lleva `data-auto`: no se toca en la página |
 

@@ -218,7 +218,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | En esta lectura (índice) | In this reading |
 | Siguiente lectura / Seguir leyendo | Next reading / Keep reading |
 | Serie completa / Serie relacionada | End of the series / Related series |
-| Contenido revisado | Content reviewed |
+| Última revisión | Last reviewed |
 | Si lo tuyo va por otro lado | If you're going through something else |
 | ¿Le vendría bien a alguien que conoces? | Do you know someone this could help? |
 | Lectura inmersiva | Immersive reading |

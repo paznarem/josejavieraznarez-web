@@ -42,7 +42,7 @@ Cambian además, solo si el texto aprobado los cambia: el título (H1, `og:title
 
 **Título para Google.** El `<title>` y algunas meta descripciones de las páginas en español salen de `herramientas/titulos-google.txt`, no del `h1`. No se sustituyen por el título visible. Si el texto cambia tanto que dejan de decir lo que da el artículo, se proponen a Pablo, se cambian en ese archivo y se ejecuta `python3 herramientas/titulos_google.py`.
 
-Cuando se reescribe un artículo en otro año que el que muestra («Contenido revisado»), se apunta en `revision.revisadas` de `herramientas/blog/datos.json`.
+Cuando se reescribe un artículo en otro año que el que muestra («Última revisión»), se apunta en `revision.revisadas` de `herramientas/blog/datos.json`.
 
 ## Paso 2B — Artículo nuevo
 
