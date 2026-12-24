@@ -272,6 +272,16 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
+## Pareja (series de pareja):
+
+| Español | English |
+|---|---|
+| Insistir / retirarse | Push / withdraw |
+| Carga mental | Mental load |
+| Refuerzo intermitente | Intermittent reinforcement |
+| Intensificación (*augmenting*) | Augmenting (*augmenting*) |
+| Complacencia (*pliance*) / rastreo (*tracking*) | Pliance (*pliance*) / tracking (*tracking*) |
+
 ## Términos de la web:
 
 | Español | English |
@@ -321,7 +331,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Autoestima y comparación (tema del blog) | Self-esteem and comparison |
 | Pérdidas y duelo (tema del blog) | Loss and grief |
 | Vivir con dolor (tema del blog) | Living with pain |
-| Pareja, familia y confianza (tema del blog) | Relationships, family and trust |
+| Familia y confianza (tema del blog) | Family and trust |
+| Relaciones de pareja (tema del blog) | Couple relationships |
 | Proyecto de vida (tema del blog) | Your life project |
 | Aplazar lo importante (tema del blog) | Putting off what matters |
 | Crianza (tema del blog) | Parenting |
@@ -409,8 +420,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Botiquín de la ira: qué hacer cuando noto que voy a estallar o cuando alguien me intimida con su enfado | First-aid kit for anger: what to do when I feel I'm about to explode or when someone's anger intimidates me |
 | No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC? (serie sin versión aún) | I can't stop checking, doubting, looking again. OCD? |
 | No sé qué quiero hacer con mi vida: qué hacer cuando has perdido el rumbo, no encuentras tu proyecto de vida ni el sentido de tu vida, y cómo empezar a construir una vida que quieras vivir | I don't know what I want to do with my life: what to do when you've lost your way, can't find your life plan or the meaning of your life, and how to start building a life you want to live |
-| Encontrarnos en pareja, también cuando duele (serie sin versión inglesa aún) | Meeting each other as a couple, even when it hurts |
-| Comprenderse en pareja no es el final (serie sin versión inglesa aún) | Understanding each other as a couple isn't the end |
+| Encontrarnos en pareja, también cuando duele | Meeting each other as a couple, even when it hurts |
+| Comprenderse en pareja no es el final | Understanding each other as a couple isn't the end |
+| Cómo aprendemos a estar en pareja | How we learn to be a couple |
+| Botiquín para una crisis de pareja | First-aid kit for a relationship crisis |
 | Hay dolores que no podemos evitar: cómo vivir con una pérdida, un duelo o un daño que no se puede deshacer | Some pains we cannot avoid: how to live with a loss, a grief or a harm that can't be undone |
 | Hay dolores que no podemos evitar (nombre corto, en menciones) | Some pains we cannot avoid |
 | Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables | My family isn't, hasn't been and won't be perfect: giving thanks, repairing, restoring and changing without looking for someone to blame |

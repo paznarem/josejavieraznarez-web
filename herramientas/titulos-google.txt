@@ -252,6 +252,34 @@ blog/no-se-que-quiero-hacer-con-mi-vida-27.html | Me cuesta pedir ayuda: cómo e
 blog/no-se-que-quiero-hacer-con-mi-vida-28.html | Lo que antes me llenaba ya no me llena: ¿sigo o lo dejo?
 blog/no-se-que-quiero-hacer-con-mi-vida-29.html | ¿Necesito ayuda psicológica? Cuándo pedirla y a quién
 blog/no-se-que-quiero-hacer-con-mi-vida-30.html | Sigo sin saber qué hacer con mi vida: nueve preguntas
+blog/como-aprendemos-a-estar-en-pareja.html | Dejarlo todo por una persona al empezar una relación
+blog/como-aprendemos-a-estar-en-pareja-2.html | Me gusta alguien y no sé cómo acercarme: qué hacer
+blog/como-aprendemos-a-estar-en-pareja-3.html | No me gusta la pareja de mi hijo: cómo acompañarle
+blog/como-aprendemos-a-estar-en-pareja-4.html | Mis padres no aceptan a mi pareja: qué puedo hacer
+blog/como-aprendemos-a-estar-en-pareja-5.html | Compromiso y convivencia en pareja: cómo hablarlo
+blog/como-aprendemos-a-estar-en-pareja-6.html | Nueva pareja con hijos y poco tiempo: cómo hacer sitio
+blog/como-aprendemos-a-estar-en-pareja-7.html | Enamorarse a los 70: ¿vivir juntos o cada uno en su casa?
+blog/como-aprendemos-a-estar-en-pareja-8.html | Ya no hacemos nada juntos: recuperar planes en pareja
+blog/encontrarnos-en-pareja.html | Siempre discutimos por lo mismo: por qué pasa en pareja
+blog/encontrarnos-en-pareja-2.html | Cómo dejar de discutir en pareja: uno insiste y otro huye
+blog/encontrarnos-en-pareja-3.html | Mi pareja no sabe lo que necesito: cómo pedírselo
+blog/encontrarnos-en-pareja-4.html | Me callo para no discutir con mi pareja: qué hacer
+blog/encontrarnos-en-pareja-5.html | Reproches en la pareja: cómo quejarse sin atacar
+blog/encontrarnos-en-pareja-6.html | Ya no somos los de antes: qué hacer con mi pareja
+blog/encontrarnos-en-pareja-7.html | Somos muy diferentes en la pareja: aceptar o decidir
+blog/encontrarnos-en-pareja-8.html | Recuperar la confianza en la pareja tras hacer daño
+blog/comprenderse-en-pareja.html | No sé qué hacer con mi relación: cómo decidir
+blog/comprenderse-en-pareja-2.html | Mi pareja no quiere cambiar: qué puedo hacer yo
+blog/comprenderse-en-pareja-3.html | Carga mental en la pareja: cómo repartir las tareas
+blog/comprenderse-en-pareja-4.html | Uno quiere seguir y el otro no: decidir en pareja
+blog/comprenderse-en-pareja-5.html | He dejado a mi pareja y ahora dudo: ¿me equivoqué?
+blog/botiquin-crisis-de-pareja.html | Discusión de pareja que se va de las manos: qué hacer
+blog/botiquin-crisis-de-pareja-2.html | No nos hablamos después de discutir: qué hacer
+blog/botiquin-crisis-de-pareja-3.html | Infidelidad o ruptura: qué hacer en las primeras horas
+blog/botiquin-crisis-de-pareja-4.html | Tengo miedo de mi pareja: qué hacer para protegerme
+blog/botiquin-crisis-de-pareja-5.html | Me amenaza con publicar mis fotos: qué hacer ahora
+blog/botiquin-crisis-de-pareja-6.html | Mi hija tiene miedo de su pareja: cómo ayudarla
+blog/botiquin-crisis-de-pareja-7.html | Tarjetas para una crisis de pareja: para tener a mano
 
 ## Descripciones
 
