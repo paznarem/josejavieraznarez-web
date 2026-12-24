@@ -1,29 +1,46 @@
-# La página del blog, los temas, los minutos y el buscador
+# Las lecturas, la página del blog, los temas y el buscador
 
 `blog/index.html` y `en/blog/index.html` **no se escriben a mano**. Lo que va entre `<!-- generado: … -->` y `<!-- /generado: … -->` lo pone un script a partir de un solo archivo de datos. El resto de la página (menú, pie, llamada a la acción) sí se edita ahí.
 
 ```bash
-node herramientas/indice-blog.js               # rehace las dos páginas, el buscador, la sección de la portada y el tema y los minutos de cada lectura
+node herramientas/lecturas.js                  # monta todas las lecturas: todo lo que rodea al texto (--comprobar: solo comprueba)
+node herramientas/indice-blog.js               # rehace las dos páginas del blog, el buscador y la sección de la portada
 node herramientas/indice-blog.js --comprobar   # solo comprueba
 node herramientas/probar-buscador.js           # la ayuda en crisis y violencia, y las búsquedas (--ver: detalle)
-node update-nav.js                             # los enlaces del final de cada lectura (--comprobar: solo comprueba)
-python3 herramientas/version-recursos.py       # si has tocado css/blog.css, js/blog.js o js/buscador.js
+python3 herramientas/version-recursos.py       # si has tocado algo de css/ o js/; antes que lecturas.js
 ```
 
-El mismo script escribe además:
+El mismo script escribe además, **en las dos portadas**, la sección «Artículos para comprenderte mejor»: la cifra, el acceso al buscador y los temas.
 
-- **en cada lectura**, la etiqueta con su tema, que enlaza a él; los minutos, iguales que en la página del blog; y el tema de los «relacionados» que no son de una serie. En el HTML del artículo no se escriben a mano. «¿Qué ocurre en cada sesión…?» no tiene tema: su etiqueta es «Cómo es una sesión».
-- **en las dos portadas**, la sección «Artículos para comprenderte mejor»: la cifra, el acceso al buscador y los temas.
+## Cómo se monta una lectura
+
+`node herramientas/lecturas.js` escribe las páginas de `blog/` y `en/blog/` enteras. De cada una solo conserva **el título, el subtítulo, el texto y los datos para Google** (`<title>`, descripciones, imagen al compartir y JSON-LD): eso es lo único que se edita en la página. Tarda un segundo y se puede repetir.
+
+| Qué | Dónde se cambia |
+|---|---|
+| Menú, contacto, precio, pie, cookies y todos los rótulos, en los dos idiomas | `TXT`, en `herramientas/lecturas.js` |
+| Aspecto | `css/articulo.css` (lo que comparten todas las páginas, en `css/comun.css`) |
+| Botones: Aa, lectura inmersiva, retomar, compartir, PDF, cookies | `js/articulo.js` |
+| Tema, serie, orden y serie relacionada | `datos.json` |
+| La frase de contacto propia de una lectura | `contacto.json`: título y uno o dos párrafos; sin entrada, sale la general |
+| Año de «Contenido revisado» | `revision` en `datos.json`: `anio`, el general; en `revisadas`, las que se revisen otro año (`"2027": ["direccion"]`) |
+| «Si lo tuyo va por otro lado» | la primera lectura de cada `relacionadas`; `otras`, en `datos.json`, si se quieren elegir a mano |
+| Rótulo «Escena cotidiana», teléfonos, anclas, párrafos largos | `herramientas/lectura-cuerpo.js`. Lo añadido lleva `data-auto`: no se toca en la página |
+
+- **El precio** está ahí una sola vez por idioma (`precio`) y sale en todas las lecturas, menos en los botiquines. Los demás sitios donde está el precio, en la guía del proyecto.
+- **Los teléfonos del final** salen de los que nombra el propio texto (112, 024, 016). El 016 va siempre con el aviso del registro de llamadas. Esos textos no se cambian sin el sí de José Javier.
+- En un botiquín, los teléfonos van arriba, no se pone precio y el contacto va al final.
 
 **Si una serie cambia de tema**, después hay que rehacer sus imágenes al compartir, que lo llevan escrito: `python3 herramientas/imagenes-compartir.py blog/<…>.html en/blog/<…>.html`.
 
-Títulos, minutos (200 palabras por minuto) y número de lecturas se leen de las páginas publicadas: no se apuntan en ningún sitio. **Si cambia el título o el texto de una lectura, hay que volver a ejecutar `indice-blog.js`.**
+Títulos, minutos (200 palabras por minuto) y número de lecturas se leen de las páginas publicadas: no se apuntan en ningún sitio. **Si cambia el título o el texto de una lectura, hay que volver a ejecutar `lecturas.js` e `indice-blog.js`.**
 
 ## Los archivos, en `herramientas/blog/`
 
 | Archivo | Qué lleva |
 |---|---|
-| `datos.json` | Los temas, las series con su orden, nombre, descripción, tema y relacionadas, y las lecturas elegidas a mano |
+| `datos.json` | Los temas, las series con su orden, nombre, descripción, tema y relacionadas, el año de la revisión y las lecturas elegidas a mano |
+| `contacto.json` | Las lecturas con su propia frase de contacto |
 | `frases-es.json`, `frases-en.json` | Entre 10 y 20 frases cotidianas por lectura |
 | `seguridad.json` | Frases de crisis y violencia, y `corriente`: las que se parecen y no lo son |
 | `sinonimos.json` | Palabras que se tratan como la misma |
@@ -45,18 +62,18 @@ Títulos, minutos (200 palabras por minuto) y número de lecturas se leen de las
    - en masculino y en femenino, repartidas;
    - las inglesas se escriben en inglés, no se traducen.
    - Una frase de suicidio, autolesión o violencia no va aquí: el script la rechaza, porque la contesta la ayuda.
-3. `node herramientas/indice-blog.js`, `node update-nav.js` y `node herramientas/probar-buscador.js`.
+3. `node herramientas/lecturas.js`, `node herramientas/indice-blog.js` y `node herramientas/probar-buscador.js`.
 
 ## Los enlaces del final de cada lectura
 
-Los escribe `update-nav.js` en los dos idiomas; no se editan a mano. Qué enlaza cada lectura lo decide `herramientas/navegacion.js`, que solo tiene la lógica y se puede usar desde otros scripts:
+Los escribe `lecturas.js` en los dos idiomas; no se editan a mano. Qué enlaza cada lectura lo decide `herramientas/navegacion.js`, que solo tiene la lógica y se puede usar desde otros scripts:
 
-- **Primera parte de una serie:** solo «Siguiente». **Intermedia:** «Anterior» y «Siguiente».
-- **Última:** «Anterior», «Serie completa» y una serie relacionada, con su nombre.
+- **En una serie:** «Siguiente lectura». Todas las partes, en la lista de la serie, arriba y al final.
+- **Última parte:** «Serie completa» y la serie relacionada.
 - **Artículo suelto:** solo la serie relacionada.
-- **En inglés,** solo páginas que existen en inglés. Si faltan partes por traducir, la última que hay dice «The rest is only in Spanish». Al publicar la traducción, basta con volver a ejecutarlo.
+- **En inglés,** solo páginas que existen en inglés. Si faltan partes por traducir, la última que hay dice «The rest of this series is only in Spanish». Al publicar la traducción, basta con volver a ejecutarlo.
 
-**Una serie se llama igual en `datos.json` y en sus páginas** (`series-badge`): si no, se para y lo dice. Avisa, además, de las lecturas a las que no enlaza ninguna otra.
+El nombre de una serie sale solo de `datos.json`. El script avisa de las lecturas a las que no enlaza ninguna otra.
 
 ## La seguridad
 

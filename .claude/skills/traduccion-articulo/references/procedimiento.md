@@ -1,4 +1,4 @@
-# Procedimiento de traducción al inglés — v4 (22-12-2026)
+# Procedimiento de traducción al inglés — v5 (24-12-2026)
 
 Todo va por rama y PR, con los commits en español. Cada comprobación se hace una vez, al final: lo que ya ha salido bien no se repite, salvo que el archivo haya cambiado después.
 
@@ -9,37 +9,28 @@ Todo va por rama y PR, con los commits en español. Cada comprobación se hace u
 - Estás en la rama de la migración (o en una nueva desde `main` actualizado, si solo se traduce). Nunca en `main`.
 - Archivos de referencia:
   - `translation-glossary.md`: **terminología obligatoria**. Si un término aparece ahí, usa exactamente esa traducción.
-  - Un artículo inglés existente como modelo de rutas, menú y selector: la última parte de la serie inglesa más reciente, o `en/blog/que-ocurre-en-cada-sesion.html` si es un artículo suelto.
-  - `blog-template.html`, fuente de verdad para CSS, scripts y estructura.
+  - Un artículo inglés existente como modelo del inglés y de los enlaces: la última parte de la serie inglesa más reciente, o `en/blog/que-ocurre-en-cada-sesion.html` si es un artículo suelto.
+  - `blog-template.html`: los huecos y los bloques.
 - Si `en/blog/<archivo>.html` ya existe (artículo reescrito), se actualiza: cambia el cuerpo y lo que haya cambiado en español; el resto se conserva.
 
 ## Paso 1 — Crear la página
 
-**Artículo suelto:** parte de la versión española ya maquetada (`blog/<archivo>.html`): mismo `<style>`, mismos scripts y misma estructura. Se traduce el texto y se ajustan rutas; no se rehace la maqueta.
+**Artículo suelto:** parte de la versión española ya maquetada (`blog/<archivo>.html`): misma estructura del texto. Se traducen el título, el subtítulo, el texto y los metadatos; lo demás lo pone `node herramientas/lecturas.js`, ya en inglés.
 
 **Serie:** el inglés se escribe en Markdown, en `borradores/<serie>/en/`, con los mismos bloques que el español, y se maqueta con `python3 herramientas/maquetar-serie.py borradores/<serie> en` (formato en `herramientas/README-series.md`).
 - Títulos, subtítulos y metadescripciones, en `en/meta.json`, escritos antes que los textos.
 - **Antes** de maquetar, `python3 herramientas/comprobar-serie.py borradores/<serie> --textos`: compara bloques, negritas, cursivas y enlaces de los dos idiomas.
-- Los pasos 4, 5 y 6 los hace el script, salvo el selector «EN» de la página española, que ya viene de la página base. Las frases añadidas en otros artículos se traducen a mano.
+- Los pasos 4, 5 y 6 los hacen los scripts. Las frases añadidas en otros artículos se traducen a mano.
 
-## Paso 2 — Qué se traduce (todo lo visible y los metadatos)
+## Paso 2 — Qué se traduce
 
 - `<title>`, `meta description`, `og:title`, `og:description`. El `<title>` inglés es «Título — José Javier Aznárez | Contextual Psychologist» y sale del título inglés, **no** del `<title>` español, que es el de Google.
 - ld+json: no se traduce a mano; lo genera `herramientas/datos_estructurados.py` a partir de la página inglesa (Paso 6).
-- Menú: Cómo trabajo → How I work, Sobre mí → About me, Servicios → Services, Blog, Contactar → Contact; `aria-label` del botón del menú.
-- Tema (etiqueta de encima del título): no se traduce a mano. Lo escribe `node herramientas/indice-blog.js`, con el nombre inglés de `herramientas/blog/datos.json` (los 13, en `translation-glossary.md`).
-- Serie: nombre traducido en `<title>`, meta, ld+json, insignia («Series: <Name> · Article N of M»), índice («See all articles in the series»), `series-transition` («SERIES:», «Article X of Y», «← Previous», «Next →») y relacionados. **Nada en español.**
-- Títulos de las otras partes de la serie y de los relacionados.
-- «Por» → «By»; «N min de lectura» → «N min read» (el número lo pone `indice-blog.js`, contando el texto inglés); «Volver al blog» → «Back to blog».
+- **Lo que rodea al texto no se traduce a mano:** menú, tema, serie, minutos, índice, teléfonos, siguiente lectura, contacto, compartir, pie, botones y cookies están en inglés en `herramientas/lecturas.js` y `lectura-cuerpo.js`. Los nombres de la serie y del tema, en `datos.json`.
+- Si la lectura española tiene su propia frase de contacto (`herramientas/blog/contacto.json`, `es`), se traduce ahí mismo, en `en`.
+- El título y el subtítulo.
 - Todo el cuerpo: párrafos, `h2`, `h3`, rótulos de los bloques (infobox, scenario, practice…), diálogos, cierre. Se mantiene la estructura exacta de párrafos y bloques, las negritas y las cursivas. La firma sigue siendo `José Javier`.
-- Barra de compartir: «Compartir» → «Share», «¡Copiado!» → «Copied!», «Descargar PDF» → «Download PDF», y sus `aria-label`.
-- CTA: título («Did this article resonate with you?»), texto y botón «Message me on WhatsApp»; el mensaje del enlace de WhatsApp en inglés, como en los demás artículos ingleses.
-- Relacionados: «Más artículos de la serie» → «More articles in the series».
-- Pie: enlaces («Legal Notice», «Privacy Policy», «Consent and Fees»), texto legal y `footer-colegiado` («Registered psychologist · COP-N-02089», como en los demás). El enlace «Cookies» lo añade `js/comun.js`: no se escribe.
-- Botones y avisos: apariencia (`aria-label="Dark mode"`, tooltip «Night reading mode»), lectura inmersiva («Immersive reading»), aviso de cookies (`aria-label="Cookie notice"` y su texto), `aria-label` de los flotantes.
 - Nota de intensidad, si la hay.
-
-Los textos que generan los scripts (marcador de lectura, menú de apariencia) ya detectan el idioma por `lang`: no se tocan.
 
 ## Paso 3 — Tono
 
@@ -87,25 +78,11 @@ Lo que suele fallar:
 ## Paso 4 — Ajustes técnicos
 
 - `<html lang="en">`.
-- **Canónica y hreflang** en la versión inglesa, como en `en/blog/colecho-1.html`:
-  ```html
-  <link rel="canonical" href="https://josejavieraznarez.com/en/blog/<archivo>.html">
-  <link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/blog/<archivo>.html">
-  <link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/blog/<archivo>.html">
-  <link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/blog/<archivo>.html">
-  ```
-  Y en la española, que esté la línea `hreflang="en"`; si no está, añádela.
-- **Rutas** (la página está un nivel más abajo): lo que en español es `../` pasa a `../../`, salvo:
+- **Canónica:** `https://josejavieraznarez.com/en/blog/<archivo>.html`. El hreflang de las dos versiones, los selectores ES/EN y la cuenta inglesa de Instagram los pone `lecturas.js`.
+- **Rutas de los enlaces del texto** (la página está un nivel más abajo): lo que en español es `../` pasa a `../../`, salvo:
   - Páginas principales que tienen versión inglesa: `../como-trabajo.html`, `../sobre-mi.html`, `../index.html#servicios`, `../index.html#contacto`, `../aviso-legal.html`, `../consentimiento-tarifas.html` (apuntan a `en/…`).
   - Enlaces entre artículos ingleses: relativos dentro de `en/blog/` (`colecho-2.html`).
-  - «Back to blog» y «Blog» del menú: `index.html` (el índice inglés, `en/blog/index.html`).
-  - Los archivos comunes van con ruta absoluta (`/js/tema.js?v=…`, `/css/comun.css?v=…`, `/js/comun.js?v=…`) y no cambian. Tampoco el `preload` de la fuente (`/fuentes/…`).
-- **Instagram:** la cuenta inglesa `https://www.instagram.com/jjaznarez.psychologist/` en el menú y en el flotante. TikTok sigue siendo `@jjaznarez.psicologo`.
-- **Selector de idioma**, justo antes de «Contact» / «Contactar»:
-  - En la inglesa: `<li><a href="../../blog/<archivo>.html" style="border:1px solid rgba(107,127,94,0.3);padding:0.2rem 0.6rem;border-radius:4px;font-size:0.82rem;font-weight:500;color:var(--sage-dark);">ES</a></li>`
-  - En la española (si no lo tiene): `<li><a href="../en/blog/<archivo>.html" style="…mismo estilo…">EN</a></li>`
-- **Enlaces a artículos sin versión inglesa** (índice de serie, relacionados, texto): apuntan a `../../blog/<nombre>.html` con `<!-- TODO: update link when EN version exists -->` al final de la línea.
-- Google Analytics con consentimiento, intacto (G-B6YNTT8HL4).
+- **Enlaces del texto a artículos sin versión inglesa**: apuntan a `../../blog/<nombre>.html` con `<!-- TODO: update link when EN version exists -->` al final de la línea.
 
 ## Paso 5 — Página inglesa del blog y buscador
 
@@ -113,7 +90,7 @@ Lo que suele fallar:
 
 - **Nombre y descripción en inglés** de la serie o del artículo: campo `en` de su entrada en `herramientas/blog/datos.json` (en las series lo pone `maquetar-serie.py` desde `en/meta.json`).
 - **Frases cotidianas en `herramientas/blog/frases-en.json`**, entre 10 y 20 por lectura. Se escriben en inglés, como lo diría alguien de allí; no se traducen las españolas.
-- Después: `node herramientas/indice-blog.js`, `node update-nav.js` y `node herramientas/probar-buscador.js`. Los enlaces del final de la lectura (anterior, siguiente y serie relacionada) los escribe `update-nav.js`, solo hacia páginas que existen en inglés: no se traducen a mano ni llevan TODO.
+- Después: `node herramientas/lecturas.js`, `node herramientas/indice-blog.js` y `node herramientas/probar-buscador.js`. Los enlaces del final de la lectura van solo a páginas que existen en inglés: no llevan TODO.
 
 ## Paso 6 — Herramientas del repo
 
@@ -129,18 +106,14 @@ Si el título inglés ha cambiado en una página que ya tenía imagen, pásale e
 
 - [ ] `<html lang="en">`.
 - [ ] Ningún texto visible en español (salvo nombres propios, la firma y siglas de leyes españolas): revisa la página entera, también `aria-label`, `alt` y `title`.
-- [ ] Nombre de la serie en inglés en todos sus sitios.
-- [ ] Canónica y hreflang correctos en las dos versiones.
-- [ ] Selector ES en la inglesa y EN en la española.
-- [ ] Instagram `jjaznarez.psychologist` en el menú y el flotante.
+- [ ] Canónica correcta; hreflang y selector de idioma en las dos versiones.
 - [ ] Rutas: ningún enlace roto (comprueba que cada `href` relativo existe en el repo).
 - [ ] Cada enlace a un artículo sin versión inglesa lleva el comentario TODO.
-- [ ] `js/tema.js`, `css/comun.css` y `js/comun.js` enlazados; ningún resto del modo oscuro antiguo (`grep -n "getItem('dark-mode')"` → nada).
 - [ ] Términos técnicos según el glosario.
 - [ ] Releído entero en inglés, sin el español delante (Paso 3).
 - [ ] Mismo número de `scenario-block`, `infobox`, `practice-block`, `h2`, `h3`, listas, tablas, `strong`, `em`, enlaces y anclas que la página española.
 - [ ] Teléfonos con «in Spain» y la alternativa para quien está fuera.
-- [ ] `node herramientas/indice-blog.js --comprobar`, `node update-nav.js --comprobar` y `node herramientas/probar-buscador.js`, sin fallos.
+- [ ] `node herramientas/indice-blog.js --comprobar`, `node herramientas/lecturas.js --comprobar` y `node herramientas/probar-buscador.js`, sin fallos.
 - [ ] Imagen al compartir en `og/en/blog/` y sitemap actualizado.
 
 ## Paso 8 — Glosario

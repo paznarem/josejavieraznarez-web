@@ -236,7 +236,7 @@ class Maqueta:
 
 
 def main():
-    if len(sys.argv) != 3 or sys.argv[2] not in TXT:
+    if len(sys.argv) != 3 or sys.argv[2] not in ('es', 'en'):
         sys.exit(__doc__)
     carpeta = os.path.abspath(sys.argv[1])
     os.chdir(RAIZ)
