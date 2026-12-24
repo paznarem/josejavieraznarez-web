@@ -1,0 +1,96 @@
+/* ==========================================================================
+   Tarifas y Aviso legal (ES y EN) — josejavieraznarez.com
+   Páginas de texto con cabecera centrada y una columna.
+   «.tarifas» es la clase del <body> de Tarifas: lo que solo cambia ahí.
+   DESPUÉS DE CAMBIAR ESTE ARCHIVO: python3 herramientas/version-recursos.py
+   ========================================================================== */
+
+main, .page-header, .content-wrapper { position: relative; z-index: 2; }
+.page-header { padding: 9rem 2rem 5rem; background: linear-gradient(165deg, var(--white) 0%, var(--cream) 60%, var(--cream) 100%); text-align: center; position: relative; overflow: hidden; }
+.page-header::before { content: ""; position: absolute; top: -20%; right: -10%; width: 50vw; height: 50vw; border-radius: 50%; background: radial-gradient(circle, rgba(107, 127, 94, 0.07) 0%, transparent 70%); pointer-events: none; }
+.page-header-inner { max-width: 720px; margin: 0 auto; position: relative; z-index: 2; }
+.page-tag { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(107, 127, 94, 0.1); color: var(--sage-dark); padding: 0.4rem 1rem; border-radius: 100px; font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; margin-bottom: 1.5rem; }
+.page-tag::before { content: ""; width: 6px; height: 6px; background: var(--sage); border-radius: 50%; }
+.page-header h1 { font-family: "Playfair Display", serif; font-size: clamp(2.4rem, 5vw, 3.8rem); font-weight: 300; line-height: 1.15; letter-spacing: -0.03em; margin-bottom: 1.2rem; color: var(--text-primary); }
+.page-header .subtitle { font-size: 1.15rem; color: var(--text-secondary); font-weight: 300; font-style: italic; max-width: 540px; margin: 0 auto; }
+.content-wrapper { max-width: 760px; margin: 0 auto; padding: 5rem 2rem 4rem; }
+.content-block { margin-bottom: 4.5rem; }
+.content-block h2 { font-family: "Playfair Display", serif; font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 400; color: var(--text-primary); letter-spacing: -0.02em; margin-bottom: 1.5rem; padding-bottom: 0.8rem; border-bottom: 1px solid var(--cream-dark); }
+.content-block p { font-size: 1rem; color: var(--text-secondary); font-weight: 300; margin-bottom: 1.2rem; line-height: 1.8; }
+.content-block p:last-child { margin-bottom: 0; }
+.content-block h3 { font-family: "Playfair Display", serif; font-size: 1rem; font-weight: 500; color: var(--sage-dark); margin: 2rem 0 0.8rem; letter-spacing: -0.01em; }
+.content-block ul { list-style: none; padding: 0; margin: 1rem 0 1.2rem; }
+.content-block ul li { font-size: 1rem; color: var(--text-secondary); font-weight: 300; line-height: 1.8; padding: 0.5rem 0 0.5rem 1.5rem; border-bottom: 1px solid var(--cream-dark); position: relative; }
+.content-block ul li:last-child { border-bottom: none; }
+.content-block ul li::before { content: "–"; position: absolute; left: 0; color: var(--sage); }
+.content-block a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+.legal-meta { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--cream-dark); font-size: 0.85rem; color: var(--text-light); font-style: italic; }
+.tariff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 2rem 0; }
+.tariff-card { background: var(--cream); border-radius: 12px; padding: 1.5rem 1.2rem; text-align: center; border: 1px solid var(--cream-dark); display: flex; flex-direction: column; }
+.tariff-card .tariff-name { font-size: 0.8rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; color: var(--sage-dark); margin-bottom: 0.5rem; }
+.tariff-card .tariff-duration { font-size: 0.82rem; color: var(--text-light); margin-bottom: 1rem; }
+.tariff-card .tariff-price { font-family: "Playfair Display", serif; font-size: 2rem; font-weight: 400; color: var(--text-primary); line-height: 1; margin-top: auto; }
+.tariff-card .tariff-price span { display: block; margin-top: 0.5rem; line-height: 1.4; font-size: 0.9rem; color: var(--text-light); font-family: "Work Sans", sans-serif; font-weight: 300; }
+.tariff-note { background: var(--cream); border-left: 3px solid var(--sage); border-radius: 0 8px 8px 0; padding: 1rem 1.5rem; font-size: 0.9rem; color: var(--text-secondary); font-weight: 300; margin-top: 1rem; }
+.consent-list { counter-reset: consent-counter; list-style: none; padding: 0; margin: 1rem 0; }
+.consent-list li { counter-increment: consent-counter; padding: 0.8rem 0 0.8rem 2.5rem; border-bottom: 1px solid var(--cream-dark); position: relative; font-size: 1rem; color: var(--text-secondary); font-weight: 300; line-height: 1.8; }
+.consent-list li:last-child { border-bottom: none; }
+.consent-list li::before { content: counter(consent-counter) "."; position: absolute; left: 0; color: var(--sage); font-weight: 500; font-family: "Playfair Display", serif; }
+@media (max-width: 600px) {
+    .tariff-grid { grid-template-columns: 1fr; }
+}
+.reveal { opacity: 0; transform: translateY(40px); transition: opacity 0.8s ease, transform 0.8s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+@media (max-width: 600px) {
+    .content-wrapper { padding: 3rem 1.25rem 3rem; }
+}
+body.dark-mode .page-header { background: linear-gradient(165deg, #1e1e1e 0%, #1a1a1a 60%, #222 100%); }
+body.dark-mode .page-header h1 { color: var(--text-primary); }
+body.dark-mode .page-tag { color: var(--sage-light); border-color: var(--sage); }
+body.dark-mode .page-header .subtitle { color: var(--text-secondary); }
+body.dark-mode .content-block h2 { color: var(--text-primary); border-bottom-color: #333; }
+body.dark-mode .content-block h3 { color: var(--text-primary); }
+body.dark-mode .content-block p { color: #d0cdc7; }
+body.dark-mode .content-block li { color: #d0cdc7; }
+body.dark-mode .content-block strong { color: var(--text-primary); }
+body.dark-mode .content-block a { color: var(--sage-light); }
+body.dark-mode .legal-meta { color: var(--text-light); border-top-color: #333; }
+body.dark-mode .tariff-card { background: #2a2a2a; border-color: #333; }
+body.dark-mode .tariff-card .tariff-name { color: var(--sage-light); }
+body.dark-mode .tariff-card .tariff-duration { color: var(--text-light); }
+body.dark-mode .tariff-card .tariff-price { color: var(--text-primary); }
+body.dark-mode .tariff-card .tariff-price span { color: var(--text-light); }
+body.dark-mode .tariff-note { background: #2a2a2a; border-left-color: var(--sage); color: var(--text-secondary); }
+body.dark-mode .consent-list li { border-bottom-color: #333; color: var(--text-secondary); }
+body.dark-mode .consent-list li::before { color: var(--sage-light); }
+@media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1 !important; transform: none !important; }
+}
+:where(.tarifas) .content-block p, :where(.tarifas) .content-block ul li, :where(.tarifas) .consent-list li, :where(.tarifas) .tariff-note { font-weight: 400; }
+:where(.tarifas) .content-block p { max-width: 65ch; }
+body.dark-mode img { opacity: 0.92; }
+
+/* Tarifas: resumen al principio de la página */
+.fees-summary{background:var(--white,#fff);border:1px solid rgba(107,127,94,.22);border-radius:16px;padding:1.5rem 1.5rem 1.3rem;margin:0 0 2.5rem;box-shadow:0 6px 24px rgba(74,91,63,.07)}
+.fees-summary .fs-title{font-family:'Playfair Display',serif;font-size:1.35rem;color:var(--text-primary);margin:0 0 .5rem}
+.fees-summary .fs-title span{font-family:'Work Sans',sans-serif;font-size:.82rem;color:var(--text-secondary);margin-left:.35rem}
+.fees-summary .fs-list{list-style:none;margin:0;padding:0}
+.fees-summary .fs-list li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.7rem 0;border-bottom:1px solid var(--cream-dark,#EFE7D8);color:var(--text-primary);font-size:1rem;margin:0}
+.fees-summary .fs-list li::before{content:none}
+.fees-summary .fs-nombre small{display:block;font-size:.84rem;color:var(--text-secondary);margin-top:.1rem}
+.fees-summary .fs-list strong{font-family:'Playfair Display',serif;font-weight:400;font-size:1.4rem;white-space:nowrap;text-align:right}
+.fees-summary .fs-list strong small{display:block;font-family:'Work Sans',sans-serif;font-size:.78rem;color:var(--text-secondary)}
+.fees-summary .fs-note{font-size:.9rem;line-height:1.6;color:var(--text-secondary);margin:1rem 0 1.2rem;max-width:none}
+.fees-summary .fs-actions{display:flex;flex-wrap:wrap;align-items:center;gap:.8rem 1.6rem}
+.fees-summary .fs-cta{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:48px;padding:.85rem 1.8rem;border-radius:100px;background:var(--sage-ink,#596C4D);color:#fff;text-decoration:none;font-family:'Work Sans',sans-serif;font-weight:500;font-size:.98rem;white-space:nowrap}
+.fees-summary .fs-cta:hover{background:var(--sage-dark)}
+.fees-summary .fs-mas{display:inline-block;padding:12px 0;margin:-12px 0;color:var(--sage-ink,#596C4D);text-decoration:underline;text-underline-offset:3px;font-size:.92rem}
+#condiciones-honorarios,#honorarios{scroll-margin-top:6rem}
+@media (max-width:600px){.fees-summary{padding:1.2rem 1.1rem 1.1rem}.fees-summary .fs-cta{width:100%}.fees-summary .fs-actions{justify-content:center}}
+body.dark-mode .fees-summary{background:#232323;border-color:rgba(255,255,255,.09);box-shadow:none}
+body.dark-mode .fees-summary .fs-title,body.dark-mode .fees-summary .fs-list li{color:#E8E4DC}
+body.dark-mode .fees-summary .fs-list li{border-bottom-color:rgba(255,255,255,.08)}
+body.dark-mode .fees-summary .fs-cta{background:var(--sage,#6B7F5E);color:#1a1a1a}
+body.dark-mode .fees-summary .fs-cta:hover{background:#9DB38F}
+body.dark-mode .fees-summary .fs-mas{color:#9DB38F}
+.fees-summary .fs-cta:hover{transform:none}

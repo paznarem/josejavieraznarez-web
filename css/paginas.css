@@ -250,3 +250,6 @@ html.mov .asienta:not(.on) img { scale: 1.07; opacity: 0; }
 @media print {
     html.mov .entra, html.mov .asienta img { opacity: 1 !important; translate: none !important; scale: none !important; }
 }
+
+/* --- Fotos en modo oscuro, un poco más suaves ---------------------------- */
+body.dark-mode img { opacity: 0.92; }
