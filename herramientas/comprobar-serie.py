@@ -86,6 +86,12 @@ def aceptadas(s, malos):
     return [x for x in malos if x.split(':')[0] not in ok]
 
 
+# El español da el término y, detrás, su nombre en inglés: «**rastreo** (*tracking*)». En inglés ese
+# paréntesis repetiría la misma palabra y no se escribe, así que no cuenta al comparar las cursivas.
+TERMINO_INGLES_MD = r'(\*\*[^*]+\*\*) \(\*[^*]+\*\)'
+TERMINO_INGLES_HTML = r'(<strong[^>]*>[^<]+</strong>) \(<em>[^<]+</em>\)'
+
+
 # ---------- textos
 def paridad_textos(es, en):
     malos = []
@@ -96,7 +102,7 @@ def paridad_textos(es, en):
         if a != b:
             i = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
             malos.append(f'{f}: distinta desde el bloque {i + 1}: ES {a[i:i + 1]} · EN {b[i:i + 1]}')
-        ma, mb = marcas(leer(es.ruta_texto(f))), marcas(leer(en.ruta_texto(f)))
+        ma, mb = (marcas(re.sub(TERMINO_INGLES_MD, r'\1', leer(s.ruta_texto(f)))) for s in (es, en))
         for que, x, y in zip(('negritas', 'cursivas', 'enlaces'), ma, mb):
             if x != y:
                 malos.append(f'{f}: {que}: ES {x} · EN {y}')
@@ -287,7 +293,7 @@ def paridad_paginas(es, en):
     que = {'escenas': 'scenario-block"', 'recuadros': 'infobox"', 'ejercicios': 'practice-block"', 'diálogos': 'dialog-block"', 'h2': '<h2', 'h3': '<h3',
            'listas': '<[uo]l', 'puntos': '<li', 'tablas': '<table', 'negritas': '<strong', 'citas': '<blockquote', 'notas': '<details', 'cursivas': '<em>', 'enlaces': '<a ', 'anclas': ' id="'}
     for f in es.todas:
-        a, b = (cuerpo(f'{s.dir}/{f}.html') for s in (es, en))
+        a, b = (re.sub(TERMINO_INGLES_HTML, r'\1', cuerpo(f'{s.dir}/{f}.html')) for s in (es, en))
         for k, p in que.items():
             x, y = len(re.findall(p, a)), len(re.findall(p, b))
             if x != y:
