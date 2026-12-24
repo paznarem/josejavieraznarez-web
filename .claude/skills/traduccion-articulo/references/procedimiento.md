@@ -84,6 +84,11 @@ Lo que suele fallar:
 - «Accompany» por «acompañar» casi nunca es natural → «support», «be there», «go with them to the appointment».
 - «A real pain that appears in the face of…», «relieves» sin complemento → «shows up when…», «brings relief».
 - «Lo hago todo» y «hago de todo» no son lo mismo: la segunda es «I'm trying everything».
+- «Solo» con una condición puede acabar diciendo lo contrario: «you go alone only if someone accompanies you» → «you only go if someone comes with you».
+- La misma palabra, otra cosa según la escena: «carrera» puede ser salir a correr («a run») o competir («a race»); «gesto», lo que haces («move») o una seña («sign»).
+- «Fail» por «fallar» con el cuerpo: «when your legs fail» → «give way»; «your breath fails» → «you can't breathe».
+- «Not» delante de lo que no se niega: «what if the problem were not feeling them?» se leía como que el problema es no sentirlos (era el nombre de la serie del estrés) → «what if feeling them weren't the problem?».
+- Británico de diario: «switch off», «share out», «go red», «on form», «have a laugh», «at the wheel», «pavement» → «unwind», «divide up», «turn red», «playing your best», «laugh together», «behind the wheel», «sidewalk».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
@@ -128,6 +133,7 @@ Lo que ha fallado alguna vez, ya convertido en regla. **Cuando Pablo o José Jav
 - Si la traducción cambia las letras de una clave (P/T → P/R), se cambian en todo el texto.
 
 **Tipografía**
+- El punto y la coma van **dentro** de las comillas de cierre, como en inglés americano, también en títulos y dentro de un enlace: `"like this."`, `"like this," she said`. Los dos puntos y el punto y coma, fuera. Detrás de `?` o `!`, el punto sobra (`"What now?"`) y la coma, si hace falta, va fuera. Decidido por Pablo el 24-12-2026 para toda la web; `comprobar-serie.py` avisa.
 - «» pasa a comillas dobles rectas, también en títulos. En el Markdown y en `meta.json` se escriben tal cual: el script las escapa donde hace falta.
 - Inglés americano («recognize», «measures»).
 

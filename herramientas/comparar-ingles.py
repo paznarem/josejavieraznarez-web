@@ -58,7 +58,7 @@ def bloques(t):
 
 
 def frases(s):
-    return [x for x in re.split(r'(?<=[.?!])["”)]*\s+', s) if x]
+    return [x for x in re.split(r'(?<=[.?!])\s+|(?<=[.?!]["”)])\s+', s) if x]
 
 
 def fuera_del_texto(t):
