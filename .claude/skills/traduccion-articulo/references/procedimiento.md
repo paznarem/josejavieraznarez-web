@@ -89,6 +89,14 @@ Lo que suele fallar:
 - «Fail» por «fallar» con el cuerpo: «when your legs fail» → «give way»; «your breath fails» → «you can't breathe».
 - «Not» delante de lo que no se niega: «what if the problem were not feeling them?» se leía como que el problema es no sentirlos (era el nombre de la serie del estrés) → «what if feeling them weren't the problem?».
 - Británico de diario: «switch off», «share out», «go red», «on form», «have a laugh», «at the wheel», «pavement» → «unwind», «divide up», «turn red», «playing your best», «laugh together», «behind the wheel», «sidewalk».
+- «Sin ganas de nada» no es «I feel like nothing», que quiere decir «siento que no valgo nada» → «I don't feel like doing anything».
+- «What fits you», «the plan that fits you» por «lo que te cabe» se lee como la talla de la ropa → «what you can manage».
+- «Informar» y «el segundo dato»: «that also informs you», «that is also a fact» → «that tells you something too».
+- «Costar» como si fuera dinero: «what it cost», «going out cost her less» → «how hard it was», «going out was easier».
+- Los infinitivos que en español son una propuesta («Ensayar: …», «Suspender: …»), en imperativo: «practice», «pause».
+- «En la parte anterior comprendimos…»: «we understood» → «we saw».
+- «Vivir» algo: «how did you experience my leaving?», «how he lives it» → «how was it for you when I left?», «what it's like for him».
+- «La tarde» que acaba a las once es «evening», no «afternoon». Y si una lectura lo cambia, cámbialo también donde otra lectura la cita.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
