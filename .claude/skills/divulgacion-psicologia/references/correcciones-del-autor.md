@@ -621,3 +621,7 @@ Patrón reutilizable: amplía el precedente 107. En una serie sobre malestar se 
 ### 134. «No sirve si…» no puede contradecir la lectura (Botiquín para una crisis de ansiedad 7, 24-12-2026)
 Original publicado: al principio, «Haberlo preparado es una ventaja, nunca una condición»; al final, «No sirve si no preparaste nada: entonces, empieza por una acción posible donde estés». Decisión del autor: vale la primera frase del texto; la del final se corrige.
 Patrón reutilizable: «No sirve si…» nombra el límite de la herramienta (peligro, urgencia, otra necesidad), nunca una falta de quien lee. Antes de cerrar una lectura se coteja con lo que dice el principio.
+
+### 135. De un refrán, la versión más respetuosa (Ni menos ni más que nadie 7, 24-12-2026)
+Original publicado: «Dime de qué presumes y te diré de qué cojeas». Decisión del autor: «de qué cojeas» también se dice, pero «de qué careces» le parece más respetuosa. Frase nueva: «Dime de qué presumes y te diré de qué careces». El inglés ya decía «what you lack».
+Patrón reutilizable: si un refrán o una frase hecha tiene varias versiones, se propone la más respetuosa.
