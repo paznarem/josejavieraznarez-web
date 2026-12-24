@@ -79,6 +79,11 @@ Lo que suele fallar:
 - Dos condiciones seguidas: «If there is violence at home, if you are in Spain…» → «If there is violence at home, in Spain…».
 - «Socio» no es «partner» a secas, que se lee como la pareja: «business partner».
 - «Tell yourself off», «go under», «put it right with her»: británico → «scold yourself», «fall apart», «make amends».
+- Ejemplos sin verbo principal, uno detrás de otro («Una mujer de cuarenta años que no decide…»): «A forty-year-old woman who can't decide…» se queda a medias → «A 40-year-old woman can't decide…».
+- «Te ayuda», «te encierra» con un «it» que no se sabe a qué se refiere: «It helps you. It shuts you in» → «This helps you», «"I'll do it myself" shuts you in».
+- «Accompany» por «acompañar» casi nunca es natural → «support», «be there», «go with them to the appointment».
+- «A real pain that appears in the face of…», «relieves» sin complemento → «shows up when…», «brings relief».
+- «Lo hago todo» y «hago de todo» no son lo mismo: la segunda es «I'm trying everything».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
