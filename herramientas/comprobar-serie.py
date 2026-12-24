@@ -237,7 +237,7 @@ def paginas(s):
             v = re.sub(r'<script.*?</script>|<style.*?</style>|<!--.*?-->', '', vis, flags=re.S)
             v = re.sub(r'<a [^>]*href="\.\./\.\./blog/[^>]*>.*?</a>', '', v, flags=re.S)
             v = html.unescape(re.sub(r'<[^>]+>', ' ', v) + ' '.join(re.findall(r'(?:aria-label|alt|title)="([^"]*)"', v)))
-            for nom in ('José', 'Aznárez', 'Música', 'Atención', 'Víctimas', 'Fundación'):
+            for nom in ('José', 'Aznárez', 'Música', 'Atención', 'Víctimas', 'Fundación', 'Begoña', 'Iñaki'):
                 v = v.replace(nom, '')
             esp = set(re.findall(r'[^\s.,]*[¿¡«»ñ][^\s.,]*|\b(?:Artículo|Serie|Siguiente|Anterior|Volver|Compartir|también|porque|cuando|está)\b', v))
             if esp:
