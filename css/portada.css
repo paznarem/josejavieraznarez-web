@@ -327,6 +327,24 @@ body.dark-mode .cta-otros a:hover{color:#9DB38F}
 .method .section-label { display: block; text-align: center; }
 .method .blog-link { display: flex; width: fit-content; margin: 1.5rem auto 0; }
 
+/* Móvil: la foto, arriba, al lado de la presentación, y el botón de WhatsApp en la primera pantalla.
+   «Miembro de ACBS» no se repite aquí: está más abajo, en «Sobre mí» */
+@media (max-width: 699px) {
+    .hero { min-height: 0; }
+    .hero-inner { grid-template-columns: minmax(0, .8fr) minmax(0, 1fr); grid-template-rows: none; gap: .85rem 1.15rem; align-items: center; padding: 6.5rem 1.4rem 3rem; }
+    .hero-content { display: contents; }
+    .hero-tag, .hero h1, .hero .hero-oficio, .hero-actions { grid-column: 1 / -1; margin: 0; }
+    .hero-tag { order: 1; justify-self: center; }
+    .hero h1 { order: 2; }
+    .hero .hero-oficio { order: 3; }
+    .hero-visual { order: 4; width: 100%; max-width: 260px; margin: 0; justify-self: end; }
+    .hero-subtitle { order: 5; margin: 0; text-align: left; font-size: 1rem; line-height: 1.55; }
+    .hero-actions { order: 6; margin-top: .3rem; }
+    .hero-image-frame { border-radius: 1.4rem; box-shadow: 0 14px 34px rgba(74, 91, 63, .18); }
+    .hero-image-frame img { height: auto; aspect-ratio: 3 / 4; }
+    .hero-float-card, .hero .rama { display: none; }
+}
+
 /* Tableta en vertical y móvil en horizontal: foto y texto, uno al lado del otro */
 @media (min-width: 700px) and (max-width: 900px), (min-width: 700px) and (max-width: 1024px) and (orientation: portrait) {
     .hero { min-height: 0; }
