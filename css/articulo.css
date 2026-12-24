@@ -112,9 +112,10 @@ html.dark-mode .barra .es { background: #DDE8D3; }
 .serie ol b, .serie-final ol b { font-weight: 600; color: var(--salvia); }
 .serie li + li { border-top: 1px solid var(--linea); }
 
-/* El título, la pregunta y la frase de debajo, centrados y llenando el ancho, sin dejar una palabra sola al
-   final (Pablo, 24-12-2026). El texto y sus apartados, a la izquierda */
-h1, h1 .resto, .article-subtitle { text-align: center; text-wrap: pretty; }
+/* Todo centrado (Pablo, 24-12-2026). La pregunta y la frase de debajo llenan el ancho; el título, de letra más
+   grande, reparte sus renglones para no dejar una palabra sola al final. El texto y sus apartados, a la izquierda */
+h1, .article-subtitle { text-align: center; }
+h1 .resto, .article-subtitle { text-wrap: pretty; }
 h1 { margin: 12px 0 0; font-size: clamp(2.1rem, 8.8vw, 3.3rem); line-height: 1.12; overflow-wrap: break-word; }
 h1.largo { font-size: clamp(1.75rem, 7.2vw, 2.6rem); line-height: 1.17; }
 h1 .sep { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }   /* los dos puntos: están, pero no se ven */
