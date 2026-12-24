@@ -70,6 +70,8 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Una etiqueta diagnóstica coloquial («tengo TOC») ni se confirma ni se niega: se describe la conducta y para qué sirve (85).
 - Una mención mínima al respaldo científico, sin autores ni terapias (17). No se añaden datos sobre el mundo profesional del lector (11).
 - El miedo es algo con lo que se aprende a vivir, no algo que eliminar (84). Debajo del enfado se dice con «a veces» (98).
+- Identidad y dignidad: la etiqueta habla de lo vivido y puede crecer; la dignidad no depende de ella (145).
+- Crel y Cfunc se explican como dos pistas de una misma palabra: con qué se une y qué despierta (146).
 
 ## 4. Series: partes, títulos y remisiones
 
@@ -86,6 +88,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Al partir o juntar partes:** el resumen del principio habla solo de la anterior, «Lo que viene» solo de la siguiente, y el cierre recoge lo que hay en esa parte (108). Con más de veinte partes, el índice lleva grupos con nombre (109).
 - **Firma:** «José Javier», sin la firma larga. Las credenciales están en la tarjeta de contacto que la página pone al final de cada lectura (87).
 - **Invitación a la consulta:** solo en la tarjeta de contacto. El cierre «Si quieres ir más lejos» o parecido se quita de los textos nuevos y de los que se readapten; si cuenta además otra cosa, eso se queda (123).
+- Cada serie se enlaza con las que hablan de lo mismo, en los dos sentidos (148).
 
 ## 5. Botiquines y textos para quien está en crisis o en peligro
 
@@ -102,6 +105,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Las recomendaciones de prevención del suicidio se comprueban cada año y se cita una vez a quien las da (133).
 - «No sirve si…» nombra el límite de la herramienta (peligro, urgencia), nunca una falta de quien lee, y no contradice el principio de la lectura (134).
 - Si la norma general de seguridad se está cuestionando, no va como recuadro largo: una frase corta con los casos de riesgo, antes del primer párrafo (122).
+- Un cambio brusco al hablar o moverse va siempre al 112; el médico es para lo que ha venido poco a poco (serie de timidez).
 
 ## 6. Coherencia: lo que más se ha tenido que corregir
 
@@ -112,6 +116,8 @@ La lista para repasar antes de entregar el diagnóstico está en `SKILL.md`, F. 
 Calibrado con las correcciones de Pablo como lector modelo; las frases están en el historial, sección «Correcciones del lector real». Lo que falla casi siempre: cadenas de sustantivos abstractos («la conservación del acceso al repertorio bajo presión»), jerga del enfoque sin ejemplo («variables de tarea», «nodos críticos») y un «esto» que no se sabe a qué se refiere. Y al revés: no se explica lo que el ejemplo ya deja claro.
 
 Un sustantivo con participio se convierte en quién hizo qué a quién: «una confidencia difundida» → «algo que les contaste en confianza y han difundido». En una lista de ejemplos, sin la explicación entera (110).
+- Primero, una frase que entienda al momento alguien con vergüenza o miedo encima; los matices, después (149).
+- Cada idea, con ejemplos de distintas personas y situaciones, desde el análisis funcional (144).
 
 ## 8. Preguntar al autor
 

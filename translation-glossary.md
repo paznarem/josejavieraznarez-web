@@ -460,6 +460,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | La metáfora del rosal: tu vida en constante crecimiento (artículo sin versión inglesa aún) | The rosebush metaphor: your life in constant growth |
 | Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo | When someone I trusted betrays me: taking care of myself, protecting myself and going on living |
 | Cuando me traiciona alguien en quien confiaba (nombre corto, en menciones) | When someone I trusted betrays me |
+| Timidez, introversión y vergüenza: se parecen, pero no son lo mismo | Shyness, introversion and shame: they look alike, but they are not the same |
 
 ## Duelo y pérdida (serie «Hay dolores que no podemos evitar»)
 
@@ -474,6 +475,23 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Contrafáctico | Counterfactual |
 | Análisis en cadena | Chain analysis |
 | Autovalidación | Self-validation |
+
+## Timidez, introversión y vergüenza (serie)
+
+| Español | English |
+|---|---|
+| contexto relacional (Crel) | relational context (Crel) |
+| contexto funcional (Cfunc) | functional context (Cfunc) |
+| soltura / coraza | ease / armor |
+| rectificar, reparar, restaurar | correcting, repairing, restoring (make amends) |
+| reciprocidad | reciprocity |
+| Lo mismo en otros lugares de tu vida | The same thing elsewhere in your life |
+| Si lo intentas y no sale | If you try and it doesn't work out |
+| Lo que viene / Para terminar | What comes next / To finish |
+| Se habrá logrado si / No sirve si | It will have helped if / It doesn't work if |
+| Para empezar: | To get started: |
+| Si te preocupa alguien cercano: | If you're worried about someone close to you: |
+| es un asunto de protección | it's a matter of protecting yourself |
 
 ## No traducir nunca:
 
