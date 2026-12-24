@@ -1,4 +1,4 @@
-# Procedimiento de traducción al inglés — v6 (24-12-2026)
+# Procedimiento de traducción al inglés — v7 (24-12-2026)
 
 Es el paso 2 de la migración: se entra desde ahí y se vuelve ahí. Las herramientas, el commit, el sitemap, la comprobación final y la PR están en `migracion-articulo/references/procedimiento.md`, pasos 3 a 8, y se hacen una vez para los dos idiomas.
 
@@ -37,7 +37,11 @@ El inglés se escribe en Markdown, en `borradores/<serie>/en/`, para una serie y
 
 ### Relectura del inglés, sin el español delante
 
-Al terminar de traducir y **antes de maquetar**, relee cada parte entera en inglés, sin volver al español, como la leería alguien que no sabe que es una traducción. Donde te pares, reescribe la frase. Después, vuelve al español solo para comprobar que las frases reescritas dicen lo mismo, con sus negritas y sus términos.
+**Parada obligatoria.** Al terminar de traducir, para y pide a Pablo el cambio en una línea: «El inglés está escrito. Para releerlo conviene cambiar a Opus · esfuerzo alto». Vale también si ha dicho «publícalo» y si el texto parece bueno. Si ya estás en ese modelo, sigue. **Sin la relectura hecha no se maqueta el inglés ni se abre la PR.** Al acabarla, dile que lo que queda es mecánico y puede volver al modelo de maquetar.
+
+**Antes de maquetar**, relee cada parte entera en inglés, sin volver al español, como la leería alguien que no sabe que es una traducción. Donde te pares, reescribe la frase. Después, vuelve al español solo para comprobar que las frases reescritas dicen lo mismo, con sus negritas y sus términos. **Las frases reescritas con peligro, miedo, violencia, suicidio o teléfonos se cotejan todas, una a una.**
+
+Si cambia un título o un subtítulo, se copia a `en/meta.json` y se cambia donde lo citen otras lecturas, «What comes next» y el índice de la lectura 1. En el informe se dice cuántas lecturas se han releído y qué títulos han cambiado; si no se han releído, se dice con esas palabras.
 
 Lo que suele fallar:
 - «Para qué te sirve lo que haces» calcado: «what what you do is for» → «what purpose the things you do serve», «what this does for you».
@@ -108,6 +112,15 @@ Lo que suele fallar:
 - «Expose yourself», por exponerse al hablar o al presentarse a algo, se lee como desnudarse → «put yourself out there», «put yourself on the line».
 - El imperativo en las listas de cosas que observar («Notar lo que haces después») → «Notice what you do next», no «Noticing…».
 - Un complemento de tiempo al final de una frase larga se une a lo que no es: «the document for a project she started for pleasure in months» → «who had gone months without opening the document».
+- «Uno… el otro», en una pareja: «one insists and the other leaves» → «one of you pushes and the other leaves». Y «él» o «ella» por la pareja de quien lee, que en inglés es «they»; en una escena con nombre, el pronombre de la persona.
+- La lista de etiquetas sin verbo («Qué haces: no la disfrutas»), traducida palabra por palabra → una frase con sujeto en cada punto.
+- «No es X: es Y», una frase detrás de otra: «It's not a whim: it's…» → alguna sí; las demás, «You aren't being fussy. You…».
+- «Cuándo no sirve: si…, si…, si…» necesita verbo: «When it doesn't work: if you use it to…».
+- «Sostener», «cuidar» y «hacer sitio» para todo: «sustain the change», «care for the evening» → «keep it up», «protect the evening», «make room for».
+- «Desbordarse»: la discusión, «boils over», «gets out of hand»; la persona, «I'm getting overwhelmed».
+- «Circuito» (lo que se repite entre dos) es «loop», no «circuit». «Examen», cuando alguien pone a prueba a otro, es «test», no «exam».
+- «Reproche» como sustantivo contable pesa: «the reproaches» → «blaming», «what they throw at you», según la frase.
+- Un reemplazo automático deja restos que el comprobador no ve («pushd»). Después de cualquier reemplazo, se releen esas líneas.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 

@@ -293,8 +293,21 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Insistir / retirarse | Push / withdraw |
 | Carga mental | Mental load |
 | Refuerzo intermitente | Intermittent reinforcement |
-| Intensificación (*augmenting*) | Augmenting (*augmenting*) |
-| Complacencia (*pliance*) / rastreo (*tracking*) | Pliance (*pliance*) / tracking (*tracking*) |
+| Intensificación (*augmenting*) | Augmenting (sin el paréntesis) |
+| Complacencia (*pliance*) / rastreo (*tracking*) | Pliance / tracking (sin el paréntesis) |
+| El circuito de la discusión | The argument loop |
+| Desbordarse (la discusión / la persona) | Boil over, get out of hand / Get overwhelmed |
+| Examen (poner a prueba a la pareja) | Test |
+| Reparto de tareas | Dividing up chores |
+| Distanciamiento unificado | Unified detachment |
+| Unión empática | Empathic joining |
+| Hipervalidación | Hypervalidation |
+| Análisis funcional conductual-contextual | Contextual behavioral functional analysis |
+| La misma…, con muchas voces (apartado) | The same…, in different voices |
+| Lo que eso arrastra (rótulo) | What comes with it |
+| Cuándo no sirve (rótulo) | When it doesn't work |
+| Por dentro / Por fuera (rótulos) | On the inside / On the outside |
+| ¿Es así en tu caso? (apartado) | Is that what's happening to you? |
 
 ## Términos de la web:
 

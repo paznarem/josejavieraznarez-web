@@ -12,7 +12,7 @@ Etapa 2 del pipeline (`FLUJO-DE-TRABAJO.md`): **contenido → presentación → 
 Resumen:
 1. **Entrada y rama.** Textos comprobados, `MAQUETAR.md` leído y rama nueva. Nunca en `main`.
 2. **Español:** `herramientas/maquetar-serie.py`, para una serie y para un artículo suelto.
-3. **Inglés:** `traduccion-articulo`, salvo que Pablo diga que todavía no.
+3. **Inglés:** `traduccion-articulo`, salvo que Pablo diga que todavía no. Lleva una parada dentro: el inglés se relee entero con otro modelo antes de maquetarlo.
 4. **Lo que va a mano:** enlaces desde otros artículos, sustituciones, frase de contacto y frases del buscador.
 5. **Herramientas**, una vez y con los dos idiomas ya puestos: `lecturas.js`, `indice-blog.js`, `probar-buscador.js`, `imagenes-compartir.py` y `datos_estructurados.py`.
 6. **Commit, y después el sitemap.**
