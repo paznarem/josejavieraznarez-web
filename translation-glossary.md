@@ -378,7 +378,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera | "What will they think of me?": comparison and social judgment when what people will say becomes a barrier |
 | Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida | Lately everything is hard: sadness, distress, tiredness, listlessness and small steps to take part in your life again |
 | Botiquín para una oleada de tristeza: qué hacer cuando la tristeza te desborda | First-aid kit for a wave of sadness: what to do when sadness overwhelms you |
-| Estrés y ansiedad: ¿y si el problema no fuera sentirlos? | Stress and anxiety: what if the problem were not feeling them? |
+| Estrés y ansiedad: ¿y si el problema no fuera sentirlos? | Stress and anxiety: what if feeling them weren't the problem? |
 | Botiquín para una crisis de ansiedad: qué hacer en un ataque de ansiedad cuando no consigues pararlo | First-aid kit for an anxiety crisis: what to do in an anxiety attack when you can't make it stop |
 | Tengo miedo y no sé qué hacer con él: cómo reconocer lo que temes, entender qué haces cuando aparece y volver a elegir | I'm afraid and I don't know what to do about it: how to recognize what you fear, understand what you do when it appears and choose again |
 | Tengo miedo y no sé qué hacer con él (nombre corto, en insignias y menciones) | I'm afraid and I don't know what to do about it |
