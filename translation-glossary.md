@@ -219,6 +219,20 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Régimen de visitas | Visitation arrangements |
 | Ayuntamiento (que presta un local o arregla algo) | City council |
 | Móvil | Phone |
+| Tutor/a (de un alumno) | Homeroom teacher; «her teacher» si ya se sabe quién es (nunca «tutor», que es un profesor particular) |
+| Compañero de piso | Roommate (nunca «flatmate») |
+| Instituto | High school |
+| Comunidad de vecinos / junta | Homeowners' association / its meeting |
+| Centro de día | Adult day center |
+| Trabajador social del ayuntamiento | The social worker at your local social services |
+| Reponerse (del cansancio) | Recover your strength / rest (nunca «replenish yourself») |
+| Con la culpa (o el miedo) presente | With the guilt (or the fear) still there |
+| Desde dónde decides | Where you're deciding from |
+| Se me viene todo encima | Everything comes crashing down on me |
+| Ansiolítico | Anxiety medication |
+| Revisión (médica) / revisar la medicación | Checkup / go over it with your doctor |
+| Retirar o dejar una medicación (poco a poco) | Come off it (gradually) |
+| Hago de todo (sin que se me pase) | I'm trying everything (nunca «I do everything») |
 | Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
@@ -292,6 +306,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Algunos movimientos para practicar lo que has leído. Son voluntarios: elige uno, o ninguno por hoy | A few moves to put what you've read into practice. They're optional: pick one, or none today |
 | Para llevarlo a tu situación (rótulo) | In your own situation |
 | Te habrá servido si… / No sirve si… | It will have helped if… / It doesn't work if… |
+| Te ayuda. / Te ata. / Te frena. (en las listas de situaciones) | This helps you. / This ties you down. / This holds you back. |
+| Con la opositora quedaron así: … (lo que escribió alguien de una escena) | Here's what she wrote: … |
+| Lo que ocurrió en su caso no es una promesa: muestra cómo… | What happened in her case isn't a promise: it shows how… |
 | No se mide por… Se mide por… | Don't measure it by… Measure it by… |
 | Al final de la semana, mira qué pasó: si te fue útil, si te resultó incómodo o si no llegaste a hacerlo. Con eso decides qué conservas y qué ajustas, porque repetir algo no basta para saber si te sirve | At the end of the week, look at what happened: whether it helped, whether it felt uncomfortable or whether you never got around to it. Use that to decide what to keep and what to adjust, because repeating something isn't enough to tell you whether it helps |
 | No es una promesa de que…; es que… | That doesn't mean…; it means that… |
@@ -301,6 +318,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Si hay amenazas o violencia en casa, el 016 atiende las 24 horas, es gratuito y no deja rastro en la factura (…) | If there are threats or violence at home, in Spain the 016 line is open 24 hours a day, is free and leaves no trace on the bill (…) |
 | Si en algún momento piensas en hacerte daño, llama al 024. Si temes por tu seguridad o la de otra persona, llama al 112 (fuera de España, al número de emergencias de tu país) | If at any point you think about harming yourself, in Spain call 024. If you fear for your safety or someone else's, call 112. Elsewhere, call your local emergency number |
 | Si te preocupa alguien cercano, … | If you're worried about someone close to you, … |
+| Si aparece la idea de que no merece la pena seguir viviendo, es urgente: cuéntaselo hoy a alguien de confianza y llama al 024 | If you find yourself thinking that life isn't worth living, it is urgent: tell someone you trust today and, if you are in Spain, call 024 |
+| Si eres una mujer y sufres violencia por serlo, en la pareja o fuera de ella, el 016 atiende gratis las 24 horas, también por WhatsApp en el 600 000 016, y la llamada no aparece en la factura (…) | If you are a woman and you experience violence because you are a woman, in a relationship or outside one, in Spain the 016 line is free and open 24 hours a day, also by WhatsApp at 600 000 016, and the call doesn't appear on the bill (…) |
 | Para quien lo vive: «…» | And for the person living through it: "…" |
 | Preguntar directamente y sin juicio —«¿estás pensando en quitarte la vida?»— abre la conversación, y las revisiones disponibles no encuentran que aumente el riesgo | Asking directly and without judgment—"are you thinking about taking your own life?"—opens up the conversation, and the research reviews available have not found that it increases the risk |
 | Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona que haya sufrido un delito, aunque no haya denunciado | The Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito) offer free help to anyone who has been the victim of a crime, even if they haven't reported it |
