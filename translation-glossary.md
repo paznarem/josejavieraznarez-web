@@ -251,6 +251,14 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Lo mismo puede ayudar o limitar (apartado) | The same thing can help you or limit you |
 | Una frase para la consulta | Something to say at the appointment / something to take to the appointment (si es un episodio, una lista…) |
 | Hago de todo (sin que se me pase) | I'm trying everything (nunca «I do everything») |
+| Retirada / retirarse (en la tristeza) | Stepping back, withdrawing («cada retirada comprensible», every understandable step back) |
+| Lo que te cabe (hoy, esta semana) | What you can manage (nunca «what fits you»); «no cabe en la semana», it doesn't fit in the week |
+| Recuperar (algo que dejaste, el sitio, las ocasiones) | Get back (nunca «recover», que es curarse) |
+| Apagarse / estar apagado | Shut down / feel low (de pareja o familia); lose your spark (nunca «switch off» ni «feel switched off») |
+| Que te valoren hoy / pedir valoración | Be seen today / ask to be seen (nunca «be assessed») |
+| Ponle una cita (a un paso pequeño) | Set a time for it |
+| Una pausa que se puede revisar | A pause you can come back to |
+| Mantener / ajustar / buscar otra opción / suspender (cuatro decisiones) | Keep going / adjust / look for another option / pause |
 | Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
