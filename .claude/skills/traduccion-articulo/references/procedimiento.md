@@ -67,6 +67,11 @@ Lo que suele fallar:
 - «Una persona…» al empezar una escena: «A person…» suena a caso clínico → «Someone…» o quien sea («A woman…»), con el mismo sujeto en toda la escena.
 - «Tell X from Y» con X larga obliga a leer dos veces («tell privacy that someone wants from…») → «separate X from Y» o dos frases.
 - Los pisos no coinciden: «primer piso» es «second floor».
+- Las edades: «A woman of forty-two», «a boy of nineteen» → «A 42-year-old woman», «a 19-year-old man» (a los 18 años ya no es «boy» ni «girl»).
+- «It is not measured by…», «It is no promise that…; it is that…», «This is what she did»: calcos que se repiten en cada lectura. Las versiones buenas están en el glosario.
+- Dos condiciones seguidas: «If there is violence at home, if you are in Spain…» → «If there is violence at home, in Spain…».
+- «Socio» no es «partner» a secas, que se lee como la pareja: «business partner».
+- «Tell yourself off», «go under», «put it right with her»: británico → «scold yourself», «fall apart», «make amends».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 

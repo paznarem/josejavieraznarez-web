@@ -171,6 +171,13 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Dar vueltas (a algo) | Go over (something) / go round in circles |
 | La vuelta (cada episodio de rumiación) | The loop (en plural, también «the circles») |
 | Ensayo sin estreno | A rehearsal without an opening night / that never opens |
+| Repasar (una escena, una conversación) | Replay / go over |
+| Reñirse | Scold yourself (nunca «tell yourself off», que es británico) |
+| Machacarse | Beat yourself up |
+| Vigilar / protegerse (se distinguen) | Keep watch / protect yourself |
+| Me la jugó | He did me dirty |
+| Disgusto (algo que salió mal sin culpa de nadie) | Disappointment |
+| Tierna / firme (autocompasión, al explicarlas) | Being tender means… / Being fierce means… |
 | Enfado / enfadarse | Anger / to get angry |
 | Ira | Anger (también en «Botiquín de la ira»; nunca «wrath») |
 | Rabia (sustantivo) / «me da rabia» | Rage / "it makes me furious" (se distingue de «me enfada», "it makes me angry": la serie habla de la diferencia) |
@@ -225,6 +232,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | ¿Le vendría bien a alguien que conoces? | Do you know someone this could help? |
 | ¿Te está pasando ahora? (recuadro de los botiquines) / Abrir las tarjetas | Is it happening to you right now? / Open the cards |
 | Lo mismo en otros lugares de tu vida (apartado) | The same thing elsewhere in your life |
+| ¿Es así en mi caso? (apartado) | Is that what's happening to me? |
+| En la pareja / En la familia adulta / En el ocio / En la crianza (rótulos de «Lo mismo en otros lugares…») | In a relationship / In the family, among adults / In your free time / As a parent |
+| Con quien abusa de su poder (rótulo) | When someone abuses their power |
+| En el trabajo y los ascensos (rótulo) | At work and with promotions |
 | Movimientos para practicar (apartado) | Moves to practice |
 | Si eres tú quien acompaña (apartado) | If you are the one supporting someone |
 | Para cerrar (apartado) | To finish |
@@ -269,6 +280,15 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Para empezar, puede bastar una frase: «…» | One sentence may be enough to get started: "…" |
 | Algunos movimientos para practicar lo que has leído. Son voluntarios: elige uno, o ninguno por hoy | A few moves to put what you've read into practice. They're optional: pick one, or none today |
 | Para llevarlo a tu situación (rótulo) | In your own situation |
+| Te habrá servido si… / No sirve si… | It will have helped if… / It doesn't work if… |
+| No se mide por… Se mide por… | Don't measure it by… Measure it by… |
+| Al final de la semana, mira qué pasó: si te fue útil, si te resultó incómodo o si no llegaste a hacerlo. Con eso decides qué conservas y qué ajustas, porque repetir algo no basta para saber si te sirve | At the end of the week, look at what happened: whether it helped, whether it felt uncomfortable or whether you never got around to it. Use that to decide what to keep and what to adjust, because repeating something isn't enough to tell you whether it helps |
+| No es una promesa de que…; es que… | That doesn't mean…; it means that… |
+| Así lo hizo ella | Here's how she did it |
+| Puedes empezar así: «…» | You could start with something like this: "…" |
+| Si hay peligro ahora, lo primero es ponerte a salvo y pedir ayuda, sin esperar a reunir pruebas. Dejar constancia (fechas, mensajes, testigos) ayuda solo si es seguro hacerlo, y nunca desde un móvil o un ordenador que esa persona pueda revisar | If there is danger now, the first thing is to get to safety and ask for help; don't wait until you've gathered evidence. Keeping a record (dates, messages, witnesses) only helps if it is safe to do so, and never on a phone or computer that person can check |
+| Si hay amenazas o violencia en casa, el 016 atiende las 24 horas, es gratuito y no deja rastro en la factura (…) | If there are threats or violence at home, in Spain the 016 line is open 24 hours a day, is free and leaves no trace on the bill (…) |
+| Si en algún momento piensas en hacerte daño, llama al 024. Si temes por tu seguridad o la de otra persona, llama al 112 (fuera de España, al número de emergencias de tu país) | If at any point you think about harming yourself, in Spain call 024. If you fear for your safety or someone else's, call 112. Elsewhere, call your local emergency number |
 | Si te preocupa alguien cercano, … | If you're worried about someone close to you, … |
 | Para quien lo vive: «…» | And for the person living through it: "…" |
 | Preguntar directamente y sin juicio —«¿estás pensando en quitarte la vida?»— abre la conversación, y las revisiones disponibles no encuentran que aumente el riesgo | Asking directly and without judgment—"are you thinking about taking your own life?"—opens up the conversation, and the research reviews available have not found that it increases the risk |
