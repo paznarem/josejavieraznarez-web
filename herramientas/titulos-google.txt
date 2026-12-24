@@ -280,6 +280,27 @@ blog/botiquin-crisis-de-pareja-4.html | Tengo miedo de mi pareja: qué hacer par
 blog/botiquin-crisis-de-pareja-5.html | Me amenaza con publicar mis fotos: qué hacer ahora
 blog/botiquin-crisis-de-pareja-6.html | Mi hija tiene miedo de su pareja: cómo ayudarla
 blog/botiquin-crisis-de-pareja-7.html | Tarjetas para una crisis de pareja: para tener a mano
+blog/timidez-introversion-y-verguenza.html | ¿Tímido, introvertido o vergüenza? Cómo distinguirlo
+blog/timidez-introversion-y-verguenza-2.html | Me callo en los grupos: qué hace tu silencio
+blog/timidez-introversion-y-verguenza-3.html | Me cuesta acercarme a la gente: cómo dar el paso
+blog/timidez-introversion-y-verguenza-4.html | Me agota estar con gente: ¿introversión o evitación?
+blog/timidez-introversion-y-verguenza-5.html | Vergüenza: qué hacer cuando se ríen de ti
+blog/timidez-introversion-y-verguenza-6.html | «Yo soy así»: cómo dejar de obedecer esa frase
+blog/timidez-introversion-y-verguenza-7.html | Cómo decir que no sin romper la relación
+blog/timidez-introversion-y-verguenza-8.html | Hablo demasiado y luego me arrepiento: qué hacer
+blog/timidez-introversion-y-verguenza-9.html | No sé estar solo: cómo aprender a estar a solas
+blog/timidez-introversion-y-verguenza-10.html | No me da vergüenza nada: ¿soltura o coraza?
+blog/timidez-introversion-y-verguenza-11.html | Quiero hablar en público y me callo: qué hacer
+blog/timidez-introversion-y-verguenza-12.html | Me da pereza conocer gente nueva: qué hay detrás
+blog/timidez-introversion-y-verguenza-13.html | Me he quedado sin amigos: cómo recuperar contacto
+blog/timidez-introversion-y-verguenza-14.html | Mi hijo no juega con otros niños: ¿le animo o espero?
+blog/timidez-introversion-y-verguenza-15.html | En las reuniones hablan siempre los mismos: qué hacer
+blog/timidez-introversion-y-verguenza-16.html | Relacionarse mejor sin dejar de ser uno mismo
+blog/timidez-introversion-y-verguenza-17.html | Me quedo en blanco al hablar o me trabo: qué hacer
+blog/timidez-introversion-y-verguenza-18.html | No puedo hablar con la voz: cómo relacionarme
+blog/timidez-introversion-y-verguenza-19.html | He intentado cambiar y no me sale: qué ha pasado
+blog/timidez-introversion-y-verguenza-20.html | ¿Insistir o dejarlo? Cómo saber cuándo parar
+blog/timidez-introversion-y-verguenza-21.html | Cansado de intentarlo: cómo volver a empezar
 
 ## Descripciones
 
