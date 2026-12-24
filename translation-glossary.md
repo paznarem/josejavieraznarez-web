@@ -146,12 +146,23 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Tarjetas (de consulta inmediata) | Cards (quick-reference cards) |
 | Los dos minutos / el instante (momento en que se decide cancelar) | The two minutes / the instant |
 | Echarse atrás (por miedo) | To back out |
-| El trozo (versión pequeña de un plan) | The piece |
+| El trozo (versión pequeña de un plan) | The short version (nunca «the piece»: no se entiende) |
 | Plantón | No-show |
-| Hacer el gesto siguiente | To do the next gesture |
+| Hacer el gesto siguiente | Do the next small thing (nunca «the next gesture», que en inglés es un gesto con la mano o la cara) |
 | Variar, seleccionar y retener / variación, selección y retención (nombre del proceso) | Variation, selection and retention |
 | Flexibilidad / inflexibilidad psicológica (dos dimensiones relacionadas pero distintas) | Psychological flexibility / psychological inflexibility |
-| Reparar (reconocer, corregir, reparar, restaurar) | Recognize, correct, repair, restore |
+| Reparar (los cuatro pasos: reconocer, corregir, reparar, restaurar) | Acknowledge, correct, repair, restore |
+| Reproche (el que uno se hace) | Self-reproach / beating yourself up |
+| La salida (de un sitio, pactada antes) | Your way out |
+| No aceptar un no | Won't take no for an answer |
+| Ajuste (que se pide para poder estar en un sitio) | Accommodation (nunca «adjustment») |
+| Con mucho miedo no sale la voz / quedarse quieto | When fear is intense, your voice won't come out / go still |
+| El miedo se adelanta / avisa de algo real | Fear is getting ahead of things / is warning you about something real |
+| Previsión (lo que se anticipa) / dato | Prediction / fact, information (nunca «forecast» ni «a piece of data») |
+| Retirarse (de una situación) | Pull back |
+| Hacer balance (después) | Go over it afterwards |
+| Escalera de apoyos / peldaño | Ladder of support / rung |
+| Margen (entre personas; para pedir algo) | A similar amount of say; room |
 | Para terminar (cierre de una lectura) | To finish |
 | Duelo anticipado | Anticipatory grief |
 | Comprobar los hechos | Checking the facts |
@@ -237,7 +248,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Con quien abusa de su poder (rótulo) | When someone abuses their power |
 | En el trabajo y los ascensos (rótulo) | At work and with promotions |
 | Movimientos para practicar (apartado) | Moves to practice |
-| Si eres tú quien acompaña (apartado) | If you are the one supporting someone |
+| Si eres tú quien acompaña (apartado) | If you're supporting someone |
 | Para cerrar (apartado) | To finish |
 | Lo que viene (apartado) | What comes next |
 | Nota técnica (etiqueta de una nota plegada) | Technical note |
