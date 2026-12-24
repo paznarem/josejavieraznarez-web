@@ -49,7 +49,7 @@ footer { background: var(--sage-dark); color: rgba(255, 255, 255, 0.6); padding:
     .nav-links.open { display: flex; }
     .hamburger { display: flex; }
 }
-@media (max-width: 600px) {
+@media (max-width: 860px) {
     .footer-inner { flex-direction: column; text-align: center; }
     .footer-links { flex-wrap: wrap; justify-content: center; gap: 1.2rem; }
 }
