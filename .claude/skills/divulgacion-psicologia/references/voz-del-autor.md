@@ -52,7 +52,7 @@ Si aparece algo así en el original, **se conserva exactamente**.
 Usa recuadros o marcadores (**✦ Escena cotidiana**, **✦ En consulta**) para introducir ejemplos encarnados. Se conservan la escena y su rótulo; el símbolo ✦ lo dibuja la página y no se escribe (`SKILL.md`, H).
 
 ### 8. Cierre y firma
-Sus artículos suelen cerrar con una sección **"Si quieres ir más lejos"** o similar que invita discretamente a la consulta. Al final firma con su nombre: `José Javier` (sin apellido, en su propia línea). Conservar ambos. Las últimas series no traen ese cierre; si un texto lo trae, se le pregunta si lo mantiene, porque debajo va ahora la tarjeta de contacto (`SKILL.md`, H).
+Al final firma con su nombre: `José Javier` (sin apellido, en su propia línea). Se conserva. Sus artículos antiguos cerraban con una sección **"Si quieres ir más lejos"** o similar que invitaba a la consulta: en los textos nuevos ya no va, porque la invitación está en la tarjeta de contacto (precedente 123; `SKILL.md`, H).
 
 Las dos notas de cierre van antes de la firma: su texto y dónde van, en `SKILL.md`, A (precedentes 20, 21, 25, 26, 34 y 41).
 

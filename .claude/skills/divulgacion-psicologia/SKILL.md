@@ -264,7 +264,7 @@ José Javier aprueba el texto tal como se va a ver. Lo que rodea al texto (menú
 - **«Cuándo pedir ayuda»** es un `##` con ese título exacto. La página lo pone en un recuadro y saca de su texto los teléfonos que se marcan al tocar: si un teléfono no está en el texto, no sale.
 - **Botiquín:** cada lectura, menos la de las tarjetas, empieza por el recuadro «¿Te está pasando ahora?» con el enlace a las tarjetas y nada más. La página lo sube arriba del todo, con los teléfonos.
 - **Firma:** solo `José Javier`. Si el original trae la firma larga con sus credenciales, se quita sin preguntar: ya están en la tarjeta de contacto que la página pone al final de cada lectura (precedente 87).
-- **«Si quieres ir más lejos»** y otros cierres que invitan a la consulta: son texto suyo y se conservan. Como la tarjeta de contacto va justo debajo y puede decir lo mismo, se pregunta en la ronda si lo mantiene.
+- **Sin cierre que invite a la consulta** («Si quieres ir más lejos» y parecidos): la invitación está en la tarjeta de contacto, que va justo debajo, y no se dice dos veces. Se quita y se dice en la ronda. Si ese apartado cuenta además otra cosa, eso se conserva (precedente 123).
 
 ---
 

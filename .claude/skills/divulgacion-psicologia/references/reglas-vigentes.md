@@ -76,6 +76,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Glosario por parte:** se quita; los términos se anclan en el cuerpo, en la primera parte donde aparecen (105). Un ejercicio copiado igual en varias partes se deja una vez (106).
 - **Al partir o juntar partes:** el resumen del principio habla solo de la anterior, «Lo que viene» solo de la siguiente, y el cierre recoge lo que hay en esa parte (108). Con más de veinte partes, el índice lleva grupos con nombre (109).
 - **Firma:** «José Javier», sin la firma larga. Las credenciales están en la tarjeta de contacto que la página pone al final de cada lectura (87).
+- **Invitación a la consulta:** solo en la tarjeta de contacto. El cierre «Si quieres ir más lejos» o parecido se quita de los textos nuevos y de los que se readapten; si cuenta además otra cosa, eso se queda (123).
 
 ## 5. Botiquines y textos para quien está en crisis o en peligro
 
