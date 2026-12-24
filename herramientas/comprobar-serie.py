@@ -1,30 +1,33 @@
 #!/usr/bin/env python3
-"""Comprueba una serie del blog, en español y en inglés, antes de abrir la PR.
+"""Comprueba una serie del blog, o un artículo suelto, en español y en inglés, antes de abrir la PR.
 
 Uso, desde la raíz del repo:
     python3 herramientas/comprobar-serie.py borradores/<serie>            todo
     python3 herramientas/comprobar-serie.py borradores/<serie> --textos   solo los Markdown, antes de maquetar
     python3 herramientas/comprobar-serie.py borradores/<serie> --solo-es  sin la versión inglesa
     …                                                  --sin-navegador    sin pulsar los botones
+    …                                                  --capturas         deja además capturas en borradores/<serie>/capturas/
 
-Qué mira: que el español y el inglés tengan la misma estructura; que el texto
+Qué mira: que lo que la página coloca sola (el título, «Aquí aprenderás…», «Cuándo pedir ayuda»,
+las tarjetas, los párrafos largos) esté escrito como hace falta; que el español y el inglés tengan la misma estructura; que el texto
 de cada página sea el aprobado; metadatos, enlaces, anclas, restos de la
 plantilla o de español en el inglés; que lo que rodea al texto esté al día; los teléfonos de ayuda; el índice, el sitemap y
 la imagen al compartir; la página del blog y su buscador; y, en un navegador con pantalla de móvil, que el menú,
 la lectura inmersiva y los ajustes de lectura se abren al pulsarlos.
 
 Acaba diciendo qué ha fallado y qué no se ha comprobado. Sale con error si hay
-algún fallo. No cambia ningún archivo.
+algún fallo. No cambia ninguna página.
 """
 import functools, html, http.server, json, os, re, subprocess, sys, threading
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from serie_comun import RAIZ, ErrorDeTexto, Serie, bloques, firma, leer
+from serie_comun import RAIZ, ErrorDeTexto, Serie, acotacion, bloques, firma, leer, turno
 from datos_estructurados import PUESTO, poner
+import partir_parrafos
 import titulos_google
 
 SITIO = 'https://josejavieraznarez.com/'
-fallos, avisos, sin_mirar, bien = [], [], [], []
+fallos, avisos, sin_mirar, bien, vistos = [], [], [], [], []
 
 
 def apartado(nombre, encontrados):
@@ -57,12 +60,12 @@ def texto_md(bs):
     out = []
     for b in bs:
         if b[0] == 'caja':
-            out += [b[3], texto_md(b[4])]
+            out += [b[3].replace(' | ', ' ') if b[1] == 'nota' else b[3], texto_md(b[4])]
         elif b[0] == 'tabla':
             out += [c for f in b[1] for c in f]
         elif b[0] == 'turno':
-            out.append(re.sub(r'^([^\s:()][^:()]{0,24}): ', r'\1 ', b[1]))
-        elif b[0] in ('ul', 'ol', 'p'):
+            out.append(acotacion(b[1]) or ' '.join(turno(b[1])))
+        elif b[0] in ('ul', 'ol', 'p', 'cita'):
             out += b[1]
         else:
             out.append(b[1])
@@ -113,6 +116,34 @@ def telefonos(s):
         if s.idioma == 'en' and re.search(r'\b(112|016|024)\b', t) and 'Spain' not in t:
             malos.append(f'en {f}: teléfonos sin decir que son de España')
     return malos
+
+
+AYUDA = {'es': 'Cuándo pedir ayuda', 'en': 'When to ask for help'}
+APRENDERAS = {'es': 'Aquí aprenderás', 'en': "Here you'll learn"}
+
+
+def formato(s):
+    """Lo que la página coloca sola solo sale si está escrito de una manera: avisa de lo que no lo está."""
+    for serie, ps in s.partes:
+        corto = re.split(r':\s', serie['nombre'])[0]
+        if len(ps) > 1:
+            vistos.append(f'encima del título ({s.idioma.upper()}): «{corto}»')
+        for f in ps:
+            bs, quien = s.texto(f), f'{s.idioma} {f}'
+            for b in bs:
+                if b[0] == 'h2' and b[1] != AYUDA[s.idioma] and re.search(r'pedir ayuda|ask for help', b[1]) and re.match(r'Cuándo|When', b[1]):
+                    avisos.append(f'{quien}: el apartado «{b[1]}» tiene que llamarse «{AYUDA[s.idioma]}» para llevar su recuadro y los teléfonos')
+            primeros = [b for b in bs if b[0] in ('p', 'caja', 'h2')][:4]
+            if any(b[0] == 'p' and APRENDERAS[s.idioma] in b[1][0] and not b[1][0].startswith(APRENDERAS[s.idioma]) for b in primeros):
+                avisos.append(f'{quien}: «{APRENDERAS[s.idioma]}…» va en su propio párrafo, detrás de la entradilla; dentro de otro no se destaca')
+            if ps[0].startswith('botiquin') and f != ps[-1]:
+                b = bs[0]
+                if not (b[0] == 'caja' and b[1] == 'recuadro' and b[3].endswith('?') and len(b[4]) == 1 and re.fullmatch(r'\*\*\[[^\]]+\]\([^)]+\)\*\*', b[4][0][1][0])):
+                    avisos.append(f'{quien}: no empieza por el recuadro «¿Te está pasando ahora?» con el enlace a las tarjetas (README-series.md)')
+            if s.es:
+                largos = partir_parrafos.partir(leer(s.ruta_texto(f)))[1]
+                if largos:
+                    avisos.append(f'{quien}: la página partirá {len(largos)} párrafos que aquí están enteros; en un texto nuevo se parten antes de que lo lea José Javier (partir_parrafos.py)')
 
 
 def repetidas(s):
@@ -246,7 +277,7 @@ def pagina_del_blog():
 def paridad_paginas(es, en):
     malos = []
     que = {'escenas': 'scenario-block"', 'recuadros': 'infobox"', 'ejercicios': 'practice-block"', 'diálogos': 'dialog-block"', 'h2': '<h2', 'h3': '<h3',
-           'listas': '<[uo]l', 'puntos': '<li', 'tablas': '<table', 'negritas': '<strong', 'cursivas': '<em>', 'enlaces': '<a ', 'anclas': ' id="'}
+           'listas': '<[uo]l', 'puntos': '<li', 'tablas': '<table', 'negritas': '<strong', 'citas': '<blockquote', 'notas': '<details', 'cursivas': '<em>', 'enlaces': '<a ', 'anclas': ' id="'}
     for f in es.todas:
         a, b = (cuerpo(f'{s.dir}/{f}.html') for s in (es, en))
         for k, p in que.items():
@@ -257,7 +288,21 @@ def paridad_paginas(es, en):
 
 
 # ---------- navegador
-def navegador(series):
+def fotos(nav, url, ruta):
+    """La página entera, en móvil y en ordenador."""
+    for nombre, ancho in (('movil', 390), ('ordenador', 1280)):
+        ctx = nav.new_context(viewport={'width': ancho, 'height': 900}, reduced_motion='reduce')
+        ctx.route('**/*', lambda r: r.continue_() if r.request.url.startswith(('http://127.0.0.1', 'data:')) else r.abort())
+        pg = ctx.new_page()
+        pg.goto(url, wait_until='load')
+        pg.evaluate("""() => { document.querySelectorAll('.cookie-banner').forEach(e => e.remove());
+                              document.querySelectorAll('img').forEach(i => i.loading = 'eager'); return document.fonts.ready; }""")
+        pg.wait_for_timeout(300)
+        pg.screenshot(path=f'{ruta}-{nombre}.png', full_page=True)
+        ctx.close()
+
+
+def navegador(series, capturas=None):
     try:
         from playwright.sync_api import sync_playwright
     except ImportError:
@@ -292,6 +337,8 @@ def navegador(series):
                         anchos.append(f'{donde[0]}: se sale de la pantalla ({ancho} px)')
                     if f not in probar:
                         continue
+                    if capturas:
+                        fotos(nav, f'{raiz}{s.dir}/{f}.html', os.path.join(capturas, f'{s.idioma}-{f}'))
                     pg.evaluate("""() => document.querySelectorAll('.cookie-banner, #cookie-banner').forEach(e => e.remove())""")
                     ajustes = "!document.getElementById('ajustes').hidden"
                     for nombre, botones_, abierto in (
@@ -325,7 +372,7 @@ def navegador(series):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     op = {a for a in sys.argv[1:] if a.startswith('--')}
-    if len(args) != 1 or op - {'--textos', '--solo-es', '--sin-navegador'}:
+    if len(args) != 1 or op - {'--textos', '--solo-es', '--sin-navegador', '--capturas'}:
         sys.exit(__doc__)
     carpeta = os.path.abspath(args[0])
     os.chdir(RAIZ)
@@ -339,6 +386,7 @@ def main():
         for s in series:
             apartado(f'teléfonos de ayuda ({s.idioma.upper()})', telefonos(s))
             apartado(f'metadescripciones ({s.idioma.upper()})', descripciones(s))
+            formato(s)
             if s.idioma == 'en':
                 repetidas(s)
         if '--textos' in op:
@@ -352,7 +400,11 @@ def main():
             if '--sin-navegador' in op:
                 sin_mirar.append('los botones en el móvil (--sin-navegador)')
             else:
-                navegador(series)
+                capturas = os.path.join(carpeta, 'capturas') if '--capturas' in op else None
+                if capturas:
+                    os.makedirs(capturas, exist_ok=True)
+                    vistos.append(f'capturas en {os.path.relpath(capturas)}')
+                navegador(series, capturas)
     except ErrorDeTexto as e:
         fallos.append(str(e))
         sin_mirar.append('lo demás: se ha parado en ese fallo')
@@ -362,6 +414,8 @@ def main():
     print(''.join(f'  ✓ {x}\n' for x in bien) or '  nada\n')
     print(f'Fallos ({len(fallos)}):')
     print(''.join(f'  ✗ {x}\n' for x in fallos) or '  ninguno\n')
+    if vistos:
+        print('Así se verá:\n' + ''.join(f'  · {x}\n' for x in vistos))
     if avisos:
         print('Avisos:\n' + ''.join(f'  ! {x}\n' for x in dict.fromkeys(avisos)))
     print('No comprobado:\n' + ''.join(f'  – {x}\n' for x in dict.fromkeys(sin_mirar)))

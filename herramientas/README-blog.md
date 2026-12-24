@@ -55,7 +55,9 @@ Títulos, minutos (200 palabras por minuto) y número de lecturas se leen de las
 
 ## Una lectura nueva
 
-1. **Serie:** `maquetar-serie.py` la apunta en `datos.json` (hace falta `"tema"` en `serie.json`). **Artículo suelto:** se añade a mano a `series` y a la lista de su tema.
+Aquí, lo que toca al blog. El orden de todos los pasos está en `.claude/skills/migracion-articulo/references/procedimiento.md`.
+
+1. `maquetar-serie.py` la apunta en `datos.json`, sea una serie o un artículo suelto (hace falta `"tema"` en `serie.json`).
 2. **Escribir sus frases**, en español y en inglés, después de leer la lectura entera. Son lo que alguien escribiría en el móvil cuando le pasa eso, no lo que dice el artículo:
    - cortas, en primera persona y con palabras de la calle («me como la cabeza», no «rumiación»); una o dos, con el término técnico, por si lo buscan;
    - situaciones concretas (la boda, el jefe, la suegra, el examen) y maneras distintas de decir lo mismo;

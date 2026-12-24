@@ -64,7 +64,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 
 ## 4. Series: partes, títulos y remisiones
 
-- **Longitud:** orientativa. Las series recientes tienen partes de 1.300 a 2.900 palabras, y la última puede llegar a 4.000. Se respetan los cortes del autor si cada parte responde a una sola pregunta (31, 91). Si pasa de unas 3.000 palabras y responde a dos, se recomienda partirla, también si es la primera (111).
+- **Longitud:** orientativa. Las series recientes tienen partes de 1.300 a 2.900 palabras, y la última puede llegar a 4.000; los artículos sueltos, entre 1.500 y 5.000. Se respetan los cortes del autor si cada parte responde a una sola pregunta (31, 91). Si pasa de unas 3.000 palabras y responde a dos, se recomienda partirla, también si es la primera (111).
 - **Partir una parte:** se propone si es muy larga o si reúne dos barreras en las que se reconocen personas distintas, sobre todo si una puede estar en peligro (99). Cada mitad lleva título de barrera, subtítulo, pregunta con la dirección del cambio y todos los apartados fijos de la serie; se renumeran entradas y anuncios (46, 97). Lo que falte lo escribe el adaptador, sin contenido clínico, y **se entrega aparte, señalado como texto nuevo** (97).
 - **Títulos** con las palabras del lector que busca en Google; subtítulo y entradilla con lo que aprende a hacer («Aquí aprenderás a…») (79 — norma). El nombre de la serie lleva subtítulo con la dirección del cambio (56).
 - **Remisiones:** a otra serie, «la serie sobre…», nunca «el artículo» ni «el próximo artículo» (38, 40). Al empezar una parte, «lo que veíamos en la primera parte», no «lo que acabamos de ver» (32). Comprobar que «la parte anterior» es la correcta (55).
@@ -75,7 +75,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Rótulos de los recuadros:** con palabras del propio recuadro. Una metáfora que el texto no explica se propone cambiar (120).
 - **Glosario por parte:** se quita; los términos se anclan en el cuerpo, en la primera parte donde aparecen (105). Un ejercicio copiado igual en varias partes se deja una vez (106).
 - **Al partir o juntar partes:** el resumen del principio habla solo de la anterior, «Lo que viene» solo de la siguiente, y el cierre recoge lo que hay en esa parte (108). Con más de veinte partes, el índice lleva grupos con nombre (109).
-- **Firma:** «José Javier». Las credenciales irán en el futuro recuadro de autor (87).
+- **Firma:** «José Javier», sin la firma larga. Las credenciales están en la tarjeta de contacto que la página pone al final de cada lectura (87).
 
 ## 5. Botiquines y textos para quien está en crisis o en peligro
 

@@ -214,10 +214,14 @@ const minutos = seguido => Math.max(1, Math.round(seguido.split(' ').length / PA
 // El cuerpo de una página sin nada de lo añadido, salvo que los párrafos largos siguen partidos
 const original = pagina => escribir(limpiar(leer(cuerpoDe(pagina))));
 
-module.exports = { preparar, botones, plano, cuerpoDe, minutos, original };
+module.exports = { preparar, botones, plano, cuerpoDe, minutos, original, partir };
 
 // node herramientas/lectura-cuerpo.js <páginas>: su texto original, en JSON. Lo usa comprobar-serie.py
-if (require.main === module) {
+// node herramientas/lectura-cuerpo.js --partir es < párrafos.json: por dónde se parte cada uno. Lo usa partir_parrafos.py
+if (require.main === module && process.argv[2] === '--partir') {
+    const parrafos = JSON.parse(require('fs').readFileSync(0, 'utf8'));
+    process.stdout.write(JSON.stringify(parrafos.map(h => partir(h, process.argv[3]).map(t => plano(t).split(' ').length))));
+} else if (require.main === module) {
     const r = {};
     process.argv.slice(2).forEach(f => { r[f] = original(require('fs').readFileSync(f, 'utf8')); });
     process.stdout.write(JSON.stringify(r));

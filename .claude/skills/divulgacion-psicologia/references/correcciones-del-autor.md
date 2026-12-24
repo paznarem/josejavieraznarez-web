@@ -153,7 +153,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, bu
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 105). Cada precedente nuevo lleva además su línea en `reglas-vigentes.md`. Una ronda aceptada sin cambios no se guarda. Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración: el siguiente es el que va detrás del último de este archivo. Cada precedente nuevo lleva además su línea en `reglas-vigentes.md`. Una ronda aceptada sin cambios no se guarda. Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)

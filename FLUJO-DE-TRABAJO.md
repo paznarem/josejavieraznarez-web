@@ -8,9 +8,9 @@ Manual de referencia del pipeline. Vive en el repo. Lo consultáis tú, tu padre
 
 El trabajo de un artículo pasa por tres etapas **separadas y en orden**. Cada una es una skill del repo (`.claude/skills/`), con su procedimiento dentro, y **pasa el testigo a la siguiente**:
 
-1. **Adaptación** — *contenido*. Skill `divulgacion-psicologia`. Convierte el texto de tu padre en un artículo que entiende a la primera alguien sin formación clínica, sin quitar la terminología del enfoque. En español y en Markdown. (Diagnóstico con la lista de cambios → respuesta de tu padre → aplicar → control de publicación → precedentes.) → al terminar, **Claude para y te avisa para cambiar de modelo**.
-2. **Migración** — *presentación*. Skill `migracion-articulo`. Mete el texto aprobado en la web a partir de `blog-template.html`: artículo reescrito, nuevo o serie, con su tema en la página del blog, las frases del buscador, la navegación, la imagen al compartir y el sitemap. → al terminar, **encadena la traducción**.
-3. **Traducción** — *idioma*. Skill `traduccion-articulo`. Crea o actualiza la versión inglesa (`en/blog/<archivo>.html`), enlaza las dos, la añade a la página del blog en inglés y abre la PR.
+1. **Adaptación** — *contenido*. Skill `divulgacion-psicologia`. Convierte el texto de tu padre en un artículo que entiende a la primera alguien sin formación clínica, sin quitar la terminología del enfoque. En español y en Markdown. Los párrafos salen ya cortados como se verán en la página. (Diagnóstico con la lista de cambios → respuesta de tu padre → aplicar → control de publicación → precedentes.) → al terminar, **Claude para y te avisa para cambiar de modelo**.
+2. **Migración** — *presentación*. Skill `migracion-articulo`. Mete el texto aprobado en la web a partir de `blog-template.html`: artículo suelto, nuevo o reescrito, o serie. Con el español maquetado, **pasa por la traducción**, y después hace una sola vez lo de los dos idiomas: frases del buscador, navegación, imagen al compartir, sitemap, comprobación y PR.
+3. **Traducción** — *idioma*. Skill `traduccion-articulo`. Escribe la versión inglesa a partir del texto español aprobado, la maqueta (`en/blog/<archivo>.html`) y devuelve el testigo a la migración.
 
 Regla de oro: **contenido → presentación → idioma**. Nunca al revés. Se adapta primero (en limpio), luego se maqueta, luego se traduce.
 
@@ -55,9 +55,9 @@ Regla de oro: **contenido → presentación → idioma**. Nunca al revés. Se ad
 - **Antes de migrar, el Markdown va limpio.** La skill de migración lo verifica: solo el artículo, sin notas de edición (los textos antiguos podían traer un **«Control de publicación»** o un **«Informe de cambios»**), y sin ningún **`[BLOQUE PARA JOSÉ JAVIER]`** (lo rellena tu padre; no se maqueta un hueco).
 - **Modo oscuro:** lo hace `js/tema.js` en todas las páginas. Ningún artículo lleva su propio script ni su propio CSS.
 - **Todo lo que rodea al texto de un artículo** (menú, tema, serie, minutos, índice, teléfonos, siguiente lectura, contacto, precio, compartir y pie) lo monta `node herramientas/lecturas.js`, igual en todos y en los dos idiomas. En la página solo se editan el título, el subtítulo, el texto y los datos para Google. Dónde se cambia cada cosa, en `herramientas/README-blog.md`.
-- **Las series se maquetan y se comprueban con dos scripts**: `herramientas/maquetar-serie.py` y `herramientas/comprobar-serie.py` (formato de los textos en `herramientas/README-series.md`). El segundo pulsa los botones en un navegador con pantalla de móvil y termina diciendo qué no ha comprobado.
+- **Las series y los artículos sueltos se maquetan y se comprueban con dos scripts**: `herramientas/maquetar-serie.py` y `herramientas/comprobar-serie.py` (formato de los textos en `herramientas/README-series.md`). El segundo pulsa los botones en un navegador con pantalla de móvil y termina diciendo qué no ha comprobado.
 - **La página del blog, el buscador y los temas de la portada** salen de `herramientas/blog/datos.json` y de las frases cotidianas de cada lectura. No se editan a mano: `node herramientas/indice-blog.js` (cómo, en `herramientas/README-blog.md`).
-- **Después de migrar o traducir** (lo hacen las skills): `node herramientas/lecturas.js`, `node herramientas/indice-blog.js`, `python3 herramientas/imagenes-compartir.py <archivos>` (la imagen que se ve al compartir el enlace en WhatsApp, Instagram, LinkedIn…; solo crea las que faltan, `--todas` las rehace), `python3 herramientas/datos_estructurados.py` (lo que Google lee de cada artículo, de «Sobre mí» y de las portadas; siempre después de las imágenes, y con `--comprobar` solo revisa) y `python3 generate_sitemap.py`.
+- **El orden de los pasos, con sus herramientas,** está en un solo sitio: `.claude/skills/migracion-articulo/references/procedimiento.md`.
 - **Cierra el bucle de mejora.** Las skills aprenden de cada opinión y de cada cambio, de tu padre y tuyos:
   - Lo que tu padre corrige, matiza, rechaza o decide se guarda como precedente numerado en `correcciones-del-autor.md`, con su línea en `reglas-vigentes.md` (y, si toca un término, en el glosario técnico). Una ronda aceptada sin cambios no se guarda.
   - Si la da como norma («como norma», «para siempre», «en los siguientes»), además pasa a regla en la `SKILL.md` de la adaptación y a los criterios editoriales de `guia-del-proyecto.md` del proyecto, y se quitan las contradicciones que cree en las referencias.
@@ -73,7 +73,7 @@ Punto de partida: un texto de tu padre (Markdown, Word o texto plano).
 
 1. **Adaptación.** *«Adapta este texto para el blog»* + el texto. Sale un documento con las preguntas y los cambios numerados (frase original y frase nueva), con los opcionales marcados.
 2. **Respuesta de tu padre.** Se la pasas a Claude tal cual. Un cambio que no comenta queda aceptado; lo que tiene que decir expresamente es qué contesta a las preguntas y si le vale el texto nuevo escrito por Claude. Claude aplica los cambios, guarda los precedentes y **para para que cambies de modelo**. Si pide rehacer algo, hay una segunda ronda corta.
-3. **Migración + traducción (encadenadas)**, en la misma conversación y con el modelo cambiado. *«Sigue»* o *«publícalo»*. Claude crea la rama, maqueta, ejecuta las herramientas, hace la versión inglesa, enlaza las dos y abre la PR. Si solo quieres maquetar y no traducir aún, díselo.
+3. **Migración + traducción (encadenadas)**, en la misma conversación y con el modelo cambiado. *«Sigue»* o *«publícalo»*. Claude crea la rama, maqueta, ejecuta las herramientas, hace la versión inglesa, enlaza las dos, lo comprueba y abre la PR. El primer artículo nuevo con el diseño del 24-12-2026 te lo enseña antes en capturas y espera tu sí. Si solo quieres maquetar y no traducir aún, díselo.
 4. **Revisas la PR** (tu padre también, si quiere) → la fusionas → avisas a Claude → comprueba el despliegue y la web en directo.
 
 ## Escenario B — Artículo YA PUBLICADO (revisión)
@@ -82,7 +82,7 @@ Punto de partida: un texto de tu padre (Markdown, Word o texto plano).
 2. **Decide con la tabla:** «limpieza menor» → déjalo. «Parcial / profunda» → rehacer. Prioriza los más leídos, los más antiguos y los que más corrigió tu padre.
 3. **Re-adaptación.** *Importante:* parte del **texto original de tu padre** si lo conservas. Así se recuperan los términos que una versión vieja pudo haber borrado. Si solo hay el HTML publicado, la skill mejora lo que hay, pero **no puede restaurar términos que nunca llega a ver**: si el triaje sospecha términos eliminados, esa es la señal para buscar el original.
 4. **Revisión de tu padre** + precedentes (igual que A2).
-5. **Migración + traducción (encadenadas)** sobre el archivo existente, en la rama `readaptacion-<slug>`: la migración cambia el cuerpo y deja todo lo demás; la traducción actualiza `en/blog/<archivo>.html` (o la crea si no existe). PR.
+5. **Migración + traducción (encadenadas)** sobre el archivo existente, en la rama `readaptacion-<slug>`: la migración cambia el texto y conserva la dirección; la traducción actualiza `en/blog/<archivo>.html` (o la crea si no existe). PR.
 6. **Revisas la PR** → fusionas.
 
 ---
@@ -106,3 +106,4 @@ No queda nada externo que pegar ni que guardar: los tres procedimientos viven de
 - 22-12-2026 (modelos 5.6): puesta al día de las tres skills. Los 104 precedentes se resumen por temas en `reglas-vigentes.md`, y el historial deja de leerse entero. Entran como reglas la seguridad de quien lee (teléfonos, rastro del 016), el repaso de coherencia, el formato de las rondas, la parada para cambiar de modelo, la prueba de botones en el móvil, la web en directo con Firecrawl y el enlace de la PR en cada mensaje. Los «Aprendizajes» de migración y traducción pasan a reglas; su texto literal queda en `historial-aprendizajes.md`.
 - 22-12-2026: los scripts que se rehacían en cada serie pasan a `herramientas/` (`maquetar-serie.py`, `comprobar-serie.py`).
 - 23-12-2026: página nueva del blog, con 13 temas y buscador. El orden, los temas y las relaciones pasan del HTML del índice a `herramientas/blog/datos.json`.
+- 24-12-2026: página del artículo nueva, montada por `lecturas.js`. Repaso de las tres skills: los párrafos se parten antes de que lea el texto José Javier (`partir_parrafos.py`), los artículos sueltos van por los mismos scripts que las series, y el orden de los pasos queda en un solo sitio.

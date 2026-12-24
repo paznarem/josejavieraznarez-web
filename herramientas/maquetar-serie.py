@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Maqueta una serie del blog a partir de sus textos aprobados.
+"""Maqueta una serie del blog, o un artículo suelto, a partir de sus textos aprobados.
 
 Lee los Markdown de borradores/<serie>/es (o /en) y crea una página por parte a
 partir de blog-template.html: datos para Google, título, subtítulo y texto. Apunta
@@ -19,13 +19,15 @@ Formato de los textos: herramientas/README-series.md. Después:
 import html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from serie_comun import RAIZ, CONTENEDORES, ErrorDeTexto, Serie, leer
+from serie_comun import RAIZ, CONTENEDORES, ErrorDeTexto, Serie, acotacion, leer, turno
 from datos_estructurados import PUESTO, SITIO, articulo as datos_articulo, escrito
 import titulos_google
 
 PLANTILLA = 'blog-template.html'
 DATOS = 'herramientas/blog/datos.json'
 PENDIENTE = '<!-- TODO: update link when EN version exists -->'
+FLECHA = ('<svg class="collapsible-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" '
+          'stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>')
 
 
 def esc(s):
@@ -91,14 +93,16 @@ class Maqueta:
                 out.append(f'{p}<div class="table-wrap">\n{p}<table class="article-table">\n{p}<thead><tr>\n{cab}\n{p}</tr></thead>\n'
                            f'{p}<tbody>\n{fil}\n{p}</tbody>\n{p}</table>\n{p}</div>')
             elif k == 'turno':
-                m = re.match(r'([^\s:()][^:()]{0,24}): (.+)$', b[1])
-                if b[1].startswith('('):
-                    out.append(f'{p}<p class="dialog-stage">{self.linea(b[1])}</p>')
-                elif m:
-                    clase = 'dialog-jj' if m[1] == 'JJ' else 'dialog-m'
-                    out.append(f'{p}<p class="{clase}"><span class="speaker">{esc(m[1])}</span> {self.linea(m[2])}</p>')
+                voz, sin_voz = turno(b[1]), acotacion(b[1])
+                if sin_voz is not None:
+                    out.append(f'{p}<p class="dialog-stage">{self.linea(sin_voz)}</p>')
+                elif voz:
+                    clase = 'dialog-jj' if voz[0] == 'JJ' else 'dialog-m'
+                    out.append(f'{p}<p class="{clase}"><span class="speaker">{esc(voz[0])}</span>{voz[1]} {self.linea(voz[2])}</p>')
                 else:
-                    raise ErrorDeTexto(f'línea de diálogo sin «JJ:», «M:» o «(acotación)»: {b[1][:80]!r}')
+                    raise ErrorDeTexto(f'línea de diálogo sin «JJ:», «M:», «(acotación)» o «*acotación sin paréntesis*»: {b[1][:80]!r}')
+            elif k == 'cita':
+                out.append(f'{p}<blockquote>' + '<br>\n'.join(self.linea(x) for x in b[1]) + '</blockquote>')
             elif k == 'p':
                 cuerpo = '<br>\n'.join(self.linea(x) for x in b[1])
                 clase = (' class="article-signature"' if b[1] == ['José Javier'] else
@@ -112,6 +116,13 @@ class Maqueta:
                     out.append(self.pintar(dentro, sangria, 0))
                     continue
                 ida = f' id="{ancla}"' if ancla else ''
+                if tipo == 'nota':
+                    etiqueta, titulo = rotulo.split(' | ', 1)
+                    out.append(f'{p}<details class="collapsible-note"{ida}>\n{p}    <summary>\n{p}        <span class="collapsible-note-label">\n'
+                               f'{p}            <span class="collapsible-tag">{self.linea(etiqueta)}</span>\n'
+                               f'{p}            <span class="collapsible-title">{self.linea(titulo)}</span>\n{p}        </span>\n{p}        {FLECHA}\n'
+                               f'{p}    </summary>\n{p}    <div class="collapsible-content">\n{self.pintar(dentro, sangria + 8)}\n{p}    </div>\n{p}</details>')
+                    continue
                 cab = ''
                 if rotulo and tipo == 'recuadro':
                     cab = f'{p}    <div class="infobox-label">{self.linea(rotulo)}</div>\n\n'
@@ -163,9 +174,11 @@ class Maqueta:
                                     f'{SITIO}og/{self.s.dir}/{f}.jpg',
                                     *((s['nombre'], ps.index(f) + 1) if len(ps) > 1 else (None, None))))
         t = t.replace('<script type="application/ld+json">{}</script>', ld)
+        if not m.get('subtitulo'):
+            t = re.sub(r' *<p class="article-subtitle">.*?</p>\n', '', t)
         for hueco, valor in {'IDIOMA': self.s.idioma, 'DIR': self.s.dir, 'SLUG': f,
                              'TITULO_GOOGLE': esc(google), 'DESCRIPCION_GOOGLE': attr(meta),
-                             'DESCRIPCION': attr(m['descripcion']), 'SUBTITULO': esc(m['subtitulo']),
+                             'DESCRIPCION': attr(m['descripcion']), 'SUBTITULO': esc(m.get('subtitulo', '')),
                              'CONTENIDO': self.pintar(cuerpo, 8, self.entrada(cuerpo))}.items():
             t = t.replace('{{%s}}' % hueco, valor)
         # el título va en atributos, donde las comillas se escapan, y en el h1
