@@ -12,7 +12,7 @@ Etapa 3 del pipeline (`FLUJO-DE-TRABAJO.md`): **contenido → presentación → 
 Resumen:
 1. Misma rama que la migración (nunca `main`).
 2. Escribir el inglés en Markdown, con los mismos bloques y los mismos párrafos que el español, para una serie y para un artículo suelto. La terminología técnica (CBS, ACT, RFT…) se mantiene y sale del glosario.
-   **Releer cada parte entera en inglés, sin el español delante,** y reescribir lo que suene calcado, antes de maquetar.
+   **Parar aquí y pedir a Pablo el cambio de modelo** para la relectura (Opus · alto, según `guia-del-proyecto.md`), aunque haya dicho «publícalo». Después, releer cada parte entera en inglés, sin el español delante, y reescribir lo que suene calcado, antes de maquetar.
 3. Comprobar los dos textos (`comprobar-serie.py … --textos`) y maquetar con el mismo script.
 4. Lo que lleva inglés fuera del texto: frase de contacto, si la hay, y frases del buscador.
 5. Añadir a `translation-glossary.md` los términos nuevos que hayas decidido.

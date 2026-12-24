@@ -30,7 +30,7 @@ Lee antes `herramientas/README-series.md`: el formato de los textos y lo que el 
 
 ## Paso 2 — Inglés
 
-La skill `traduccion-articulo`, en la misma rama: textos ingleses, su comprobación y `maquetar-serie.py … en`. Después se sigue aquí.
+La skill `traduccion-articulo`, en la misma rama: textos ingleses, **la parada para releerlos con otro modelo**, su comprobación y `maquetar-serie.py … en`. Después se sigue aquí. Sin la relectura hecha no se maqueta el inglés ni se abre la PR.
 
 Si Pablo ha dicho que todavía no se traduce, se salta, y el comprobador del paso 6 lleva `--solo-es`.
 

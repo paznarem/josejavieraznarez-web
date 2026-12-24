@@ -10,11 +10,11 @@ El trabajo de un artículo pasa por tres etapas **separadas y en orden**. Cada u
 
 1. **Adaptación** — *contenido*. Skill `divulgacion-psicologia`. Convierte el texto de tu padre en un artículo que entiende a la primera alguien sin formación clínica, sin quitar la terminología del enfoque. En español y en Markdown. Los párrafos salen ya cortados como se verán en la página. (Diagnóstico con la lista de cambios → respuesta de tu padre → aplicar → control de publicación → precedentes.) → al terminar, **Claude para y te avisa para cambiar de modelo**.
 2. **Migración** — *presentación*. Skill `migracion-articulo`. Mete el texto aprobado en la web a partir de `blog-template.html`: artículo suelto, nuevo o reescrito, o serie. Con el español maquetado, **pasa por la traducción**, y después hace una sola vez lo de los dos idiomas: frases del buscador, navegación, imagen al compartir, sitemap, comprobación y PR.
-3. **Traducción** — *idioma*. Skill `traduccion-articulo`. Escribe la versión inglesa a partir del texto español aprobado, la maqueta (`en/blog/<archivo>.html`) y devuelve el testigo a la migración.
+3. **Traducción** — *idioma*. Skill `traduccion-articulo`. Escribe la versión inglesa a partir del texto español aprobado, la maqueta (`en/blog/<archivo>.html`) y devuelve el testigo a la migración. **Entre traducir y maquetar, Claude para:** la relectura del inglés, sin el español delante, es de otro modelo.
 
 Regla de oro: **contenido → presentación → idioma**. Nunca al revés. Se adapta primero (en limpio), luego se maqueta, luego se traduce.
 
-**Dónde se para:** dentro de la etapa 1, tras el diagnóstico (**tu padre aprueba los cambios** antes de aplicarlos), y entre la 1 y la 2 (**Claude te avisa para que cambies de modelo**, aunque ya hayas dicho «publícalo»). Las etapas 2 y 3 son mecánicas y corren encadenadas. Nada se publica hasta que se fusiona la PR.
+**Dónde se para:** dentro de la etapa 1, tras el diagnóstico (**tu padre aprueba los cambios** antes de aplicarlos), y entre la 1 y la 2 (**Claude te avisa para que cambies de modelo**, aunque ya hayas dicho «publícalo»), y **dentro de la 3, entre traducir y maquetar el inglés** (Claude te pide Opus · alto para releerlo entero, también aunque hayas dicho «publícalo»). El resto de las etapas 2 y 3 es mecánico y corre encadenado. Nada se publica hasta que se fusiona la PR.
 
 ---
 
@@ -73,7 +73,7 @@ Punto de partida: un texto de tu padre (Markdown, Word o texto plano).
 
 1. **Adaptación.** *«Adapta este texto para el blog»* + el texto. Sale un documento con las preguntas y los cambios numerados (frase original y frase nueva), con los opcionales marcados.
 2. **Respuesta de tu padre.** Se la pasas a Claude tal cual. Un cambio que no comenta queda aceptado; lo que tiene que decir expresamente es qué contesta a las preguntas y si le vale el texto nuevo escrito por Claude. Claude aplica los cambios, guarda los precedentes y **para para que cambies de modelo**. Si pide rehacer algo, hay una segunda ronda corta.
-3. **Migración + traducción (encadenadas)**, en la misma conversación y con el modelo cambiado. *«Sigue»* o *«publícalo»*. Claude crea la rama, maqueta, ejecuta las herramientas, hace la versión inglesa, enlaza las dos, lo comprueba y abre la PR. El primer artículo nuevo con el diseño del 24-12-2026 te lo enseña antes en capturas y espera tu sí. Si solo quieres maquetar y no traducir aún, díselo.
+3. **Migración + traducción (encadenadas)**, en la misma conversación y con el modelo cambiado. *«Sigue»* o *«publícalo»*. Claude crea la rama, maqueta, hace la versión inglesa y **para para que cambies de modelo**: el inglés se relee entero con Opus · alto. Después ejecuta las herramientas, enlaza las dos, lo comprueba y abre la PR. El primer artículo nuevo con el diseño del 24-12-2026 te lo enseña antes en capturas y espera tu sí. Si solo quieres maquetar y no traducir aún, díselo.
 4. **Revisas la PR** (tu padre también, si quiere) → la fusionas → avisas a Claude → comprueba el despliegue y la web en directo.
 
 ## Escenario B — Artículo YA PUBLICADO (revisión)
@@ -89,10 +89,10 @@ Punto de partida: un texto de tu padre (Markdown, Word o texto plano).
 
 ## Resumen
 
-- **Nuevo:** *«adapta este texto»* → lista de cambios → respuesta de tu padre + precedentes → cambio de modelo → *«sigue»* → migración y traducción encadenadas → PR → fusionas.
-- **Publicado:** *«diagnóstico de `blog/`»* → eliges los flojos → por cada uno: *«adapta»* → respuesta → cambio de modelo → *«sigue»* → PR → fusionas.
+- **Nuevo:** *«adapta este texto»* → lista de cambios → respuesta de tu padre + precedentes → cambio de modelo → *«sigue»* → migración y traducción → cambio de modelo para releer el inglés → *«sigue»* → PR → fusionas.
+- **Publicado:** *«diagnóstico de `blog/`»* → eliges los flojos → por cada uno: *«adapta»* → respuesta → cambio de modelo → *«sigue»* → cambio de modelo para releer el inglés → *«sigue»* → PR → fusionas.
 
-No queda nada externo que pegar ni que guardar: los tres procedimientos viven dentro de sus skills, y el testigo pasa de una a otra salvo en las dos paradas: la aprobación de tu padre y el cambio de modelo.
+No queda nada externo que pegar ni que guardar: los tres procedimientos viven dentro de sus skills, y el testigo pasa de una a otra salvo en las tres paradas: la aprobación de tu padre, el cambio de modelo antes de maquetar y el de releer el inglés.
 
 ---
 
@@ -107,3 +107,4 @@ No queda nada externo que pegar ni que guardar: los tres procedimientos viven de
 - 22-12-2026: los scripts que se rehacían en cada serie pasan a `herramientas/` (`maquetar-serie.py`, `comprobar-serie.py`).
 - 23-12-2026: página nueva del blog, con 13 temas y buscador. El orden, los temas y las relaciones pasan del HTML del índice a `herramientas/blog/datos.json`.
 - 24-12-2026: página del artículo nueva, montada por `lecturas.js`. Repaso de las tres skills: los párrafos se parten antes de que lea el texto José Javier (`partir_parrafos.py`), los artículos sueltos van por los mismos scripts que las series, y el orden de los pasos queda en un solo sitio.
+- 24-12-2026 (series de pareja): la relectura del inglés se saltó con el modelo de maquetar, y hubo que hacerla con la PR ya abierta. Pasa a ser una parada con cambio de modelo, entre traducir y maquetar.

@@ -191,6 +191,11 @@ Informe breve y concreto:
   - Lo que va detrás de dos puntos es de la clase que se anuncia.
   - La frase que se propone insertar no se mete entre dos que se remiten entre sí («esto», «haberlas»).
   - Seguridad (C, regla 8): teléfonos donde tocan, parte por parte, y fórmulas releídas desde quien está en peligro.
+- **Repaso de repeticiones**, siempre, en una lectura aparte (José Javier, 24-12-2026, norma; precedente 136). El lector no puede sentir que se le está diciendo siempre lo mismo. Por cada idea, consejo o ejemplo que salga más de una vez en la serie:
+  - Se queda si aporta profundidad, ayuda a que el lector se reconozca o lleva la idea a otra situación.
+  - Si no, se propone quitar: la frase literal y dónde queda dicho lo mismo. Lo único nuevo que traiga se salva y se lleva allí.
+  - No se toca lo que se repite entre series independientes, ni los teléfonos y avisos de seguridad.
+  - Después de escribir texto nuevo se repasa otra vez: un ejemplo añadido suele dejar de sobra lo que había al lado.
 - **Avisos objetivos** (no de estilo): incoherencias factuales, pies de serie, numeraciones, artefactos de export `.docx` (`\!`, `\<`, `\=`, palabras pegadas). Distinguir siempre corrección factual de cambio de estilo.
 - **Si es serie**: ¿repite contenido? ¿algo encaja mejor en otra pieza? ¿promete algo que no desarrolla? ¿junta dos barreras de personas distintas en una parte? (Los movimientos y los cortes se proponen en la ronda.)
 - **Si es la nueva versión de un artículo ya publicado**: qué cambia respecto a lo publicado (`blog/<archivo>.html`) y si la URL se conserva o hace falta redirigir.

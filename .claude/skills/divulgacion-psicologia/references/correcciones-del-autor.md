@@ -625,3 +625,35 @@ Patrón reutilizable: «No sirve si…» nombra el límite de la herramienta (pe
 ### 135. De un refrán, la versión más respetuosa (Ni menos ni más que nadie 7, 24-12-2026)
 Original publicado: «Dime de qué presumes y te diré de qué cojeas». Decisión del autor: «de qué cojeas» también se dice, pero «de qué careces» le parece más respetuosa. Frase nueva: «Dime de qué presumes y te diré de qué careces». El inglés ya decía «what you lack».
 Patrón reutilizable: si un refrán o una frase hecha tiene varias versiones, se propone la más respetuosa.
+
+### 136. Quitar lo que se repite, con bisturí (series de pareja y su botiquín, 24-12-2026)
+Comentario del autor en la primera ronda: «evitar repeticiones, reiteraciones y duplicaciones si no aportan algo nuevo, diferente, que ayude a la transferencia». En la segunda aceptó los veinte recortes propuestos y añadió que este ejercicio «es una skill muy buena»: no se trata de llenar texto que el lector siente que siempre le dice lo mismo. La segunda lectura, «de bisturí, al milímetro».
+Patrón reutilizable (norma): amplía los precedentes 24, 54 y 106. En la primera ronda va una lista de recortes: qué se quita, literal, y dónde queda dicho lo mismo. Se queda lo que se repite si aporta profundidad, ayuda a que el lector se reconozca o lleva la idea a otra situación. Lo que se repite entre series independientes no se toca: quien llega a una no tiene por qué leer las otras. Lo único nuevo del pasaje que se quita se salva y se lleva a donde se queda la idea.
+
+### 137. El ejemplo es la validación: lo que siente, nota y piensa quien lo vive (series de pareja y su botiquín, 24-12-2026)
+Versión entregada: tres escenas de pedir perdón para que pare, contadas por fuera («Te grita hasta que dices “perdona, ha sido culpa mía”. Solo entonces baja la voz»). Corrección del autor: falta reconocer cómo se siente la víctima, cómo responde con sus emociones y su cuerpo; hay que validarla. «Los ejemplos son la validación imprescindible para llegar a la aceptación».
+Patrón reutilizable (norma): amplía los precedentes 80 y 130. En una escena de daño, miedo o vergüenza, detrás de lo que pasa van la sensación del cuerpo, la emoción y el pensamiento entre comillas, y una frase que dice por qué tiene sentido sentirse así. Se valida a la persona, no el trato que recibe.
+
+### 138. Las palabras que se oyen, entre comillas (series de pareja y su botiquín, 24-12-2026)
+Versión entregada: «Te corrige cómo hablas cada vez que hay gente»; «le contó a su familia lo que le pediste que no contara». Corrección del autor: quiere palabras entre comillas, las que se pueden escuchar, para que al lector le resuenen y las reconozca.
+Patrón reutilizable: si se nombra un daño o una manera de tratar a alguien, van dos o tres frases literales y cotidianas de quien lo hace («Era una broma, es que no aguantas nada»), no solo la descripción.
+
+### 139. Un término difícil, con una sola situación contada entera (series de pareja y su botiquín, 24-12-2026)
+Versión entregada, para la intensificación: cinco frases seguidas sobre cinco planes distintos (el café, el baile, el masaje, la siesta). Corrección del autor: «es un poco críptico, hay que explicarlo mejor».
+Patrón reutilizable: primero una situación completa, contada de principio a fin, y la misma situación con el cambio (la misma media hora, el mismo café, otra frase). Los demás ejemplos, después y en una línea.
+
+### 140. Un botiquín se usa antes de leerse (series de pareja y su botiquín, 24-12-2026)
+Comentario del autor: el botiquín «debe resolver rápidamente; debe visualizarse que es práctico, inmediato». Aceptó el bloque «Ahora mismo» al principio de cada lectura y que la explicación pase detrás.
+Patrón reutilizable (norma): cada lectura de un botiquín empieza por un bloque de cinco o seis pasos que se lee en medio minuto, con la frase exacta que se puede decir. El peligro, primero, y con el enlace a su lectura. Por qué pasa lo que pasa va después de lo que se hace.
+
+### 141. La historia explica, no exime; y se trata bien también cuando nadie mira (series de pareja y su botiquín, 24-12-2026)
+Comentarios del autor a las propuestas sobre quien hace daño: «soy así, pero te quiero», «la culpa es de mis padres» o «de mi ex» son excusas; todos pueden aprender otra conducta. Y la doble cara es frecuente: quien trata bien delante de los demás y mal a solas, o al revés.
+Patrón reutilizable: amplía el precedente 124. Se nombra dónde pudo aprenderse la conducta y, en la misma frase o la siguiente, que lo que se hace mañana se decide. El cambio se comprueba en todos los contextos. Se añade siempre que la otra persona no tiene que quedarse a esperar.
+
+### 142. Validar, hipervalidar y encontrarse, con el mismo caso (series de pareja y su botiquín, 24-12-2026)
+Comentario del autor: más ejemplos de las tres, juntas. Aceptados tres casos (el portazo, los viernes con los amigos, la madre enferma), cada uno con las tres respuestas.
+Patrón reutilizable: amplía los precedentes 35, 64 y 68. Las tres se enseñan con una misma escena, para que se vea la diferencia: validar deja el límite en su sitio, hipervalidar lo borra y la unión empática no se puede exigir.
+
+### 143. Lo que se aprende de las redes (series de pareja y su botiquín, 24-12-2026)
+Comentario del autor sobre las relaciones derivadas: los ejemplos no salen solo de la propia vida, también de las redes, los influencers y los supuestos coaches. Aceptado, sin nombrar a nadie.
+Patrón reutilizable: al anclar marcos relacionales o reglas verbales, uno de los ejemplos viene del móvil, y se cierra con una pregunta que el lector puede hacerse («¿Quién lo dice? ¿Conoce nuestra vida?»).

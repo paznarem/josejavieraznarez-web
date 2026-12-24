@@ -10,7 +10,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 
 - Si el texto describe un proceso sin nombrarlo, se nombra ahí, en una sola frase añadida: escena del texto → explicación llana → término en negrita (23, 27). También términos conductuales y procesos de las terapias de la nota final, sin nombrar la terapia: acción opuesta, polarización, unión empática, distanciamiento unificado, activación conductual… (33, 45, 50, 53).
 - Se nombra en la **primera** parte donde se describe, aunque otra posterior lo etiquete de nuevo. Si el autor lo explica más adelante, se nombra y se remite a esa parte (52).
-- Una explicación repetida, aunque venga del original, se propone quitar: se deja la primera y se remite a ella (24, 54).
+- Una explicación repetida, aunque venga del original, se propone quitar: se deja la primera y se remite a ella (24, 54). La lista de recortes va en la primera ronda; se queda lo que ayuda a reconocerse o lleva la idea a otra situación, y no se toca lo que se repite entre series independientes (136, norma).
 - La fuente «psicología contextual», como mucho una vez por parte; si ya ha salido, «en este enfoque» o sin atribuir (25, 27, 42).
 - Un proceso se puede nombrar sin cargar el pasaje con la teoría de la que viene: marcos deícticos sí, RFT no (22).
 - Si el texto sustituye a uno o varios artículos publicados, se comparan sus términos y se recuperan, anclados, los que se hayan perdido (32, 37, 49).
@@ -19,6 +19,9 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Llevar ya en la primera ronda** los ejemplos en otros ámbitos (80) y el matiz contextual de cada técnica (81): ahorra la segunda (92).
 - **Cada técnica conductual** lleva además lo que hace volver (el reforzador, dentro de la actividad) y la regla rígida que pasa a flexible, dicha con lo que importa (129, norma).
 - Una frase que dice que algo se puede aprender, cambiar o confundir lleva detrás dos o tres situaciones concretas (130).
+- **Una escena de daño, miedo o vergüenza** lleva lo que nota el cuerpo, la emoción, el pensamiento entre comillas y una frase que dice por qué tiene sentido (137, norma). Las palabras de quien hace daño, entre comillas (138).
+- **Un término difícil** se ancla con una sola situación contada entera y repetida con el cambio; los demás ejemplos, después y en una línea (139).
+- En reglas verbales y marcos relacionales, uno de los ejemplos viene de las redes, sin nombrar a nadie (143).
 
 ## 2. Parejas y fórmulas que van juntas
 
@@ -26,7 +29,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 |---|---|---|
 | Refuerzo negativo | Refuerzo positivo, en el mismo sitio | 36 |
 | Invalidación | Validación | 35, 40 |
-| Validación | Hipervalidación. Validar no es dar la razón ni aceptar un grito o un trato sin respeto: se valida lo que siente, no la conducta | 35, 68 (norma) |
+| Validación | Hipervalidación. Validar no es dar la razón ni aceptar un grito o un trato sin respeto: se valida lo que siente, no la conducta. Si también sale la unión empática, las tres con el mismo caso | 35, 68 (norma), 142 |
 | Contacto con el momento presente | Mindfulness como conjunto de procesos, no como relajación, y meditación contextual | 29, 42 |
 | Acción comprometida | Aprendizaje que va de la aceptación al cambio; horizonte (los valores, una vida elegida en libertad); libertad y dignidad frente a tratar el malestar como una avería. Si se nombra la medicación, se remite a quien la receta | 30, 44, 82 |
 | Valores | Como horizonte, distinguidos de las metas. «Lo que te importa» se puede seguir usando después | 49, 72 |
@@ -87,12 +90,13 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 ## 5. Botiquines y textos para quien está en crisis o en peligro
 
 - **Sin términos técnicos ni fuente, aunque los traiga el original** (58, 76 — norma). Lo mismo en la parte de una serie larga dirigida a quien vive con miedo a otra persona; la excepción es «control coercitivo», que le sirve para pedir orientación (101).
+- **Cada lectura empieza por «Ahora mismo»:** cinco o seis pasos que se leen en medio minuto, con la frase exacta que se puede decir y el peligro primero. Por qué pasa, detrás (140 — norma).
 - «¿Te está pasando ahora? Abrir las tarjetas» al principio de cada lectura del botiquín; la serie larga remite al botiquín (59).
 - Los teléfonos y el rastro que deja cada indicación: `SKILL.md`, C, regla 8 (56, 96, 100, 102, 103). Si una frase del lector la puede escribir quien piensa en morir («que acabe el día»), el 024 va detrás de ella, además de al final (107).
 - Un registro o autoobservación se acota a un momento del día y se presenta como autoanálisis funcional (regla, conducta, patrón, consecuencias a corto, medio y largo plazo), distinto de vigilarse: observarse no debe impedir vivir (114).
 - En una indicación con varios pasos: pedir compañía va antes de apartar el teléfono, y guardar una prueba, antes de pedir que la borren (113).
 - En textos sobre violencia o amenazas, nada va «antes de protegerte»: el contexto se mira para decidir cómo, no cuándo (115).
-- Quien humilla o hace daño es **siempre** responsable (124). Ceder por miedo es protegerse: se separa de ceder porque se quiere, con ejemplos de relaciones distintas (125).
+- Quien humilla o hace daño es **siempre** responsable (124). Su historia lo explica, no lo exime; el cambio se comprueba también a solas, y la otra persona no tiene que esperar a que llegue (141). Ceder por miedo es protegerse: se separa de ceder porque se quiere, con ejemplos de relaciones distintas (125).
 - El límite se enseña sin términos: «la frase de siempre» y «la frase nueva» (126).
 - En una serie que habla de violencia, un recuadro con cómo se borra una llamada en cada teléfono, una vez, y el «borrar» de las demás lecturas enlaza a él (127).
 - Las recomendaciones de prevención del suicidio se comprueban cada año y se cita una vez a quien las da (133).

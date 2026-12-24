@@ -110,12 +110,27 @@
       ]
     },
     {
-      "id": "relaciones",
+      "id": "pareja",
       "es": {
-        "nombre": "Pareja, familia y confianza"
+        "nombre": "Relaciones de pareja"
       },
       "en": {
-        "nombre": "Relationships, family and trust"
+        "nombre": "Couple relationships"
+      },
+      "series": [
+        "como-aprendemos-a-estar-en-pareja",
+        "encontrarnos-en-pareja",
+        "comprenderse-en-pareja",
+        "botiquin-crisis-de-pareja"
+      ]
+    },
+    {
+      "id": "relaciones",
+      "es": {
+        "nombre": "Familia y confianza"
+      },
+      "en": {
+        "nombre": "Family and trust"
       },
       "series": [
         "traicion",
@@ -863,6 +878,126 @@
         "procrastinacion",
         "tristeza",
         "comparacion-social"
+      ]
+    },
+    {
+      "id": "como-aprendemos-a-estar-en-pareja",
+      "tipo": "serie",
+      "tema": "pareja",
+      "es": {
+        "nombre": "Cómo aprendemos a estar en pareja: construir y cuidar una relación en cada etapa de la vida, de la adolescencia a la vejez",
+        "descripcion": "Del primer «me gustas» a enamorarse a los setenta: ocho artículos sobre cómo se aprende a estar en pareja en cada etapa, para que cuidar llegue antes que reparar."
+      },
+      "en": {
+        "nombre": "How we learn to be a couple: building and caring for a relationship at every stage of life, from adolescence to old age",
+        "descripcion": "From the first \"I like you\" to falling in love at seventy: eight readings on how we learn to be a couple at every stage, so that care comes before repair."
+      },
+      "lecturas": [
+        "como-aprendemos-a-estar-en-pareja",
+        "como-aprendemos-a-estar-en-pareja-2",
+        "como-aprendemos-a-estar-en-pareja-3",
+        "como-aprendemos-a-estar-en-pareja-4",
+        "como-aprendemos-a-estar-en-pareja-5",
+        "como-aprendemos-a-estar-en-pareja-6",
+        "como-aprendemos-a-estar-en-pareja-7",
+        "como-aprendemos-a-estar-en-pareja-8"
+      ],
+      "relacionadas": [
+        "encontrarnos-en-pareja",
+        "comprenderse-en-pareja",
+        "botiquin-crisis-de-pareja",
+        "traicion",
+        "familia",
+        "enfado"
+      ]
+    },
+    {
+      "id": "encontrarnos-en-pareja",
+      "tipo": "serie",
+      "tema": "pareja",
+      "es": {
+        "nombre": "Encontrarnos en pareja, también cuando duele: qué hacer cuando discutís siempre por lo mismo, os calláis o ya no sois los de antes",
+        "descripcion": "Ocho artículos para parejas que se quieren y se hacen daño sin querer: discusiones que vuelven al mismo sitio, esperar que el otro adivine, callar, juzgar, echar de menos lo que fuisteis, pelear por una diferencia y reparar cuando ha habido daño."
+      },
+      "en": {
+        "nombre": "Meeting each other as a couple, even when it hurts: what to do when you always argue about the same thing, go quiet or aren't who you used to be",
+        "descripcion": "Eight readings for couples who love each other and hurt each other without meaning to: arguments that keep coming back to the same place, expecting your partner to guess, keeping quiet, judging, missing what you were, fighting over a difference and repairing harm."
+      },
+      "lecturas": [
+        "encontrarnos-en-pareja",
+        "encontrarnos-en-pareja-2",
+        "encontrarnos-en-pareja-3",
+        "encontrarnos-en-pareja-4",
+        "encontrarnos-en-pareja-5",
+        "encontrarnos-en-pareja-6",
+        "encontrarnos-en-pareja-7",
+        "encontrarnos-en-pareja-8"
+      ],
+      "relacionadas": [
+        "como-aprendemos-a-estar-en-pareja",
+        "comprenderse-en-pareja",
+        "botiquin-crisis-de-pareja",
+        "traicion",
+        "familia",
+        "enfado"
+      ]
+    },
+    {
+      "id": "comprenderse-en-pareja",
+      "tipo": "serie",
+      "tema": "pareja",
+      "es": {
+        "nombre": "Comprenderse en pareja no es el final: qué decidir cuando ya entiendes lo que os pasa, juntos o por tu cuenta",
+        "descripcion": "Para quien ya ha entendido mucho de su relación y sigue en el mismo sitio: esperar con fecha, actuar aunque el otro diga que no, revisar repartos que agotan, decidir sin término medio y convivir con la duda posterior."
+      },
+      "en": {
+        "nombre": "Understanding each other as a couple isn't the end: what to decide when you already understand what's going on, together or on your own",
+        "descripcion": "For people who understand a lot about their relationship and are still in the same place: putting a date on waiting, acting even if your partner says no, going back over a division of chores that wears you out, deciding when there's no middle ground and living with doubts afterward."
+      },
+      "lecturas": [
+        "comprenderse-en-pareja",
+        "comprenderse-en-pareja-2",
+        "comprenderse-en-pareja-3",
+        "comprenderse-en-pareja-4",
+        "comprenderse-en-pareja-5"
+      ],
+      "relacionadas": [
+        "como-aprendemos-a-estar-en-pareja",
+        "encontrarnos-en-pareja",
+        "botiquin-crisis-de-pareja",
+        "traicion",
+        "familia",
+        "enfado"
+      ]
+    },
+    {
+      "id": "botiquin-crisis-de-pareja",
+      "tipo": "botiquin",
+      "tema": "pareja",
+      "es": {
+        "nombre": "Botiquín para una crisis de pareja: qué hacer cuando una discusión se desborda, esa noche y los días de después",
+        "descripcion": "Para los momentos en que una discusión se os va de las manos, para la noche que queda después y para las crisis que llegan de golpe. Y para reconocer cuándo no es una crisis de pareja, sino miedo o violencia, y lo primero es ponerse a salvo."
+      },
+      "en": {
+        "nombre": "First-aid kit for a relationship crisis: what to do when an argument boils over, that night and in the days after",
+        "descripcion": "For the moments when an argument gets out of hand, for the night that follows and for crises that hit out of nowhere. And for recognizing when it isn't a relationship crisis but fear or violence, and the first thing is to get to safety."
+      },
+      "lecturas": [
+        "botiquin-crisis-de-pareja",
+        "botiquin-crisis-de-pareja-2",
+        "botiquin-crisis-de-pareja-3",
+        "botiquin-crisis-de-pareja-4",
+        "botiquin-crisis-de-pareja-5",
+        "botiquin-crisis-de-pareja-6",
+        "botiquin-crisis-de-pareja-7"
+      ],
+      "relacionadas": [
+        "como-aprendemos-a-estar-en-pareja",
+        "encontrarnos-en-pareja",
+        "comprenderse-en-pareja",
+        "traicion",
+        "familia",
+        "enfado"
       ]
     },
     {
