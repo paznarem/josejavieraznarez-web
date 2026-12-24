@@ -146,13 +146,12 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | El trozo (versión pequeña de un plan) | The piece |
 | Plantón | No-show |
 | Hacer el gesto siguiente | To do the next gesture |
-| Variación, selección y retención | Variation, selection and retention |
+| Variar, seleccionar y retener / variación, selección y retención (nombre del proceso) | Variation, selection and retention |
 | Flexibilidad / inflexibilidad psicológica (dos dimensiones relacionadas pero distintas) | Psychological flexibility / psychological inflexibility |
 | Reparar (reconocer, corregir, reparar, restaurar) | Recognize, correct, repair, restore |
 | Para terminar (cierre de una lectura) | To finish |
 | Duelo anticipado | Anticipatory grief |
 | Comprobar los hechos | Checking the facts |
-| Variar, seleccionar y retener | Variation, selection and retention |
 | Atención flexible | Flexible attention |
 | Condicionamiento | Conditioning |
 | Conducta operante | Operant behavior |
@@ -214,13 +213,20 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Subtítulo propio de una pausa (rótulo del recuadro) | Se traduce el subtítulo («Para aquí un momento» → «Stop here a moment») |
 | Escena cotidiana (rótulo de las escenas) | Everyday scene |
 | Cuándo pedir ayuda (apartado final) | When to ask for help (así, tal cual: de él salen los teléfonos) |
-| Aquí aprenderás… | Here you'll learn… |
+| Aquí aprenderás… | Here you'll learn… (así, tal cual, al principio de su párrafo: la página lo destaca) |
 | En esta lectura (índice) | In this reading |
 | Siguiente lectura / Seguir leyendo | Next reading / Keep reading |
 | Serie completa / Serie relacionada | End of the series / Related series |
 | Última revisión | Last reviewed |
 | Si lo tuyo va por otro lado | If you're going through something else |
 | ¿Le vendría bien a alguien que conoces? | Do you know someone this could help? |
+| ¿Te está pasando ahora? (recuadro de los botiquines) / Abrir las tarjetas | Is it happening to you right now? / Open the cards |
+| Lo mismo en otros lugares de tu vida (apartado) | The same thing elsewhere in your life |
+| Movimientos para practicar (apartado) | Moves to practice |
+| Si eres tú quien acompaña (apartado) | If you are the one supporting someone |
+| Para cerrar (apartado) | To finish |
+| Lo que viene (apartado) | What comes next |
+| Nota técnica (etiqueta de una nota plegada) | Technical note |
 | Lectura inmersiva | Immersive reading |
 | Concepto clave (rótulo de recuadro) | Key concept |
 | Principio central (rótulo de recuadro) | Core principle |
@@ -335,7 +341,6 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Contrafáctico | Counterfactual |
 | Análisis en cadena | Chain analysis |
 | Autovalidación | Self-validation |
-| Variar, seleccionar y retener | Vary, select and retain |
 
 ## No traducir nunca:
 

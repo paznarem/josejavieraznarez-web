@@ -8,8 +8,10 @@
     igual en todas. El aspecto está en css/articulo.css y el comportamiento, en js/articulo.js.
     En una página del blog no se escribe CSS ni scripts.
 
-    UN ARTÍCULO SUELTO
-    1. Copia este archivo a blog/ con su dirección y rellena lo que va entre llaves dobles:
+    No se copia a mano: la usa herramientas/maquetar-serie.py, para una serie y para un artículo
+    suelto, a partir de los textos en Markdown (herramientas/README-series.md).
+
+    LOS HUECOS, entre llaves dobles
          TITULO              el título visible, «frase»: pregunta
          TITULO_GOOGLE       para Google: hasta 60 caracteres, con las palabras que se buscan al
                              principio, sin nombre ni sufijo. Se apunta en herramientas/titulos-google.txt
@@ -20,10 +22,6 @@
          DIR                 blog · en/blog en la versión inglesa
          IDIOMA              es · en
          CONTENIDO           el texto, con los bloques de abajo
-    2. Añádelo a herramientas/blog/datos.json, con su tema y sus relacionadas, y escribe sus frases
-       (herramientas/README-blog.md).
-    3. node herramientas/lecturas.js, y lo demás de herramientas/README-blog.md.
-    Una serie se maqueta con herramientas/maquetar-serie.py, que usa esta misma plantilla.
 
     LOS BLOQUES DEL TEXTO
       <p class="article-intro">            la entradilla: el primer párrafo
@@ -41,7 +39,7 @@
       <div class="case-box">               caso, con case-box-label y case-box-attrib
       <p class="article-signature">        la firma, siempre lo último
     Los demás bloques con estilo están en css/articulo.css. El adorno ✦ de las escenas lo dibuja esa
-    hoja: no se escribe. Los párrafos largos se parten solos.
+    hoja: no se escribe. Los párrafos de más de 78 palabras que queden enteros los parte lecturas.js.
 -->
 <html lang="{{IDIOMA}}">
 <head>

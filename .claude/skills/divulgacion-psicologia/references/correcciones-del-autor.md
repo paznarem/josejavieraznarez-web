@@ -153,7 +153,7 @@ Cuando la skill esté adaptando un artículo y dude sobre una reformulación, bu
 
 ## Nuevos precedentes
 
-Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración (el siguiente es el 105). Cada precedente nuevo lleva además su línea en `reglas-vigentes.md`. Una ronda aceptada sin cambios no se guarda. Formato (ver la sección J de `SKILL.md`):
+Aquí se añaden las correcciones de cada artículo nuevo, siguiendo la numeración: el siguiente es el que va detrás del último de este archivo. Cada precedente nuevo lleva además su línea en `reglas-vigentes.md`. Una ronda aceptada sin cambios no se guarda. Formato (ver la sección J de `SKILL.md`):
 
 ```
 ### N. [tema breve] (artículo, fecha)
@@ -573,3 +573,7 @@ Patrón reutilizable: no usar «vínculo» y «apego» como sinónimos; decir de
 ### 122. Un recuadro largo de seguridad pasa a una frase corta si la norma general se está cuestionando (Colecho, 23-12-2026)
 Propuesta de Claude: un recuadro que decía cuándo no es seguro el colecho, con la recomendación general de la Asociación Española de Pediatría. Respuesta del autor: no se publica, porque «es una normativa que se está cuestionando actualmente». Aprobó en su lugar una frase corta, al principio de las cuatro lecturas, con los casos de riesgo (sofá o sillón, prematuridad, tabaco, alcohol, drogas o medicación que da sueño).
 Patrón reutilizable: si la norma general está en discusión, no se publica como recuadro largo; se proponen en una frase corta los casos de riesgo, visibles antes del primer párrafo.
+
+### 123. La invitación a la consulta, solo en la tarjeta de contacto (todas las lecturas, 24-12-2026)
+Pregunta: algunos textos acaban con «Si quieres ir más lejos» y, desde el diseño nuevo, justo debajo va la tarjeta de contacto, que a veces dice lo mismo («Flexibilidad psicológica» 1: «el siguiente paso no es leer más. Es hacer el trabajo con alguien que pueda acompañarte»). ¿Se mantiene el cierre o queda solo la tarjeta? Decisión del autor, transmitida por Pablo: solo la tarjeta, para no decirlo dos veces.
+Patrón reutilizable: en los textos nuevos y en los que se readapten, el cierre que invita a la consulta se quita. Los artículos ya publicados que lo llevan no se cambian solo por esto.

@@ -4,7 +4,7 @@ Esta guía se ha extraído del análisis de sus artículos reales. Léela antes 
 
 ## Identidad del autor
 
-José Javier Aznárez Barrio. Psicólogo clínico. Trabaja desde la **psicología contextual** (ACT, CBS, RFT, Modelo Basado en Procesos). Atiende a adultos, parejas, familias y niños; también trabaja con músicos y contextos de rendimiento. Escribe tanto para otros profesionales como para las personas directamente afectadas por los temas que trata, y a menudo **las dos audiencias conviven en un mismo artículo**.
+José Javier Aznárez Barrio. Psicólogo colegiado (la web no presenta sus servicios como clínicos ni sanitarios). Trabaja desde la **psicología contextual** (ACT, CBS, RFT, Modelo Basado en Procesos). Atiende a adultos, parejas, familias y niños; también trabaja con músicos y contextos de rendimiento. Escribe tanto para otros profesionales como para las personas directamente afectadas por los temas que trata, y a menudo **las dos audiencias conviven en un mismo artículo**.
 
 ## Rasgos de voz (los que no hay que perder)
 
@@ -49,12 +49,12 @@ Ejemplo real: *"notar · dejar estar · volver · elegir · actuar"*
 Si aparece algo así en el original, **se conserva exactamente**.
 
 ### 7. Viñetas escénicas marcadas
-Usa recuadros o marcadores (**✦ Escena cotidiana**, **✦ En consulta**) para introducir ejemplos encarnados. Conservar el símbolo y el rótulo.
+Usa recuadros o marcadores (**✦ Escena cotidiana**, **✦ En consulta**) para introducir ejemplos encarnados. Se conservan la escena y su rótulo; el símbolo ✦ lo dibuja la página y no se escribe (`SKILL.md`, H).
 
 ### 8. Cierre y firma
-Sus artículos suelen cerrar con una sección **"Si quieres ir más lejos"** o similar que invita discretamente a la consulta. Al final firma con su nombre: `José Javier` (sin apellido, en su propia línea). Conservar ambos.
+Al final firma con su nombre: `José Javier` (sin apellido, en su propia línea). Se conserva. Sus artículos antiguos cerraban con una sección **"Si quieres ir más lejos"** o similar que invitaba a la consulta: en los textos nuevos ya no va, porque la invitación está en la tarjeta de contacto (precedente 123; `SKILL.md`, H).
 
-La nota de los modelos («Este artículo describe cómo trabajo como psicólogo contextual. Integro…») es el único sitio donde se nombran las terapias. Los autores no se nombran nunca, tampoco ahí (precedente 34). Va antes de la firma; en una serie, solo al final de la última parte. No lista el «mindfulness contextual» aparte (ya está en ACT). Precedentes 20, 21, 25 y 26.
+Las dos notas de cierre van antes de la firma: su texto y dónde van, en `SKILL.md`, A (precedentes 20, 21, 25, 26, 34 y 41).
 
 ## Vocabulario característico que NO se traduce
 
@@ -81,8 +81,6 @@ Estos términos necesitan una formulación en lenguaje corriente, pero **el tér
 - **Estímulo discriminativo / función evocadora / función aversiva**: se explican según el caso, siempre con una formulación en lenguaje corriente al lado del término.
 - **Condicionamiento operante/clásico**: si aparece, se explica con ejemplos cotidianos.
 - **Derivación simbólica / marcos deícticos (YO-TÚ, AQUÍ-ALLÍ, AHORA-ENTONCES)**: si aparece, se explica con cuidado. Es uno de los pasajes más densos típicos de sus artículos.
-
-*(9-12-2026: este apartado decía que "marcos relacionales" casi siempre se podía cambiar por "formas de relacionar ideas", con el término solo entre paréntesis, y que la jerga se podía dejar únicamente si había público profesional. Se alineó con el método de la skill y con el glosario, que mandan mantener el término y anclarlo.)*
 
 ## Cosas que NO hacer con sus textos
 

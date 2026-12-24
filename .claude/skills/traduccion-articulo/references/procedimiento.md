@@ -1,42 +1,38 @@
-# Procedimiento de traducción al inglés — v5 (24-12-2026)
+# Procedimiento de traducción al inglés — v6 (24-12-2026)
 
-Todo va por rama y PR, con los commits en español. Cada comprobación se hace una vez, al final: lo que ya ha salido bien no se repite, salvo que el archivo haya cambiado después.
+Es el paso 2 de la migración: se entra desde ahí y se vuelve ahí. Las herramientas, el commit, el sitemap, la comprobación final y la PR están en `migracion-articulo/references/procedimiento.md`, pasos 3 a 8, y se hacen una vez para los dos idiomas.
 
 ---
 
 ## Paso 0 — Antes de empezar
 
 - Estás en la rama de la migración (o en una nueva desde `main` actualizado, si solo se traduce). Nunca en `main`.
-- Archivos de referencia:
-  - `translation-glossary.md`: **terminología obligatoria**. Si un término aparece ahí, usa exactamente esa traducción.
-  - Un artículo inglés existente como modelo del inglés y de los enlaces: la última parte de la serie inglesa más reciente, o `en/blog/que-ocurre-en-cada-sesion.html` si es un artículo suelto.
-  - `blog-template.html`: los huecos y los bloques.
-- Si `en/blog/<archivo>.html` ya existe (artículo reescrito), se actualiza: cambia el cuerpo y lo que haya cambiado en español; el resto se conserva.
+- `translation-glossary.md`: **terminología obligatoria**. Si un término, un rótulo o una frase fija aparece ahí, se usa exactamente esa traducción.
+- Modelo del inglés: una lectura ya revisada, `en/blog/cuando-me-enfado-3.html` o `en/blog/hay-dolores-que-no-podemos-evitar-19.html`. Las series publicadas después del 22-12-2026 y las anteriores a esas dos están sin revisar: no sirven de modelo.
 
-## Paso 1 — Crear la página
+## Paso 1 — Escribir los textos
 
-**Artículo suelto:** parte de la versión española ya maquetada (`blog/<archivo>.html`): misma estructura del texto. Se traducen el título, el subtítulo, el texto y los metadatos; lo demás lo pone `node herramientas/lecturas.js`, ya en inglés.
+El inglés se escribe en Markdown, en `borradores/<serie>/en/`, para una serie y para un artículo suelto (formato en `herramientas/README-series.md`).
+- Primero `en/meta.json`: nombre y descripción de la serie, títulos, subtítulos y metadescripciones (máximo 160 caracteres).
+- Después, un `.md` por lectura, con **los mismos bloques, los mismos párrafos y las mismas marcas** que el español, en el mismo orden. Los párrafos no se vuelven a partir ni se juntan. Los enlaces, con la misma dirección que en español: el script pone la ruta.
+- El nombre de la serie se entiende solo con lo que va antes de los dos puntos, que es lo que sale encima del título.
 
-**Serie:** el inglés se escribe en Markdown, en `borradores/<serie>/en/`, con los mismos bloques que el español, y se maqueta con `python3 herramientas/maquetar-serie.py borradores/<serie> en` (formato en `herramientas/README-series.md`).
-- Títulos, subtítulos y metadescripciones, en `en/meta.json`, escritos antes que los textos.
-- **Antes** de maquetar, `python3 herramientas/comprobar-serie.py borradores/<serie> --textos`: compara bloques, negritas, cursivas y enlaces de los dos idiomas.
-- Los pasos 4, 5 y 6 los hacen los scripts. Las frases añadidas en otros artículos se traducen a mano.
+**Artículo español ya publicado, sin textos en `borradores/`:** se copia `blog/<archivo>.html` a `en/blog/<archivo>.html` y se traducen ahí el título, el subtítulo, el texto, `<title>`, las descripciones y `og:title`. Los enlaces a páginas sin versión inglesa pasan a `../../blog/<nombre>.html`, con `<!-- TODO: update link when EN version exists -->` detrás. En su entrada de `herramientas/blog/datos.json` se pone el campo `en`. Lo demás lo arregla `lecturas.js`.
 
 ## Paso 2 — Qué se traduce
 
-- `<title>`, `meta description`, `og:title`, `og:description`. El `<title>` inglés es «Título — José Javier Aznárez | Contextual Psychologist» y sale del título inglés, **no** del `<title>` español, que es el de Google.
-- ld+json: no se traduce a mano; lo genera `herramientas/datos_estructurados.py` a partir de la página inglesa (Paso 6).
-- **Lo que rodea al texto no se traduce a mano:** menú, tema, serie, minutos, índice, teléfonos, siguiente lectura, contacto, compartir, pie, botones y cookies están en inglés en `herramientas/lecturas.js` y `lectura-cuerpo.js`. Los nombres de la serie y del tema, en `datos.json`.
+- El título, el subtítulo y todo el cuerpo: párrafos, `h2`, `h3`, rótulos de los bloques, diálogos, cierre. Las negritas y las cursivas, las mismas. La firma sigue siendo `José Javier`.
+- `<title>`: lo pone el script, «Título — José Javier Aznárez | Contextual Psychologist», a partir del título inglés y **no** del `<title>` español, que es el de Google.
+- **Lo que rodea al texto no se traduce:** menú, tema, serie, minutos, índice, teléfonos, siguiente lectura, contacto, compartir, pie, botones y cookies están en inglés en `herramientas/lecturas.js` y `lectura-cuerpo.js`.
+- Dos títulos tienen que ir tal cual, porque de ellos salen el recuadro de los teléfonos y el destacado: «When to ask for help» y «Here you'll learn…», este en su propio párrafo.
 - Si la lectura española tiene su propia frase de contacto (`herramientas/blog/contacto.json`, `es`), se traduce ahí mismo, en `en`.
-- El título y el subtítulo.
-- Todo el cuerpo: párrafos, `h2`, `h3`, rótulos de los bloques (infobox, scenario, practice…), diálogos, cierre. Se mantiene la estructura exacta de párrafos y bloques, las negritas y las cursivas. La firma sigue siendo `José Javier`.
-- Nota de intensidad, si la hay.
+- **Frases cotidianas** en `herramientas/blog/frases-en.json`, entre 10 y 20 por lectura. Se escriben en inglés, como lo diría alguien de allí; no se traducen las españolas.
 
 ## Paso 3 — Tono
 
 - Inglés natural, claro y directo; no una traducción palabra por palabra.
 - Mismo registro clínico-divulgativo y misma voz: frases cortas, «Not X. But Y.», preguntas directas, condicionales («can», «tends to») intactos.
-- **Términos técnicos: siempre del glosario.** Si un término no está, usa la traducción estándar de la literatura de CBS/ACT en inglés, apúntalo para el informe y añádelo al glosario (Paso 8).
+- **Términos técnicos: siempre del glosario.** Si un término no está, usa la traducción estándar de la literatura de CBS/ACT en inglés, apúntalo para el informe y añádelo al glosario (Paso 5).
 - Nunca se simplifica la terminología técnica (*psychological flexibility*, *defusion*, *relational frames*…): se mantiene visible donde lo está en español, y las siglas (ACT, RFT, PBT…) solo donde el español las trae.
 
 ### Relectura del inglés, sin el español delante
@@ -50,7 +46,6 @@ Lo que suele fallar:
 - «Ella» por «la persona»: en inglés es «them», no «her», si no se sabe quién es.
 - Infinitivo donde va gerundio: «accepting is to stop fighting» → «accepting means no longer fighting».
 - Oficios y trámites sin equivalente («gestoría»): se dice para qué se va, no se traduce el nombre.
-
 - Sin contracciones, el texto suena rígido: «do not», «it is», «you are» → «don't», «it's», «you're». Sin contraer, solo donde haya énfasis («I am responsible for what I do») y en las frases con teléfonos o riesgo. Se ponen leyendo, no con un reemplazo: a ciegas salen «how useless you're» o «added to it's called», y cambian los títulos citados («Some pains we cannot avoid»).
 - «Recuperar» y «distinguir» calcados una y otra vez: «recover the words», «distinguish what is left» → «go back to the words», «think of a time when…», «separate», «tell … from …».
 - «Lo que falta por hacer»: «pending» casi nunca es natural → «unresolved», «still needs to be dealt with», «hasn't been sorted out».
@@ -61,7 +56,7 @@ Lo que suele fallar:
 - El término inglés repetido entre paréntesis: «pliance (*pliance*)». El paréntesis del español sobra, porque la palabra ya es inglesa: se quita y la explicación va seguida.
 - «Quien…» como sujeto: «whoever insists», «whoever resigns themself» → «people who insist», «a man who resigns himself», «if you never rest».
 - Definir con el verbo «ser»: «accepting is stopping arguing» → «accepting means no longer having the same argument».
-- «Here we look at… Here you'll learn to…» en la entradilla: el segundo «here» sobra → «You'll learn to…».
+- «Here we look at… Here you'll learn to…» en la entradilla: sobra el primero. «Here you'll learn…» se queda tal cual, al principio de su propio párrafo: es lo que la página destaca.
 - «Una herramienta: …», «Una frase: …» sin verbo → «Here's a tool: …», «Here's a sentence to take with you: …».
 - «Reclamar» no es «claim» a secas: «pursue it», «press for an answer», «ask for». «Actuación» no es «action» suelta ni «actuation»: «something you can do».
 - «What is missing», «what is there», «what is lost» seguidos: di el sujeto («what you've lost», «what you still need»).
@@ -73,73 +68,33 @@ Lo que suele fallar:
 - «Tell X from Y» con X larga obliga a leer dos veces («tell privacy that someone wants from…») → «separate X from Y» o dos frases.
 - Los pisos no coinciden: «primer piso» es «second floor».
 
-`comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo. En el informe se dice qué partes se han releído así.
+`comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
-## Paso 4 — Ajustes técnicos
-
-- `<html lang="en">`.
-- **Canónica:** `https://josejavieraznarez.com/en/blog/<archivo>.html`. El hreflang de las dos versiones, los selectores ES/EN y la cuenta inglesa de Instagram los pone `lecturas.js`.
-- **Rutas de los enlaces del texto** (la página está un nivel más abajo): lo que en español es `../` pasa a `../../`, salvo:
-  - Páginas principales que tienen versión inglesa: `../como-trabajo.html`, `../sobre-mi.html`, `../index.html#servicios`, `../index.html#contacto`, `../aviso-legal.html`, `../consentimiento-tarifas.html` (apuntan a `en/…`).
-  - Enlaces entre artículos ingleses: relativos dentro de `en/blog/` (`colecho-2.html`).
-- **Enlaces del texto a artículos sin versión inglesa**: apuntan a `../../blog/<nombre>.html` con `<!-- TODO: update link when EN version exists -->` al final de la línea.
-
-## Paso 5 — Página inglesa del blog y buscador
-
-`en/blog/index.html` no se edita a mano: la escribe `node herramientas/indice-blog.js`, solo con las lecturas que existen en `en/blog/` (`herramientas/README-blog.md`).
-
-- **Nombre y descripción en inglés** de la serie o del artículo: campo `en` de su entrada en `herramientas/blog/datos.json` (en las series lo pone `maquetar-serie.py` desde `en/meta.json`).
-- **Frases cotidianas en `herramientas/blog/frases-en.json`**, entre 10 y 20 por lectura. Se escriben en inglés, como lo diría alguien de allí; no se traducen las españolas.
-- Después: `node herramientas/lecturas.js`, `node herramientas/indice-blog.js` y `node herramientas/probar-buscador.js`. Los enlaces del final de la lectura van solo a páginas que existen en inglés: no llevan TODO.
-
-## Paso 6 — Herramientas del repo
+## Paso 4 — Comprobar los textos y maquetar
 
 ```bash
-python3 herramientas/imagenes-compartir.py en/blog/<archivo>.html   # imagen al compartir en inglés
-python3 herramientas/datos_estructurados.py                        # ld+json; siempre después de las imágenes
-python3 generate_sitemap.py
+python3 herramientas/comprobar-serie.py borradores/<serie> --textos   # bloques, negritas, cursivas y enlaces, iguales en los dos idiomas
+python3 herramientas/maquetar-serie.py borradores/<serie> en
 ```
 
-Si el título inglés ha cambiado en una página que ya tenía imagen, pásale el archivo igualmente (solo crea las que faltan si no se le indica).
-
-## Paso 7 — Comprobación
-
-- [ ] `<html lang="en">`.
-- [ ] Ningún texto visible en español (salvo nombres propios, la firma y siglas de leyes españolas): revisa la página entera, también `aria-label`, `alt` y `title`.
-- [ ] Canónica correcta; hreflang y selector de idioma en las dos versiones.
-- [ ] Rutas: ningún enlace roto (comprueba que cada `href` relativo existe en el repo).
-- [ ] Cada enlace a un artículo sin versión inglesa lleva el comentario TODO.
-- [ ] Términos técnicos según el glosario.
+Y a mano, lo que no ve el comprobador:
 - [ ] Releído entero en inglés, sin el español delante (Paso 3).
-- [ ] Mismo número de `scenario-block`, `infobox`, `practice-block`, `h2`, `h3`, listas, tablas, `strong`, `em`, enlaces y anclas que la página española.
+- [ ] Términos, rótulos y frases fijas según el glosario.
 - [ ] Teléfonos con «in Spain» y la alternativa para quien está fuera.
-- [ ] `node herramientas/indice-blog.js --comprobar`, `node herramientas/lecturas.js --comprobar` y `node herramientas/probar-buscador.js`, sin fallos.
-- [ ] Imagen al compartir en `og/en/blog/` y sitemap actualizado.
 
-## Paso 8 — Glosario
+## Paso 5 — Glosario y vuelta a la migración
 
 Cada término nuevo que hayas decidido se añade a `translation-glossary.md`, en su tabla, con el mismo formato. Así la próxima traducción usa el mismo.
 
-## Paso 9 — Commits y PR
-
-Commits en español, por ejemplo:
-- `Versión inglesa: «<Title>» (en/blog/<archivo>.html)`
-- `Enlace EN en la versión española de <archivo>`
-- `Glosario de traducción: términos nuevos` (si los hay)
-
-Con las líneas de coautoría que correspondan a la sesión.
-
-Después, `git push` de la rama (nunca a `main`) y **PR con la descripción en español**: qué artículo, qué se ha creado o cambiado en cada idioma, enlaces que apuntan a la versión española (TODO), términos nuevos del glosario y lo que haya que decidir. Si va encadenada a la migración, la PR cubre las dos etapas.
-
-**El mensaje a Pablo lleva siempre el enlace completo de la PR.** Después de fusionar, se sigue el Paso 9 de la migración (despliegue y web en directo con Firecrawl), con una página en cada idioma.
+Se sigue en el paso 3 de la migración.
 
 ## Informe final (para Pablo, breve)
 
-Si va encadenada a la migración, un solo informe con los puntos de aquella, más estos:
+El de la migración, más estos puntos:
 - Enlaces que apuntan a la versión española (con TODO), uno por línea.
 - Términos que no estaban en el glosario y la traducción elegida.
 - Cualquier texto que no se haya podido traducir o que dependa de una decisión.
-- Que el inglés no lo ha revisado nadie, mientras sea así.
+- Qué partes se han releído en inglés sin el español delante, y que no lo ha revisado nadie más, mientras sea así.
 
 ---
 
@@ -156,7 +111,7 @@ Lo que ha fallado alguna vez, ya convertido en regla. **Cuando Pablo o José Jav
 - Si la traducción cambia las letras de una clave (P/T → P/R), se cambian en todo el texto.
 
 **Tipografía**
-- «» pasa a comillas dobles rectas, también en títulos. En texto visible van sin escapar; en atributos (`content`, `alt`), como `&quot;`. El JSON-LD se genera con `json.dumps`, no heredando el de la página base.
+- «» pasa a comillas dobles rectas, también en títulos. En el Markdown y en `meta.json` se escriben tal cual: el script las escapa donde hace falta.
 - Inglés americano («recognize», «measures»).
 
 **Estructura**
