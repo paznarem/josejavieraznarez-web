@@ -177,7 +177,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | «Soy de ansiedad» | "I'm an anxious person" |
 | Selectividad (prueba de acceso a la universidad) | University entrance exams |
 | Tercera convocatoria | Third attempt |
-| Carné (de conducir) | Driving license / driving test |
+| Carné (de conducir) / sacarse el carné | Driver's license / learn to drive (el examen, «driving test») |
 | Glorieta | Roundabout |
 | Dar vueltas (a algo) | Go over (something) / go round in circles |
 | La vuelta (cada episodio de rumiación) | The loop (en plural, también «the circles») |
@@ -232,6 +232,24 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Ansiolítico | Anxiety medication |
 | Revisión (médica) / revisar la medicación | Checkup / go over it with your doctor |
 | Retirar o dejar una medicación (poco a poco) | Come off it (gradually) |
+| Gesto (lo que haces para protegerte, en los botiquines) | Move; con la mano o la cabeza, «sign» o «gesture» |
+| Señal grave | Serious warning sign (nunca «serious sign» a secas) |
+| Valoración sanitaria / que te valoren | Get checked by a health professional (nunca «ask for an assessment») |
+| Dolor fuerte u opresivo en el pecho / ahogo intenso | Severe chest pain, pressure or tightness / serious trouble breathing |
+| Reanimación (con el operador del 112) | CPR, following the 112 operator |
+| Referencia (para orientarte en un ataque) | Reference point |
+| Bloqueo conocido (quedarse en blanco o sin voz, ya valorado) | The kind of freezing up I recognize |
+| Susto | Scare (nunca «fright») |
+| Frase de dos datos / escena en cuatro datos | Two-part sentence / scene in four parts |
+| Desconectar (al acabar el día) | Unwind (nunca «switch off», que es británico) |
+| Repartir (tareas, la carga) | Divide up (nunca «share out», que es británico) |
+| Reponer (lo que te repone) | Recharge |
+| Torpedear (lo que haces te torpedea) | Trip you up |
+| Inventario de cuatro dimensiones / mapa de las cuatro preguntas | Four-part inventory / map of the four questions |
+| Balance / revisión de cierre | Review / closing review |
+| Me doy cuenta, distingo, elijo un paso y miro qué pasó | I notice, I tell one thing from another, I choose a step and I look at what happened |
+| Lo mismo puede ayudar o limitar (apartado) | The same thing can help you or limit you |
+| Una frase para la consulta | Something to say at the appointment / something to take to the appointment (si es un episodio, una lista…) |
 | Hago de todo (sin que se me pase) | I'm trying everything (nunca «I do everything») |
 | Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |

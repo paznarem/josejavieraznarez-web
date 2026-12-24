@@ -84,6 +84,11 @@ Lo que suele fallar:
 - «Accompany» por «acompañar» casi nunca es natural → «support», «be there», «go with them to the appointment».
 - «A real pain that appears in the face of…», «relieves» sin complemento → «shows up when…», «brings relief».
 - «Lo hago todo» y «hago de todo» no son lo mismo: la segunda es «I'm trying everything».
+- «Solo» con una condición puede acabar diciendo lo contrario: «you go alone only if someone accompanies you» → «you only go if someone comes with you».
+- La misma palabra, otra cosa según la escena: «carrera» puede ser salir a correr («a run») o competir («a race»); «gesto», lo que haces («move») o una seña («sign»).
+- «Fail» por «fallar» con el cuerpo: «when your legs fail» → «give way»; «your breath fails» → «you can't breathe».
+- «Not» delante de lo que no se niega: «what if the problem were not feeling them?» se lee como que el problema es no sentirlos → «what if feeling them weren't the problem?».
+- Británico de diario: «switch off», «share out», «go red», «on form», «have a laugh», «at the wheel», «pavement» → «unwind», «divide up», «turn red», «playing your best», «laugh together», «behind the wheel», «sidewalk».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
