@@ -260,6 +260,15 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Una pausa que se puede revisar | A pause you can come back to |
 | Mantener / ajustar / buscar otra opción / suspender (cuatro decisiones) | Keep going / adjust / look for another option / pause |
 | Oficinas de Asistencia a las Víctimas del Delito | Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito), in Spain |
+| Quitarse mérito | Downplay what you've done / your own work (nunca «take away your own credit») |
+| Fue cosa de todos | It was a team effort |
+| Dejar en evidencia (a alguien) | Make someone look bad, in front of others (nunca «show up», que se lee como «aparecer») |
+| Tomar distancia / alejarse (de una persona) | Take some distance / distance yourself (nunca «move away», que es mudarse) |
+| Era broma | It was just a joke |
+| No paro en todo el día | I'm on the go all day (nunca «I don't stop all day») |
+| Ponerse a ello / tener ganas (al aplazar) | Get going, get started / feel like it |
+| Con el malestar a cuestas | With this distress weighing on you (nunca «on your back») |
+| Atrincherarse | Dig in |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
@@ -383,7 +392,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | El sesgo de negatividad y la historia que nos contamos | Negativity bias and the story we tell ourselves |
 | La autoestima dependiente: cuando vivir se convierte en justificarse | Contingent self-esteem: when living turns into justifying yourself |
 | La autoestima genuina: dejar de convertir cada situación en un examen | Genuine self-esteem: no longer turning every situation into a test |
-| Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar | Neither less nor more than anyone: humility, modesty and pride to take your place |
+| Ni menos ni más que nadie: humildad, modestia y orgullo para ocupar tu lugar | No less and no more than anyone else: humility, modesty and pride to take your place |
 | Nuestra procrastinación, nuestra compañera: por qué aplazas lo que te importa y cómo volver a ello | Our procrastination, our companion: why you put off what matters to you and how to come back to it |
 | «¿Qué pensarán de mí?»: comparación y juicio social cuando el qué dirán se convierte en una barrera | "What will they think of me?": comparison and social judgment when what people will say becomes a barrier |
 | Últimamente todo me cuesta: tristeza, malestar, cansancio, desgana y pequeños pasos para volver a participar en tu vida | Lately everything is hard: sadness, distress, tiredness, listlessness and small steps to take part in your life again |

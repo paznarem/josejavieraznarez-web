@@ -97,6 +97,10 @@ Lo que suele fallar:
 - «En la parte anterior comprendimos…»: «we understood» → «we saw».
 - «Vivir» algo: «how did you experience my leaving?», «how he lives it» → «how was it for you when I left?», «what it's like for him».
 - «La tarde» que acaba a las once es «evening», no «afternoon». Y si una lectura lo cambia, cámbialo también donde otra lectura la cita.
+- «Is what is called X», repetido en cada término («es lo que se llama…») → «is called X».
+- El género que el inglés deja en el aire: «Sam's partner reminds Sam…», «his partner» y luego «they» para la misma persona. O el nombre, o un pronombre fijo; «they» solo si se entiende a la primera a quién se refiere.
+- «Fail» y «failed» por un fallo concreto: «acknowledging that you failed» suena a fracaso → «acknowledging what you got wrong».
+- El título, en una serie, lo citan otras lecturas y el diálogo de la escena: si cambia, se cambia también dentro del texto («It was a team effort», en humildad 2).
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 

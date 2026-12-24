@@ -60,6 +60,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - El sujeto exacto: «la interpretación en una audición», no «una audición» (7). Terminología de músico: «fraseo», «articulación», «calidad del sonido» (8). No se inventan ejemplos musicales (5).
 - «Deja de ser X y se convierte en Y», sin definir X en negativo (10). Primero la variable, luego lo que cambia en la conducta (9).
 - «Gastar», «pagar», «precio», «invertir», solo en su sentido cotidiano, nunca como metáfora; «coste» sí (62, 78, 88 — norma). «Lo pago con quien tengo delante» se queda cuando es la frase del lector (104).
+- De un refrán con varias versiones, la más respetuosa: «de qué careces», no «de qué cojeas» (135).
 - «Tú», no «uno» (78, 88). El lector, sin género (95).
 - «Lo que mucha gente llama…» para expresiones que el lector busca: «carga mental», «la ley del hielo» (104).
 - «Un profesional de la psicología», sin insistir en si es sanitario; «tu centro de salud» se queda siempre (132).
