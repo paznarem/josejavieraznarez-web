@@ -55,12 +55,12 @@ body.dark-mode {
 .cab-foto img { width: 100%; height: auto; object-fit: cover; border-radius: 26px; box-shadow: 0 24px 50px rgba(74,91,63,.18); }
 body.dark-mode .cab-foto img { box-shadow: 0 24px 50px rgba(0,0,0,.4); }
 .rama { display: none; }
-@media (max-width: 859px) {
+@media (max-width: 699px) {
     .cab.retrato .cab-foto { order: -1; }
     .cab.retrato .cab-foto img { aspect-ratio: 1/1; object-position: 50% 8%; max-width: 430px; margin: auto; }
 }
-@media (min-width: 860px) {
-    .cab .ancho { grid-template-columns: 1.1fr .9fr; gap: 60px; padding-block: 128px 72px; }
+@media (min-width: 700px) {
+    .cab .ancho { grid-template-columns: 1.1fr .9fr; gap: clamp(32px,5.5vw,60px); padding-block: 128px 72px; }
     .cab.retrato .cab-foto img { aspect-ratio: 4/5; object-position: 50% 20%; max-width: 430px; margin: auto; }
 }
 @media (min-width: 1100px) {
@@ -223,7 +223,7 @@ html.mov .nudo:not(.on) > svg path { transform: scale(0); }
 .marco { overflow: hidden; border-radius: 24px; }
 .marco img { width: 100%; height: auto; }
 .con-enlace { margin-top: 22px; }
-@media (min-width: 900px) { .padre { grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; } .marco { position: sticky; top: 100px; } }
+@media (min-width: 700px) { .padre { grid-template-columns: 1fr 1fr; gap: clamp(32px,5.5vw,56px); align-items: start; } .marco { position: sticky; top: 100px; } }
 
 /* Formación y libro */
 .formacion { display: grid; gap: 30px; }
@@ -241,6 +241,13 @@ html.mov .nudo:not(.on) > svg path { transform: scale(0); }
 .llamada .cta-buttons { margin: 24px 0 18px; }
 .llamada .llamada-precio { font-size: .95rem; }
 .llamada .llamada-precio .enlace { display: inline-block; padding: 8px 0; margin: -8px 0; }
+
+/* --- Tableta en vertical y móvil en horizontal: todo con el mismo margen a los dos lados */
+@media (min-width: 700px) and (max-width: 979px) {
+    .ancho, .ancho.lectura { max-width: 1080px; padding-inline: clamp(40px,6vw,60px); }
+    .lectura p, .foto.montana p, .medida { max-width: 46em; }
+    .cab h1 { font-size: clamp(2.6rem,6.4vw,3.9rem); }
+}
 
 /* --- El movimiento: cada pieza entra una vez, al llegar ----------------------------- */
 html.mov .entra { transition: opacity .7s, translate .7s, border-color .25s; }

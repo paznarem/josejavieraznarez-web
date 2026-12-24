@@ -1,7 +1,6 @@
 /* ==========================================================================
    Tarifas y Aviso legal (ES y EN) — josejavieraznarez.com
    Páginas de texto con cabecera centrada y una columna.
-   «.tarifas» es la clase del <body> de Tarifas: lo que solo cambia ahí.
    DESPUÉS DE CAMBIAR ESTE ARCHIVO: python3 herramientas/version-recursos.py
    ========================================================================== */
 
@@ -23,7 +22,7 @@ main, .page-header, .content-wrapper { position: relative; z-index: 2; }
 .content-block ul li { font-size: 1rem; color: var(--text-secondary); font-weight: 300; line-height: 1.8; padding: 0.5rem 0 0.5rem 1.5rem; border-bottom: 1px solid var(--cream-dark); position: relative; }
 .content-block ul li:last-child { border-bottom: none; }
 .content-block ul li::before { content: "–"; position: absolute; left: 0; color: var(--sage); }
-.content-block a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; }
+.content-block a { color: var(--sage-dark); text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; }
 .legal-meta { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--cream-dark); font-size: 0.85rem; color: var(--text-light); font-style: italic; }
 .tariff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin: 2rem 0; }
 .tariff-card { background: var(--cream); border-radius: 12px; padding: 1.5rem 1.2rem; text-align: center; border: 1px solid var(--cream-dark); display: flex; flex-direction: column; }
@@ -66,8 +65,8 @@ body.dark-mode .consent-list li::before { color: var(--sage-light); }
 @media (prefers-reduced-motion: reduce) {
     .reveal { opacity: 1 !important; transform: none !important; }
 }
-:where(.tarifas) .content-block p, :where(.tarifas) .content-block ul li, :where(.tarifas) .consent-list li, :where(.tarifas) .tariff-note { font-weight: 400; }
-:where(.tarifas) .content-block p { max-width: 65ch; }
+.content-block p, .content-block ul li, .consent-list li, .tariff-note { font-weight: 400; }
+.content-block p { max-width: 65ch; }
 body.dark-mode img { opacity: 0.92; }
 
 /* Tarifas: resumen al principio de la página */
