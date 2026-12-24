@@ -268,6 +268,20 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | No paro en todo el día | I'm on the go all day (nunca «I don't stop all day») |
 | Ponerse a ello / tener ganas (al aplazar) | Get going, get started / feel like it |
 | Con el malestar a cuestas | With this distress weighing on you (nunca «on your back») |
+| Quedar por debajo (al compararse) / salir perdiendo | Come up short (nunca «come out below» ni «come off worse»); «quedar por encima», come out on top |
+| Poner una pega / buscar una pega | Find a flaw; «la pega», también «a "yes, but"» |
+| Rebajar al otro / quitarle mérito | Cut someone down / take them down a peg |
+| Vivir de reojo | Living with one eye on yourself (nunca «out of the corner of your eye») |
+| ¿Se habrán dado cuenta? / ¿Valgo aquí? | Could they tell? / Am I good enough here? |
+| Ocupar tu lugar | Take your place («take up space», si es el espacio; nunca «take up your place») |
+| Desde la exigencia / en el polo de la exigencia | On the demanding side (nunca «from the demand side») |
+| Entrar en escena (una tercera persona) | Enter the picture |
+| Se vive como… (una crítica, un hecho) | Feels like… (nunca «is lived as») |
+| Exponerte | Put yourself out there (nunca «expose yourself», que se lee como desnudarse) |
+| Censuras (antes de actuar) | Self-censorship |
+| Guardería | Daycare |
+| Antigüedad (en una empresa) | Seniority (nunca «length of service») |
+| Que te hagan fijo | Your job is made permanent |
 | Atrincherarse | Dig in |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |

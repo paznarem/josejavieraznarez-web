@@ -101,6 +101,13 @@ Lo que suele fallar:
 - El género que el inglés deja en el aire: «Sam's partner reminds Sam…», «his partner» y luego «they» para la misma persona. O el nombre, o un pronombre fijo; «they» solo si se entiende a la primera a quién se refiere.
 - «Fail» y «failed» por un fallo concreto: «acknowledging that you failed» suena a fracaso → «acknowledging what you got wrong».
 - El título, en una serie, lo citan otras lecturas y el diálogo de la escena: si cambia, se cambia también dentro del texto («It was a team effort», en humildad 2).
+- «No se trata de X. Se trata de Y»: «It isn't about erasing… It's about noticing…», repetido en cada ejercicio → «The point isn't to erase… The point is to notice…».
+- «So as not to» en cada frase («so as not to seem needy», «so as not to lose it») es correcto, pero suena a manual → «so you won't seem needy», «to avoid comparing yourself».
+- «Is what is called X», «we speak of X» → «is called X», «it's called X».
+- «Alguien que os compara» se pierde como «someone who compares you»: si son dos, «compares the two of you».
+- «Expose yourself», por exponerse al hablar o al presentarse a algo, se lee como desnudarse → «put yourself out there», «put yourself on the line».
+- El imperativo en las listas de cosas que observar («Notar lo que haces después») → «Notice what you do next», no «Noticing…».
+- Un complemento de tiempo al final de una frase larga se une a lo que no es: «the document for a project she started for pleasure in months» → «who had gone months without opening the document».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
