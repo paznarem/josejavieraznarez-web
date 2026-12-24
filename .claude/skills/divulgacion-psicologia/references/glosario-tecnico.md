@@ -85,6 +85,9 @@ Se mantiene si el texto describe el mecanismo (una conducta se repite porque qui
 ### Refuerzo positivo
 Se nombra junto al refuerzo negativo, en el mismo sitio, para que el contraste se explique una sola vez. Anclaje aprobado: *«Si se repitiera porque añade algo agradable —un elogio, la aprobación de alguien—, se hablaría de refuerzo positivo»* (precedente 36).
 
+### Reforzador
+Lo que la persona encuentra al hacer algo y hace más probable que lo repita. Se ancla con la escena (oír sonar la guitarra, que alguien escuche), se remite al refuerzo positivo ya explicado y se aclara que no es un premio por cumplir: está dentro de la actividad y tiene que ver con lo que importa. Va junto a cualquier técnica conductual (precedente 129).
+
 ### Indefensión aprendida
 Se mantiene. Anclaje aprobado, donde el texto habla de entornos en los que la crítica llega haga uno lo que haga: *«Y si, haga lo que haga, la crítica llega igual, puede aprender también que esforzarse no cambia nada y dejar de intentarlo: es lo que se llama indefensión aprendida»* (precedente 37).
 

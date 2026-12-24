@@ -577,3 +577,43 @@ Patrón reutilizable: si la norma general está en discusión, no se publica com
 ### 123. La invitación a la consulta, solo en la tarjeta de contacto (todas las lecturas, 24-12-2026)
 Pregunta: algunos textos acaban con «Si quieres ir más lejos» y, desde el diseño nuevo, justo debajo va la tarjeta de contacto, que a veces dice lo mismo («Flexibilidad psicológica» 1: «el siguiente paso no es leer más. Es hacer el trabajo con alguien que pueda acompañarte»). ¿Se mantiene el cierre o queda solo la tarjeta? Decisión del autor, transmitida por Pablo: solo la tarjeta, para no decirlo dos veces.
 Patrón reutilizable: en los textos nuevos y en los que se readapten, el cierre que invita a la consulta se quita. Los artículos ya publicados que lo llevan no se cambian solo por esto.
+
+### 124. Quien humilla es siempre responsable (No sé qué quiero hacer con mi vida, 24-12-2026)
+Propuesta: decir, en el artículo para quien recibe un trato sin respeto, que quien humilla es responsable de lo que hace. Corrección del autor: intercalar «siempre».
+Patrón reutilizable: en textos sobre violencia o humillación, la responsabilidad de quien hace daño se dice sin matices, con «siempre». Es una excepción a los condicionales: ahí no se suaviza.
+
+### 125. Ceder por miedo es protegerse, y se explica con ejemplos (No sé qué quiero hacer con mi vida, 24-12-2026)
+Propuesta: una frase suelta que decía que ceder por miedo es una forma de protegerse. Comentario del autor: explicarlo un poco más, con ejemplos diferentes, porque «la diferencia es trascendental para no culpabilizar». Texto nuevo escrito, pendiente de su visto bueno.
+Patrón reutilizable: amplía los precedentes 96, 101 y 115. Donde el texto diga que callar o ceder mantiene un problema, se separa a quien elige ceder de quien cede porque teme lo que vendrá después, con ejemplos de relaciones distintas (pareja, hijo adulto, trabajo), y se dice de quién es la responsabilidad.
+
+### 126. La regla flexible nace de lo que importa, no de tener más fuerza (No sé qué quiero hacer con mi vida, 24-12-2026)
+Propuesta: «Un límite no es un castigo…: es decir qué harás tú». Comentario del autor: hace falta un ejemplo en el que se vea la regla flexible que compite con la rígida, desde la intensificación (*augmenting*), los valores. Texto nuevo escrito, pendiente de su visto bueno.
+Patrón reutilizable: amplía los precedentes 43, 71 y 81. Al enseñar un límite se muestra una escena con las dos reglas a la vez: la rígida sigue sonando y pesa más lo que la persona quiere cuidar. En un texto para quien vive con miedo se enseña sin nombrar los términos («la frase de siempre» y «la frase nueva»), y la flexible incluye mirar si es seguro.
+
+### 127. «Se puede borrar» no basta: cómo se borra en cada teléfono (No sé qué quiero hacer con mi vida, 24-12-2026)
+Propuesta: el aviso vigente del 016 («…de donde se puede borrar»). Comentario del autor: explicar cómo se borra en distintos teléfonos, porque «las competencias digitales son muy diferentes, y en un momento de dificultad falla la memoria». Recuadro nuevo escrito, pendiente de su visto bueno.
+Patrón reutilizable: una serie que hable de violencia lleva una vez, en la lectura sobre pedir ayuda, el recuadro con los pasos (iPhone, Samsung, otros Android, móvil de teclas y fijo), y el «borrar» de las demás lecturas enlaza a él. Los pasos se comprueban en la ayuda de cada fabricante antes de publicar.
+
+### 128. Padres e hijos adultos: ante todo, dos personas adultas (No sé qué quiero hacer con mi vida, 24-12-2026)
+Propuesta: «el hijo que habla poco». Corrección del autor: «el hijo adulto que habla poco», aunque parezca redundante. Explicación: el apego de la crianza es asimétrico; entre adultos, la reciprocidad y el respeto a la dignidad y a la identidad no dependen de la consanguinidad. El hijo adulto elige qué relación quiere después de la crianza, y «en ningún caso puede haber condicionamientos». Vale igual para los padres: también su vida es suya. Dos pasajes nuevos escritos, pendientes de su visto bueno.
+Patrón reutilizable: amplía los precedentes 117 y 121. Con hijos mayores se escribe «hijo adulto»; se distingue la relación de la crianza de la relación entre personas adultas; ninguno pone condiciones al otro, y un límite no es una condición: dice qué hará quien lo pone.
+
+### 129. Toda técnica conductual, con lo que hace volver y con la regla que cambia (No sé qué quiero hacer con mi vida, 24-12-2026)
+Propuesta: el moldeamiento, anclado con su ejemplo. Comentario del autor, para todos los ejercicios conductuales: el lector tiene que ver con nitidez que la motivación está asociada a reforzadores y al aprendizaje de reglas nuevas, flexibles y por valores, para que sea contextual. Pasajes nuevos en activación conductual, exposición, señales y moldeamiento, pendientes de su visto bueno.
+Patrón reutilizable (norma): amplía los precedentes 58 a 62, 81 y 82. Donde aparezca una técnica conductual van dos cosas más, en frases llanas: qué encuentra la persona al hacerlo que la hace volver (el reforzador, dentro de la actividad, no un premio) y de qué regla rígida a qué regla flexible pasa, dicha con lo que le importa. Sin nombrar otras terapias (90).
+
+### 130. Una frase abstracta sobre el cambio lleva su ejemplo al lado (No sé qué quiero hacer con mi vida, 24-12-2026)
+Propuestas: «ahora puedes aprender otras cosas» y «confunde que algo cueste con que no sea tuyo». Comentarios del autor: decir qué otras relaciones y situaciones, «para que no se quede en palabras»; y pensar en un lector apurado, nervioso y asustado, que lo debe entender inmediatamente, con un nivel de 4.º de ESO. Ejemplos nuevos escritos, pendientes de su visto bueno.
+Patrón reutilizable: amplía el precedente 80. Si una frase dice que algo se puede aprender, cambiar o confundir, detrás van dos o tres situaciones concretas y cómo se aprende (se prueba, se mira qué responde la otra persona, se ajusta).
+
+### 131. El título, reconocible sin pensar (No sé qué quiero hacer con mi vida, 24-12-2026)
+Títulos de las treinta lecturas aceptados. Comentario del autor: quien busca tiene millones de opciones en Google; los títulos deben ser cien por cien identificables, sin mucha reflexión, y el lector debe sentir «esto es lo que me pasa». Vale también para los títulos y subtítulos que salen de dividir un artículo.
+Patrón reutilizable: amplía el precedente 79. Prueba del título: ¿lo diría en voz alta la persona a la que le pasa? Si hay que pensarlo, no sirve.
+
+### 132. No insistir en la diferencia entre psicólogo y psicólogo sanitario (No sé qué quiero hacer con mi vida, 24-12-2026)
+Propuesta: dejar en el texto la diferencia entre «profesional de la psicología» y «profesional sanitario de la psicología», que traía el original. Respuesta del autor: no interesa hacer hincapié; puede desanimar la lectura y restar autoridad, y ya se explica en toda la web.
+Patrón reutilizable: amplía el precedente 118. En los artículos se escribe «tu centro de salud» y «un profesional de la psicología». El centro de salud no se quita nunca.
+
+### 133. Prevención del suicidio: recomendaciones al día y una referencia breve (No sé qué quiero hacer con mi vida, 24-12-2026)
+Comentario del autor: los teléfonos y los consejos se ponen según las últimas recomendaciones de las organizaciones de prevención del suicidio, con alguna pequeña referencia a ellas. Dos frases nuevas (presentación y lectura sobre pedir ayuda), pendientes de su visto bueno.
+Patrón reutilizable: amplía el precedente 107. En una serie sobre malestar se comprueba qué recomiendan ese año el Ministerio de Sanidad y la Fundación Española para la Prevención del Suicidio, y se las cita una vez, en la presentación o donde se habla de pedir ayuda. Es una excepción a «autores, en ningún sitio»: son recursos de ayuda.

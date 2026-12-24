@@ -98,6 +98,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Meditación contextual | Contextual meditation |
 | Humildad / orgullo / modestia | Humility / pride / modesty |
 | Contracomplacencia (seguimiento de reglas) | Counterpliance |
+| Claves relacionales / claves funcionales | Relational cues / functional cues |
+| Análisis funcional conductual contextual | Contextual behavioral functional analysis |
+| Mapa de señales y significados | A map of signals and meanings |
 | Polarización (pareja) | Polarization |
 | Acción opuesta | Opposite action |
 | Generalización | Generalization |
@@ -318,6 +321,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Cuando me enfado (nombre corto, en menciones) | When I get angry |
 | Botiquín de la ira: qué hacer cuando noto que voy a estallar o cuando alguien me intimida con su enfado | First-aid kit for anger: what to do when I feel I'm about to explode or when someone's anger intimidates me |
 | No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC? (serie sin versión aún) | I can't stop checking, doubting, looking again. OCD? |
+| No sé qué quiero hacer con mi vida: qué hacer cuando has perdido el rumbo, no encuentras tu proyecto de vida ni el sentido de tu vida, y cómo empezar a construir una vida que quieras vivir | I don't know what I want to do with my life: what to do when you've lost your way, can't find your life plan or the meaning of your life, and how to start building a life you want to live |
+| Encontrarnos en pareja, también cuando duele (serie sin versión inglesa aún) | Meeting each other as a couple, even when it hurts |
+| Comprenderse en pareja no es el final (serie sin versión inglesa aún) | Understanding each other as a couple isn't the end |
 | Hay dolores que no podemos evitar: cómo vivir con una pérdida, un duelo o un daño que no se puede deshacer | Some pains we cannot avoid: how to live with a loss, a grief or a harm that can't be undone |
 | Hay dolores que no podemos evitar (nombre corto, en menciones) | Some pains we cannot avoid |
 | Mi familia no es, no ha sido y no será perfecta: agradecer, reparar, restaurar y cambiar sin buscar culpables | My family isn't, hasn't been and won't be perfect: giving thanks, repairing, restoring and changing without looking for someone to blame |

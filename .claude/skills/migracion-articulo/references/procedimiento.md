@@ -88,8 +88,6 @@ A mano:
 
 **Sin textos en `borradores/`** (cambio hecho en la página): `node herramientas/lecturas.js --comprobar`, `node herramientas/indice-blog.js --comprobar`, `python3 herramientas/titulos_google.py --comprobar`, `python3 herramientas/datos_estructurados.py --comprobar`, y en `git diff` que del texto solo cambia lo pedido, en los dos idiomas.
 
-**El primer artículo nuevo con el diseño del 24-12-2026** se enseña a Pablo antes de su PR: se le mandan las capturas en la conversación y se espera su sí. Cuando se haya hecho, se quita este párrafo.
-
 ## Paso 7 — PR
 
 `git push` de la rama, nunca a `main`, y PR con la descripción en español: qué se ha creado o cambiado en cada idioma, qué frases no ha visto José Javier, los enlaces ingleses que llevan a una página española (TODO), los términos nuevos del glosario y lo que haya que decidir. **El mensaje a Pablo lleva siempre el enlace completo.**

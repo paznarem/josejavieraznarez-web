@@ -17,6 +17,8 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Si el nombre de un término se presta a un malentendido, el anclaje lo deshace en la misma frase («negativo» no es malo) (33). Si sustituye a una expresión corriente, se cita la expresión como la dice la gente (65).
 - Si un término pasa a ser técnico en la serie, su uso corriente se cambia («validado» = aprobado) (35).
 - **Llevar ya en la primera ronda** los ejemplos en otros ámbitos (80) y el matiz contextual de cada técnica (81): ahorra la segunda (92).
+- **Cada técnica conductual** lleva además lo que hace volver (el reforzador, dentro de la actividad) y la regla rígida que pasa a flexible, dicha con lo que importa (129, norma).
+- Una frase que dice que algo se puede aprender, cambiar o confundir lleva detrás dos o tres situaciones concretas (130).
 
 ## 2. Parejas y fórmulas que van juntas
 
@@ -45,6 +47,8 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 | Polarización | Debajo, la emoción de la serie; la afloja la unión empática | 64 |
 | Dignidad | Definida, y con lo que lleva a olvidarla | 63 |
 | Vergüenza | Sus dos caras (el juicio de fuera, la dureza de dentro) y la autocompasión como respuesta | 74 |
+| Hijos mayores | «Hijo adulto». La relación de la crianza se distingue de la relación entre personas adultas: cada uno elige, sin condiciones; un límite no es una condición | 128 |
+| Un límite | Una escena con las dos reglas a la vez: la rígida sigue sonando y pesa más lo que se quiere cuidar | 126 |
 | Ajustes de los padres | Apoyo, presencia, responsabilidad y compromiso, sin retirar el cariño | 75 |
 
 ## 3. Palabras
@@ -58,6 +62,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - «Gastar», «pagar», «precio», «invertir», solo en su sentido cotidiano, nunca como metáfora; «coste» sí (62, 78, 88 — norma). «Lo pago con quien tengo delante» se queda cuando es la frase del lector (104).
 - «Tú», no «uno» (78, 88). El lector, sin género (95).
 - «Lo que mucha gente llama…» para expresiones que el lector busca: «carga mental», «la ley del hielo» (104).
+- «Un profesional de la psicología», sin insistir en si es sanitario; «tu centro de salud» se queda siempre (132).
 - Una etiqueta diagnóstica coloquial («tengo TOC») ni se confirma ni se niega: se describe la conducta y para qué sirve (85).
 - Una mención mínima al respaldo científico, sin autores ni terapias (17). No se añaden datos sobre el mundo profesional del lector (11).
 - El miedo es algo con lo que se aprende a vivir, no algo que eliminar (84). Debajo del enfado se dice con «a veces» (98).
@@ -66,7 +71,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 
 - **Longitud:** orientativa. Las series recientes tienen partes de 1.300 a 2.900 palabras, y la última puede llegar a 4.000; los artículos sueltos, entre 1.500 y 5.000. Se respetan los cortes del autor si cada parte responde a una sola pregunta (31, 91). Si pasa de unas 3.000 palabras y responde a dos, se recomienda partirla, también si es la primera (111).
 - **Partir una parte:** se propone si es muy larga o si reúne dos barreras en las que se reconocen personas distintas, sobre todo si una puede estar en peligro (99). Cada mitad lleva título de barrera, subtítulo, pregunta con la dirección del cambio y todos los apartados fijos de la serie; se renumeran entradas y anuncios (46, 97). Lo que falte lo escribe el adaptador, sin contenido clínico, y **se entrega aparte, señalado como texto nuevo** (97).
-- **Títulos** con las palabras del lector que busca en Google; subtítulo y entradilla con lo que aprende a hacer («Aquí aprenderás a…») (79 — norma). El nombre de la serie lleva subtítulo con la dirección del cambio (56).
+- **Títulos** con las palabras del lector que busca en Google; subtítulo y entradilla con lo que aprende a hacer («Aquí aprenderás a…») (79 — norma). Se reconocen sin pensar: «esto es lo que me pasa» (131). El nombre de la serie lleva subtítulo con la dirección del cambio (56).
 - **Remisiones:** a otra serie, «la serie sobre…», nunca «el artículo» ni «el próximo artículo» (38, 40). Al empezar una parte, «lo que veíamos en la primera parte», no «lo que acabamos de ver» (32). Comprobar que «la parte anterior» es la correcta (55).
 - **Artículo publicado que trata lo mismo que una serie nueva:** no se quita; en la misma ronda se propone un enfoque propio que lo diferencie del todo (119).
 - **Series aún sin publicar:** se citan por su nombre, sin enlace, y no se cambian por la más parecida (77). La de la comprobación se llama «No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC?» (89). Las series relacionadas se enlazan desde el texto, no con una numeración común (38).
@@ -86,6 +91,10 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Un registro o autoobservación se acota a un momento del día y se presenta como autoanálisis funcional (regla, conducta, patrón, consecuencias a corto, medio y largo plazo), distinto de vigilarse: observarse no debe impedir vivir (114).
 - En una indicación con varios pasos: pedir compañía va antes de apartar el teléfono, y guardar una prueba, antes de pedir que la borren (113).
 - En textos sobre violencia o amenazas, nada va «antes de protegerte»: el contexto se mira para decidir cómo, no cuándo (115).
+- Quien humilla o hace daño es **siempre** responsable (124). Ceder por miedo es protegerse: se separa de ceder porque se quiere, con ejemplos de relaciones distintas (125).
+- El límite se enseña sin términos: «la frase de siempre» y «la frase nueva» (126).
+- En una serie que habla de violencia, un recuadro con cómo se borra una llamada en cada teléfono, una vez, y el «borrar» de las demás lecturas enlaza a él (127).
+- Las recomendaciones de prevención del suicidio se comprueban cada año y se cita una vez a quien las da (133).
 - Si la norma general de seguridad se está cuestionando, no va como recuadro largo: una frase corta con los casos de riesgo, antes del primer párrafo (122).
 
 ## 6. Coherencia: lo que más se ha tenido que corregir
