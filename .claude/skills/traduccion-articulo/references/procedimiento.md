@@ -66,7 +66,19 @@ Lo que suele fallar:
 - «Aquí no se recomienda…», «se busca protección», «se nota la pregunta»: la pasiva impersonal, una detrás de otra, deja el texto sin nadie. En inglés se dice quién: «you», «we», «someone».
 - «Una persona…» al empezar una escena: «A person…» suena a caso clínico → «Someone…» o quien sea («A woman…»), con el mismo sujeto en toda la escena.
 - «Tell X from Y» con X larga obliga a leer dos veces («tell privacy that someone wants from…») → «separate X from Y» o dos frases.
+- «Lo que…» al principio, una y otra vez: «What was achieved…», «What decides…», «What there is, is…» → quién hace qué («She felt…», «There are two…»). Una de vez en cuando está bien; tres seguidas, no.
+- La impersonal con «se» en una lista de pasos («The time is set», «It's written down», «It's agreed beforehand») → «set the time», «write it down», «agree on it beforehand».
+- «Dejar» calcado: «leaves information», «leave prepared», «leave in writing» → «gives you information», «have it ready», «put it in writing».
+- «Aparecer» y «llegar» para todo: «the fear appears», «the voice doesn't come» → «shows up», «comes up», «won't come out».
+- «Concrete» por «concreto» casi siempre es «specific»; «orderly», «disordered story» → «the story comes out jumbled».
+- «Está al día», «revisión al día» no es «daily» → «up to date». Conviene mirar el español en cada dato de una escena, aunque la frase inglesa suene bien.
+- Británico también en los verbos: «he'd got on», «she's got by» → «gotten on», «gotten by»; «greengrocer», «told off», «weigh up» → «produce store», «scolded», «weigh».
 - Los pisos no coinciden: «primer piso» es «second floor».
+- Las edades: «A woman of forty-two», «a boy of nineteen» → «A 42-year-old woman», «a 19-year-old man» (a los 18 años ya no es «boy» ni «girl»).
+- «It is not measured by…», «It is no promise that…; it is that…», «This is what she did»: calcos que se repiten en cada lectura. Las versiones buenas están en el glosario.
+- Dos condiciones seguidas: «If there is violence at home, if you are in Spain…» → «If there is violence at home, in Spain…».
+- «Socio» no es «partner» a secas, que se lee como la pareja: «business partner».
+- «Tell yourself off», «go under», «put it right with her»: británico → «scold yourself», «fall apart», «make amends».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 

@@ -146,12 +146,23 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Tarjetas (de consulta inmediata) | Cards (quick-reference cards) |
 | Los dos minutos / el instante (momento en que se decide cancelar) | The two minutes / the instant |
 | Echarse atrás (por miedo) | To back out |
-| El trozo (versión pequeña de un plan) | The piece |
+| El trozo (versión pequeña de un plan) | The short version (nunca «the piece»: no se entiende) |
 | Plantón | No-show |
-| Hacer el gesto siguiente | To do the next gesture |
+| Hacer el gesto siguiente | Do the next small thing (nunca «the next gesture», que en inglés es un gesto con la mano o la cara) |
 | Variar, seleccionar y retener / variación, selección y retención (nombre del proceso) | Variation, selection and retention |
 | Flexibilidad / inflexibilidad psicológica (dos dimensiones relacionadas pero distintas) | Psychological flexibility / psychological inflexibility |
-| Reparar (reconocer, corregir, reparar, restaurar) | Recognize, correct, repair, restore |
+| Reparar (los cuatro pasos: reconocer, corregir, reparar, restaurar) | Acknowledge, correct, repair, restore |
+| Reproche (el que uno se hace) | Self-reproach / beating yourself up |
+| La salida (de un sitio, pactada antes) | Your way out |
+| No aceptar un no | Won't take no for an answer |
+| Ajuste (que se pide para poder estar en un sitio) | Accommodation (nunca «adjustment») |
+| Con mucho miedo no sale la voz / quedarse quieto | When fear is intense, your voice won't come out / go still |
+| El miedo se adelanta / avisa de algo real | Fear is getting ahead of things / is warning you about something real |
+| Previsión (lo que se anticipa) / dato | Prediction / fact, information (nunca «forecast» ni «a piece of data») |
+| Retirarse (de una situación) | Pull back |
+| Hacer balance (después) | Go over it afterwards |
+| Escalera de apoyos / peldaño | Ladder of support / rung |
+| Margen (entre personas; para pedir algo) | A similar amount of say; room |
 | Para terminar (cierre de una lectura) | To finish |
 | Duelo anticipado | Anticipatory grief |
 | Comprobar los hechos | Checking the facts |
@@ -171,6 +182,13 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Dar vueltas (a algo) | Go over (something) / go round in circles |
 | La vuelta (cada episodio de rumiación) | The loop (en plural, también «the circles») |
 | Ensayo sin estreno | A rehearsal without an opening night / that never opens |
+| Repasar (una escena, una conversación) | Replay / go over |
+| Reñirse | Scold yourself (nunca «tell yourself off», que es británico) |
+| Machacarse | Beat yourself up |
+| Vigilar / protegerse (se distinguen) | Keep watch / protect yourself |
+| Me la jugó | He did me dirty |
+| Disgusto (algo que salió mal sin culpa de nadie) | Disappointment |
+| Tierna / firme (autocompasión, al explicarlas) | Being tender means… / Being fierce means… |
 | Enfado / enfadarse | Anger / to get angry |
 | Ira | Anger (también en «Botiquín de la ira»; nunca «wrath») |
 | Rabia (sustantivo) / «me da rabia» | Rage / "it makes me furious" (se distingue de «me enfada», "it makes me angry": la serie habla de la diferencia) |
@@ -225,8 +243,12 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | ¿Le vendría bien a alguien que conoces? | Do you know someone this could help? |
 | ¿Te está pasando ahora? (recuadro de los botiquines) / Abrir las tarjetas | Is it happening to you right now? / Open the cards |
 | Lo mismo en otros lugares de tu vida (apartado) | The same thing elsewhere in your life |
+| ¿Es así en mi caso? (apartado) | Is that what's happening to me? |
+| En la pareja / En la familia adulta / En el ocio / En la crianza (rótulos de «Lo mismo en otros lugares…») | In a relationship / In the family, among adults / In your free time / As a parent |
+| Con quien abusa de su poder (rótulo) | When someone abuses their power |
+| En el trabajo y los ascensos (rótulo) | At work and with promotions |
 | Movimientos para practicar (apartado) | Moves to practice |
-| Si eres tú quien acompaña (apartado) | If you are the one supporting someone |
+| Si eres tú quien acompaña (apartado) | If you're supporting someone |
 | Para cerrar (apartado) | To finish |
 | Lo que viene (apartado) | What comes next |
 | Nota técnica (etiqueta de una nota plegada) | Technical note |
@@ -269,6 +291,15 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Para empezar, puede bastar una frase: «…» | One sentence may be enough to get started: "…" |
 | Algunos movimientos para practicar lo que has leído. Son voluntarios: elige uno, o ninguno por hoy | A few moves to put what you've read into practice. They're optional: pick one, or none today |
 | Para llevarlo a tu situación (rótulo) | In your own situation |
+| Te habrá servido si… / No sirve si… | It will have helped if… / It doesn't work if… |
+| No se mide por… Se mide por… | Don't measure it by… Measure it by… |
+| Al final de la semana, mira qué pasó: si te fue útil, si te resultó incómodo o si no llegaste a hacerlo. Con eso decides qué conservas y qué ajustas, porque repetir algo no basta para saber si te sirve | At the end of the week, look at what happened: whether it helped, whether it felt uncomfortable or whether you never got around to it. Use that to decide what to keep and what to adjust, because repeating something isn't enough to tell you whether it helps |
+| No es una promesa de que…; es que… | That doesn't mean…; it means that… |
+| Así lo hizo ella | Here's how she did it |
+| Puedes empezar así: «…» | You could start with something like this: "…" |
+| Si hay peligro ahora, lo primero es ponerte a salvo y pedir ayuda, sin esperar a reunir pruebas. Dejar constancia (fechas, mensajes, testigos) ayuda solo si es seguro hacerlo, y nunca desde un móvil o un ordenador que esa persona pueda revisar | If there is danger now, the first thing is to get to safety and ask for help; don't wait until you've gathered evidence. Keeping a record (dates, messages, witnesses) only helps if it is safe to do so, and never on a phone or computer that person can check |
+| Si hay amenazas o violencia en casa, el 016 atiende las 24 horas, es gratuito y no deja rastro en la factura (…) | If there are threats or violence at home, in Spain the 016 line is open 24 hours a day, is free and leaves no trace on the bill (…) |
+| Si en algún momento piensas en hacerte daño, llama al 024. Si temes por tu seguridad o la de otra persona, llama al 112 (fuera de España, al número de emergencias de tu país) | If at any point you think about harming yourself, in Spain call 024. If you fear for your safety or someone else's, call 112. Elsewhere, call your local emergency number |
 | Si te preocupa alguien cercano, … | If you're worried about someone close to you, … |
 | Para quien lo vive: «…» | And for the person living through it: "…" |
 | Preguntar directamente y sin juicio —«¿estás pensando en quitarte la vida?»— abre la conversación, y las revisiones disponibles no encuentran que aumente el riesgo | Asking directly and without judgment—"are you thinking about taking your own life?"—opens up the conversation, and the research reviews available have not found that it increases the risk |
