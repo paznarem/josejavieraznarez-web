@@ -337,12 +337,13 @@ body.dark-mode .cta-otros a:hover{color:#9DB38F}
     .hero-tag { order: 1; justify-self: center; }
     .hero h1 { order: 2; }
     .hero .hero-oficio { order: 3; }
-    .hero-visual { order: 4; width: 100%; max-width: 260px; margin: 0; justify-self: end; }
+    .hero-visual { order: 4; width: 100%; max-width: 260px; margin: .5rem 0 0; justify-self: end; }
     .hero-subtitle { order: 5; margin: 0; text-align: left; font-size: 1rem; line-height: 1.55; }
     .hero-actions { order: 6; margin-top: .3rem; }
     .hero-image-frame { border-radius: 1.4rem; box-shadow: 0 14px 34px rgba(74, 91, 63, .18); }
     .hero-image-frame img { height: auto; aspect-ratio: 3 / 4; }
-    .hero-float-card, .hero .rama { display: none; }
+    .hero-float-card { display: none; }
+    .hero .rama { width: 74%; right: auto; left: -20px; top: -23px; transform: scaleX(-1); }      /* asoma por la izquierda: a la derecha está el texto */
 }
 
 /* Móvil, «Sobre mí»: la foto, al lado del título; el texto, debajo y a todo lo ancho */
