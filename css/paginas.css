@@ -205,6 +205,7 @@ html.mov .nudo:not(.on) > svg path { transform: scale(0); }
 .foto { position: relative; z-index: 2; height: min(74vh,640px); overflow: hidden; background: #33402B; }
 .foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .foto.camino img { object-position: 50% 72%; }
+@media (max-width: 979px) { .foto.camino { height: clamp(230px,46vw,420px); } .foto.camino img { object-position: 50% 62%; } }      /* en vertical, una franja: a pantalla completa cortaba el texto */
 .foto.montana { height: auto; }
 .foto.montana::after { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(30,34,40,.36),rgba(26,30,34,.8)); }
 .foto.montana .ancho { position: relative; z-index: 1; padding-block: 170px 56px; color: #fff; }
