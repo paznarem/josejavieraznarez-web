@@ -21,8 +21,9 @@
     // Lo que se ve cuando el lector no ha elegido: el ajuste del dispositivo.
     function porDefecto() { return !!(mq && mq.matches); }
 
-    function leer() { try { return localStorage.getItem(CLAVE); } catch (e) { return null; } }
-    function guardar(v) { try { if (v === null) localStorage.removeItem(CLAVE); else localStorage.setItem(CLAVE, v); } catch (e) {} }
+    var memoria = null;      // si el navegador no deja guardar, la elección dura hasta cerrar la página
+    function leer() { try { return localStorage.getItem(CLAVE); } catch (e) { return memoria; } }
+    function guardar(v) { memoria = v; try { if (v === null) localStorage.removeItem(CLAVE); else localStorage.setItem(CLAVE, v); } catch (e) {} }
     function modo() { var s = leer(); return s === 'true' ? 'oscuro' : s === 'false' ? 'claro' : 'auto'; }
     function oscuro() { var m = modo(); return m === 'oscuro' || (m === 'auto' && porDefecto()); }
 
@@ -31,7 +32,7 @@
         ? { titulo: 'Appearance', auto: 'Automatic', autoNota: 'Follows your device', claro: 'Light', oscuro: 'Dark' }
         : { titulo: 'Apariencia', auto: 'Automático', autoNota: 'Según tu dispositivo', claro: 'Claro', oscuro: 'Oscuro' };
 
-    var boton = null, menu = null;
+    var boton = null, menu = null, avisar = [];
 
     function aplicar() {
         var d = oscuro();
@@ -44,10 +45,18 @@
                 b.setAttribute('aria-checked', String(b.getAttribute('data-modo') === m));
             });
         }
+        avisar.forEach(function (f) { f(modo()); });
     }
 
-    // 1. En el <head>: clase en <html> antes de pintar.
+    // Para los botones «Aa» de los artículos (js/articulo.js), que no usan el menú del sol
+    window.apariencia = {
+        elegir: function (m) { elegir(m); },
+        alCambiar: function (f) { avisar.push(f); f(modo()); }
+    };
+
+    // 1. En el <head>: clase en <html> antes de pintar. Y el tamaño de letra de los artículos, si el lector lo cambió.
     aplicar();
+    try { var letra = localStorage.getItem('letra'); if (/^1\.\d+$/.test(letra)) document.documentElement.style.setProperty('--letra', letra); } catch (e) {}
     // …y en <body> en cuanto exista, antes de que se ejecuten los scripts de la página.
     if (!document.body && window.MutationObserver) {
         var mo = new MutationObserver(function () { if (document.body) { mo.disconnect(); aplicar(); } });
@@ -56,6 +65,8 @@
 
     // 2. Si el dispositivo cambia mientras se lee, y el lector está en Automático.
     if (mq && mq.addEventListener) mq.addEventListener('change', function () { if (modo() === 'auto') aplicar(); });
+
+    window.addEventListener('storage', function (e) { if (e.key === CLAVE) aplicar(); });
 
     // 3. Cuando la página está lista: el menú del botón.
     function iconos(m) {
@@ -140,7 +151,6 @@
             if (!menu.hidden && !menu.contains(e.target) && !boton.contains(e.target)) cerrar(false);
         });
         window.addEventListener('resize', function () { cerrar(false); });
-        window.addEventListener('storage', function (e) { if (e.key === CLAVE) aplicar(); });
     }
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', montar);

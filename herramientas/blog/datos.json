@@ -1094,5 +1094,23 @@
       "cuando-me-enfado-12",
       "mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-7"
     ]
+  },
+  "revision": {
+    "es": "Última revisión",
+    "en": "Last reviewed",
+    "anio": 2026,
+    "revisadas": {}
+  },
+  "otras": {
+    "cuando-me-enfado-3": [
+      "botiquin-de-la-ira",
+      "cuando-el-estres-se-convierte-en-barrera-18",
+      "hay-dolores-que-no-podemos-evitar-19"
+    ],
+    "humanidad-compartida-3": [
+      "que-ocurre-en-cada-sesion",
+      "autocompasion-autoestima-genuina",
+      "la-tirania-de-la-comparacion-social"
+    ]
   }
 }

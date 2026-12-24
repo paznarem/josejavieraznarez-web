@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 /**
- * indice-blog.js — Rehace la página del blog, el índice del buscador, la
- * sección de artículos de la portada y, en cada artículo, su tema y sus minutos
- * de lectura, en español y en inglés, a partir de un solo archivo de datos.
+ * indice-blog.js — Rehace la página del blog, el índice del buscador y la
+ * sección de artículos de la portada, en español y en inglés, a partir de un
+ * solo archivo de datos. Los artículos los monta lecturas.js.
  *
  * Uso, desde cualquier carpeta:
  *     node herramientas/indice-blog.js               # escribe los cambios
@@ -19,13 +19,13 @@
  *     blog/index.html y en/blog/index.html, solo entre «<!-- generado: … -->» y «<!-- /generado: … -->»
  *     blog/buscador.json y en/blog/buscador.json
  *     index.html y en/index.html, solo entre las marcas «generado: temas»
- *     cada artículo: la etiqueta del tema, los minutos y el tema de los «relacionados» que no son de una serie
  *
  * Cómo se usa cada archivo y qué hacer con una lectura nueva: herramientas/README-blog.md
  */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const RAIZ = path.join(__dirname, '..');
 const B = require('../js/buscador.js');
+const { preparar, cuerpoDe, minutos } = require('./lectura-cuerpo.js');
 const comprobar = process.argv.includes('--comprobar');
 const fallos = [], escribir = {};
 
@@ -38,11 +38,10 @@ const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&
 const huella = s => crypto.createHash('sha1').update(s).digest('hex').slice(0, 10);
 
 const D = json('datos.json'), SEG = json('seguridad.json'), SIN = json('sinonimos.json');
-const PALABRAS_POR_MINUTO = 200;      // la misma medida que herramientas/maquetar-serie.py
 
 const TXT = {
     es: {
-        dir: 'blog', portada: 'index.html', min: 'min', deLectura: 'min de lectura', sesion: 'Cómo es una sesión', lecturas: n => n + (n === 1 ? ' lectura' : ' lecturas'),
+        dir: 'blog', portada: 'index.html', min: 'min', lecturas: n => n + (n === 1 ? ' lectura' : ' lecturas'),
         tipo: { serie: 'Serie', botiquin: 'Para el momento', articulo: 'Artículo', sesion: 'Artículo' },
         cifra: n => `${n} lecturas de libre acceso, ordenadas por lo que te pasa.`,
         meta: n => `${n} lecturas gratuitas de psicología contextual: ansiedad, miedo, tristeza, duelo, autoestima, crianza… Cuenta lo que te pasa y encuentra por dónde empezar.`,
@@ -50,7 +49,7 @@ const TXT = {
         telefonos: 'Si hay peligro, llama al <a href="tel:112">112</a>. Si piensas en quitarte la vida, llama al <a href="tel:024">024</a>. Fuera de España, al número de emergencias de tu país.',
     },
     en: {
-        dir: 'en/blog', portada: 'en/index.html', min: 'min', deLectura: 'min read', sesion: 'What a session is like', lecturas: n => n + (n === 1 ? ' reading' : ' readings'),
+        dir: 'en/blog', portada: 'en/index.html', min: 'min', lecturas: n => n + (n === 1 ? ' reading' : ' readings'),
         tipo: { serie: 'Series', botiquin: 'For the moment', articulo: 'Article', sesion: 'Article' },
         cifra: n => `${n} free readings, organized by what you're going through.`,
         meta: n => `${n} free contextual psychology readings: anxiety, fear, sadness, grief, self-esteem, parenting… Say what's going on and find where to start.`,
@@ -100,14 +99,17 @@ const AYUDA = {
 // ---------- una lectura publicada
 function lectura(dir, slug) {
     const h = leer(`${dir}/${slug}.html`);
-    const cuerpo = (h.match(/<article class="article-body">([\s\S]*?)<\/article>/) || [])[1];
     const h1 = (h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/) || [])[1];
-    if (!cuerpo || !h1) { fallos.push(`${dir}/${slug}.html: no se encuentra el título o el cuerpo`); return null; }
-    const plano = texto(cuerpo.replace(/<!--[\s\S]*?-->/g, '').replace(/<\/(p|li|h\d|div|td|th)>/g, ' $&'));
+    let cuerpo, plano;
+    try {
+        cuerpo = cuerpoDe(h);
+        plano = preparar(cuerpo, dir === 'blog' ? 'es' : 'en').plano;
+    } catch (e) { fallos.push(`${dir}/${slug}.html: ${e.message}`); return null; }
+    if (!h1) { fallos.push(`${dir}/${slug}.html: no se encuentra el título`); return null; }
     return {
-        slug, titulo: texto(h1), plano, html: h,
+        slug, titulo: texto(h1), plano,
         titulillos: [...cuerpo.matchAll(/<h[23][^>]*>([\s\S]*?)<\/h[23]>/g)].map(m => texto(m[1])),
-        minutos: Math.max(1, Math.round(plano.split(' ').length / PALABRAS_POR_MINUTO)),
+        minutos: minutos(plano),
     };
 }
 
@@ -170,31 +172,6 @@ function indice(idi, series, L) {
     const s = SIN[idi].map(g => [...new Set(g.split(' ').flatMap(w => B.trozos(w, idi)))].filter(w => num[w] !== undefined)).filter(g => g.length > 1);
     const g = lista.map(slug => series.findIndex(x => x.lecturas.includes(slug)));
     return JSON.stringify({ i: idi, l: nombres, g, v, f, t, s });
-}
-
-// ---------- cada artículo: su tema, que enlaza a la página del blog, y sus minutos
-function articulos(idi, L) {
-    const T = TXT[idi];
-    const temaDe = slug => {
-        const s = D.series.find(x => x.lecturas.includes(slug));      // todas: un «relacionado» inglés puede llevar a una lectura que solo está en español
-        return !s ? null : s.tipo === 'sesion' ? ['sesion', T.sesion] : [s.tema, D.temas.find(t => t.id === s.tema)[idi].nombre];
-    };
-    Object.values(L).forEach(({ slug, minutos, html }) => {
-        const ruta = `${T.dir}/${slug}.html`, [ancla, nombre] = temaDe(slug);
-        const poner = (que, re, nuevo) => {
-            const n = (html.match(re) || []).length;
-            if (n !== 1) fallos.push(`${ruta}: ${que} aparece ${n} veces; tiene que haber una`);
-            html = html.replace(re, () => nuevo);
-        };
-        poner('la etiqueta del tema', /<(span|a) class="article-category"[^>]*>[\s\S]*?<\/\1>/g, `<a class="article-category" href="index.html#${ancla}">${esc(nombre)}</a>`);
-        poner('el tiempo de lectura', /<span class="reading-time">[\s\S]*?<\/span>/g, `<span class="reading-time">${minutos} ${T.deLectura}</span>`);
-        // Los «relacionados» de una serie dicen «Serie: …»; los demás, el tema de la lectura a la que llevan
-        html = html.replace(/(<a href="([^"#]+)\.html" class="related-card"[^>]*>(?:<!--.*?-->)?\s*<div class="related-card-category">)(?!Serie: |Series: )[^<]*(<\/div>)/g, (todo, a, destino, b) => {
-            const t = temaDe(destino.replace(/^.*\//, ''));
-            return t ? a + esc(t[1]) + b : todo;
-        });
-        escribir[ruta] = html;
-    });
 }
 
 // ---------- la página
@@ -289,7 +266,6 @@ ${temas.map(t => `                <li><a href="blog/index.html#${t.id}"><b>${esc
             </ul>
             <p class="blog-ahora"><a href="blog/index.html#ahora">${esc(T.ahora)}&nbsp;→</a></p>`,
     });
-    articulos(idi, L);
 
     const ruta = `${dir}/index.html`;
     let h = rellenar(ruta, bloques);

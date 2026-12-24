@@ -212,7 +212,16 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Para reflexionar (rótulo de las pausas) | For reflection |
 | Prueba esto esta semana (rótulo) | Something to try this week |
 | Subtítulo propio de una pausa (rótulo del recuadro) | Se traduce el subtítulo («Para aquí un momento» → «Stop here a moment») |
-| ✦ Escena cotidiana (rótulo de las escenas) | ✦ Everyday scene |
+| Escena cotidiana (rótulo de las escenas) | Everyday scene |
+| Cuándo pedir ayuda (apartado final) | When to ask for help (así, tal cual: de él salen los teléfonos) |
+| Aquí aprenderás… | Here you'll learn… |
+| En esta lectura (índice) | In this reading |
+| Siguiente lectura / Seguir leyendo | Next reading / Keep reading |
+| Serie completa / Serie relacionada | End of the series / Related series |
+| Última revisión | Last reviewed |
+| Si lo tuyo va por otro lado | If you're going through something else |
+| ¿Le vendría bien a alguien que conoces? | Do you know someone this could help? |
+| Lectura inmersiva | Immersive reading |
 | Concepto clave (rótulo de recuadro) | Key concept |
 | Principio central (rótulo de recuadro) | Core principle |
 | Consultoría psicológica | Psychological consulting |
