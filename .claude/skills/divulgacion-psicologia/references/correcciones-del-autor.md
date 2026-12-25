@@ -689,3 +689,39 @@ Patrón reutilizable: el servicio se llama acompañamiento. Los nombres de model
 ### 151. La web no necesita tanta precisión en las condiciones (página de pareja y familia, 25-12-2026)
 Comentario del autor: «No necesita la web tanta precisión»: no se detallan las condiciones para conectarse desde pantallas distintas ni para la participación de menores, y lo que él nunca aceptaría (seguir con violencia, un menor con problemas de patria potestad) no hace falta explicarlo.
 Patrón reutilizable: en las páginas de servicio, decir «bajo determinadas condiciones» o «lo valoro individualmente» y no añadir casuística. El aviso de seguridad ya aprobado no se quita.
+
+### 152. Primero lo cotidiano; lo académico, solo si hace falta y detrás de una escena (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: «Lo acordado es que la prioridad es lo divulgativo, la cercanía con lo cotidiano del lector, y lo académico, si es necesario, se precede de una escena».
+Patrón reutilizable (norma): un término o una explicación técnica se queda si ayuda a nombrar la barrera, da ganas de moverse o abre una regla más flexible, y va siempre detrás de una escena. Si no hace ninguna de las tres, se quita, aunque venga del original.
+
+### 153. Sin «otra vez lo mismo», en todas las series (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: «Quita todas las repeticiones, reiteraciones y duplicaciones que den la sensación de pesadez, de “otra vez lo mismo”»; «es algo para todas las series»; se pueden quitar y fusionar artículos.
+Patrón reutilizable (norma), amplía el 136: se quitan los apartados fijos que repiten lo mismo en cada parte (se dejan una vez), los párrafos que explican una tabla que ya se entiende, los resúmenes largos del principio y del final y los ejemplos iguales con otro nombre. Los teléfonos de ayuda se repiten en todas las partes, porque quien llega desde Google lee solo una.
+
+### 154. Dividir todo lo que haga falta para que el lector encuentre lo suyo (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: «Se divide todo lo que sea necesario para hacerlo práctico y accesible»; «siempre se trata de que el lector focalice rápidamente».
+Patrón reutilizable: amplía el 99: si una parte junta a dos personas distintas, se propone partirla en la primera ronda, sin esperar a que sea larga.
+
+### 155. «¿TOC?» se queda en el nombre (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: Mucha gente se identifica como «TOC» sin sentir que le impida vivir: ya es una expresión popular.
+Patrón reutilizable: amplía el 85 y el 89: cuando una etiqueta es a la vez palabra de la calle y nombre de un sufrimiento, se cuentan las dos vidas, una al lado de la otra, y se cierra con «lo que te pasa merece atención, le pongas ese nombre, otro o ninguno».
+
+### 156. Sin criterios diagnósticos (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: «Quitarla. Los criterios van a cambiar con el nuevo DSM».
+Patrón reutilizable: no se escribe cuánto tiempo, qué gravedad o qué síntomas hacen falta para hablar de un trastorno. Para pedir ayuda basta con que preocupe, aunque se cumpla con todo y nadie lo note desde fuera.
+
+### 157. Los restos de Instagram (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: «Cuidado, porque bebemos de textos que están en Instagram y el criterio literario es diferente».
+Patrón reutilizable: en la primera lectura se buscan frases sueltas de efecto, listas sin hilo y cierres de publicación, y se reescriben para que el párrafo se lea seguido.
+
+### 158. La segunda lectura mira quién falta (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: «En la segunda lectura, además de implementar lo indicado, siempre conviene analizar la variedad de desempeños, relaciones… a ver si hay algo que no aparece. Y cuidar las repeticiones».
+Patrón reutilizable (norma): antes de entregar la segunda ronda se repasan edades, oficios, familias, momentos de la vida, discapacidad, origen y tipos de relación, y se le dice en una tabla qué faltaba y dónde está ahora.
+
+### 159. Relaciones derivadas: dos frases oídas y una tercera que nadie dijo (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: Aceptado el formato y pedidos «más ejemplos en otras relaciones y situaciones y desempeños».
+Patrón reutilizable: se enseña con la pareja, los amigos, los hijos, el trabajo, hacerlo delante de otros y el disfrute. Cada ejemplo lleva la frase oída, lo que pasó y la regla que salió; al final, dos o tres maneras de juntarlo de otro modo.
+
+### 160. En una ronda, el resumen de un cambio lleva la frase de la que habla (serie «No puedo dejar de comprobar… ¿TOC?», 25-12-2026)
+Comentario del autor: «No lo entiendo, me hace falta más contexto de tu duda», sobre un resumen que no citaba el texto.
+Patrón reutilizable: si se resume algo del artículo, se copia la frase o la escena y se dice si es una pregunta o solo información.

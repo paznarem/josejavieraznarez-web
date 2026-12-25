@@ -450,7 +450,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Cuando me enfado: cómo defender lo que te importa sin hacer daño | When I get angry: how to stand up for what matters to you without doing harm |
 | Cuando me enfado (nombre corto, en menciones) | When I get angry |
 | Botiquín de la ira: qué hacer cuando noto que voy a estallar o cuando alguien me intimida con su enfado | First-aid kit for anger: what to do when I feel I'm about to explode or when someone's anger intimidates me |
-| No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC? (serie sin versión aún) | I can't stop checking, doubting, looking again. OCD? |
+| No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC?: qué hacer cuando necesitas estar seguro de todo | I can't stop checking, doubting, looking again. OCD?: what to do when you need to be sure of everything |
+| Celos (serie sin versión aún) | Jealousy |
 | No sé qué quiero hacer con mi vida: qué hacer cuando has perdido el rumbo, no encuentras tu proyecto de vida ni el sentido de tu vida, y cómo empezar a construir una vida que quieras vivir | I don't know what I want to do with my life: what to do when you've lost your way, can't find your life plan or the meaning of your life, and how to start building a life you want to live |
 | Encontrarnos en pareja, también cuando duele | Meeting each other as a couple, even when it hurts |
 | Comprenderse en pareja no es el final | Understanding each other as a couple isn't the end |
@@ -497,6 +498,30 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Para empezar: | To get started: |
 | Si te preocupa alguien cercano: | If you're worried about someone close to you: |
 | es un asunto de protección | it's a matter of protecting yourself |
+
+## Comprobar y dudar (serie «No puedo dejar de comprobar… ¿TOC?»)
+
+| Español | English |
+|---|---|
+| Comprobar / una comprobación | Check / a check (en general, «checking») |
+| La duda / el indicio | Doubt / an indication |
+| Con la duda puesta | With the doubt still there |
+| Estar pendiente de todo | Keep an eye on everything |
+| Repasar por dentro, comprobar mentalmente | Replay it, check it in your head / in your mind |
+| Garantía (lo que se pide al preguntar) | A guarantee |
+| Lo que me toca | What falls to me |
+| Clase funcional | Functional class |
+| Análisis funcional conductual-contextual | Contextual behavioral functional analysis |
+| Exposición | Exposure |
+| Repertorio | Repertoire |
+| Regla rígida / regla flexible | Rigid rule / flexible rule |
+| Dar algo por terminado | Call something finished |
+| Reparar (un error) | Repair (el error, el daño); make amends (con la persona) |
+| Un olvido / los olvidos | A memory lapse / memory lapses |
+| Cuándo no sirve esto (apartado) | When this doesn't work |
+| Cuando te dices «…» (apartado) | When you tell yourself "…" |
+| Herramienta: … (apartado) | Tool: … |
+| Una frase que puedes decir tal cual: | Here's a sentence you can say just as it is: |
 
 ## No traducir nunca:
 
