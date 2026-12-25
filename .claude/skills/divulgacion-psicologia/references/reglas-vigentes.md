@@ -12,7 +12,9 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Se nombra en la **primera** parte donde se describe, aunque otra posterior lo etiquete de nuevo. Si el autor lo explica más adelante, se nombra y se remite a esa parte (52).
 - Una explicación repetida, aunque venga del original, se propone quitar: se deja la primera y se remite a ella (24, 54). La lista de recortes va en la primera ronda; se queda lo que ayuda a reconocerse o lleva la idea a otra situación, y no se toca lo que se repite entre series independientes (136, norma).
 - La fuente «psicología contextual», como mucho una vez por parte; si ya ha salido, «en este enfoque» o sin atribuir (25, 27, 42).
+- **Sin pesadez, en todas las series:** los apartados que dicen lo mismo en cada parte se dejan una vez; fuera los párrafos que explican una tabla clara y los ejemplos iguales con otro nombre. Se pueden fusionar o quitar artículos. Los teléfonos sí se repiten (153, norma).
 - Un proceso se puede nombrar sin cargar el pasaje con la teoría de la que viene: marcos deícticos sí, RFT no (22).
+- **Lo cotidiano primero:** lo técnico va detrás de una escena y se queda solo si ayuda a nombrar la barrera, da ganas de moverse o abre una regla más flexible (152, norma).
 - Si el texto sustituye a uno o varios artículos publicados, se comparan sus términos y se recuperan, anclados, los que se hayan perdido (32, 37, 49).
 - Si el nombre de un término se presta a un malentendido, el anclaje lo deshace en la misma frase («negativo» no es malo) (33). Si sustituye a una expresión corriente, se cita la expresión como la dice la gente (65).
 - Si un término pasa a ser técnico en la serie, su uso corriente se cambia («validado» = aprobado) (35).
@@ -22,6 +24,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Una escena de daño, miedo o vergüenza** lleva lo que nota el cuerpo, la emoción, el pensamiento entre comillas y una frase que dice por qué tiene sentido (137, norma). Las palabras de quien hace daño, entre comillas (138).
 - **Un término difícil** se ancla con una sola situación contada entera y repetida con el cambio; los demás ejemplos, después y en una línea (139).
 - En reglas verbales y marcos relacionales, uno de los ejemplos viene de las redes, sin nombrar a nadie (143).
+- Relaciones derivadas: la frase oída, lo que pasó y la regla que salió, en varias relaciones y situaciones (159).
 
 ## 2. Parejas y fórmulas que van juntas
 
@@ -68,6 +71,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - «Lo que mucha gente llama…» para expresiones que el lector busca: «carga mental», «la ley del hielo» (104).
 - «Un profesional de la psicología», sin insistir en si es sanitario; «tu centro de salud» se queda siempre (132).
 - Una etiqueta diagnóstica coloquial («tengo TOC») ni se confirma ni se niega: se describe la conducta y para qué sirve (85).
+- «¿TOC?» se puede usar en títulos, porque es una expresión popular; se cuentan sus dos usos (155). Sin criterios diagnósticos: basta con que preocupe (156).
 - Una mención mínima al respaldo científico, sin autores ni terapias (17). No se añaden datos sobre el mundo profesional del lector (11).
 - El miedo es algo con lo que se aprende a vivir, no algo que eliminar (84). Debajo del enfado se dice con «a veces» (98).
 - Identidad y dignidad: la etiqueta habla de lo vivido y puede crecer; la dignidad no depende de ella (145).
@@ -78,6 +82,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 
 - **Longitud:** orientativa. Las series recientes tienen partes de 1.300 a 2.900 palabras, y la última puede llegar a 4.000; los artículos sueltos, entre 1.500 y 5.000. Se respetan los cortes del autor si cada parte responde a una sola pregunta (31, 91). Si pasa de unas 3.000 palabras y responde a dos, se recomienda partirla, también si es la primera (111).
 - **Partir una parte:** se propone si es muy larga o si reúne dos barreras en las que se reconocen personas distintas, sobre todo si una puede estar en peligro (99). Cada mitad lleva título de barrera, subtítulo, pregunta con la dirección del cambio y todos los apartados fijos de la serie; se renumeran entradas y anuncios (46, 97). Lo que falte lo escribe el adaptador, sin contenido clínico, y **se entrega aparte, señalado como texto nuevo** (97).
+- Se divide todo lo que haga falta para que el lector encuentre enseguida lo suyo, también si la parte no es larga (154).
 - **Títulos** con las palabras del lector que busca en Google; subtítulo y entradilla con lo que aprende a hacer («Aquí aprenderás a…») (79 — norma). Se reconocen sin pensar: «esto es lo que me pasa» (131). El nombre de la serie lleva subtítulo con la dirección del cambio (56).
 - **Remisiones:** a otra serie, «la serie sobre…», nunca «el artículo» ni «el próximo artículo» (38, 40). Al empezar una parte, «lo que veíamos en la primera parte», no «lo que acabamos de ver» (32). Comprobar que «la parte anterior» es la correcta (55).
 - **Artículo publicado que trata lo mismo que una serie nueva:** no se quita; en la misma ronda se propone un enfoque propio que lo diferencie del todo (119).
@@ -117,12 +122,15 @@ La lista para repasar antes de entregar el diagnóstico está en `SKILL.md`, F. 
 Calibrado con las correcciones de Pablo como lector modelo; las frases están en el historial, sección «Correcciones del lector real». Lo que falla casi siempre: cadenas de sustantivos abstractos («la conservación del acceso al repertorio bajo presión»), jerga del enfoque sin ejemplo («variables de tarea», «nodos críticos») y un «esto» que no se sabe a qué se refiere. Y al revés: no se explica lo que el ejemplo ya deja claro.
 
 Un sustantivo con participio se convierte en quién hizo qué a quién: «una confidencia difundida» → «algo que les contaste en confianza y han difundido». En una lista de ejemplos, sin la explicación entera (110).
+- Los restos de los textos de Instagram (frases de efecto sueltas, listas sin hilo, cierres de publicación) se reescriben (157).
 - Primero, una frase que entienda al momento alguien con vergüenza o miedo encima; los matices, después (149).
 - Cada idea, con ejemplos de distintas personas y situaciones, desde el análisis funcional (144).
 
 ## 8. Preguntar al autor
 
 - Una propuesta opcional se explica con un ejemplo del propio texto (33).
+- El resumen de un cambio copia la frase o la escena de la que habla, y dice si es una pregunta o solo información (160).
+- La segunda ronda lleva una tabla con las personas, los oficios y las relaciones que faltaban (158, norma).
 - Lo que deja a criterio se decide por lo que aporta al lector y se cuenta en una línea (87).
 - Lo que explica sobre otros enfoques sirve para entender su intención, no para copiarlo en el texto (90).
 - Si un comentario suyo habla de otra emoción que la de la serie, se pregunta antes de llevarlo al texto (61). Los ejemplos van con la emoción de la serie.

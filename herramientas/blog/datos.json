@@ -10,7 +10,8 @@
       },
       "series": [
         "estres-y-ansiedad",
-        "botiquin-ansiedad"
+        "botiquin-ansiedad",
+        "no-puedo-dejar-de-comprobar"
       ]
     },
     {
@@ -113,10 +114,18 @@
     {
       "id": "pareja",
       "es": {
-        "nombre": "Relaciones de pareja", "servicio": ["../acompanamiento-pareja-familia.html", "Acompañamiento online en pareja y familia"]
+        "nombre": "Relaciones de pareja",
+        "servicio": [
+          "../acompanamiento-pareja-familia.html",
+          "Acompañamiento online en pareja y familia"
+        ]
       },
       "en": {
-        "nombre": "Couple relationships", "servicio": ["../acompanamiento-pareja-familia.html", "Online support for couples and families, in Spanish"]
+        "nombre": "Couple relationships",
+        "servicio": [
+          "../acompanamiento-pareja-familia.html",
+          "Online support for couples and families, in Spanish"
+        ]
       },
       "series": [
         "como-aprendemos-a-estar-en-pareja",
@@ -128,10 +137,18 @@
     {
       "id": "relaciones",
       "es": {
-        "nombre": "Familia y confianza", "servicio": ["../acompanamiento-pareja-familia.html", "Acompañamiento online en pareja y familia"]
+        "nombre": "Familia y confianza",
+        "servicio": [
+          "../acompanamiento-pareja-familia.html",
+          "Acompañamiento online en pareja y familia"
+        ]
       },
       "en": {
-        "nombre": "Family and trust", "servicio": ["../acompanamiento-pareja-familia.html", "Online support for couples and families, in Spanish"]
+        "nombre": "Family and trust",
+        "servicio": [
+          "../acompanamiento-pareja-familia.html",
+          "Online support for couples and families, in Spanish"
+        ]
       },
       "series": [
         "traicion",
@@ -1041,6 +1058,56 @@
         "humanidad-compartida",
         "autoestima-genuina",
         "miedo"
+      ]
+    },
+    {
+      "id": "no-puedo-dejar-de-comprobar",
+      "tipo": "serie",
+      "tema": "ansiedad",
+      "es": {
+        "nombre": "No puedo dejar de comprobar, dudar, volver a mirar. ¿TOC?: qué hacer cuando necesitas estar seguro de todo",
+        "descripcion": "Para cuando sabes que lo has hecho bien y necesitas volver a mirarlo: qué consigues al comprobar, cómo dar algo por terminado, cómo seguir con la duda puesta y cómo recuperar lo que se ha quedado fuera, en el trabajo, en casa y con los demás."
+      },
+      "en": {
+        "nombre": "I can't stop checking, doubting, looking again. OCD?: what to do when you need to be sure of everything",
+        "descripcion": "For when you know you did it right and still need to look again: what you get out of checking, how to call something finished, how to carry on with the doubt still there and how to get back what's been left out, at work, at home and with other people."
+      },
+      "lecturas": [
+        "no-puedo-dejar-de-comprobar",
+        "no-puedo-dejar-de-comprobar-2",
+        "no-puedo-dejar-de-comprobar-3",
+        "no-puedo-dejar-de-comprobar-4",
+        "no-puedo-dejar-de-comprobar-5",
+        "no-puedo-dejar-de-comprobar-6",
+        "no-puedo-dejar-de-comprobar-7",
+        "no-puedo-dejar-de-comprobar-8",
+        "no-puedo-dejar-de-comprobar-9",
+        "no-puedo-dejar-de-comprobar-10",
+        "no-puedo-dejar-de-comprobar-11",
+        "no-puedo-dejar-de-comprobar-12",
+        "no-puedo-dejar-de-comprobar-13",
+        "no-puedo-dejar-de-comprobar-14",
+        "no-puedo-dejar-de-comprobar-15",
+        "no-puedo-dejar-de-comprobar-16",
+        "no-puedo-dejar-de-comprobar-17",
+        "no-puedo-dejar-de-comprobar-18",
+        "no-puedo-dejar-de-comprobar-19",
+        "no-puedo-dejar-de-comprobar-20",
+        "no-puedo-dejar-de-comprobar-21",
+        "no-puedo-dejar-de-comprobar-22",
+        "no-puedo-dejar-de-comprobar-23",
+        "no-puedo-dejar-de-comprobar-24",
+        "no-puedo-dejar-de-comprobar-25",
+        "no-puedo-dejar-de-comprobar-26",
+        "no-puedo-dejar-de-comprobar-27",
+        "no-puedo-dejar-de-comprobar-28",
+        "no-puedo-dejar-de-comprobar-29",
+        "no-puedo-dejar-de-comprobar-30"
+      ],
+      "relacionadas": [
+        "rumiacion",
+        "miedo",
+        "estres-y-ansiedad"
       ]
     },
     {

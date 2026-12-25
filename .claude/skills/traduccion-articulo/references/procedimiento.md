@@ -65,6 +65,12 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - Palabras que en inglés dicen otra cosa: «the washing» es la colada; «cover» no es un relevo; «a post» no es una plaza.
 - «Sentence» por «condena» se lee como «frase», más aún donde se pide escribir frases: «a verdict on the whole person».
 - «Respondimos mirando…» en la entradilla: «We answered by looking at…» → «Our answer was to look at…».
+- «It», «they», «that» o «her» al empezar un apartado, un punto de una lista o una fila, sin nadie delante a quien referirse: se dice el sujeto («This table…», «A woman…», «Exposure doesn't mean…»). Es lo que más paró a los lectores en la serie de comprobar.
+- Frases sin verbo que en español se sostienen: «Aquí, a los hijos que preguntan», «Si lo necesario está hecho.» → «Here we look at children who ask», «This fits when what was needed is done».
+- «What you've lived», «what you suffer», «has a doubt», «on the inside» por «en la cabeza» → «what you've lived through», «what you're going through», «a doubt comes up», «in your head».
+- «Look» por «comprobar»: «looks less», «look at the gas» → «checks less», «make sure the gas is off».
+- «Outside» a secas por «fuera»: se entiende «en la calle» → «someone you trust outside the situation».
+- Un aviso de seguridad con «isn't for…» o en pasiva se lee dos veces: «do not use this to…», «talk to whoever prescribes it before you change anything».
 - «Aquí no se recomienda…», «se busca protección», «se nota la pregunta»: la pasiva impersonal, una detrás de otra, deja el texto sin nadie. En inglés se dice quién: «you», «we», «someone».
 - «Una persona…» al empezar una escena: «A person…» suena a caso clínico → «Someone…» o quien sea («A woman…»), con el mismo sujeto en toda la escena.
 - «Tell X from Y» con X larga obliga a leer dos veces («tell privacy that someone wants from…») → «separate X from Y» o dos frases.
