@@ -8,13 +8,13 @@ Manual de referencia del pipeline. Vive en el repo. Lo consultáis tú, tu padre
 
 El trabajo de un artículo pasa por tres etapas **separadas y en orden**. Cada una es una skill del repo (`.claude/skills/`), con su procedimiento dentro, y **pasa el testigo a la siguiente**:
 
-1. **Adaptación** — *contenido*. Skill `divulgacion-psicologia`. Convierte el texto de tu padre en un artículo que entiende a la primera alguien sin formación clínica, sin quitar la terminología del enfoque. En español y en Markdown. Los párrafos salen ya cortados como se verán en la página. (Diagnóstico con la lista de cambios → respuesta de tu padre → aplicar → control de publicación → precedentes.) → al terminar, **Claude para y te avisa para cambiar de modelo**.
-2. **Migración** — *presentación*. Skill `migracion-articulo`. Mete el texto aprobado en la web a partir de `blog-template.html`: artículo suelto, nuevo o reescrito, o serie. Con el español maquetado, **pasa por la traducción**, y después hace una sola vez lo de los dos idiomas: frases del buscador, navegación, imagen al compartir, sitemap, comprobación y PR.
-3. **Traducción** — *idioma*. Skill `traduccion-articulo`. Escribe la versión inglesa a partir del texto español aprobado, la maqueta (`en/blog/<archivo>.html`) y devuelve el testigo a la migración. **Entre traducir y maquetar, Claude para:** la relectura del inglés, sin el español delante, es de otro modelo.
+1. **Adaptación** — *contenido*. Skill `divulgacion-psicologia`. Convierte el texto de tu padre en un artículo que entiende a la primera alguien sin formación clínica, sin quitar la terminología del enfoque. En español y en Markdown. Los párrafos salen ya cortados como se verán en la página. (Diagnóstico con la lista de cambios → respuesta de tu padre → aplicar → control de publicación → precedentes.) → con todo aprobado, sigue con la traducción sin cambiar de modelo.
+2. **Traducción** — *idioma*. Skill `traduccion-articulo`, también con Opus · alto. Escribe la versión inglesa a partir del texto español aprobado. Después la releen enteras **lectores nuevos**: agentes que no han traducido y que solo ven el inglés, en una sola pasada. Quien ha traducido coteja sus cambios con el español. → al terminar, **Claude para y te avisa para cambiar de modelo**.
+3. **Migración** — *presentación*. Skill `migracion-articulo`, con Sonnet · medio. Mete los textos de los dos idiomas en la web a partir de `blog-template.html`: artículo suelto, nuevo o reescrito, o serie. Después hace una sola vez lo de los dos: frases del buscador, navegación, imagen al compartir, sitemap, comprobación y PR.
 
-Regla de oro: **contenido → presentación → idioma**. Nunca al revés. Se adapta primero (en limpio), luego se maqueta, luego se traduce.
+Regla de oro: **contenido → idioma → presentación**. Se adapta primero (en limpio), con el visto bueno de tu padre se traduce, y se maqueta todo junto al final. El español no se toca después de traducir.
 
-**Dónde se para:** dentro de la etapa 1, tras el diagnóstico (**tu padre aprueba los cambios** antes de aplicarlos), y entre la 1 y la 2 (**Claude te avisa para que cambies de modelo**, aunque ya hayas dicho «publícalo»), y **dentro de la 3, entre traducir y maquetar el inglés** (Claude te pide Opus · alto para releerlo entero, también aunque hayas dicho «publícalo»). El resto de las etapas 2 y 3 es mecánico y corre encadenado. Nada se publica hasta que se fusiona la PR.
+**Dónde se para:** dos veces. Dentro de la etapa 1, tras el diagnóstico (**tu padre aprueba los cambios** antes de aplicarlos; si pide rehacer algo, hay otra ronda), y entre la 2 y la 3 (**Claude te avisa para que cambies de modelo**, aunque ya hayas dicho «publícalo»). La etapa 3 es mecánica y corre seguida. Nada se publica hasta que se fusiona la PR.
 
 ---
 
@@ -50,7 +50,7 @@ Regla de oro: **contenido → presentación → idioma**. Nunca al revés. Se ad
 
 ## Reglas transversales (valen para los dos escenarios)
 
-- **El visto bueno de tu padre es el filtro de contenido**, y va siempre en la etapa 1 (texto adaptado en español), antes de migrar. Lo que viene después (HTML, inglés) es maquetación e idioma.
+- **El visto bueno de tu padre es el filtro de contenido**, y va siempre en la etapa 1 (texto adaptado en español), antes de migrar. Lo que viene después (inglés, HTML) es idioma y maquetación.
 - **Rama y PR, siempre.** Nada se sube directo a `main`. La PR lleva la descripción en español; Claude te da siempre su enlace. Tú la fusionas y Claude comprueba después que GitHub Pages ha publicado y abre la página en directo (con Firecrawl).
 - **Antes de migrar, el Markdown va limpio.** La skill de migración lo verifica: solo el artículo, sin notas de edición (los textos antiguos podían traer un **«Control de publicación»** o un **«Informe de cambios»**), y sin ningún **`[BLOQUE PARA JOSÉ JAVIER]`** (lo rellena tu padre; no se maqueta un hueco).
 - **Modo oscuro:** lo hace `js/tema.js` en todas las páginas. Ningún artículo lleva su propio script ni su propio CSS.
@@ -72,9 +72,10 @@ Regla de oro: **contenido → presentación → idioma**. Nunca al revés. Se ad
 Punto de partida: un texto de tu padre (Markdown, Word o texto plano).
 
 1. **Adaptación.** *«Adapta este texto para el blog»* + el texto. Sale un documento con las preguntas y los cambios numerados (frase original y frase nueva), con los opcionales marcados.
-2. **Respuesta de tu padre.** Se la pasas a Claude tal cual. Un cambio que no comenta queda aceptado; lo que tiene que decir expresamente es qué contesta a las preguntas y si le vale el texto nuevo escrito por Claude. Claude aplica los cambios, guarda los precedentes y **para para que cambies de modelo**. Si pide rehacer algo, hay una segunda ronda corta.
-3. **Migración + traducción (encadenadas)**, en la misma conversación y con el modelo cambiado. *«Sigue»* o *«publícalo»*. Claude crea la rama, maqueta, hace la versión inglesa y **para para que cambies de modelo**: el inglés se relee entero con Opus · alto. Después ejecuta las herramientas, enlaza las dos, lo comprueba y abre la PR. El primer artículo nuevo con el diseño del 24-12-2026 te lo enseña antes en capturas y espera tu sí. Si solo quieres maquetar y no traducir aún, díselo.
-4. **Revisas la PR** (tu padre también, si quiere) → la fusionas → avisas a Claude → comprueba el despliegue y la web en directo.
+2. **Respuesta de tu padre.** Se la pasas a Claude tal cual. Un cambio que no comenta queda aceptado; lo que tiene que decir expresamente es qué contesta a las preguntas y si le vale el texto nuevo escrito por Claude. Claude aplica los cambios y guarda los precedentes. Si pide rehacer algo, hay una segunda ronda corta.
+3. **Traducción**, en la misma conversación y con el mismo modelo (Opus · alto). Con el sí de tu padre a todo, Claude escribe el inglés, lo hace releer por lectores nuevos, coteja los cambios y **para para que cambies de modelo**, con un resumen de lo que ha salido. Si no quieres traducir aún, díselo.
+4. **Migración**, en la misma conversación y con el modelo cambiado (Sonnet · medio). *«Sigue»* o *«publícalo»*. Claude maqueta los dos idiomas, ejecuta las herramientas, los enlaza, lo comprueba y abre la PR.
+5. **Revisas la PR** (tu padre también, si quiere) → la fusionas → avisas a Claude → comprueba el despliegue y la web en directo.
 
 ## Escenario B — Artículo YA PUBLICADO (revisión)
 
@@ -82,17 +83,18 @@ Punto de partida: un texto de tu padre (Markdown, Word o texto plano).
 2. **Decide con la tabla:** «limpieza menor» → déjalo. «Parcial / profunda» → rehacer. Prioriza los más leídos, los más antiguos y los que más corrigió tu padre.
 3. **Re-adaptación.** *Importante:* parte del **texto original de tu padre** si lo conservas. Así se recuperan los términos que una versión vieja pudo haber borrado. Si solo hay el HTML publicado, la skill mejora lo que hay, pero **no puede restaurar términos que nunca llega a ver**: si el triaje sospecha términos eliminados, esa es la señal para buscar el original.
 4. **Revisión de tu padre** + precedentes (igual que A2).
-5. **Migración + traducción (encadenadas)** sobre el archivo existente, en la rama `readaptacion-<slug>`: la migración cambia el texto y conserva la dirección; la traducción actualiza `en/blog/<archivo>.html` (o la crea si no existe). PR.
-6. **Revisas la PR** → fusionas.
+5. **Traducción** con sus lectores (igual que A3) → cambio de modelo.
+6. **Migración** sobre el archivo existente, en la rama `readaptacion-<slug>`: cambia el texto en los dos idiomas y conserva la dirección (`en/blog/<archivo>.html` se crea si no existe). PR.
+7. **Revisas la PR** → fusionas.
 
 ---
 
 ## Resumen
 
-- **Nuevo:** *«adapta este texto»* → lista de cambios → respuesta de tu padre + precedentes → cambio de modelo → *«sigue»* → migración y traducción → cambio de modelo para releer el inglés → *«sigue»* → PR → fusionas.
-- **Publicado:** *«diagnóstico de `blog/`»* → eliges los flojos → por cada uno: *«adapta»* → respuesta → cambio de modelo → *«sigue»* → cambio de modelo para releer el inglés → *«sigue»* → PR → fusionas.
+- **Nuevo:** *«adapta este texto»* → lista de cambios → respuesta de tu padre + precedentes → traducción y lectores nuevos → cambio de modelo → *«sigue»* → migración → PR → fusionas.
+- **Publicado:** *«diagnóstico de `blog/`»* → eliges los flojos → por cada uno: *«adapta»* → respuesta → traducción y lectores nuevos → cambio de modelo → *«sigue»* → migración → PR → fusionas.
 
-No queda nada externo que pegar ni que guardar: los tres procedimientos viven dentro de sus skills, y el testigo pasa de una a otra salvo en las tres paradas: la aprobación de tu padre, el cambio de modelo antes de maquetar y el de releer el inglés.
+No queda nada externo que pegar ni que guardar: los tres procedimientos viven dentro de sus skills, y el testigo pasa de una a otra salvo en las dos paradas: la aprobación de tu padre y el cambio de modelo antes de maquetar.
 
 ---
 
@@ -108,3 +110,4 @@ No queda nada externo que pegar ni que guardar: los tres procedimientos viven de
 - 23-12-2026: página nueva del blog, con 13 temas y buscador. El orden, los temas y las relaciones pasan del HTML del índice a `herramientas/blog/datos.json`.
 - 24-12-2026: página del artículo nueva, montada por `lecturas.js`. Repaso de las tres skills: los párrafos se parten antes de que lea el texto José Javier (`partir_parrafos.py`), los artículos sueltos van por los mismos scripts que las series, y el orden de los pasos queda en un solo sitio.
 - 24-12-2026 (series de pareja): la relectura del inglés se saltó con el modelo de maquetar, y hubo que hacerla con la PR ya abierta. Pasa a ser una parada con cambio de modelo, entre traducir y maquetar.
+- 25-12-2026: traduce Opus desde el principio y releen lectores nuevos, que no han traducido. Probado en «Timidez, introversión y vergüenza» (21 lecturas): cambió el 18 % de las frases, frente al 59-79 % de las once revisiones de textos traducidos con el flujo anterior. La traducción pasa delante de la maqueta y queda un solo cambio de modelo.

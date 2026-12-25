@@ -1,14 +1,17 @@
-# Procedimiento de traducción al inglés — v7 (24-12-2026)
+# Procedimiento de traducción al inglés — v8 (25-12-2026)
 
-Es el paso 2 de la migración: se entra desde ahí y se vuelve ahí. Las herramientas, el commit, el sitemap, la comprobación final y la PR están en `migracion-articulo/references/procedimiento.md`, pasos 3 a 8, y se hacen una vez para los dos idiomas.
+Va entre la adaptación y la migración: se entra con el español aprobado y se sale con los textos ingleses releídos, listos para maquetar. La maqueta, las herramientas, el commit, el sitemap, la comprobación final y la PR están en `migracion-articulo/references/procedimiento.md` y se hacen una vez para los dos idiomas.
+
+**Modelo: Opus · esfuerzo alto, de principio a fin.** Si estás en otro, para y pídelo. Hasta el 24-12-2026 traducía Sonnet y releía Opus, que cambiaba entre el 59 % y el 79 % de las frases: era traducir dos veces. Con Opus desde el principio y lectores nuevos, en «Timidez, introversión y vergüenza» cambió el 18 %.
 
 ---
 
 ## Paso 0 — Antes de empezar
 
-- Estás en la rama de la migración (o en una nueva desde `main` actualizado, si solo se traduce). Nunca en `main`.
+- **El español está aprobado del todo:** José Javier ha dado el sí a las preguntas y al texto nuevo, y sus cambios están aplicados. Si falta algo, se dice y se espera: el español no se toca después de traducir.
+- Estás en la rama de la serie, la de los precedentes, o en una nueva desde `main` actualizado (nombres, en el paso 0 de la migración). Nunca en `main`.
 - `translation-glossary.md`: **terminología obligatoria**. Si un término, un rótulo o una frase fija aparece ahí, se usa exactamente esa traducción.
-- Modelo del inglés: una lectura ya revisada, `en/blog/cuando-me-enfado-3.html` o `en/blog/hay-dolores-que-no-podemos-evitar-19.html`. Las series publicadas después del 22-12-2026 y las anteriores a esas dos están sin revisar: no sirven de modelo.
+- Modelo del inglés: una lectura ya revisada, `en/blog/timidez-introversion-y-verguenza-17.html`, `en/blog/cuando-me-enfado-3.html` o `en/blog/hay-dolores-que-no-podemos-evitar-19.html`. Qué series están sin revisar, y por tanto no sirven de modelo, lo dice la tabla de `claude/prompt-revision-ingles.md`, en los documentos del proyecto.
 
 ## Paso 1 — Escribir los textos
 
@@ -17,7 +20,7 @@ El inglés se escribe en Markdown, en `borradores/<serie>/en/`, para una serie y
 - Después, un `.md` por lectura, con **los mismos bloques, los mismos párrafos y las mismas marcas** que el español, en el mismo orden. Los párrafos no se vuelven a partir ni se juntan. Los enlaces, con la misma dirección que en español: el script pone la ruta.
 - El nombre de la serie se entiende solo con lo que va antes de los dos puntos, que es lo que sale encima del título.
 
-**Artículo español ya publicado, sin textos en `borradores/`:** se copia `blog/<archivo>.html` a `en/blog/<archivo>.html` y se traducen ahí el título, el subtítulo, el texto, `<title>`, las descripciones y `og:title`. Los enlaces a páginas sin versión inglesa pasan a `../../blog/<nombre>.html`, con `<!-- TODO: update link when EN version exists -->` detrás. En su entrada de `herramientas/blog/datos.json` se pone el campo `en`. Lo demás lo arregla `lecturas.js`.
+**Artículo español ya publicado, sin textos en `borradores/`:** se copia `blog/<archivo>.html` a `en/blog/<archivo>.html` y se traducen ahí el título, el subtítulo, el texto, `<title>`, las descripciones y `og:title`. Los enlaces a páginas sin versión inglesa pasan a `../../blog/<nombre>.html`, con `<!-- TODO: update link when EN version exists -->` detrás. En su entrada de `herramientas/blog/datos.json` se pone el campo `en`. Lo demás lo arregla `lecturas.js`. Los lectores (Paso 4) reciben el texto sacado de la página, no el HTML. Después se sigue en el paso 4 de la migración, no en el 0.
 
 ## Paso 2 — Qué se traduce
 
@@ -30,20 +33,15 @@ El inglés se escribe en Markdown, en `borradores/<serie>/en/`, para una serie y
 
 ## Paso 3 — Tono
 
-- Inglés natural, claro y directo; no una traducción palabra por palabra.
+- Inglés natural, claro y directo; no una traducción palabra por palabra ni frase a frase: cada lectura, como la escribiría en inglés americano un buen divulgador, con el mismo contenido.
+- **Se traduce al nivel que se quiere publicar.** No se deja nada «para la relectura».
 - Mismo registro clínico-divulgativo y misma voz: frases cortas, «Not X. But Y.», preguntas directas, condicionales («can», «tends to») intactos.
-- **Términos técnicos: siempre del glosario.** Si un término no está, usa la traducción estándar de la literatura de CBS/ACT en inglés, apúntalo para el informe y añádelo al glosario (Paso 5).
+- **Términos técnicos: siempre del glosario.** Si un término no está, usa la traducción estándar de la literatura de CBS/ACT en inglés, apúntalo para el informe y añádelo al glosario (Paso 6).
 - Nunca se simplifica la terminología técnica (*psychological flexibility*, *defusion*, *relational frames*…): se mantiene visible donde lo está en español, y las siglas (ACT, RFT, PBT…) solo donde el español las trae.
 
-### Relectura del inglés, sin el español delante
+### Lo que suele fallar
 
-**Parada obligatoria.** Al terminar de traducir, para y pide a Pablo el cambio en una línea: «El inglés está escrito. Para releerlo conviene cambiar a Opus · esfuerzo alto». Vale también si ha dicho «publícalo» y si el texto parece bueno. Si ya estás en ese modelo, sigue. **Sin la relectura hecha no se maqueta el inglés ni se abre la PR.** Al acabarla, dile que lo que queda es mecánico y puede volver al modelo de maquetar.
-
-**Antes de maquetar**, relee cada parte entera en inglés, sin volver al español, como la leería alguien que no sabe que es una traducción. Donde te pares, reescribe la frase. Después, vuelve al español solo para comprobar que las frases reescritas dicen lo mismo, con sus negritas y sus términos. **Las frases reescritas con peligro, miedo, violencia, suicidio o teléfonos se cotejan todas, una a una.**
-
-Si cambia un título o un subtítulo, se copia a `en/meta.json` y se cambia donde lo citen otras lecturas, «What comes next» y el índice de la lectura 1. En el informe se dice cuántas lecturas se han releído y qué títulos han cambiado; si no se han releído, se dice con esas palabras.
-
-Lo que suele fallar:
+Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Para qué te sirve lo que haces» calcado: «what what you do is for» → «what purpose the things you do serve», «what this does for you».
 - Subordinadas en el orden del español: «the evening is when the empty house is felt most» → «evenings are when the house feels emptiest».
 - «That…» como sujeto: «That it hurts again isn't going backwards» → «Hurting again isn't going backwards».
@@ -124,31 +122,57 @@ Lo que suele fallar:
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
-## Paso 4 — Comprobar los textos y maquetar
+## Paso 4 — Lectores nuevos
+
+**La relectura no la hace quien ha traducido.** En «Timidez», quien tradujo cambió el 3 % de las frases al releerse; un lector nuevo, con tres de esas lecturas delante, habría cambiado el 24 %. Lo mismo pasó en «No sé qué quiero hacer con mi vida» (4 %), que se publicó con calcos. Y el fallo más serio de «Timidez» lo vio un lector: detrás de un aviso de ictus, «It happens to almost everyone» parecía hablar de los síntomas.
+
+**Cuándo.** Con todas las lecturas traducidas, no una a una. Hace falta en series, en artículos sueltos y en una lectura reescrita. Un cambio de unas frases en una página publicada no lo necesita: se relee la frase con las de alrededor.
+
+**Cómo se lanzan**
+1. Copia `en/` a `en-antes/`, en el mismo borrador: sirve para ver después todo lo que ha cambiado.
+2. Lanza agentes nuevos con Opus, que empiecen de cero (no una copia de esta conversación), con unas tres lecturas cada uno y como mucho cuatro a la vez. Un artículo suelto, un solo lector.
+3. A cada uno se le da esto, y nada más:
+   - Sus archivos de `borradores/<serie>/en/`. No abre `es/` ni las páginas en español.
+   - «Lo que suele fallar» y «Tipografía», de este procedimiento, y `translation-glossary.md`: los términos, los rótulos y las frases fijas no se cambian.
+   - El encargo: «Eres editor de inglés americano, con oído nativo y experiencia en divulgación de psicología. Lee cada lectura entera, de principio a fin; no busques patrones con un script. Señala cada frase en la que un lector nativo se pararía, y todo lo que se entienda mal o pueda entenderse de otra manera, sobre todo junto a un aviso de peligro. No reescribas por gusto ni acortes. No cambies los archivos. Devuelve, por lectura y en orden: la frase exacta, tu propuesta, el motivo en pocas palabras y si es *necesario* o *mejora*. Di qué lecturas has leído enteras».
+
+**Una sola pasada.** Lo normal es que propongan cambiar entre un 15 y un 25 % de las frases, y que un tercio, más o menos, sea necesario. Después de corregir, otro lector seguiría encontrando algo: no se repite hasta que no propongan nada.
+
+**Qué hace quien ha traducido con las propuestas**
+- Cada una se coteja con el español: mismo contenido, mismo matiz, misma prudencia, mismas negritas y términos. Si no dice lo mismo, se busca otra redacción.
+- Se aplica lo necesario y lo que mejora claramente la frase. Se descarta lo que es solo gusto, rompe un rótulo fijo o quita algo del original.
+- **Todas las frases con peligro, miedo, violencia, suicidio, crisis o teléfonos se cotejan una a una con el español,** en todas las lecturas, hayan cambiado o no, y con la frase de antes y la de después: conservan todas sus condiciones.
+- Si el lector se para porque el español ya era ambiguo, se arregla el inglés y se apunta el español para que lo vea José Javier. No se cambia por cuenta propia.
+- Si cambia un título o un subtítulo, se copia a `en/meta.json` y se cambia donde lo citen otras lecturas, «What comes next» y el índice de la lectura 1.
+- Lo que falle varias veces se añade a «Lo que suele fallar», y los términos, al glosario.
+- Si proponen cambiar más de la mitad de las frases, la traducción ha salido mal: se para y se le dice a Pablo antes de seguir.
+
+**Si en la sesión no se pueden lanzar agentes,** no se da por releído: se le dice a Pablo y se le entregan los archivos ingleses, para que los adjunte en una conversación nueva con el mismo encargo.
+
+## Paso 5 — Comprobar los textos
 
 ```bash
 python3 herramientas/comprobar-serie.py borradores/<serie> --textos   # bloques, negritas, cursivas y enlaces, iguales en los dos idiomas
-python3 herramientas/maquetar-serie.py borradores/<serie> en
 ```
 
 Y a mano, lo que no ve el comprobador:
-- [ ] Releído entero en inglés, sin el español delante (Paso 3).
+- [ ] Todas las lecturas pasadas por un lector que no ha traducido, y sus cambios cotejados con el español (Paso 4).
 - [ ] Términos, rótulos y frases fijas según el glosario.
 - [ ] Teléfonos con «in Spain» y la alternativa para quien está fuera.
 
-## Paso 5 — Glosario y vuelta a la migración
+## Paso 6 — Glosario y parada
 
 Cada término nuevo que hayas decidido se añade a `translation-glossary.md`, en su tabla, con el mismo formato. Así la próxima traducción usa el mismo.
 
-Se sigue en el paso 3 de la migración.
+**Parada obligatoria, aunque Pablo haya dicho «publícalo».** Se le dice en pocas líneas qué ha salido de la relectura (informe, abajo) y se pide el cambio: «El inglés está terminado. Para maquetar los dos idiomas conviene cambiar a Sonnet · esfuerzo medio». Que siga en la misma conversación, porque los textos solo están ahí. Después, `migracion-articulo` desde su paso 0.
 
 ## Informe final (para Pablo, breve)
 
-El de la migración, más estos puntos:
+Al parar, antes de maquetar, y otra vez en la PR, junto al de la migración:
 - Enlaces que apuntan a la versión española (con TODO), uno por línea.
 - Términos que no estaban en el glosario y la traducción elegida.
 - Cualquier texto que no se haya podido traducir o que dependa de una decisión.
-- Qué partes se han releído en inglés sin el español delante, y que no lo ha revisado nadie más, mientras sea así.
+- Cuántas lecturas han pasado por un lector nuevo, cuántos cambios propusieron y cuántos se han aplicado, los errores de significado y los títulos que han cambiado. Si alguna no ha pasado, se dice con esas palabras y cuál es. Y que no lo ha revisado ninguna persona, mientras sea así.
 
 ---
 
