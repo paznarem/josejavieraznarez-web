@@ -521,7 +521,12 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Cuándo no sirve esto (apartado) | When this doesn't work |
 | Cuando te dices «…» (apartado) | When you tell yourself "…" |
 | Herramienta: … (apartado) | Tool: … |
-| Una frase que puedes decir tal cual: | Here's a sentence you can say just as it is: |
+| Una frase que puedes decir tal cual: | Here's something you can say just as it is: |
+| Un apoyo para no olvidar (agenda, alarma) | A memory aid (no «a support») |
+| Que me confirmen algo / buscar garantías | Ask for confirmation or reassurance / look for a guarantee |
+| La regla deja sitio a otra | The rule gives way to another one |
+| Guarda lo que te exige, si es seguro (abuso) | Keep a record of what they demand, if it is safe |
+| Cuéntaselo a alguien de fuera (abuso) | Tell someone you trust outside the situation (no «someone outside») |
 
 ## No traducir nunca:
 
