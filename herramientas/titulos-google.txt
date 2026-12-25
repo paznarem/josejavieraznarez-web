@@ -302,6 +302,36 @@ blog/timidez-introversion-y-verguenza-19.html | He intentado cambiar y no me sal
 blog/timidez-introversion-y-verguenza-20.html | ¿Insistir o dejarlo? Cómo saber cuándo parar
 blog/timidez-introversion-y-verguenza-21.html | Cansado de intentarlo: cómo volver a empezar
 acompanamiento-pareja-familia.html | Problemas de pareja y familia: acompañamiento online
+blog/no-puedo-dejar-de-comprobar.html | No puedo dejar de comprobar una y otra vez: qué hacer
+blog/no-puedo-dejar-de-comprobar-2.html | Lo compruebo todo y no me queda tiempo para vivir
+blog/no-puedo-dejar-de-comprobar-3.html | Me dicen que tengo TOC: qué me pasa y qué me ayuda
+blog/no-puedo-dejar-de-comprobar-4.html | Compruebo, evito, aplazo y pregunto: por dónde empezar
+blog/no-puedo-dejar-de-comprobar-5.html | Estoy pendiente de todo y de todos: cómo repartir la carga
+blog/no-puedo-dejar-de-comprobar-6.html | Miedo a equivocarme en el trabajo: por qué reviso tanto
+blog/no-puedo-dejar-de-comprobar-7.html | Una vez salió mal y ahora lo compruebo todo: qué hacer
+blog/no-puedo-dejar-de-comprobar-8.html | Por qué cuanto más compruebo, menos seguro me siento
+blog/no-puedo-dejar-de-comprobar-9.html | Rehago las cosas hasta que «estén bien»: cómo parar
+blog/no-puedo-dejar-de-comprobar-10.html | Repaso en mi cabeza si lo he hecho: cómo dejar de hacerlo
+blog/no-puedo-dejar-de-comprobar-11.html | Necesito que me confirmen que está bien: qué puedo pedir
+blog/no-puedo-dejar-de-comprobar-12.html | Necesito estar seguro de todo: cómo decidir con dudas
+blog/no-puedo-dejar-de-comprobar-13.html | Miedo a volverme descuidado si dejo de comprobar
+blog/no-puedo-dejar-de-comprobar-14.html | Me siento culpable de todo lo que podría pasar: qué hacer
+blog/no-puedo-dejar-de-comprobar-15.html | «Soy mala persona»: qué hacer después de un error
+blog/no-puedo-dejar-de-comprobar-16.html | No sé cuándo parar de revisar: cómo dar algo por terminado
+blog/no-puedo-dejar-de-comprobar-17.html | He terminado y sigo dudando: cómo seguir con mi día
+blog/no-puedo-dejar-de-comprobar-18.html | Pierdo la tarde revisando: cómo recuperar mi tiempo
+blog/no-puedo-dejar-de-comprobar-19.html | He cometido un error y no me lo quito de la cabeza
+blog/no-puedo-dejar-de-comprobar-20.html | No desconecto del trabajo en casa: cómo cerrar el día
+blog/no-puedo-dejar-de-comprobar-21.html | ¿Dije algo malo? Repaso mis conversaciones al llegar a casa
+blog/no-puedo-dejar-de-comprobar-22.html | Me lo sé y sigo repasando: cómo practicar sin agotarme
+blog/no-puedo-dejar-de-comprobar-23.html | ¿Hice bien? Dudar después de haber tomado una decisión
+blog/no-puedo-dejar-de-comprobar-24.html | Le pregunto a mi pareja todo el rato si está bien conmigo
+blog/no-puedo-dejar-de-comprobar-25.html | Me pide que lo revise todo por él: cómo ayudar sin agotarme
+blog/no-puedo-dejar-de-comprobar-26.html | Vivo pendiente de mis hijos: cómo cuidarles sin vigilar
+blog/no-puedo-dejar-de-comprobar-27.html | Mi hijo pregunta todo el rato si está bien: qué hacer
+blog/no-puedo-dejar-de-comprobar-28.html | No recuerdo si lo he hecho: ¿duda o pérdida de memoria?
+blog/no-puedo-dejar-de-comprobar-29.html | Comprobar no me deja vivir: cuándo y cómo pedir ayuda
+blog/no-puedo-dejar-de-comprobar-30.html | He vuelto a comprobar después de mejorar: qué hacer
 
 ## Descripciones
 

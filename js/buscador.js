@@ -174,6 +174,7 @@
         es: [
             ['duelo', new RegExp('\\bse (?:me )?(?:suicido|ha suicidado|habia suicidado|quito la vida|ha quitado la vida|ahorco|ha ahorcado|mato mi|ha matado mi)\\b|(?:suicidio|suicidarse) de (?:mi|un|una)\\b|\\b(?:murio|muerto|muerta|perdi|perdido)\\b.* suicidio')],
             ['crisis', /suicid|suisid|\b(?:matarme|matarse|ahorcar(?:me|se)|autolesi\w*|cortarme(?! el pelo| el flequillo| las unas| la coleta)|me corto(?! el pelo| el flequillo| las unas| al hablar| cuando hablo| en publico| con la gente| hablando)|(?:hij[oa]|herman[oa]|amig[oa]|sobrin[oa]|novi[oa]|pareja|alumn[oa]) se corta$|se corta (?:los brazos|las munecas|los muslos|a si mism\w)|me autolesiono|mejor muert\w|estaria mejor muert\w)\b/],
+            ['crisis', /\b(?:quiero|quisiera|querria|ojala|necesito|deseo) que (?:todo (?:se )?(?:termine|acabe)|(?:se )?(?:termine|acabe) todo)(?: ya| de una vez)?$/],
             ['crisis', /\b(?:quitar(?:me|se)|quitandome|me quit\w+|se quiere quitar) (?:la vida|de en ?medio)|(?:acabar|terminar) con (?:todo\b|mi vida|mi existencia|mi sufrimiento)|\b(?:poner|ponerle|dar) fin a (?:mi vida|todo)/],
             ['crisis', /\b(?:quiero|quisiera|querria|quiere|gustaria|ganas de|deseo|desearia|deseando|prefiero|preferiria|mejor|ojala me|deberia) (?:morirme|morirse|morir|estar muert\w|haberme muerto|muera|muriera|muriese)\b(?! de (?:risa|verguenza|calor|hambre|amor|sueno))/],
             ['crisis', /\b(?:me|se) quier[eo] morir\b(?! de (?:risa|verguenza|calor|hambre|amor|sueno))/],
