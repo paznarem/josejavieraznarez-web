@@ -657,3 +657,27 @@ Patrón reutilizable: amplía los precedentes 35, 64 y 68. Las tres se enseñan 
 ### 143. Lo que se aprende de las redes (series de pareja y su botiquín, 24-12-2026)
 Comentario del autor sobre las relaciones derivadas: los ejemplos no salen solo de la propia vida, también de las redes, los influencers y los supuestos coaches. Aceptado, sin nombrar a nadie.
 Patrón reutilizable: al anclar marcos relacionales o reglas verbales, uno de los ejemplos viene del móvil, y se cierra con una pregunta que el lector puede hacerse («¿Quién lo dice? ¿Conoce nuestra vida?»).
+
+### 144. Cada idea, con ejemplos de personas y situaciones distintas, desde el análisis funcional (serie «Timidez, introversión y vergüenza», 24-12-2026)
+Comentario del autor: «Siempre con ejemplos, con distintas personas y distintas situaciones, desde el análisis funcional», repetido en unos quince comentarios; pide conductas de miedo, de introversión y de vergüenza, pistas para quien lee y reglas flexibles.
+Patrón reutilizable: donde una idea quede en abstracto, añadir varios casos cortos que se distingan en edad y sitio, con lo que pasa antes, lo que se hace y lo que viene después. No choca con «sin repeticiones»: se quita lo que no aporta.
+
+### 145. Identidad y dignidad son cosas distintas (serie «Timidez, introversión y vergüenza», 24-12-2026)
+Comentario del autor: Sobre «soy tímido»: hablar de la identidad y relacionarla con la dignidad.
+Patrón reutilizable: cuando un texto trate una etiqueta («soy así»), decir que la identidad se hace con lo vivido y puede crecer, y que la dignidad no sube ni baja con esa palabra ni con lo que uno hace.
+
+### 146. Contexto relacional (Crel) y contexto funcional (Cfunc), en llano (serie «Timidez, introversión y vergüenza», 24-12-2026)
+Comentario del autor: Pidió nombrarlos.
+Patrón reutilizable: se explican como dos pistas con una misma palabra: con qué se une (Crel) y qué despierta en ese momento (Cfunc), con ejemplos de familia, colegio y trabajo, y lo que se puede hacer.
+
+### 147. Ensayar con palabras propias; rectificar, reparar y restaurar (serie «Timidez, introversión y vergüenza», 24-12-2026)
+Comentario del autor: Pide practicar las escenas en casa con frases unidas a lo que a la persona le importa, «no de manual», y la diferencia entre rectificar, reparar y restaurar con ejemplos.
+Patrón reutilizable: los ejercicios dan frases de muestra e invitan a cambiarlas por las propias; las tres formas de arreglar algo se enseñan con casos.
+
+### 148. La web es una biblioteca: las remisiones importan (serie «Timidez, introversión y vergüenza», 24-12-2026)
+Comentario del autor: Comentario general: se pasará de los 500 artículos y los enlaces y referencias cruzadas deben estar muy bien establecidos.
+Patrón reutilizable: cada serie nueva se enlaza con las que ya hablan de lo mismo y desde ellas. El plan de una biblioteca de enlaces es la tarea 28, sin prioridad (Pablo).
+
+### 149. Comprensión inmediata primero (serie «Timidez, introversión y vergüenza», 24-12-2026)
+Comentario del autor: En las frases que no se entienden a la primera «es lo que hay que insistir»: una persona muy inteligente, con timidez o vergüenza encima, puede no entenderlo.
+Patrón reutilizable: primero una frase que se entienda al momento; el enriquecimiento, después, con ejemplos variados.

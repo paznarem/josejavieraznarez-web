@@ -79,7 +79,8 @@
         "comparacion-social",
         "humildad-y-orgullo",
         "autocompasion",
-        "humanidad-compartida"
+        "humanidad-compartida",
+        "timidez-introversion-y-verguenza"
       ]
     },
     {
@@ -134,7 +135,8 @@
       },
       "series": [
         "traicion",
-        "familia"
+        "familia",
+        "timidez-introversion-y-verguenza"
       ]
     },
     {
@@ -998,6 +1000,47 @@
         "traicion",
         "familia",
         "enfado"
+      ]
+    },
+    {
+      "id": "timidez-introversion-y-verguenza",
+      "tipo": "serie",
+      "tema": "autoestima",
+      "es": {
+        "nombre": "Timidez, introversión y vergüenza: se parecen, pero no son lo mismo",
+        "descripcion": "Veintiuna lecturas con respuestas y pasos para vivir como quieres, a cualquier edad."
+      },
+      "en": {
+        "nombre": "Shyness, introversion and shame: they look alike, but they are not the same",
+        "descripcion": "Twenty-one readings with answers and steps for living the way you want to, at any age."
+      },
+      "lecturas": [
+        "timidez-introversion-y-verguenza",
+        "timidez-introversion-y-verguenza-2",
+        "timidez-introversion-y-verguenza-3",
+        "timidez-introversion-y-verguenza-4",
+        "timidez-introversion-y-verguenza-5",
+        "timidez-introversion-y-verguenza-6",
+        "timidez-introversion-y-verguenza-7",
+        "timidez-introversion-y-verguenza-8",
+        "timidez-introversion-y-verguenza-9",
+        "timidez-introversion-y-verguenza-10",
+        "timidez-introversion-y-verguenza-11",
+        "timidez-introversion-y-verguenza-12",
+        "timidez-introversion-y-verguenza-13",
+        "timidez-introversion-y-verguenza-14",
+        "timidez-introversion-y-verguenza-15",
+        "timidez-introversion-y-verguenza-16",
+        "timidez-introversion-y-verguenza-17",
+        "timidez-introversion-y-verguenza-18",
+        "timidez-introversion-y-verguenza-19",
+        "timidez-introversion-y-verguenza-20",
+        "timidez-introversion-y-verguenza-21"
+      ],
+      "relacionadas": [
+        "humanidad-compartida",
+        "autoestima-genuina",
+        "miedo"
       ]
     },
     {
