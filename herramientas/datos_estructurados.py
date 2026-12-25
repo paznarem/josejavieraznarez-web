@@ -82,13 +82,21 @@ def servicio(idioma):
                                  'servicePhone': CONTACTO}}
 
 
-def servicio_pareja(url, descripcion):
+PAREJA = {
+    'es': ('Acompañamiento online en dificultades de pareja y familia',
+           ['Acompañamiento en dificultades de pareja', 'Acompañamiento en dificultades familiares']),
+    'en': ('Online support for relationship and family difficulties',
+           ['Support for relationship difficulties', 'Support for family difficulties']),
+}
+
+
+def servicio_pareja(idioma, url, descripcion):
     """Página de acompañamiento en pareja y familia: sin precios."""
-    quien = persona('es')
-    quien.update({'jobTitle': PUESTO['es']})
+    quien = persona(idioma)
+    quien.update({'jobTitle': PUESTO[idioma]})
     return {'@context': 'https://schema.org', '@type': 'Service',
-            'name': 'Acompañamiento online en dificultades de pareja y familia', 'description': descripcion, 'url': url,
-            'serviceType': ['Acompañamiento en dificultades de pareja', 'Acompañamiento en dificultades familiares'],
+            'name': PAREJA[idioma][0], 'description': descripcion, 'url': url,
+            'serviceType': PAREJA[idioma][1],
             'provider': quien,
             'availableChannel': {'@type': 'ServiceChannel', 'serviceUrl': url, 'availableLanguage': 'es',
                                  'servicePhone': CONTACTO}}
@@ -135,7 +143,7 @@ def paginas():
     """Las páginas que llevan datos propios: portadas, «Sobre mí» y artículos."""
     r = [('index.html', 'portada'), ('en/index.html', 'portada'),
          ('sobre-mi.html', 'sobre-mi'), ('en/sobre-mi.html', 'sobre-mi'),
-         ('acompanamiento-pareja-familia.html', 'pareja')]
+         ('acompanamiento-pareja-familia.html', 'pareja'), ('en/acompanamiento-pareja-familia.html', 'pareja')]
     for d in ('blog', 'en/blog'):
         for f in sorted(glob.glob(os.path.join(RAIZ, d, '*.html'))):
             ruta = f'{d}/{os.path.basename(f)}'
@@ -163,7 +171,7 @@ def esperado(ruta, tipo, t):
     if tipo == 'portada':
         datos = servicio(idioma)
     elif tipo == 'pareja':
-        datos = servicio_pareja(url, html.unescape(uno(r'<meta name="description" content="([^"]*)"', t, ruta, 'descripción')))
+        datos = servicio_pareja('en' if ruta.startswith('en/') else 'es', url, html.unescape(uno(r'<meta name="description" content="([^"]*)"', t, ruta, 'descripción')))
     elif tipo == 'sobre-mi':
         datos = sobre_mi(idioma, texto(uno(r'<meta property="og:title" content="([^"]*)"', t, ruta, 'og:title')))
     else:
