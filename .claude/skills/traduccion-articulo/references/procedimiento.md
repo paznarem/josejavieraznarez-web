@@ -118,6 +118,9 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Desbordarse»: la discusión, «boils over», «gets out of hand»; la persona, «I'm getting overwhelmed».
 - «Circuito» (lo que se repite entre dos) es «loop», no «circuit». «Examen», cuando alguien pone a prueba a otro, es «test», no «exam».
 - «Reproche» como sustantivo contable pesa: «the reproaches» → «blaming», «what they throw at you», según la frase.
+- «Insistir» como «push» a secas, en un texto que habla de violencia, se lee como empujar → la primera vez, «push for an answer».
+- En un ejemplo de pareja con dos voces, el español deja sin decir quién habla: en inglés se dice («your partner says…», «and you say…»).
+- En una página de servicio, que las sesiones son en español se dice arriba, en el apartado de las sesiones y junto al botón de contacto.
 - Un reemplazo automático deja restos que el comprobador no ve («pushd»). Después de cualquier reemplazo, se releen esas líneas.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.

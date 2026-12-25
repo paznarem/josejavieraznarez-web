@@ -308,6 +308,11 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Cuándo no sirve (rótulo) | When it doesn't work |
 | Por dentro / Por fuera (rótulos) | On the inside / On the outside |
 | ¿Es así en tu caso? (apartado) | Is that what's happening to you? |
+| Acompañamiento (el servicio de pareja y familia) | Support (nunca «therapy»); con «online» y «in Spanish» donde se ofrece |
+| Sesión conjunta / individual | Joint session / individual session |
+| Validar / hipervalidar (rótulos de una lista) | Validating / hypervalidating (en imperativo, «Hypervalidate» se lee como un consejo) |
+| No lleva cuentas (la reciprocidad) | Doesn't mean keeping score |
+| Hoy hay una crisis (en la pareja) | Your relationship is in crisis (nunca «you're in a crisis», que se lee como una crisis de salud mental) |
 
 ## Términos de la web:
 
