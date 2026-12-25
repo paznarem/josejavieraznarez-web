@@ -12,7 +12,7 @@ Etapa 2 del pipeline (`FLUJO-DE-TRABAJO.md`): **contenido → idioma → present
 Resumen:
 1. **Entrada:** el español, aprobado del todo; rama de la serie (nunca `main`).
 2. **Traducir** todas las lecturas en Markdown, con los mismos bloques y los mismos párrafos que el español, para una serie y para un artículo suelto. La terminología técnica (CBS, ACT, RFT…) se mantiene y sale del glosario. También los datos en inglés, la frase de contacto y las frases del buscador.
-3. **Lectores nuevos:** agentes que no han traducido, cada uno con unas tres lecturas enteras y solo el inglés. Una sola pasada. Quien traduce no hace la relectura: no ve sus propios fallos.
+3. **Lectores nuevos:** agentes que no han traducido y que leen enteras las lecturas que les tocan, solo en inglés. Los reparte `herramientas/preparar-lectores.py`. Una sola pasada. Quien traduce no hace la relectura: no ve sus propios fallos.
 4. **Cotejar** con el español cada cambio que proponen y todas las frases de peligro, crisis o teléfonos, y aplicar lo que toca.
 5. Comprobar los textos de los dos idiomas (`comprobar-serie.py … --textos`) y añadir a `translation-glossary.md` los términos nuevos.
 6. **Parar y pedir a Pablo el cambio de modelo** para maquetar (Sonnet · medio, según `guia-del-proyecto.md`), aunque haya dicho «publícalo». Sin los pasos 3 y 4 no se maqueta el inglés ni se abre la PR.
