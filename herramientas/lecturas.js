@@ -47,7 +47,7 @@ const TXT = {
         // El precio está también en otras páginas: la lista de sitios, en la guía del proyecto
         precio: 'Escribir no implica iniciar terapia. Si decides empezar, la primera sesión es por videollamada: 60 minutos, 63€.', sinPrecio: 'Escribir no implica iniciar terapia.', trabajo: 'Cómo trabajo', foto: 'José Javier Aznárez, psicólogo contextual',
         otras: 'Si lo tuyo va por otro lado', compartir: '¿Le vendría bien a alguien que conoces?', enviar: 'Enviar por WhatsApp', copiar: 'Copiar enlace', copiado: 'Enlace copiado', pdf: 'Guardar en PDF',
-        cole: 'Psicólogo colegiado · COP-N-02089', pie: [['aviso-legal.html', 'Aviso Legal'], ['aviso-legal.html#politica-privacidad', 'Política de Privacidad'], ['consentimiento-tarifas.html', 'Consentimiento y Tarifas']],
+        cole: 'Psicólogo colegiado · COP-N-02089', pie: [['aviso-legal.html', 'Aviso Legal'], ['aviso-legal.html#politica-privacidad', 'Política de Privacidad'], ['consentimiento-tarifas.html', 'Consentimiento y Tarifas'], ['acompanamiento-pareja-familia.html', 'Pareja y familia']],
         legal: 'Mis servicios no constituyen atención clínica ni sanitaria, y no incluyen diagnóstico ni tratamiento de trastornos o patologías psicológicas, conforme a la Ley 44/2003 de Ordenación de las Profesiones Sanitarias y al Código Deontológico del Psicólogo en España.',
         cookies: ['Aviso de cookies', 'Uso cookies de análisis (Google Analytics) para entender qué contenidos resultan más útiles. Solo se activan si las aceptas; si las rechazas, la web funciona exactamente igual.', '/aviso-legal.html#cookies', 'Más información', 'Rechazar', 'Aceptar'],
         titulo: /^(«.+?»(?:, «.+?»)?)(\s*[:.]\s*)(.+)$/,

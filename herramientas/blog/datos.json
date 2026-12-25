@@ -113,7 +113,7 @@
     {
       "id": "pareja",
       "es": {
-        "nombre": "Relaciones de pareja"
+        "nombre": "Relaciones de pareja", "servicio": ["../acompanamiento-pareja-familia.html", "Acompañamiento online en pareja y familia"]
       },
       "en": {
         "nombre": "Couple relationships"
@@ -128,7 +128,7 @@
     {
       "id": "relaciones",
       "es": {
-        "nombre": "Familia y confianza"
+        "nombre": "Familia y confianza", "servicio": ["../acompanamiento-pareja-familia.html", "Acompañamiento online en pareja y familia"]
       },
       "en": {
         "nombre": "Family and trust"

@@ -236,7 +236,7 @@ ${temas.map(t => `                <li><a href="#${t.id}"><b>${esc(t[idi].nombre)
             </ul>`,
         temas: temas.map(t => `        <section class="bl-tema" id="${t.id}" aria-labelledby="t-${t.id}">
             <h2 id="t-${t.id}" tabindex="-1">${esc(t[idi].nombre)}</h2>
-${t[idi].linea ? `            <p class="bl-linea">${esc(t[idi].linea)}</p>\n` : ''}            <div class="bl-series">
+${t[idi].linea ? `            <p class="bl-linea">${esc(t[idi].linea)}</p>\n` : ''}${t[idi].servicio ? `            <p class="bl-linea"><a href="${t[idi].servicio[0]}">${esc(t[idi].servicio[1])}&nbsp;→</a></p>\n` : ''}            <div class="bl-series">
 ${t.series.map((x, i) => ficha(porId[x], i === 0)).join('\n')}
             </div>
         </section>`).join('\n'),

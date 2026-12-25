@@ -23,7 +23,7 @@ W, H = 1200, 630
 CREMA, SALVIA, SALVIA_OSC, TEXTO, TEXTO2 = '#F8F3EA', '#6B7F5E', '#4A5B3F', '#2C2C2C', '#5A5A5A'
 
 # Páginas que tienen imagen propia. Las carpetas antiguas y el 404 quedan fuera.
-PAGINAS = (['index.html', 'sobre-mi.html', 'como-trabajo.html', 'consentimiento-tarifas.html', 'aviso-legal.html', 'musica.html']
+PAGINAS = (['index.html', 'sobre-mi.html', 'como-trabajo.html', 'acompanamiento-pareja-familia.html', 'consentimiento-tarifas.html', 'aviso-legal.html', 'musica.html']
            + ['en/' + p for p in ('index.html', 'sobre-mi.html', 'como-trabajo.html', 'consentimiento-tarifas.html', 'aviso-legal.html')]
            + sorted(glob.glob('blog/*.html', root_dir=RAIZ)) + sorted(glob.glob('en/blog/*.html', root_dir=RAIZ)))
 

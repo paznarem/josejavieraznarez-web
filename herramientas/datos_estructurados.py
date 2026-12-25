@@ -82,6 +82,18 @@ def servicio(idioma):
                                  'servicePhone': CONTACTO}}
 
 
+def servicio_pareja(url, descripcion):
+    """Página de acompañamiento en pareja y familia: sin precios."""
+    quien = persona('es')
+    quien.update({'jobTitle': PUESTO['es']})
+    return {'@context': 'https://schema.org', '@type': 'Service',
+            'name': 'Acompañamiento online en dificultades de pareja y familia', 'description': descripcion, 'url': url,
+            'serviceType': ['Acompañamiento en dificultades de pareja', 'Acompañamiento en dificultades familiares'],
+            'provider': quien,
+            'availableChannel': {'@type': 'ServiceChannel', 'serviceUrl': url, 'availableLanguage': 'es',
+                                 'servicePhone': CONTACTO}}
+
+
 def articulo(idioma, url, titulo, descripcion, imagen, serie=None, posicion=None):
     d = {'@context': 'https://schema.org', '@type': 'Article', 'headline': titulo, 'description': descripcion,
          'url': url, 'mainEntityOfPage': url, 'image': imagen, 'inLanguage': idioma}
@@ -122,7 +134,8 @@ def uno(patron, t, ruta, que):
 def paginas():
     """Las páginas que llevan datos propios: portadas, «Sobre mí» y artículos."""
     r = [('index.html', 'portada'), ('en/index.html', 'portada'),
-         ('sobre-mi.html', 'sobre-mi'), ('en/sobre-mi.html', 'sobre-mi')]
+         ('sobre-mi.html', 'sobre-mi'), ('en/sobre-mi.html', 'sobre-mi'),
+         ('acompanamiento-pareja-familia.html', 'pareja')]
     for d in ('blog', 'en/blog'):
         for f in sorted(glob.glob(os.path.join(RAIZ, d, '*.html'))):
             ruta = f'{d}/{os.path.basename(f)}'
@@ -149,6 +162,8 @@ def esperado(ruta, tipo, t):
     url = uno(r'<link rel="canonical" href="([^"]*)"', t, ruta, 'canónica')
     if tipo == 'portada':
         datos = servicio(idioma)
+    elif tipo == 'pareja':
+        datos = servicio_pareja(url, html.unescape(uno(r'<meta name="description" content="([^"]*)"', t, ruta, 'descripción')))
     elif tipo == 'sobre-mi':
         datos = sobre_mi(idioma, texto(uno(r'<meta property="og:title" content="([^"]*)"', t, ruta, 'og:title')))
     else:
@@ -174,12 +189,12 @@ def poner(ruta, tipo, t):
     if tipo == 'articulo':
         propios = list(BLOQUE.finditer(t))
     else:
-        tipos = {'portada': ('"Service"', '"ProfessionalService"'), 'sobre-mi': ('"ProfilePage"',)}[tipo]
+        tipos = {'portada': ('"Service"', '"ProfessionalService"'), 'sobre-mi': ('"ProfilePage"',), 'pareja': ('"Service"',)}[tipo]
         propios = [m for m in BLOQUE.finditer(t) if any(f'"@type": {x}' in m[1] for x in tipos)]
     if len(propios) == 1:
         m = propios[0]
         return t[:m.start()] + nuevo + t[m.end():]
-    if not propios and tipo == 'sobre-mi':
+    if not propios and tipo in ('sobre-mi', 'pareja'):
         return t.replace('</head>', f'    {nuevo}\n</head>', 1)
     raise ValueError(f'{ruta}: {len(propios)} bloques ld+json propios (se esperaba uno)')
 
