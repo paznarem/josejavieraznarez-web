@@ -137,19 +137,19 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 
 **Cuándo.** Con todas las lecturas traducidas, no una a una. Hace falta en series, en artículos sueltos y en una lectura reescrita. Un cambio de unas frases en una página publicada no lo necesita: se relee la frase con las de alrededor.
 
-**Cómo se lanzan**
-1. Copia `en/` a `en-antes/`, en el mismo borrador: sirve para ver después todo lo que ha cambiado.
-2. Lanza agentes nuevos con Opus, que empiecen de cero (no una copia de esta conversación), con unas tres lecturas cada uno y como mucho cuatro a la vez. Un artículo suelto, un solo lector.
-3. A cada uno se le da esto, y nada más:
-   - Sus archivos de `borradores/<serie>/en/`. No abre `es/` ni las páginas en español.
-   - «Lo que suele fallar» y «Tipografía», de este procedimiento, y `translation-glossary.md`: los términos, los rótulos y las frases fijas no se cambian.
-   - El encargo: «Eres editor de inglés americano, con oído nativo y experiencia en divulgación de psicología. Lee cada lectura entera, de principio a fin; no busques patrones con un script. Señala cada frase en la que un lector nativo se pararía, y todo lo que se entienda mal o pueda entenderse de otra manera, sobre todo junto a un aviso de peligro. No reescribas por gusto ni acortes. No cambies los archivos. Devuelve, por lectura y en orden: la frase exacta, tu propuesta, el motivo en pocas palabras y si es *necesario* o *mejora*. Di qué lecturas has leído enteras».
+**El criterio** (Pablo, 25-12-2026): el inglés no se tiene que notar traducido, y quien lo está pasando mal lo tiene que entender a la primera. **No se ahorra en leer:** cada lectura la lee entera alguien que no la ha traducido. Se ahorra en lo que no mejora el texto: instrucciones repetidas, pasadas de más y cambios por gusto.
 
-**Una sola pasada.** Lo normal es que propongan cambiar entre un 15 y un 25 % de las frases, y que un tercio, más o menos, sea necesario. Después de corregir, otro lector seguiría encontrando algo: no se repite hasta que no propongan nada.
+**Cómo se lanzan**
+1. `python3 herramientas/preparar-lectores.py borradores/<serie>`. Copia `en/` a `en-antes/`, reparte las lecturas (hasta 12.000 palabras y seis lecturas por lector) y deja un archivo por lector, `lectores/lector-N.md`, con el encargo, sus archivos, las filas del glosario que salen en sus textos y «Lo que suele fallar».
+2. Por cada archivo, un agente nuevo con Opus, que empiece de cero (no una copia de esta conversación); como mucho cuatro a la vez. Se le dice solo: «Follow the instructions in <ruta de lector-N.md> exactly». Nada más: ni el glosario entero, ni el español, ni cuántos cambios se esperan. Con un porcentaje delante, se proponen cambios para llegar a él.
+3. Si salen más de ocho lectores, el script avisa: se le dice a Pablo cuántos y por qué, y se espera su sí. No se le dan más lecturas a cada uno para que salgan menos.
+
+**Una sola pasada.** Después de corregir, otro lector seguiría encontrando algo: no se repite hasta que no propongan nada. Para comparar, sin decírselo a ellos: en «Timidez» y en la serie de comprobar cambió entre el 18 y el 23 % de las frases.
 
 **Qué hace quien ha traducido con las propuestas**
 - Cada una se coteja con el español: mismo contenido, mismo matiz, misma prudencia, mismas negritas y términos. Si no dice lo mismo, se busca otra redacción.
 - Se aplica lo necesario y lo que mejora claramente la frase. Se descarta lo que es solo gusto, rompe un rótulo fijo o quita algo del original.
+- Después de aplicar, se lee en inglés cada párrafo cambiado, entero: una frase buena por separado puede no encajar con las de al lado.
 - **Todas las frases con peligro, miedo, violencia, suicidio, crisis o teléfonos se cotejan una a una con el español,** en todas las lecturas, hayan cambiado o no, y con la frase de antes y la de después: conservan todas sus condiciones.
 - Si el lector se para porque el español ya era ambiguo, se arregla el inglés y se apunta el español para que lo vea José Javier. No se cambia por cuenta propia.
 - Si cambia un título o un subtítulo, se copia a `en/meta.json` y se cambia donde lo citen otras lecturas, «What comes next» y el índice de la lectura 1.

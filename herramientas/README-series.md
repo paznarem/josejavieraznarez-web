@@ -6,6 +6,7 @@ Aquí está el formato de los textos y qué hace cada script. **El orden de los 
 python3 herramientas/partir_parrafos.py borradores/<serie>/es/*.md             # corta los párrafos largos, antes de que lea el texto José Javier
 python3 herramientas/comprobar-serie.py borradores/<serie> --textos --solo-es  # solo los textos, solo en español
 python3 herramientas/comprobar-serie.py borradores/<serie> --textos            # los textos de los dos idiomas: misma estructura, teléfonos
+python3 herramientas/preparar-lectores.py borradores/<serie>                   # reparte el inglés entre lectores nuevos, antes de maquetar
 python3 herramientas/maquetar-serie.py  borradores/<serie> es                  # crea las páginas; después, con en
 python3 herramientas/comprobar-serie.py borradores/<serie> --capturas          # todo, también los botones en el móvil; con capturas en borradores/<serie>/capturas/
 ```
@@ -145,7 +146,7 @@ Se decide al adaptar. Muchos párrafos no piden ninguno.
 - **Enlaces dentro del texto:** la frase que remite a la serie nueva desde otros artículos se añade a mano, en ES y EN.
 - **Las frases cotidianas** de cada lectura, para el buscador: el script dice cuáles faltan, y cómo se escriben está en `README-blog.md`.
 - **Redirecciones** de los artículos que la serie sustituye, y quitarlos de `herramientas/blog/datos.json` (`indice-blog.js` avisa si siguen).
-- **Releer el inglés:** lo hacen lectores que no lo han traducido, antes de maquetar (`traduccion-articulo`, paso 4). El comprobador solo avisa de las palabras dobles («what what»).
+- **Releer el inglés:** lo hacen lectores que no lo han traducido, antes de maquetar (`traduccion-articulo`, paso 4). `preparar-lectores.py` solo reparte el trabajo. El comprobador solo avisa de las palabras dobles («what what»).
 - Que el inglés suene natural y que los teléfonos y recursos estén al día: lo mira una persona.
 
 ## Cómo se probó
