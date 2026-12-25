@@ -1,6 +1,6 @@
-# Procedimiento de migración — v8 (24-12-2026)
+# Procedimiento de migración — v9 (25-12-2026)
 
-Los pasos van en este orden, desde el texto aprobado hasta la web publicada. Sirven igual para una serie y para un artículo suelto. Cada comprobación se hace una vez, donde está puesta: lo que ya ha salido bien no se repite, salvo que el archivo haya cambiado después.
+Los pasos van en este orden, desde los textos terminados en los dos idiomas hasta la web publicada. Sirven igual para una serie y para un artículo suelto. Cada comprobación se hace una vez, donde está puesta: lo que ya ha salido bien no se repite, salvo que el archivo haya cambiado después.
 
 **Lo que ya está decidido no se vuelve a decidir.** Los bloques (escenas, recuadros, diálogos), los cortes de párrafo, los títulos, el tema, el sitio en el blog y las series relacionadas vienen en los textos, en `meta.json`, en `serie.json` y en `MAQUETAR.md`. Si falta algo de eso, se le pregunta a Pablo; no se inventa.
 
@@ -15,9 +15,9 @@ Los pasos van en este orden, desde el texto aprobado hasta la web publicada. Sir
 
 ## Paso 0 — Entrada y rama
 
-- **Rama** desde `main` actualizado: `nuevo-<slug>`, `serie-<slug>` o `readaptacion-<slug>`. Antes, que no haya otra PR abierta que toque páginas; si la hay, se avisa a Pablo y se espera.
+- **Rama** desde `main` actualizado, o la que ya se abrió al adaptar o al traducir, con `main` al día: `nuevo-<slug>`, `serie-<slug>` o `readaptacion-<slug>`. Antes, que no haya otra PR abierta que toque páginas; si la hay, se avisa a Pablo y se espera.
 - **Lee `borradores/<serie>/MAQUETAR.md`.** Si los textos no están en el espacio de trabajo, se piden: solo existen en la conversación de la adaptación.
-- `python3 herramientas/comprobar-serie.py borradores/<serie> --textos --solo-es`: «Fallos (0)».
+- `python3 herramientas/comprobar-serie.py borradores/<serie> --textos`: «Fallos (0)» (con `--solo-es` si todavía no se traduce).
 - **Parar si** queda algún `[BLOQUE PARA JOSÉ JAVIER]`: lo rellena él. «Control de publicación» e «Informe de cambios» se quitan.
 - **No se corrige el contenido.** Si ves una errata, una frase rota o algo que parece un error de fondo, se apunta para el informe final y se pregunta. La única excepción son artefactos de exportación evidentes (`\!`, `\<`, `\=`, palabras pegadas): se limpian y se dice.
 - **Dirección** (si es nueva): minúsculas, sin tildes ni eñes, palabras separadas por guiones, corta. La parte 1 de una serie lleva la dirección limpia, `<serie>.html`, y las demás `<serie>-2.html`, `<serie>-3.html`… Las series antiguas numeradas desde el 1 (`colecho-1.html`) conservan las suyas.
@@ -30,7 +30,9 @@ Lee antes `herramientas/README-series.md`: el formato de los textos y lo que el 
 
 ## Paso 2 — Inglés
 
-La skill `traduccion-articulo`, en la misma rama: textos ingleses, **la parada para releerlos con otro modelo**, su comprobación y `maquetar-serie.py … en`. Después se sigue aquí. Sin la relectura hecha no se maqueta el inglés ni se abre la PR.
+`python3 herramientas/maquetar-serie.py borradores/<serie> en`
+
+Los textos ingleses llegan terminados de `traduccion-articulo`. **Si no están escritos, o no consta que hayan pasado por un lector que no los tradujo, se para:** se le dice a Pablo y se pide Opus · esfuerzo alto para hacerlo. Sin eso no se maqueta el inglés ni se abre la PR. Si al maquetar hay que cambiar una frase inglesa, se corrige en el Markdown y se dice en el informe.
 
 Si Pablo ha dicho que todavía no se traduce, se salta, y el comprobador del paso 6 lleva `--solo-es`.
 
@@ -38,8 +40,8 @@ Si Pablo ha dicho que todavía no se traduce, se salta, y el comprobador del pas
 
 1. **Enlaces desde otros artículos:** las frases de `MAQUETAR.md`, en español y en inglés. Las menciones sin enlace a una serie que ahora se publica pasan a llevarlo, con su nombre exacto (`grep -rn "<nombre>" blog en/blog`).
 2. **Si sustituye a un artículo publicado,** la parte 1 conserva su URL y las demás son `<esa URL>-2`, `-3`… **Si sustituye a varios,** las URL de los demás pasan a ser páginas de redirección (`meta refresh` y canónica, como las de `psicoeducaciónblog/`) a la parte donde empieza su tema; las redirecciones antiguas que apuntaban a ellas van directas, sin cadenas; se borra su imagen al compartir y se quitan de `herramientas/blog/datos.json` (Pablo, 16-12-2026). Los enlaces que tenía el texto antiguo se recolocan donde el concepto aparece en una frase equivalente; los que no se pueden recolocar se apuntan para el informe.
-3. **Frase de contacto propia,** si `MAQUETAR.md` la trae: en `herramientas/blog/contacto.json`, en los dos idiomas. Si no, sale la general.
-4. **Frases cotidianas para el buscador:** entre 10 y 20 por lectura y por idioma, en `frases-es.json` y `frases-en.json`, después de leer la lectura entera. Cómo se escriben: `herramientas/README-blog.md`.
+3. **Frase de contacto propia,** si `MAQUETAR.md` la trae: en `herramientas/blog/contacto.json`, en los dos idiomas. Si no, sale la general. La inglesa la escribe la traducción.
+4. **Frases cotidianas para el buscador:** entre 10 y 20 por lectura y por idioma, en `frases-es.json` y `frases-en.json`, después de leer la lectura entera. Las inglesas vienen de la traducción; aquí se comprueba que están. Cómo se escriben: `herramientas/README-blog.md`.
 5. **Año de «Última revisión»:** solo si se reescribe un artículo en un año distinto del que muestra, en `revision.revisadas` de `datos.json`.
 6. **Títulos cambiados:** el antiguo no queda en el texto de otros artículos ni en ningún archivo.
 

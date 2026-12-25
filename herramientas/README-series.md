@@ -145,7 +145,7 @@ Se decide al adaptar. Muchos párrafos no piden ninguno.
 - **Enlaces dentro del texto:** la frase que remite a la serie nueva desde otros artículos se añade a mano, en ES y EN.
 - **Las frases cotidianas** de cada lectura, para el buscador: el script dice cuáles faltan, y cómo se escriben está en `README-blog.md`.
 - **Redirecciones** de los artículos que la serie sustituye, y quitarlos de `herramientas/blog/datos.json` (`indice-blog.js` avisa si siguen).
-- **Releer el inglés sin el español delante:** el comprobador solo avisa de las palabras dobles («what what»).
+- **Releer el inglés:** lo hacen lectores que no lo han traducido, antes de maquetar (`traduccion-articulo`, paso 4). El comprobador solo avisa de las palabras dobles («what what»).
 - Que el inglés suene natural y que los teléfonos y recursos estén al día: lo mira una persona.
 
 ## Cómo se probó

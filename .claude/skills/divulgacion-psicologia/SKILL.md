@@ -1,13 +1,13 @@
 ---
 name: divulgacion-psicologia
-description: Adapta los textos de José Javier Aznárez (psicología contextual: ACT, CBS, RFT, PBT) para el blog de josejavieraznarez.com, de modo que los entienda un lector sin formación clínica sin perder la terminología ni el enfoque. Úsala cuando haya que adaptar, readaptar, diagnosticar o dividir en serie un artículo o borrador suyo, o al recibir sus correcciones sobre una adaptación. Es la etapa 1 del pipeline del blog (adaptación → migración → traducción).
+description: Adapta los textos de José Javier Aznárez (psicología contextual: ACT, CBS, RFT, PBT) para el blog de josejavieraznarez.com, de modo que los entienda un lector sin formación clínica sin perder la terminología ni el enfoque. Úsala cuando haya que adaptar, readaptar, diagnosticar o dividir en serie un artículo o borrador suyo, o al recibir sus correcciones sobre una adaptación. Es la etapa 1 del pipeline del blog (adaptación → traducción → migración).
 ---
 
 # Adaptación divulgativa — artículos de José Javier Aznárez
 
 *Método: maestro v4 del 31-5-2026. Pasado al repo el 9-12-2026 (ver `FLUJO-DE-TRABAJO.md`).*
 
-**Qué hace.** Convierte un texto de José Javier en un artículo de blog en español, en Markdown, que entiende a la primera un adulto sin formación clínica, sin quitar los términos del enfoque ni cambiar lo que dice. Es la etapa 1 del pipeline: después viene la aprobación de José Javier y luego `migracion-articulo`.
+**Qué hace.** Convierte un texto de José Javier en un artículo de blog en español, en Markdown, que entiende a la primera un adulto sin formación clínica, sin quitar los términos del enfoque ni cambiar lo que dice. Es la etapa 1 del pipeline: después viene la aprobación de José Javier, luego `traduccion-articulo` y al final `migracion-articulo`.
 
 **Antes de adaptar nada, lee:**
 - Este archivo, entero.
@@ -17,7 +17,7 @@ description: Adapta los textos de José Javier Aznárez (psicología contextual:
 
 `references/correcciones-del-autor.md` es el **historial** de precedentes. No se lee entero: se abre el precedente que haga falta por su número. Si algo de las referencias choca con este archivo, manda este archivo.
 
-**Cómo se usa.** Con el texto de José Javier: leer el artículo entero, entregar el **diagnóstico con la lista de cambios** (F) y esperar su respuesta. Con su respuesta: aplicar los cambios, pasar el **control de publicación** (G), **guardar los precedentes** (J) y **parar antes de maquetar** (E, paso 5).
+**Cómo se usa.** Con el texto de José Javier: leer el artículo entero, entregar el **diagnóstico con la lista de cambios** (F) y esperar su respuesta. Con su respuesta: aplicar los cambios, pasar el **control de publicación** (G), **guardar los precedentes** (J) y **dejarlo todo listo para traducir y maquetar** (E, paso 5).
 
 **Mapa:** A idea rectora · B lector · C reglas duras · D método · E flujo · F diagnóstico · G control de publicación · H diálogos, formato y cómo se verá en la página · I dónde se guarda · J cómo crece el sistema.
 
@@ -126,7 +126,7 @@ Tics academicistas que NO son terminología del enfoque: "articulación dialéct
 ## E. El flujo de trabajo
 
 ```
-Leer entero → Diagnóstico con la lista de cambios → [respuesta de José Javier] → Aplicar → Control de publicación → Precedentes → [parada: cambio de modelo] → migracion-articulo
+Leer entero → Diagnóstico con la lista de cambios → [respuesta de José Javier] → Aplicar → Control de publicación → Precedentes → traduccion-articulo → [parada: cambio de modelo] → migracion-articulo
 ```
 
 **Paso 0 — Leer el artículo entero.** No escribir todavía.
@@ -147,14 +147,16 @@ Cómo se lee su respuesta:
 
 **Paso 3 — Aplicar** los cambios aprobados con un script que compruebe que cada frase original aparece una sola vez antes de sustituirla, y que al final solo faltan del original las frases que él aceptó cambiar.
 
-Si al aplicar hace falta **retocar algo que no estaba en el documento** (una frase que deja de encajar, un término que sobra), se le enseña: en el mensaje a Pablo va una lista para reenviar, con la frase de antes y la de ahora. No basta con decir que se ha retocado. La maqueta no se para por eso, pero la PR dice qué frases no ha visto todavía.
+Si al aplicar hace falta **retocar algo que no estaba en el documento** (una frase que deja de encajar, un término que sobra), se le enseña: en el mensaje a Pablo va una lista para reenviar, con la frase de antes y la de ahora. No basta con decir que se ha retocado. Ni la traducción ni la maqueta se paran por eso, pero la PR dice qué frases no ha visto todavía.
 
 **Paso 4 — Control de publicación** (G) y **precedentes** (J).
 
-**Paso 5 — Parar y avisar.** Lo que sigue (maquetar y traducir) es de otro modelo, según «Qué modelo usar» de `guia-del-proyecto.md`. **Se para siempre aquí, aunque Pablo haya dicho «publícalo»**, y se le dice en una línea a qué modelo y esfuerzo cambiar. Antes de parar, deja hecho lo que el siguiente modelo no debe tener que decidir:
+**Paso 5 — Dejarlo listo.** Antes de traducir, deja hecho lo que quien maqueta, que es otro modelo, no debe tener que decidir:
 - Los textos, `es/meta.json` y `serie.json` con el formato de `herramientas/README-series.md`, también si es un artículo suelto, con las escenas, los recuadros y los diálogos ya marcados. En `serie.json` van decididos el tema, el sitio en el blog y las series relacionadas (la primera es la que se propone al acabar); en `meta.json`, los títulos para Google con el sí de Pablo.
 - `python3 herramientas/comprobar-serie.py borradores/<serie> --textos --solo-es`, con «Fallos (0)» y sin avisos por explicar. Dice también qué se verá encima del título.
 - En `borradores/<serie>/MAQUETAR.md`, lo que no cabe ahí: la frase que remite a la serie desde otros artículos y en cuáles, el artículo que se sustituye, si lo hay, la frase de contacto propia, si el texto la pide, las frases que José Javier no ha visto y las decisiones suyas que afecten a la maqueta. Si no hay nada, se escribe «nada».
+
+**Después se traduce, sin cambiar de modelo** (skill `traduccion-articulo`). Antes, comprueba que José Javier ha dado el sí a todo lo que lo necesita: preguntas y texto nuevo. Si falta algo, se le dice a Pablo y se espera: el español no se toca después de traducir. **La parada para cambiar de modelo va al terminar el inglés, antes de maquetar.** Si Pablo ha dicho que todavía no se traduce, se para aquí.
 
 Dile también que siga en la misma conversación, porque los textos aprobados solo están ahí.
 
