@@ -72,6 +72,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - El miedo es algo con lo que se aprende a vivir, no algo que eliminar (84). Debajo del enfado se dice con «a veces» (98).
 - Identidad y dignidad: la etiqueta habla de lo vivido y puede crecer; la dignidad no depende de ella (145).
 - Crel y Cfunc se explican como dos pistas de una misma palabra: con qué se une y qué despierta (146).
+- El servicio de pareja y familia es «acompañamiento», no «terapia»; los nombres de modelos no cambian (150). En páginas de servicio, sin casuística de condiciones (151).
 
 ## 4. Series: partes, títulos y remisiones
 

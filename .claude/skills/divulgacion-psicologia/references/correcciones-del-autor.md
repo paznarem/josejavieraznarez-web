@@ -681,3 +681,11 @@ Patrón reutilizable: cada serie nueva se enlaza con las que ya hablan de lo mis
 ### 149. Comprensión inmediata primero (serie «Timidez, introversión y vergüenza», 24-12-2026)
 Comentario del autor: En las frases que no se entienden a la primera «es lo que hay que insistir»: una persona muy inteligente, con timidez o vergüenza encima, puede no entenderlo.
 Patrón reutilizable: primero una frase que se entienda al momento; el enriquecimiento, después, con ejemplos variados.
+
+### 150. «Acompañamiento», no «terapia», para lo que se ofrece en pareja y familia (página de pareja y familia, 25-12-2026)
+Comentario del autor: «en vez de terapia se puede poner acompañamiento en las dificultades o problemas de pareja».
+Patrón reutilizable: el servicio se llama acompañamiento. Los nombres de modelos («terapia integral de pareja», «terapias contextuales») se quedan como están.
+
+### 151. La web no necesita tanta precisión en las condiciones (página de pareja y familia, 25-12-2026)
+Comentario del autor: «No necesita la web tanta precisión»: no se detallan las condiciones para conectarse desde pantallas distintas ni para la participación de menores, y lo que él nunca aceptaría (seguir con violencia, un menor con problemas de patria potestad) no hace falta explicarlo.
+Patrón reutilizable: en las páginas de servicio, decir «bajo determinadas condiciones» o «lo valoro individualmente» y no añadir casuística. El aviso de seguridad ya aprobado no se quita.

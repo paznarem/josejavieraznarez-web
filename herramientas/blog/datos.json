@@ -113,10 +113,10 @@
     {
       "id": "pareja",
       "es": {
-        "nombre": "Relaciones de pareja"
+        "nombre": "Relaciones de pareja", "servicio": ["../acompanamiento-pareja-familia.html", "Acompañamiento online en pareja y familia"]
       },
       "en": {
-        "nombre": "Couple relationships"
+        "nombre": "Couple relationships", "servicio": ["../acompanamiento-pareja-familia.html", "Online support for couples and families, in Spanish"]
       },
       "series": [
         "como-aprendemos-a-estar-en-pareja",
@@ -128,10 +128,10 @@
     {
       "id": "relaciones",
       "es": {
-        "nombre": "Familia y confianza"
+        "nombre": "Familia y confianza", "servicio": ["../acompanamiento-pareja-familia.html", "Acompañamiento online en pareja y familia"]
       },
       "en": {
-        "nombre": "Family and trust"
+        "nombre": "Family and trust", "servicio": ["../acompanamiento-pareja-familia.html", "Online support for couples and families, in Spanish"]
       },
       "series": [
         "traicion",

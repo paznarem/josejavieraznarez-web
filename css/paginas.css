@@ -261,3 +261,21 @@ html.mov .asienta:not(.on) img { scale: 1.07; opacity: 0; }
 
 /* --- Fotos en modo oscuro, un poco más suaves ---------------------------- */
 body.dark-mode img { opacity: 0.92; }
+
+/* --- Páginas de servicio sin foto en la cabecera (pareja y familia) --------- */
+.cab.sin-foto .ancho { grid-template-columns: minmax(0,1fr); }
+.cab.sin-foto .ancho > div { max-width: 800px; }
+.cab.sin-foto h1 { font-size: clamp(2rem,6.6vw,3.1rem); line-height: 1.14; }
+.h1-sigue { display: block; margin-top: .35em; font-size: .68em; color: var(--salvia); }
+.aviso-seguridad { background: var(--tarjeta); border: 1px solid var(--linea); border-left: 5px solid #96503B; border-radius: 18px; padding: 24px 22px; }
+.aviso-seguridad a { color: var(--salvia); font-weight: 600; text-underline-offset: 4px; }
+.aviso-seguridad a.enlace { font-weight: 500; }
+.pag ul.hojas, .pag ol.numeros { margin: 16px 0; }
+.hojas li { position: relative; padding-left: 20px; margin-bottom: 12px; line-height: 1.55; max-width: 38em; }
+.hojas li::before { content: ''; position: absolute; left: 0; top: .58em; width: 9px; height: 9px; border-radius: 50% 0 50% 0; background: var(--hoja); }
+.pag ol.numeros { counter-reset: n; }
+.numeros li { counter-increment: n; position: relative; padding-left: 44px; margin-bottom: 14px; max-width: 38em; }
+.numeros li::before { content: counter(n); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 29px; height: 29px; border-radius: 50%; background: #596C4D; color: #fff; font-size: .9rem; }
+.recuadro { margin-top: 26px; padding: 22px; border: 1px solid var(--linea); border-radius: 18px; background: var(--cream-dark); }
+.recuadro h3 { font-size: 1.25rem; margin-bottom: 8px; }
+.pag .franja .hojas a.enlace, .pag .franja .aviso-seguridad a.enlace { overflow-wrap: anywhere; }
