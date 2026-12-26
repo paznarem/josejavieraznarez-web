@@ -7,7 +7,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Ciencia Conductual Contextual / Ciencia del Comportamiento Contextual | Contextual Behavioral Science (CBS) |
 | Terapia de Aceptación y Compromiso | Acceptance and Commitment Therapy (ACT) |
 | Terapia Basada en Procesos | Process-Based Therapy (PBT) |
-| Teoría del Marco Relacional | Relational Frame Theory (RFT) |
+| Teoría de Marcos Relacionales (TMR; en inglés, RFT). También «del Marco Relacional» o «de los Marcos Relacionales», en textos antiguos | Relational Frame Theory (RFT; nunca «TMR» en inglés) |
 | Psicoterapia Analítica Funcional | Functional Analytic Psychotherapy (FAP) |
 | Terapia Dialéctico-Conductual | Dialectical Behavior Therapy (DBT) |
 | Terapia Centrada en la Compasión | Compassion-Focused Therapy (CFT) |
@@ -375,6 +375,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Consultoría y asesoría psicológica no sanitaria | Psychological consulting and advisory services (not health care) |
 | Atención clínica ni sanitaria | Clinical care or health care (nunca «healthcare attention») |
 | Terapias de tercera generación | Third-wave therapies |
+| Quedar fatal | Make a bad impression, make me look bad (nunca «look terrible», que se lee como el aspecto) |
+| Sin formularios previos (al lado del consentimiento) | No questionnaires to fill out (nunca «no forms»: el consentimiento también es un «form») |
+| Evitar para no sentir | Avoiding things so you don't have to feel |
+| Borrar el rastro (de haber pedido ayuda) | Delete any trace that you looked for help |
 | Causa mayor justificada | Documented cases of force majeure (sin «documented» falta una condición) |
 | Justificante (de pago) | Proof of payment |
 | Peritaje / hacer peritajes | Expert report / write expert reports for legal proceedings |

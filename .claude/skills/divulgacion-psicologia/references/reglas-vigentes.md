@@ -77,6 +77,8 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Identidad y dignidad: la etiqueta habla de lo vivido y puede crecer; la dignidad no depende de ella (145).
 - Crel y Cfunc se explican como dos pistas de una misma palabra: con qué se une y qué despierta (146).
 - El servicio de pareja y familia es «acompañamiento», no «terapia»; los nombres de modelos no cambian (150). En páginas de servicio, sin casuística de condiciones (151).
+- «Teoría de Marcos Relacionales (TMR; en inglés, RFT)»; en los textos ingleses, solo RFT (161, norma).
+- En páginas de servicio, sin párrafos sobre los límites de los estudios ni afirmaciones de eficacia; si se nombra a alguien que amenaza o controla, el 112 y el enlace a la ayuda completa (162).
 
 ## 4. Series: partes, títulos y remisiones
 
