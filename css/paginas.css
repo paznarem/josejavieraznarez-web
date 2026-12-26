@@ -279,3 +279,19 @@ body.dark-mode img { opacity: 0.92; }
 .recuadro { margin-top: 26px; padding: 22px; border: 1px solid var(--linea); border-radius: 18px; background: var(--cream-dark); }
 .recuadro h3 { font-size: 1.25rem; margin-bottom: 8px; }
 .pag .franja .hojas a.enlace, .pag .franja .aviso-seguridad a.enlace { overflow-wrap: anywhere; }
+
+/* --- Página de ACT: los seis procesos, el diálogo y los artículos ------------ */
+.franja .lectura > h3 { font-size: 1.4rem; line-height: 1.3; margin: 34px 0 10px; }
+.franja .lectura > h2 + h3 { margin-top: 0; }
+.procesos { display: grid; gap: 14px; margin: 26px 0; }
+.procesos > div { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 22px; padding: 24px; }
+.procesos h3 { position: relative; padding-left: 24px; font-size: 1.3rem; line-height: 1.3; margin-bottom: 8px; }
+.procesos h3::before { content: ''; position: absolute; left: 0; top: .42em; width: 13px; height: 13px; border-radius: 50% 0 50% 0; background: var(--hoja); }
+.procesos p { font-size: 1rem; line-height: 1.62; }
+@media (min-width: 760px) { .procesos { grid-template-columns: 1fr 1fr; gap: 18px; } }
+.dialogo { margin: 14px 0; padding: 20px 22px; background: var(--tarjeta); border: 1px solid var(--linea); border-left: 4px solid var(--hoja); border-radius: 18px; }
+.franja .dialogo p + p { margin-top: .55em; }
+.terminos li { padding: 14px 0; border-bottom: 1px solid var(--linea); line-height: 1.5; }
+.terminos b { display: block; margin-bottom: 2px; font-weight: 600; }
+.terminos .enlace { overflow-wrap: anywhere; }
+.recuadro a { color: var(--salvia); font-weight: 600; text-underline-offset: 4px; }

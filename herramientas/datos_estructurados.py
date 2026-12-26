@@ -90,13 +90,19 @@ PAREJA = {
 }
 
 
-def servicio_pareja(idioma, url, descripcion):
-    """Página de acompañamiento en pareja y familia: sin precios."""
+ACT = {'es': ('Terapia de aceptación y compromiso (ACT) online',
+              ['Terapia de aceptación y compromiso (ACT)', 'Terapias contextuales'])}
+SERVICIOS = {'pareja': PAREJA, 'act': ACT}
+
+
+def servicio_propio(tipo, idioma, url, descripcion):
+    """Páginas de servicio (pareja y familia, ACT): sin precios."""
+    nombre, clases = SERVICIOS[tipo][idioma]
     quien = persona(idioma)
     quien.update({'jobTitle': PUESTO[idioma]})
     return {'@context': 'https://schema.org', '@type': 'Service',
-            'name': PAREJA[idioma][0], 'description': descripcion, 'url': url,
-            'serviceType': PAREJA[idioma][1],
+            'name': nombre, 'description': descripcion, 'url': url,
+            'serviceType': clases,
             'provider': quien,
             'availableChannel': {'@type': 'ServiceChannel', 'serviceUrl': url, 'availableLanguage': 'es',
                                  'servicePhone': CONTACTO}}
@@ -143,7 +149,8 @@ def paginas():
     """Las páginas que llevan datos propios: portadas, «Sobre mí» y artículos."""
     r = [('index.html', 'portada'), ('en/index.html', 'portada'),
          ('sobre-mi.html', 'sobre-mi'), ('en/sobre-mi.html', 'sobre-mi'),
-         ('acompanamiento-pareja-familia.html', 'pareja'), ('en/acompanamiento-pareja-familia.html', 'pareja')]
+         ('acompanamiento-pareja-familia.html', 'pareja'), ('en/acompanamiento-pareja-familia.html', 'pareja'),
+         ('terapia-aceptacion-compromiso.html', 'act')]
     for d in ('blog', 'en/blog'):
         for f in sorted(glob.glob(os.path.join(RAIZ, d, '*.html'))):
             ruta = f'{d}/{os.path.basename(f)}'
@@ -170,8 +177,8 @@ def esperado(ruta, tipo, t):
     url = uno(r'<link rel="canonical" href="([^"]*)"', t, ruta, 'canónica')
     if tipo == 'portada':
         datos = servicio(idioma)
-    elif tipo == 'pareja':
-        datos = servicio_pareja('en' if ruta.startswith('en/') else 'es', url, html.unescape(uno(r'<meta name="description" content="([^"]*)"', t, ruta, 'descripción')))
+    elif tipo in SERVICIOS:
+        datos = servicio_propio(tipo, 'en' if ruta.startswith('en/') else 'es', url, html.unescape(uno(r'<meta name="description" content="([^"]*)"', t, ruta, 'descripción')))
     elif tipo == 'sobre-mi':
         datos = sobre_mi(idioma, texto(uno(r'<meta property="og:title" content="([^"]*)"', t, ruta, 'og:title')))
     else:
@@ -197,12 +204,12 @@ def poner(ruta, tipo, t):
     if tipo == 'articulo':
         propios = list(BLOQUE.finditer(t))
     else:
-        tipos = {'portada': ('"Service"', '"ProfessionalService"'), 'sobre-mi': ('"ProfilePage"',), 'pareja': ('"Service"',)}[tipo]
+        tipos = {'portada': ('"Service"', '"ProfessionalService"'), 'sobre-mi': ('"ProfilePage"',), 'pareja': ('"Service"',), 'act': ('"Service"',)}[tipo]
         propios = [m for m in BLOQUE.finditer(t) if any(f'"@type": {x}' in m[1] for x in tipos)]
     if len(propios) == 1:
         m = propios[0]
         return t[:m.start()] + nuevo + t[m.end():]
-    if not propios and tipo in ('sobre-mi', 'pareja'):
+    if not propios and tipo in ('sobre-mi', 'pareja', 'act'):
         return t.replace('</head>', f'    {nuevo}\n</head>', 1)
     raise ValueError(f'{ruta}: {len(propios)} bloques ld+json propios (se esperaba uno)')
 
