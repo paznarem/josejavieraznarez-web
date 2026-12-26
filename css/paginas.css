@@ -279,3 +279,60 @@ body.dark-mode img { opacity: 0.92; }
 .recuadro { margin-top: 26px; padding: 22px; border: 1px solid var(--linea); border-radius: 18px; background: var(--cream-dark); }
 .recuadro h3 { font-size: 1.25rem; margin-bottom: 8px; }
 .pag .franja .hojas a.enlace, .pag .franja .aviso-seguridad a.enlace { overflow-wrap: anywhere; }
+
+/* --- Página de ACT: los seis procesos, el diálogo y los artículos ------------ */
+.franja .lectura > h3 { font-size: 1.4rem; line-height: 1.3; margin: 34px 0 10px; }
+.franja .lectura > h2 + h3 { margin-top: 0; }
+.procesos { display: grid; gap: 14px; margin: 26px 0; }
+.procesos > div { background: var(--tarjeta); border: 1px solid var(--linea); border-radius: 22px; padding: 24px; }
+.procesos h3 { position: relative; padding-left: 24px; font-size: 1.3rem; line-height: 1.3; margin-bottom: 8px; }
+.procesos h3::before { content: ''; position: absolute; left: 0; top: .42em; width: 13px; height: 13px; border-radius: 50% 0 50% 0; background: var(--hoja); }
+.procesos p { font-size: 1rem; line-height: 1.62; }
+@media (min-width: 760px) { .procesos { grid-template-columns: 1fr 1fr; gap: 18px; } }
+.dialogo { margin: 14px 0; padding: 20px 22px; background: var(--tarjeta); border: 1px solid var(--linea); border-left: 4px solid var(--hoja); border-radius: 18px; }
+.franja .dialogo p + p { margin-top: .55em; }
+.terminos li { padding: 14px 0; border-bottom: 1px solid var(--linea); line-height: 1.5; }
+.terminos b { display: block; margin-bottom: 2px; font-weight: 600; }
+.terminos .enlace { overflow-wrap: anywhere; }
+.recuadro a { color: var(--salvia); font-weight: 600; text-underline-offset: 4px; }
+
+/* --- Hexaflex: los seis procesos, unidos todos con todos --------------------
+   Las líneas y los nombres están en el HTML: sin JavaScript o con «reducir
+   movimiento», el dibujo se ve entero y quieto. Al llegar, las líneas se trazan
+   y la luz va y viene una vez. Al tocar un proceso, va y viene dos veces desde él.
+   Los momentos los decide js/paginas.js. */
+.hexa-fila > * + * { margin-top: 1em; }
+.hexaflex { --ida: 1.25s; max-width: 460px; margin: 30px auto; }
+.hexa-dibujo { position: relative; aspect-ratio: 1; }
+.hexa-dibujo svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hexa-dibujo line { stroke-linecap: round; }
+.hx-l { stroke: var(--hoja); stroke-width: 1.4; opacity: .55; transition: opacity .3s, stroke-width .3s; }
+.hx-l.borde { stroke-width: 2.6; opacity: 1; }
+.hx-luz { stroke: #B5674E; stroke-width: 4; stroke-dasharray: .26 2; stroke-dashoffset: .27; opacity: 0; }
+body.dark-mode .hx-luz { stroke: #E6A489; }
+.hx-p, .hx-centro { position: absolute; translate: -50% -50%; display: grid; place-items: center; text-align: center; line-height: 1.22; }
+.hx-p { width: max-content; min-width: 84px; min-height: 48px; padding: 7px 12px; border: 1.5px solid var(--hoja); border-radius: 24px; background: var(--tarjeta); color: var(--text-primary); font: 500 .9rem/1.22 'Work Sans',sans-serif; cursor: pointer; transition: background .3s, color .3s, border-color .3s; }
+.hx-p:hover { border-color: var(--salvia); }
+.hx-p[aria-pressed="true"] { background: #596C4D; border-color: #596C4D; color: #fff; }
+.hx-centro { left: 50%; top: 50%; width: 31%; aspect-ratio: 1; border-radius: 50%; background: var(--verde-claro); color: var(--text-primary); font: 400 1.05rem/1.25 'Playfair Display',Georgia,serif; }
+.hexaflex.elegido .hx-l { opacity: .18; }
+.hexaflex.elegido .hx-l.suya { opacity: 1; stroke-width: 2.6; }
+.hx-pista { display: none; text-align: center; font-size: .95rem; color: var(--text-secondary); margin-top: 10px; text-wrap: balance; }
+@media (max-width: 480px) { .hx-p { min-width: 76px; padding: 6px 9px; font-size: .84rem; } .hx-centro { font-size: .95rem; } }
+html.js .hx-pista { display: block; }
+html.mov .hexaflex.elegido { --viajes: 4; }
+html.mov .hexaflex .hx-l { stroke-dasharray: 1; }
+html.mov .hexaflex:not(.on) .hx-l { stroke-dashoffset: 1; }
+html.mov .hexaflex.on .hx-l { transition: stroke-dashoffset 1s ease-out, opacity .3s, stroke-width .3s; }
+html.mov .hx-luz.va { animation: hx-va var(--ida) ease-in-out var(--espera,0s) var(--viajes,2) alternate both; }
+html.mov .hx-luz.va.alreves { animation-name: hx-viene; }
+html.mov .hx-p.late { animation: hx-late .5s ease-out var(--ida); }
+@keyframes hx-va { 0% { stroke-dashoffset: .27; opacity: 0; } 8%, 92% { opacity: 1; } 100% { stroke-dashoffset: -1.01; opacity: .2; } }
+@keyframes hx-viene { 0% { stroke-dashoffset: -1.01; opacity: 0; } 8%, 92% { opacity: 1; } 100% { stroke-dashoffset: .27; opacity: .2; } }
+@keyframes hx-late { 40% { box-shadow: 0 0 0 7px rgba(138,158,124,.38); } 100% { box-shadow: 0 0 0 0 rgba(138,158,124,0); } }
+@media (min-width: 900px) {
+    .hexa-fila { display: grid; grid-template-columns: minmax(0,1fr) 460px; column-gap: 60px; align-content: center; }
+    .hexa-fila > * { grid-column: 1; }
+    .hexa-fila > .hexaflex { grid-column: 2; grid-row: 1/span 20; align-self: center; margin: 0; width: 100%; }
+}
+@media print { html.mov .hexaflex .hx-l { stroke-dashoffset: 0 !important; } .hx-pista { display: none !important; } }

@@ -47,12 +47,21 @@
   </url>
   <url>
     <loc>https://josejavieraznarez.com/sobre-mi.html</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/sobre-mi.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/sobre-mi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/sobre-mi.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/terapia-aceptacion-compromiso.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/terapia-aceptacion-compromiso.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/terapia-aceptacion-compromiso.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/terapia-aceptacion-compromiso.html" />
   </url>
   <url>
     <loc>https://josejavieraznarez.com/blog/aceptamos-y-no-nos-resignamos-2.html</loc>
@@ -3133,6 +3142,15 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/sobre-mi.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/sobre-mi.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/sobre-mi.html" />
+  </url>
+  <url>
+    <loc>https://josejavieraznarez.com/en/terapia-aceptacion-compromiso.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://josejavieraznarez.com/terapia-aceptacion-compromiso.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://josejavieraznarez.com/en/terapia-aceptacion-compromiso.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://josejavieraznarez.com/terapia-aceptacion-compromiso.html" />
   </url>
   <url>
     <loc>https://josejavieraznarez.com/en/blog/aceptamos-y-no-nos-resignamos-2.html</loc>
