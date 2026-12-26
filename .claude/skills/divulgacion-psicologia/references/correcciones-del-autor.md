@@ -737,3 +737,19 @@ Patrón reutilizable: en una página de servicio, la investigación se cuenta co
 ### 163. Los seis procesos, por separado y unidos en el hexaflex (página de ACT, 26-12-2026)
 Comentario del autor: quitar que la aceptación, la defusión y el momento presente forman el mindfulness, dejar cada descripción independiente e indicar que forman «el hexágono de la flexibilidad, llamado hexaflex, donde todos los procesos están integrados e interrelacionados».
 Patrón reutilizable: donde se presenten los seis procesos juntos, cada uno se describe por sí solo y la relación entre ellos se cuenta con el hexaflex, no agrupando algunos como mindfulness. Matiza los precedentes 29 y 42, que siguen para cuando un artículo hable de mindfulness.
+
+### 164. El apego, sin calificativos (serie «Vínculo y apego en la vida adulta», 26-12-2026)
+Corrección del autor: el apego no es seguro, ansioso ni evitativo. En la crianza está o no está; entre adultos puede empezar, darse solo para algunos asuntos o terminar. Lo que un hijo aprende en el día a día es otro asunto.
+Patrón reutilizable (norma, para toda la web): «apego seguro», «ansioso» o «evitativo» solo aparecen entre comillas, para hablar de la etiqueta. Las normas 117 y 121 siguen, y el apego y lo aprendido se cuentan por separado.
+
+### 165. Apego primario y vínculo de supervivencia (serie «Vínculo y apego en la vida adulta», 26-12-2026)
+Corrección del autor: el apego primario es el de la crianza, empieza al nacer y va de los padres al hijo. Con quien maltrata hay vínculo, no apego.
+Patrón reutilizable (norma): con quien hace daño se habla de «vínculo de supervivencia». Cuidar unos días y dañar otros es negligencia, y el daño, además, maltrato.
+
+### 166. Los lenguajes del amor son de cada persona (serie «Vínculo y apego en la vida adulta», 26-12-2026)
+Comentario del autor: el amor incondicional «se expresa de maneras muy diferentes y es idiosincrásico a cada persona, igual que los lenguajes de protección, de seguridad»; no son «parámetros para trazar desviaciones que sean excusas para no asumir responsabilidades de conductas tomadas libremente».
+Patrón reutilizable (norma): los gestos se dan como ejemplos y nunca como una lista para medir a unos padres. Se nombra lo que faltó, se separa del maltrato y se recuerda que lo que uno hace hoy es decisión suya.
+
+### 167. La etiqueta tiene historia y se matiza, no se abandona (serie «Vínculo y apego en la vida adulta», 26-12-2026)
+Corrección del autor: «apego», «trauma» o «ansiedad» sirven para entendernos.
+Patrón reutilizable: se cuenta de dónde viene la palabra y con qué la hemos unido (marcos relacionales), y se vuelve a lo que la persona hace con cada cual. No se propone dejar de usarla.

@@ -494,6 +494,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo | When someone I trusted betrays me: taking care of myself, protecting myself and going on living |
 | Cuando me traiciona alguien en quien confiaba (nombre corto, en menciones) | When someone I trusted betrays me |
 | Timidez, introversión y vergüenza: se parecen, pero no son lo mismo | Shyness, introversion and shame: they look alike, but they are not the same |
+| Vínculo y apego en la vida adulta: a quién acudo, quién acude a mí y cómo se construye | Bonds and attachment in adult life: who I turn to, who turns to me and how it is built |
 
 ## Duelo y pérdida (serie «Hay dolores que no podemos evitar»)
 
@@ -554,6 +555,29 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | La regla deja sitio a otra | The rule gives way to another one |
 | Guarda lo que te exige, si es seguro (abuso) | Keep a record of what they demand, if it is safe |
 | Cuéntaselo a alguien de fuera (abuso) | Tell someone you trust outside the situation (no «someone outside») |
+
+## Vínculo y apego (serie «Vínculo y apego en la vida adulta»)
+
+| Español | English |
+|---|---|
+| Vínculo | Bond (la clase de lazo); relationship, cuando se habla de la relación en general |
+| Apego | Attachment, sin adjetivos (ni «secure», ni «anxious», ni «avoidant», salvo citados y entre comillas) |
+| Apego primario | Primary attachment |
+| Apego recíproco, en las dos direcciones | Reciprocal attachment, attachment that goes both ways |
+| Vínculo de supervivencia | Survival bond |
+| Refugio | Refuge (no «safe haven») |
+| Base (desde la que salir) | Base (no «secure base») |
+| Acudir a alguien | Turn to someone |
+| Distinguir a quién quieres de a quién acudes | Separate who you love from who you turn to (no «tell who you love», que se lee como «decir») |
+| Estar para alguien | Be there for someone |
+| Lenguajes del amor (de padres a hijos y entre adultos) | Ways of loving; «unconditional love has many languages» |
+| Mapa de tus vínculos | Map of your bonds |
+| Bidireccional / recíproco / simétrico | Two-way / reciprocal / symmetrical (asimétrico: asymmetrical) |
+| Abrirse por pasos (la confianza) | Open up in steps |
+| Relevo | Someone to take over |
+| Dejarse cuidar | Let yourself be cared for |
+| Una ocasión que se repite | An occasion that repeats; mejor, «a regular chance to meet», «keep going back to something» |
+| Marco relacional: contexto relacional / contexto funcional | Relational context / functional context |
 
 ## No traducir nunca:
 
