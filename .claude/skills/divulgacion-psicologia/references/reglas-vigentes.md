@@ -50,6 +50,10 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 | Reparar | Restaurar, «si es posible»: se repara un hecho; se restaura, con el tiempo, algo de la relación | 116 |
 | Un padre o una madre que cede por miedo | El miedo a perder el vínculo, distinto de cuidarlo: la sumisión debilita el diálogo y la confianza, y cuesta que el apego sea bidireccional en la edad adulta | 117 |
 | Apego y vínculo (padres e hijos) | No son sinónimos: se dice de quién hacia quién es el vínculo. En la crianza el apego es asimétrico (los padres son el refugio); entre adultos puede ser recíproco, y los hijos deciden si el vínculo sigue como vínculo, pasa a apego o ninguno de los dos | 121 |
+| Apego | Sin calificativos: en la crianza está o no está, y lo que se aprende en el día a día es otro asunto. «Seguro», «ansioso» o «evitativo», solo entre comillas, al hablar de la etiqueta | 164 |
+| Con quien maltrata | «Vínculo de supervivencia», no apego. Cuidar unos días y dañar otros es negligencia, y el daño, maltrato | 165 |
+| Lenguajes del amor, de la protección o de la seguridad | De cada persona. Son ejemplos, no una lista para medir a unos padres ni una excusa para lo que uno hace hoy | 166 |
+| Etiquetas («apego», «trauma», «ansiedad») | Tienen historia y ayudan a entenderse: se matizan con los marcos relacionales, no se abandonan | 167 |
 | Polarización | Debajo, la emoción de la serie; la afloja la unión empática | 64 |
 | Dignidad | Definida, y con lo que lleva a olvidarla | 63 |
 | Vergüenza | Sus dos caras (el juicio de fuera, la dureza de dentro) y la autocompasión como respuesta | 74 |
