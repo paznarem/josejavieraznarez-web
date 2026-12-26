@@ -322,8 +322,8 @@ body.dark-mode .hexaflex.aprieta { --centro: #3B2D28; --luz: #B7CBA6; --titulo: 
 .hexaflex.elegido .hx-l.suya { opacity: 1; stroke-width: 2.8; }
 /* Todos los textos ocupan el mismo sitio: al cambiar de proceso la página no salta */
 .hx-pista { display: none; margin-top: 18px; text-align: center; font-size: .96rem; line-height: 1.55; color: var(--text-secondary); }
-.hx-t { grid-area: 1/1; visibility: hidden; margin: 0; text-wrap: balance; }
-.hx-t.ver { visibility: visible; }
+.hx-pista .hx-t.hx-t { grid-area: 1/1; visibility: hidden; margin: 0; text-wrap: balance; }
+.hx-pista .hx-t.hx-t.ver { visibility: visible; }
 .hx-t b { font-weight: 500; color: var(--titulo); }
 .hx-t i { display: block; margin-top: 6px; font-style: normal; color: var(--pareja); }
 @media (max-width: 480px) { .hx-p { min-width: 70px; padding: 5px 7px; font-size: .74rem; } .hx-centro { font-size: .86rem; } }
