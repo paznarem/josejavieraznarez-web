@@ -67,7 +67,7 @@ const TXT = {
         precio: "Writing to me doesn't mean starting therapy. If you decide to start, the first session is by video call, in Spanish: 60 minutes, €63.", sinPrecio: "Writing to me doesn't mean starting therapy. Sessions are in Spanish.", trabajo: 'How I work', foto: 'José Javier Aznárez, contextual psychologist',
         otras: "If you're going through something else", compartir: 'Do you know someone this could help?', enviar: 'Send on WhatsApp', copiar: 'Copy link', copiado: 'Link copied', pdf: 'Save as PDF',
         cole: 'Registered psychologist · COP-N-02089', pie: [['aviso-legal.html', 'Legal Notice'], ['aviso-legal.html#politica-privacidad', 'Privacy Policy'], ['consentimiento-tarifas.html', 'Consent and Fees'], ['acompanamiento-pareja-familia.html', 'Couples and families']],
-        legal: 'My services do not constitute clinical or healthcare services, and do not include diagnosis or treatment of psychological disorders or pathologies, in accordance with Spanish Law 44/2003 on the Regulation of Healthcare Professions and the Code of Ethics of the Psychologist in Spain.',
+        legal: "My services are not clinical care or health care, and they do not include the diagnosis or treatment of psychological disorders or pathologies, in accordance with Spanish Law 44/2003 on the Regulation of Health Professions and the Spanish Psychologists' Code of Ethics.",
         cookies: ['Cookie notice', 'I use analytics cookies (Google Analytics) to understand which content is most helpful. They are only set if you accept; if you decline, the site works exactly the same.', '/en/aviso-legal.html#cookies', 'More information', 'Decline', 'Accept'],
         titulo: /^("[^"]+"(?:,? "[^"]+")?)(\s*[:.]\s*|\s+)(.+)$/,
     },
