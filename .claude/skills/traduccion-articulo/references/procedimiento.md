@@ -127,6 +127,9 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Insistir» como «push» a secas, en un texto que habla de violencia, se lee como empujar → la primera vez, «push for an answer».
 - En un ejemplo de pareja con dos voces, el español deja sin decir quién habla: en inglés se dice («your partner says…», «and you say…»).
 - En una página de servicio, que las sesiones son en español se dice arriba, en el apartado de las sesiones y junto al botón de contacto.
+- «Again», «yet» y «anymore» al final de una frase larga se unen a lo que no es: «choose what you do again», «explain what's happening to you yet» → «once again choose what you do», «you don't yet know how to explain…».
+- «Sostener» y «dar forma a» sin complemento claro: «my capacity to hold», «which gave shape to…» → «to be there for others», «the inspiration for…».
+- En páginas legales y tarifas, un «which» o un «they» que puede ir con dos cosas cambia una condición: se repite el sujeto. Cada condición se coteja con el español aunque el inglés publicado suene bien: en las tarifas faltaba «justificada» y en el aviso legal, parte del derecho de oposición.
 - Un reemplazo automático deja restos que el comprobador no ve («pushd»). Después de cualquier reemplazo, se releen esas líneas.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.

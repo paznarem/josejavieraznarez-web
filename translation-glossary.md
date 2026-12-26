@@ -371,6 +371,17 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Miedo escénico y música (tema del blog) | Stage fright and music |
 | Lo que duele y no se puede cambiar (línea de «Vivir con dolor») | What hurts and can't be changed |
 | Lectura / lecturas (del blog) | Reading / readings |
+| Consultoría de pareja (servicio) | Couples support (nunca «couples consulting», que suena a empresa) |
+| Consultoría y asesoría psicológica no sanitaria | Psychological consulting and advisory services (not health care) |
+| Atención clínica ni sanitaria | Clinical care or health care (nunca «healthcare attention») |
+| Terapias de tercera generación | Third-wave therapies |
+| Causa mayor justificada | Documented cases of force majeure (sin «documented» falta una condición) |
+| Justificante (de pago) / bono multisesión | Proof of payment / multi-session package |
+| Receta (en sentido figurado) | Ready-made formula, one-size-fits-all advice (nunca «recipe» a secas) |
+| Recuperar dirección | Find your direction again / regain a sense of direction |
+| Ansiedad incapacitante | Debilitating anxiety (nunca «disabling») |
+| Didáctica de la Música / Historia y Ciencias de la Música | Music Education / History and Science of Music |
+| Política de cookies | Cookie policy |
 
 ## Frases que se repiten en muchas páginas (siempre iguales)
 
@@ -406,6 +417,11 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Para empezar basta una frase como esta | A sentence like this is enough to get started |
 | Quiero entender qué me pasa y aprender a responder de otra manera | I want to understand what's going on with me and learn to respond differently |
 | Escribo estas lecturas para quien necesita un acompañamiento y hoy no puede tenerlo con un psicólogo al lado. Son un proceso de enseñanza y aprendizaje, no un rato de lectura | I write these readings for people who need support and can't have a psychologist at their side today. They are a process of teaching and learning, not just something to read |
+| Mis servicios no constituyen atención clínica ni sanitaria, y no incluyen diagnóstico ni tratamiento de trastornos o patologías psicológicas, conforme a la Ley 44/2003 de Ordenación de las Profesiones Sanitarias y al Código Deontológico del Psicólogo en España (pie de todas las páginas) | My services are not clinical care or health care, and they do not include the diagnosis or treatment of psychological disorders or pathologies, in accordance with Spanish Law 44/2003 on the Regulation of Health Professions and the Spanish Psychologists' Code of Ethics |
+| Un mensaje breve es suficiente. Te responderé para aclarar tus dudas y ver contigo si lo que ofrezco encaja con lo que buscas | A short message is enough. I'll write back to answer your questions, and together we'll see whether what I offer fits what you're looking for |
+| Si vemos que el trabajo encaja, planificamos los siguientes pasos | If we see that the work is a good fit, we plan the next steps |
+| Escribir no implica iniciar terapia. Es solo una primera conversación | Writing to me doesn't mean starting therapy. It's just a first conversation |
+| Si no acudes sin haber cancelado con al menos 48 horas de antelación, se cobra la sesión completa, salvo causa mayor justificada | If you do not attend and have not canceled at least 48 hours in advance, the full session fee is charged, except in documented cases of force majeure |
 
 **Puntuación:** el punto y la coma, dentro de las comillas (`"like this."`); los dos puntos y el punto y coma, fuera; detrás de `?` o `!`, sin punto.
 
