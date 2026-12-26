@@ -376,7 +376,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Atención clínica ni sanitaria | Clinical care or health care (nunca «healthcare attention») |
 | Terapias de tercera generación | Third-wave therapies |
 | Causa mayor justificada | Documented cases of force majeure (sin «documented» falta una condición) |
-| Justificante (de pago) / bono multisesión | Proof of payment / multi-session package |
+| Justificante (de pago) | Proof of payment |
+| Peritaje / hacer peritajes | Expert report / write expert reports for legal proceedings |
 | Receta (en sentido figurado) | Ready-made formula, one-size-fits-all advice (nunca «recipe» a secas) |
 | Recuperar dirección | Find your direction again / regain a sense of direction |
 | Ansiedad incapacitante | Debilitating anxiety (nunca «disabling») |
