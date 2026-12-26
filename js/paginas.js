@@ -23,9 +23,55 @@
     todos('a[href="#limites"]').forEach(function (a) { a.addEventListener('click', function () { setTimeout(abrirDestino, 0); }); });
     abrirDestino();
 
-    if (!document.documentElement.classList.contains('mov')) return;
+    /* 3. El hexaflex: al tocar un proceso se ven sus cinco líneas y la luz va y viene por ellas.
+       Al tocarlo otra vez, o al tocar fuera, vuelven todas */
+    var conMov = document.documentElement.classList.contains('mov');
+    function parar(h) {
+        todos('.va', h).forEach(function (l) { l.classList.remove('va', 'alreves'); l.style.removeProperty('--espera'); });
+        todos('.late', h).forEach(function (p) { p.classList.remove('late'); });
+    }
+    todos('.hexaflex').forEach(function (h) {
+        var procesos = todos('.hx-p', h);
+        function elegir(n) {
+            parar(h);
+            h.classList.toggle('elegido', n !== null);
+            procesos.forEach(function (p, i) { p.setAttribute('aria-pressed', i === n ? 'true' : 'false'); });
+            todos('.hx-l', h).forEach(function (l) { l.classList.toggle('suya', n !== null && (+l.dataset.a === n || +l.dataset.b === n)); });
+            if (n === null || !conMov) return;
+            h.classList.add('on', 'tocado');
+            void h.offsetWidth;      // para que la luz empiece de nuevo si se toca seguido
+            todos('.hx-luz', h).forEach(function (l) {
+                if (+l.dataset.a === n) l.classList.add('va');
+                if (+l.dataset.b === n) l.classList.add('va', 'alreves');
+            });
+            procesos.forEach(function (p, i) { if (i !== n) p.classList.add('late'); });
+        }
+        procesos.forEach(function (p, i) {
+            p.addEventListener('click', function () { elegir(p.getAttribute('aria-pressed') === 'true' ? null : i); });
+        });
+        document.addEventListener('click', function (e) { if (h.classList.contains('elegido') && !e.target.closest('.hx-p')) elegir(null); });
+    });
 
-    /* 3. Lo que entra una sola vez, al llegar */
+    if (!conMov) return;
+
+    var mirar = new IntersectionObserver(function (es) {
+        es.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            var h = e.target;
+            mirar.unobserve(h);
+            h.classList.add('on');
+            setTimeout(function () {
+                if (h.classList.contains('tocado')) return;
+                todos('.hx-luz', h).forEach(function (l, i) {
+                    l.style.setProperty('--espera', (i * 7 % 15) * 0.1 + 's');
+                    l.classList.add('va');
+                });
+            }, 700);
+        });
+    }, { threshold: 0.45 });
+    todos('.hexaflex').forEach(function (h) { mirar.observe(h); });
+
+    /* 4. Lo que entra una sola vez, al llegar */
     function entra(el) {
         // Una foto que aún se está descargando espera a estar entera, y aparece sin salto
         var foto = el.classList.contains('asienta') && uno('img', el);
@@ -51,7 +97,7 @@
     }
     todos('.entra, .asienta, .rama').forEach(function (e) { llega.observe(e); });
 
-    /* 4. El tallo crece al bajar (al subir no encoge) y brota al alcanzar cada paso */
+    /* 5. El tallo crece al bajar (al subir no encoge) y brota al alcanzar cada paso */
     todos('.tallo').forEach(function (t) {
         var nudos = todos('.nudo', t), crecido = 0, pendiente = false;
         function crecer() {
