@@ -296,20 +296,18 @@ body.dark-mode img { opacity: 0.92; }
 .terminos .enlace { overflow-wrap: anywhere; }
 .recuadro a { color: var(--salvia); font-weight: 600; text-underline-offset: 4px; }
 
-/* --- Hexaflex: los seis procesos, unidos todos con todos --------------------
+/* --- Hexaflex: dos hexágonos, el de la flexibilidad y el de la inflexibilidad
+   (.aprieta), con los seis procesos de cada uno unidos todos con todos --------
    Las líneas y los nombres están en el HTML: sin JavaScript o con «reducir
-   movimiento», el dibujo se ve entero y quieto. Al llegar, las líneas se trazan
-   y la luz va y viene una vez. Al tocar un proceso, va y viene dos veces desde él.
-   Los momentos los decide js/paginas.js. */
-.hexa-fila > * + * { margin-top: 1em; }
-.hexaflex { --ida: 1.25s; --trazo: #A8705C; --centro: #F0D9CF; --sel: #8F4A35; --luz: #4A5B3F; --titulo: #8F4A35; --pareja: #4A5B3F; max-width: 480px; margin: 30px auto; }
-.hexaflex[data-cara="b"] { --trazo: var(--hoja); --centro: var(--verde-claro); --sel: #4A5B3F; --luz: #B0583F; --titulo: #4A5B3F; --pareja: #8F4A35; }
-body.dark-mode .hexaflex { --centro: #3B2D28; --luz: #B7CBA6; --titulo: #E6A489; --pareja: #A9C095; }
-body.dark-mode .hexaflex[data-cara="b"] { --centro: var(--verde-claro); --luz: #E6A489; --titulo: #A9C095; --pareja: #E6A489; }
-.hexaflex[data-cara="a"] .f1, .hexaflex[data-cara="b"] .f0 { display: none; }
-.hx-caras { display: flex; gap: 4px; width: max-content; max-width: 100%; margin: 0 auto 18px; padding: 4px; border: 1px solid var(--trazo); border-radius: 30px; }
-.hx-cara { min-height: 44px; padding: 0 18px; border: 0; border-radius: 22px; background: none; color: var(--text-secondary); font: 500 .94rem/1.2 'Work Sans',sans-serif; cursor: pointer; }
-.hx-cara[aria-pressed="true"] { background: var(--sel); color: #fff; }
+   movimiento», los dibujos se ven enteros y quietos. Al llegar, las líneas se
+   trazan y la luz va y viene una vez. Al tocar un proceso, va y viene desde él
+   hasta que se toca otra vez, o fuera. Los momentos los decide js/paginas.js. */
+.hexa-par > div > p + p, .hexa-par + .medida { margin-top: 1em; }
+.hexaflex { --ida: 1.25s; --trazo: var(--hoja); --centro: var(--verde-claro); --sel: #4A5B3F; --luz: #B0583F; --titulo: #4A5B3F; --pareja: #8F4A35; width: 100%; max-width: 480px; margin: 34px auto; }
+.hexaflex.aprieta { --trazo: #A8705C; --centro: #F0D9CF; --sel: #8F4A35; --luz: #4A5B3F; --titulo: #8F4A35; --pareja: #4A5B3F; }
+body.dark-mode .hexaflex { --luz: #E6A489; --titulo: #A9C095; --pareja: #E6A489; }
+body.dark-mode .hexaflex.aprieta { --centro: #3B2D28; --luz: #B7CBA6; --titulo: #E6A489; --pareja: #A9C095; }
+.hx-titulo { margin: 0 0 6px; text-align: center; font: 400 1.3rem/1.3 'Playfair Display',Georgia,serif; color: var(--titulo); }
 .hexa-dibujo { position: relative; aspect-ratio: 1; }
 .hexa-dibujo svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .hexa-dibujo line { stroke-linecap: round; }
@@ -328,11 +326,8 @@ body.dark-mode .hexaflex[data-cara="b"] { --centro: var(--verde-claro); --luz: #
 .hx-t.ver { visibility: visible; }
 .hx-t b { font-weight: 500; color: var(--titulo); }
 .hx-t i { display: block; margin-top: 6px; font-style: normal; color: var(--pareja); }
-@media (max-width: 480px) { .hx-p { min-width: 70px; padding: 5px 7px; font-size: .74rem; } .hx-centro { font-size: .86rem; } .hx-cara { padding: 0 14px; } }
+@media (max-width: 480px) { .hx-p { min-width: 70px; padding: 5px 7px; font-size: .74rem; } .hx-centro { font-size: .86rem; } }
 html.js .hx-pista { display: grid; }
-html:not(.js) .hx-caras { display: none; }
-html:not(.js) .hexaflex[data-cara] .f0 { display: none; }
-html:not(.js) .hexaflex[data-cara] .f1 { display: inline; }
 html.mov .hexaflex.elegido { --viajes: infinite; }
 html.mov .hexaflex .hx-l { stroke-dasharray: 1; }
 html.mov .hexaflex:not(.on) .hx-l { stroke-dashoffset: 1; }
@@ -344,8 +339,7 @@ html.mov .hx-p.late { animation: hx-late .5s ease-out var(--ida); }
 @keyframes hx-viene { 0% { stroke-dashoffset: -1.01; opacity: 0; } 8%, 92% { opacity: 1; } 100% { stroke-dashoffset: .27; opacity: .2; } }
 @keyframes hx-late { 40% { box-shadow: 0 0 0 7px rgba(138,158,124,.38); } 100% { box-shadow: 0 0 0 0 rgba(138,158,124,0); } }
 @media (min-width: 900px) {
-    .hexa-fila { display: grid; grid-template-columns: minmax(0,1fr) 480px; column-gap: 60px; align-content: center; }
-    .hexa-fila > * { grid-column: 1; }
-    .hexa-fila > .hexaflex { grid-column: 2; grid-row: 1/span 20; align-self: center; margin: 0; width: 100%; }
+    /* Dos columnas que se leen de arriba abajo: a la izquierda, la flexibilidad; a su lado, la inflexibilidad */
+    .hexa-par { display: grid; grid-template: auto auto/1fr 1fr; grid-auto-flow: column; column-gap: 60px; }
 }
 @media print { html.mov .hexaflex .hx-l { stroke-dashoffset: 0 !important; } .hx-pista { display: none !important; } }
