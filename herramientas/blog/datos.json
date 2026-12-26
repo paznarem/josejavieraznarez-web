@@ -131,7 +131,8 @@
         "como-aprendemos-a-estar-en-pareja",
         "encontrarnos-en-pareja",
         "comprenderse-en-pareja",
-        "botiquin-crisis-de-pareja"
+        "botiquin-crisis-de-pareja",
+        "vinculo-y-apego-en-la-vida-adulta"
       ]
     },
     {
@@ -153,7 +154,8 @@
       "series": [
         "traicion",
         "familia",
-        "timidez-introversion-y-verguenza"
+        "timidez-introversion-y-verguenza",
+        "vinculo-y-apego-en-la-vida-adulta"
       ]
     },
     {
@@ -1108,6 +1110,47 @@
         "rumiacion",
         "miedo",
         "estres-y-ansiedad"
+      ]
+    },
+    {
+      "id": "vinculo-y-apego-en-la-vida-adulta",
+      "tipo": "serie",
+      "tema": "relaciones",
+      "es": {
+        "nombre": "Vínculo y apego en la vida adulta: a quién acudo, quién acude a mí y cómo se construye",
+        "descripcion": "Tu pareja, tus hermanos, tus padres, tus hijos ya mayores, tus amigos. A quién acudes cuando algo duele, quién acude a ti y qué puedes hacer hoy para construir ese refugio, a cualquier edad."
+      },
+      "en": {
+        "nombre": "Bonds and attachment in adult life: who I turn to, who turns to me and how it is built",
+        "descripcion": "Your partner, your siblings, your parents, your grown children, your friends. Who you turn to when something hurts, who turns to you, and what you can do today to build that refuge, at any age."
+      },
+      "lecturas": [
+        "vinculo-y-apego-en-la-vida-adulta",
+        "vinculo-y-apego-en-la-vida-adulta-2",
+        "vinculo-y-apego-en-la-vida-adulta-3",
+        "vinculo-y-apego-en-la-vida-adulta-4",
+        "vinculo-y-apego-en-la-vida-adulta-5",
+        "vinculo-y-apego-en-la-vida-adulta-6",
+        "vinculo-y-apego-en-la-vida-adulta-7",
+        "vinculo-y-apego-en-la-vida-adulta-8",
+        "vinculo-y-apego-en-la-vida-adulta-9",
+        "vinculo-y-apego-en-la-vida-adulta-10",
+        "vinculo-y-apego-en-la-vida-adulta-11",
+        "vinculo-y-apego-en-la-vida-adulta-12",
+        "vinculo-y-apego-en-la-vida-adulta-13",
+        "vinculo-y-apego-en-la-vida-adulta-14",
+        "vinculo-y-apego-en-la-vida-adulta-15",
+        "vinculo-y-apego-en-la-vida-adulta-16",
+        "vinculo-y-apego-en-la-vida-adulta-17",
+        "vinculo-y-apego-en-la-vida-adulta-18",
+        "vinculo-y-apego-en-la-vida-adulta-19",
+        "vinculo-y-apego-en-la-vida-adulta-20",
+        "vinculo-y-apego-en-la-vida-adulta-21"
+      ],
+      "relacionadas": [
+        "familia",
+        "encontrarnos-en-pareja",
+        "traicion"
       ]
     },
     {
