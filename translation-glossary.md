@@ -38,6 +38,11 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Acción comprometida | Committed action |
 | Desesperanza creativa | Creative hopelessness |
 | Hexaflex | Hexaflex |
+| Inacción, impulso o insistencia (hexágono de la inflexibilidad) | Inaction, impulsivity or avoidant persistence (nunca «persistence» a secas, que en inglés es una virtud) |
+| Valores confusos | Unclear values |
+| Desconexión del momento presente | Disconnection from the present moment |
+| Lo que aprieta / Lo que afloja (los dos hexágonos) | What tightens the grip / What loosens the grip (no «the knot»: en la página de ACT, el nudo es lo que se siente, y no se trata de quitarlo) |
+| Su pareja en el otro hexágono (un proceso y su contrario) | Its counterpart in the other hexagon (nunca «its pair») |
 | Hexágono de la flexibilidad | Flexibility hexagon |
 | Marcos relacionales | Relational frames |
 | Transformación de funciones | Transformation of functions |
