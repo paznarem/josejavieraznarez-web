@@ -91,7 +91,9 @@ PAREJA = {
 
 
 ACT = {'es': ('Terapia de aceptación y compromiso (ACT) online',
-              ['Terapia de aceptación y compromiso (ACT)', 'Terapias contextuales'])}
+              ['Terapia de aceptación y compromiso (ACT)', 'Terapias contextuales']),
+       'en': ('Online Acceptance and Commitment Therapy (ACT)',
+              ['Acceptance and Commitment Therapy (ACT)', 'Contextual therapies'])}
 SERVICIOS = {'pareja': PAREJA, 'act': ACT}
 
 
@@ -150,7 +152,7 @@ def paginas():
     r = [('index.html', 'portada'), ('en/index.html', 'portada'),
          ('sobre-mi.html', 'sobre-mi'), ('en/sobre-mi.html', 'sobre-mi'),
          ('acompanamiento-pareja-familia.html', 'pareja'), ('en/acompanamiento-pareja-familia.html', 'pareja'),
-         ('terapia-aceptacion-compromiso.html', 'act')]
+         ('terapia-aceptacion-compromiso.html', 'act'), ('en/terapia-aceptacion-compromiso.html', 'act')]
     for d in ('blog', 'en/blog'):
         for f in sorted(glob.glob(os.path.join(RAIZ, d, '*.html'))):
             ruta = f'{d}/{os.path.basename(f)}'
