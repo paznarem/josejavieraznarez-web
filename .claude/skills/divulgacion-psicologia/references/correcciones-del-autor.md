@@ -733,3 +733,7 @@ Patrón reutilizable (norma): en español, el nombre completo es «Teoría de Ma
 ### 162. Página de servicio: ayuda a mano y sin explicar los límites de los estudios (página de ACT, 26-12-2026)
 Comentario del autor: «Fuera» a los dos párrafos sobre lo que los estudios de la ACT no demuestran; «sí» a añadir, donde se habla de alguien que amenaza o controla, el enlace a «Si tienes miedo de la otra persona».
 Patrón reutilizable: en una página de servicio, la investigación se cuenta con el recuento y qué es un ensayo, sin afirmar eficacia. Si el texto nombra a una persona que amenaza o controla, lleva el 112 y un enlace a la ayuda completa.
+
+### 163. Los seis procesos, por separado y unidos en el hexaflex (página de ACT, 26-12-2026)
+Comentario del autor: quitar que la aceptación, la defusión y el momento presente forman el mindfulness, dejar cada descripción independiente e indicar que forman «el hexágono de la flexibilidad, llamado hexaflex, donde todos los procesos están integrados e interrelacionados».
+Patrón reutilizable: donde se presenten los seis procesos juntos, cada uno se describe por sí solo y la relación entre ellos se cuenta con el hexaflex, no agrupando algunos como mindfulness. Matiza los precedentes 29 y 42, que siguen para cuando un artículo hable de mindfulness.

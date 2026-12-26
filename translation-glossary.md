@@ -38,6 +38,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Acción comprometida | Committed action |
 | Desesperanza creativa | Creative hopelessness |
 | Hexaflex | Hexaflex |
+| Hexágono de la flexibilidad | Flexibility hexagon |
 | Marcos relacionales | Relational frames |
 | Transformación de funciones | Transformation of functions |
 | Perspectiva deíctica | Deictic perspective |

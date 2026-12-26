@@ -79,6 +79,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - El servicio de pareja y familia es «acompañamiento», no «terapia»; los nombres de modelos no cambian (150). En páginas de servicio, sin casuística de condiciones (151).
 - «Teoría de Marcos Relacionales (TMR; en inglés, RFT)»; en los textos ingleses, solo RFT (161, norma).
 - En páginas de servicio, sin párrafos sobre los límites de los estudios ni afirmaciones de eficacia; si se nombra a alguien que amenaza o controla, el 112 y el enlace a la ayuda completa (162).
+- Los seis procesos juntos: cada uno descrito por separado, y unidos en el hexágono de la flexibilidad o hexaflex, «integrados e interrelacionados»; no se agrupan algunos como mindfulness (163).
 
 ## 4. Series: partes, títulos y remisiones
 
