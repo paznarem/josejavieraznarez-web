@@ -23,20 +23,22 @@
     todos('a[href="#limites"]').forEach(function (a) { a.addEventListener('click', function () { setTimeout(abrirDestino, 0); }); });
     abrirDestino();
 
-    /* 3. El hexaflex: al tocar un proceso se ven sus cinco líneas y la luz va y viene por ellas.
-       Al tocarlo otra vez, o al tocar fuera, vuelven todas */
+    /* 3. El hexaflex: al tocar un proceso se ven sus cinco líneas y la luz va y viene por ellas
+       hasta que se toca otra vez, o fuera. Hay dos, el de la flexibilidad y el de la
+       inflexibilidad: al tocar uno, el otro se para */
     var conMov = document.documentElement.classList.contains('mov');
     function parar(h) {
         todos('.va', h).forEach(function (l) { l.classList.remove('va', 'alreves'); l.style.removeProperty('--espera'); });
         todos('.late', h).forEach(function (p) { p.classList.remove('late'); });
     }
     todos('.hexaflex').forEach(function (h) {
-        var procesos = todos('.hx-p', h);
+        var procesos = todos('.hx-p', h), textos = todos('.hx-t', h);
         function elegir(n) {
             parar(h);
             h.classList.toggle('elegido', n !== null);
             procesos.forEach(function (p, i) { p.setAttribute('aria-pressed', i === n ? 'true' : 'false'); });
             todos('.hx-l', h).forEach(function (l) { l.classList.toggle('suya', n !== null && (+l.dataset.a === n || +l.dataset.b === n)); });
+            textos.forEach(function (t, i) { t.classList.toggle('ver', i === (n === null ? 0 : n + 1)); });
             if (n === null || !conMov) return;
             h.classList.add('on', 'tocado');
             void h.offsetWidth;      // para que la luz empiece de nuevo si se toca seguido
@@ -49,7 +51,7 @@
         procesos.forEach(function (p, i) {
             p.addEventListener('click', function () { elegir(p.getAttribute('aria-pressed') === 'true' ? null : i); });
         });
-        document.addEventListener('click', function (e) { if (h.classList.contains('elegido') && !e.target.closest('.hx-p')) elegir(null); });
+        document.addEventListener('click', function (e) { if (h.classList.contains('elegido') && !(h.contains(e.target) && e.target.closest('.hx-p, .hx-pista'))) elegir(null); });
     });
 
     if (!conMov) return;
