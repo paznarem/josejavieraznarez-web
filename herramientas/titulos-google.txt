@@ -385,6 +385,23 @@ blog/botiquin-antes-de-salir-a-tocar-2.html | Nervios antes de salir al escenari
 blog/botiquin-antes-de-salir-a-tocar-3.html | Temblor, error o mente en blanco al tocar: qué hacer
 blog/botiquin-antes-de-salir-a-tocar-4.html | Después de un concierto no dejo de pensar en los fallos
 blog/botiquin-antes-de-salir-a-tocar-5.html | Tarjeta para los nervios antes de tocar en público
+blog/ansiedad-en-una-audicion.html | Nervios en una audición: ¿se puede tocar bien con ellos?
+blog/ansiedad-en-una-audicion-2.html | ¿Estrés, ansiedad o agotamiento antes de una audición?
+blog/ansiedad-en-una-audicion-3.html | Me bloqueo ante el tribunal en una audición: qué hacer
+blog/ansiedad-en-una-audicion-4.html | Grabar el vídeo de una audición: cuándo dejar de repetir
+blog/ansiedad-en-una-audicion-5.html | Miedo al error en músicos: ¿y si también puede ayudarme?
+blog/ansiedad-en-una-audicion-6.html | Cómo seguir tocando después de un error en una audición
+blog/ansiedad-en-una-audicion-7.html | Quiero tanto esa plaza que no me sale: tocar con presión
+blog/ansiedad-en-una-audicion-8.html | Qué quiero transmitir cuando toco: cómo encontrarlo
+blog/ansiedad-en-una-audicion-9.html | He perdido las ganas de tocar: cómo volver a la música
+blog/ansiedad-en-una-audicion-10.html | Qué busca el tribunal en una audición y cómo prepararla
+blog/ansiedad-en-una-audicion-11.html | Cómo ensayar para una audición si en casa sí me sale
+blog/ansiedad-en-una-audicion-12.html | Estudio muchas horas de música y no avanzo: qué mirar
+blog/ansiedad-en-una-audicion-13.html | Cuánta activación necesito para tocar bien una audición
+blog/ansiedad-en-una-audicion-14.html | Qué hacer el día antes de una audición de música
+blog/ansiedad-en-una-audicion-15.html | Qué hacer después de una audición, salga bien o salga mal
+blog/ansiedad-en-una-audicion-16.html | Me rechazan en todas las audiciones: ¿cómo sigo?
+blog/ansiedad-en-una-audicion-17.html | Audiciones de orquesta: cuánto cuestan y hasta cuándo ir
 
 ## Descripciones
 

@@ -480,16 +480,29 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Pasaje | Passage |
 | Fraseo | Phrasing |
 | Digitación | Fingering |
+| Extractos (de orquesta) | Excerpts |
+| Biombo (en una audición) | Screen |
+| Bolo | Gig |
+| Afinación | Intonation |
+| Anacrusa | Pickup |
+| Caja (instrumento) | Snare drum |
+| Entrada en frío | Cold entrance |
+| Bases (de una convocatoria) | Audition requirements |
+| Lectura a primera vista | Sight-reading |
+| Banda municipal | City band |
+| «Lo que van a escuchar» | What they'll be listening for |
+| Estudiar (el instrumento) | Practice (no «study») |
+| Ir a mil | Racing (no «speeding») |
+| Dar vueltas (a algo) | Going round in circles; ruminating |
 
 ## Nombres de series de artículos:
 
 | Español | English |
 |---|---|
-| Cuando la ansiedad y el estrés acompañan | When anxiety and stress come along |
 | Toca aunque tiembles | Play even if you tremble |
 | Miedo escénico en músicos · Toca aunque tiembles | Stage fright in musicians · Play even if you tremble |
 | Botiquín para antes de salir a tocar: qué hacer con los nervios, el temblor o la mente en blanco | First-aid kit for right before you play: what to do about nerves, shaking or going blank |
-| Ansiedad y estrés en una audición musical: cómo tocar bien con nervios (sin publicar) | Anxiety and stress in a music audition: how to play well with nerves |
+| Ansiedad y estrés en una audición musical: cómo tocar bien con nervios | Anxiety and stress in a music audition: how to play well with nerves |
 | Miedo escénico en el teatro, la danza y otras artes (sin publicar) | Stage fright in theater, dance and other performing arts |
 | Miedo a competir (sin publicar) | Fear of competing |
 | Sé hacerlo, pero cuando me evalúan me bloqueo (sin publicar) | I know how to do it, but when I'm evaluated I freeze |
