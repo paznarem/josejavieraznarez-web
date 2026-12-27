@@ -753,3 +753,51 @@ Patrón reutilizable (norma): los gestos se dan como ejemplos y nunca como una l
 ### 167. La etiqueta tiene historia y se matiza, no se abandona (serie «Vínculo y apego en la vida adulta», 26-12-2026)
 Corrección del autor: «apego», «trauma» o «ansiedad» sirven para entendernos.
 Patrón reutilizable: se cuenta de dónde viene la palabra y con qué la hemos unido (marcos relacionales), y se vuelve a lo que la persona hace con cada cual. No se propone dejar de usarla.
+
+### 168. Exposición, extinción y moldeamiento, con valores, palabras y procesos (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Comentario del autor: «lo más importante en toda la web». Quien llega de Google a cualquier artículo tiene que sentir «esto es diferente» y «esto me ayuda», nunca «lo de siempre».
+Patrón reutilizable (norma): cada técnica lleva para quién o para qué se hace, la frase que cambia al hacerla y el proceso que se practica, con dos o tres personas distintas. Al final de cada paso queda algo propio (la tía que canta la letra, no «me sudaban menos las manos»). Completa los precedentes 81, 82 y 129.
+
+### 169. La defusión no va suelta (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Corrección del autor: es «una enseñanza imprescindible», unida a la atención al presente, al yo como proceso y como contexto y a los valores, antes y durante la práctica.
+Patrón reutilizable (norma en las series de miedo escénico): ver la frase, notar quién la oye, volver a lo que ocurre y llevarlo hacia lo que importa. Cada proceso, junto a su contrario del hexágono de la inflexibilidad.
+
+### 170. Flexibilidad e inflexibilidad son dos trabajos (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Comentario del autor: ampliar una y disminuir la otra, con ejemplos en los que conviven.
+Patrón reutilizable (norma): se enseña con personas que han avanzado en una y siguen igual en la otra. Completa el precedente 70.
+
+### 171. El momento presente no es relajarse (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Comentario del autor: distinguirlo de la relajación, la respiración, el yoga, la meditación y vaciar la mente; y el yo como contexto, en todos los procesos, sin convertirlo en algo que se tiene.
+Patrón reutilizable (norma): una lista corta con lo que busca cada práctica y lo que se busca aquí, sin desmerecer ninguna, y el para qué al que se vuelve.
+
+### 172. El cimiento: validación, desesperanza creativa y autocompasión (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Comentario del autor: el resto va encima, «bajo la batuta de los valores». La acción sin un para qué no dura, y el refuerzo positivo que nace de lo que importa no es el aplauso.
+Patrón reutilizable (norma): antes de pedir nada se reconoce lo que ha costado; y cada acción comprometida dice para quién o para qué se hace.
+
+### 173. Comprender no es aceptar el trato (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Comentario del autor: al músico siempre se le protege.
+Patrón reutilizable (norma): donde el texto explica lo que hace quien humilla, o lo que hace la persona mientras tanto, se dice que se hace sitio a lo que se siente, no al trato. Las clases individuales no se pintan como un peligro: son un encuentro de confianza entre dos.
+
+### 174. La medicación, ni banalizada ni temida (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Comentario del autor: decir el efecto, no solo «peligroso»; y contar lo que relatan los músicos, «no me tembló nada, y no era yo», unido a la activación.
+Patrón reutilizable (norma): qué puede hacer, qué no puede hacer y qué no se sabe de cada persona; quien la receta decide, y no se retira por cuenta propia.
+
+### 175. La activación, unida a la ansiedad y al estrés (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Comentario del autor: mucha puede ser justo la que hace falta, o pasarse; por debajo de un umbral también se pierde.
+Patrón reutilizable (norma en miedo escénico, deporte y escena): cada persona aprende cómo responde su cuerpo y cuánta activación necesita. No se presenta como un concepto más.
+
+### 176. Fuera el «busca un psicólogo» (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Corrección del autor: «Los artículos no son un gancho de trabajo, sino una ayuda, un acompañamiento». Quien lee ya sabe que existe esa opción, y repetirlo le quita fuerza cuando de verdad es grave.
+Patrón reutilizable (norma, para toda la web): en «Cuándo pedir ayuda» se quedan el 024, el 112 y los demás teléfonos, el médico o el fisioterapeuta cuando hay algo de salud, los apoyos del sitio (centro, sindicato) y las personas de confianza, con una frase para empezar. Sustituye al precedente 132 en los textos nuevos.
+
+### 177. Dos series hermanas se invitan y no se repiten (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Comentario del autor: quien acaba una tiene que quedarse con ganas de leer la otra.
+Patrón reutilizable (norma): cada una dice qué encuentra el lector en la otra, con escenas concretas («el compás doce»), y ninguna vuelve a explicar lo de su hermana.
+
+### 178. Nombres propios en los diálogos, y lenguaje de músico (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Corrección del autor: nombres que no se repitan en lugar de «M» y «H»; «más piano» y no «más bajo»; «la voz más grave» y no «la voz de abajo».
+Patrón reutilizable: cada diálogo con su nombre, también frente a las series hermanas; una frase, la primera vez, dice que son inventados. En música, el matiz y el registro no se confunden. Los ejemplos de cada término, con distintos instrumentos.
+
+### 179. El nombre de la serie, con lo que se busca delante (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
+Decisión del autor: «lo que sea mejor para Google», al elegir entre «Toca aunque tiembles» y «Miedo escénico en músicos».
+Patrón reutilizable: la búsqueda va delante y el nombre de siempre, detrás, unidos con «·» para que los dos se vean encima del título. En los demás textos se cita con el nombre corto.

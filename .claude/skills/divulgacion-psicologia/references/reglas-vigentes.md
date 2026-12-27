@@ -33,14 +33,18 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 | Refuerzo negativo | Refuerzo positivo, en el mismo sitio | 36 |
 | Invalidación | Validación | 35, 40 |
 | Validación | Hipervalidación. Validar no es dar la razón ni aceptar un grito o un trato sin respeto: se valida lo que siente, no la conducta. Si también sale la unión empática, las tres con el mismo caso | 35, 68 (norma), 142 |
-| Contacto con el momento presente | Mindfulness como conjunto de procesos, no como relajación, y meditación contextual | 29, 42 |
+| Contacto con el momento presente | Distinto de relajarse, respirar, meditar o vaciar la mente (171). Mindfulness como conjunto de procesos, no como relajación, y meditación contextual | 29, 42 |
 | Acción comprometida | Aprendizaje que va de la aceptación al cambio; horizonte (los valores, una vida elegida en libertad); libertad y dignidad frente a tratar el malestar como una avería. Si se nombra la medicación, se remite a quien la receta | 30, 44, 82 |
 | Valores | Como horizonte, distinguidos de las metas. «Lo que te importa» se puede seguir usando después | 49, 72 |
 | Aceptación | Frente a la resignación, con ejemplos de las dos en paralelo | 83 |
+| Defusión | Presente, yo como proceso y contexto, y valores, en la misma escena; cada proceso, junto a su contrario | 169 |
+| Exposición, extinción, moldeamiento | Para quién se hace, la frase que cambia y el proceso que se practica | 168 (norma) |
+| Activación | Unida a la ansiedad y al estrés, con su margen por arriba y por abajo | 175 |
+| Comprender lo que hace quien daña | Se hace sitio a lo que se siente, no al trato | 173 (norma) |
 | Desesperanza creativa | Tres piezas: buscar soluciones es normal; a veces es luchar contra lo que se siente; se empieza validando lo intentado | 66 |
 | Seguir reglas | Rastreo (tracking), complacencia (pliance), intensificación (augmenting), contracomplacencia (counterpliance): solo las que el texto describe, cada una con su ejemplo. Ninguna es buena ni mala: importa si la regla es rígida o flexible | 43, 50, 71 |
 | Yo como contenido, proceso y contexto | Juntos cuando el texto los describe | 37 |
-| Flexibilidad psicológica | Inflexibilidad, como dimensión independiente, donde se hable de comprobar el cambio | 70 (norma) |
+| Flexibilidad psicológica | Inflexibilidad, como dimensión independiente, donde se hable de comprobar el cambio. Son dos trabajos, con ejemplos en los que conviven | 70, 170 (norma) |
 | Análisis funcional | Entero: «análisis funcional conductual-contextual» | 67 |
 | Un sitio, hora o persona que se ha vuelto la señal de empezar | Estímulo discriminativo (no condicionamiento), y que ahí se puede aprender otra respuesta | 94 |
 | Generalización | Lo que añaden las palabras: transferencia de funciones y relaciones derivadas, con la escena | 60, 73 |
@@ -73,7 +77,8 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - De un refrán con varias versiones, la más respetuosa: «de qué careces», no «de qué cojeas» (135).
 - «Tú», no «uno» (78, 88). El lector, sin género (95).
 - «Lo que mucha gente llama…» para expresiones que el lector busca: «carga mental», «la ley del hielo» (104).
-- «Un profesional de la psicología», sin insistir en si es sanitario; «tu centro de salud» se queda siempre (132).
+- Sin «busca un psicólogo» ni «un profesional de la psicología»: los teléfonos, el médico o el fisioterapeuta cuando hay algo de salud, los apoyos del sitio y las personas de confianza, con una frase para empezar (176, norma; en los textos nuevos sustituye al 132).
+- Medicación: qué puede hacer, qué no y qué no se sabe de cada uno. Ni se banaliza ni se asusta, y no se retira por cuenta propia (174, norma).
 - Una etiqueta diagnóstica coloquial («tengo TOC») ni se confirma ni se niega: se describe la conducta y para qué sirve (85).
 - «¿TOC?» se puede usar en títulos, porque es una expresión popular; se cuentan sus dos usos (155). Sin criterios diagnósticos: basta con que preocupe (156).
 - Una mención mínima al respaldo científico, sin autores ni terapias (17). No se añaden datos sobre el mundo profesional del lector (11).
@@ -101,7 +106,9 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Al partir o juntar partes:** el resumen del principio habla solo de la anterior, «Lo que viene» solo de la siguiente, y el cierre recoge lo que hay en esa parte (108). Con más de veinte partes, el índice lleva grupos con nombre (109).
 - **Firma:** «José Javier», sin la firma larga. Las credenciales están en la tarjeta de contacto que la página pone al final de cada lectura (87).
 - **Invitación a la consulta:** solo en la tarjeta de contacto. El cierre «Si quieres ir más lejos» o parecido se quita de los textos nuevos y de los que se readapten; si cuenta además otra cosa, eso se queda (123).
-- Cada serie se enlaza con las que hablan de lo mismo, en los dos sentidos (148).
+- Cada serie se enlaza con las que hablan de lo mismo, en los dos sentidos (148). Dos series hermanas se invitan y no se repiten (177).
+- Diálogos con nombre propio, sin repetirlo, en lugar de «M» y «H» (178).
+- El nombre lleva delante lo que se busca en Google (179).
 
 ## 5. Botiquines y textos para quien está en crisis o en peligro
 

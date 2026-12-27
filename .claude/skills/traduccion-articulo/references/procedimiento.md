@@ -135,6 +135,9 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «What there is, is learning», «that shift is silent», «the change of criterion»: una abstracción como sujeto → quién hace qué («what you have is something you learned»).
 - Una ley que «no se puede desobedecer» es, en inglés, «a law of nature»: las otras sí se desobedecen.
 - Británico de casa: «sofa», «heating», «football», «a series» → «couch», «heater», «soccer», «a TV show».
+- Preguntas en fila dentro de una frase, con «?,» («did it work?, and in the long run?»): en inglés, cada una es una frase con su mayúscula.
+- «You have…» para señalar otra lectura («You have "Fear of competing"») suena a diagnóstico → «There's…», «See…».
+- «Nobody must…» no es una prohibición natural → «nobody can ever…».
 - Un reemplazo automático deja restos que el comprobador no ve («pushd»). Después de cualquier reemplazo, se releen esas líneas.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.

@@ -382,7 +382,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Proyecto de vida (tema del blog) | Your life project |
 | Aplazar lo importante (tema del blog) | Putting off what matters |
 | Crianza (tema del blog) | Parenting |
-| Miedo escénico y música (tema del blog) | Stage fright and music |
+| Miedo escénico (tema del blog; hasta el 27-12-2026, «Miedo escénico y música») | Stage fright |
 | Lo que duele y no se puede cambiar (línea de «Vivir con dolor») | What hurts and can't be changed |
 | Lectura / lecturas (del blog) | Reading / readings |
 | Consultoría de pareja (servicio) | Couples support (nunca «couples consulting», que suena a empresa) |
@@ -435,6 +435,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Preguntar directamente y sin juicio —«¿estás pensando en quitarte la vida?»— abre la conversación, y las revisiones disponibles no encuentran que aumente el riesgo | Asking directly and without judgment—"are you thinking about taking your own life?"—opens up the conversation, and the research reviews available have not found that it increases the risk |
 | Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona que haya sufrido un delito, aunque no haya denunciado | The Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito) offer free help to anyone who has been the victim of a crime, even if they haven't reported it |
 | Si eres menor de edad, la Fundación ANAR atiende en el 116 111 y en el 900 20 20 10, gratis y a cualquier hora | If you're under 18, in Spain you can call the ANAR Foundation at 116 111 or 900 20 20 10, free of charge and at any hour |
+| Si piensas en hacerte daño o en quitarte la vida, llama al 024: es gratuito y atiende a cualquier hora | If you think about harming yourself or taking your own life, in Spain call 024: it's free and open at any hour |
+| Pensar en no seguir viviendo | Thinking that you don't want to go on living (nunca «thinking about not going on living») |
 | No hace falta llegar al límite: se puede pedir ayuda en cualquier momento | You don't have to reach your limit: you can ask for help at any time |
 | Para empezar basta una frase como esta | A sentence like this is enough to get started |
 | Quiero entender qué me pasa y aprender a responder de otra manera | I want to understand what's going on with me and learn to respond differently |
@@ -452,6 +454,26 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Español | English |
 |---|---|
 | Ansiedad escénica / Ansiedad de rendimiento musical | Music Performance Anxiety (MPA) |
+| Miedo escénico | Stage fright |
+| Compás (47) | Measure (47) (nunca «bar», que es británico) |
+| Compañero de atril / de fila / concertino | Stand partner / section player / concertmaster |
+| Tribunal, jurado (de una prueba) | Panel |
+| Plaza (en una orquesta) | Position; «the job», en boca de alguien |
+| Prueba, audición | Audition; «prueba con fecha», an audition coming up |
+| Nota rozada | A flubbed note; de viento, a cracked note |
+| Más piano | Softer |
+| Lo que suena / volver a lo que suena | The sound / come back to the sound (nunca «what's sounding») |
+| Apretar (el arco, la mano) | Squeeze, grip, con su objeto; sin objeto, tense up |
+| La regla que te aprieta | The rule that has a grip on you |
+| Tocar hacia lo que te importa, con lo que haya | Play toward what matters to you, with whatever is there |
+| Tocar con eso ahí | All of that can be there while you play (nunca «play with that», que es juguetear) |
+| Salir (a tocar) | Go on stage la primera vez; «go on», solo si no se confunde con «continuar» |
+| Una ayuda / una condición (para tocar) | A help / a requirement (junto a la medicación, «condition» se lee como enfermedad) |
+| La pala, cavar, el hoyo | The shovel, digging, the hole |
+| Escalera / peldaño (exposición) | Ladder / rung |
+| Medir cada frase (al hablar) | Weigh every word |
+| Aguantar | Put up with things |
+| Clase (de instrumento) / clase colectiva | Lesson / ensemble class |
 | Audición | Audition |
 | Atril | Music stand |
 | Arco | Bow |
@@ -465,6 +487,13 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 |---|---|
 | Cuando la ansiedad y el estrés acompañan | When anxiety and stress come along |
 | Toca aunque tiembles | Play even if you tremble |
+| Miedo escénico en músicos · Toca aunque tiembles | Stage fright in musicians · Play even if you tremble |
+| Botiquín para antes de salir a tocar: qué hacer con los nervios, el temblor o la mente en blanco | First-aid kit for before you play: what to do about nerves, shaking or going blank |
+| Ansiedad y estrés en una audición musical: cómo tocar bien con nervios (sin publicar) | Anxiety and stress in a music audition: how to play well with nerves |
+| Miedo escénico en el teatro, la danza y otras artes (sin publicar) | Stage fright in theater, dance and other performing arts |
+| Miedo a competir (sin publicar) | Fear of competing |
+| Sé hacerlo, pero cuando me evalúan me bloqueo (sin publicar) | I know how to do it, but when I'm evaluated I freeze |
+| Miedo escénico al hablar en público: habla aunque te tiemble la voz (sin publicar) | Fear of public speaking: speak even if your voice trembles |
 | Flexibilidad psicológica | Psychological flexibility |
 | Colecho | Co-sleeping |
 | Autocompasión | Self-compassion |
