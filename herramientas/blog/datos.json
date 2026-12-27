@@ -204,14 +204,15 @@
     {
       "id": "musica",
       "es": {
-        "nombre": "Miedo escénico y música"
+        "nombre": "Miedo escénico"
       },
       "en": {
-        "nombre": "Stage fright and music"
+        "nombre": "Stage fright"
       },
       "series": [
-        "toca-aunque-tiembles",
-        "audiciones"
+        "audiciones",
+        "miedo-escenico-en-musicos",
+        "botiquin-antes-de-salir-a-tocar"
       ]
     }
   ],
@@ -1154,6 +1155,79 @@
       ]
     },
     {
+      "id": "miedo-escenico-en-musicos",
+      "tipo": "serie",
+      "tema": "musica",
+      "es": {
+        "nombre": "Miedo escénico en músicos · Toca aunque tiembles",
+        "descripcion": "Para músicos que lo han intentado casi todo y siguen temblando. No es un método para quitarte los nervios. Es un camino para tocar hacia lo que te importa mientras están."
+      },
+      "en": {
+        "nombre": "Stage fright in musicians · Play even if you tremble",
+        "descripcion": "For musicians who have tried almost everything and still shake. It isn't a method for getting rid of your nerves. It's a way of playing toward what matters to you while they're there."
+      },
+      "lecturas": [
+        "miedo-escenico-en-musicos",
+        "miedo-escenico-en-musicos-2",
+        "miedo-escenico-en-musicos-3",
+        "miedo-escenico-en-musicos-4",
+        "miedo-escenico-en-musicos-5",
+        "miedo-escenico-en-musicos-6",
+        "miedo-escenico-en-musicos-7",
+        "miedo-escenico-en-musicos-8",
+        "miedo-escenico-en-musicos-9",
+        "miedo-escenico-en-musicos-10",
+        "miedo-escenico-en-musicos-11",
+        "miedo-escenico-en-musicos-12",
+        "miedo-escenico-en-musicos-13",
+        "miedo-escenico-en-musicos-14",
+        "miedo-escenico-en-musicos-15",
+        "miedo-escenico-en-musicos-16",
+        "miedo-escenico-en-musicos-17",
+        "miedo-escenico-en-musicos-18",
+        "miedo-escenico-en-musicos-19",
+        "miedo-escenico-en-musicos-20",
+        "miedo-escenico-en-musicos-21",
+        "miedo-escenico-en-musicos-22",
+        "miedo-escenico-en-musicos-23",
+        "miedo-escenico-en-musicos-24",
+        "miedo-escenico-en-musicos-25",
+        "miedo-escenico-en-musicos-26"
+      ],
+      "relacionadas": [
+        "botiquin-antes-de-salir-a-tocar",
+        "audiciones",
+        "miedo",
+        "autoestima-dependiente"
+      ]
+    },
+    {
+      "id": "botiquin-antes-de-salir-a-tocar",
+      "tipo": "botiquin",
+      "tema": "musica",
+      "es": {
+        "nombre": "Botiquín para antes de salir a tocar: qué hacer con los nervios, el temblor o la mente en blanco",
+        "descripcion": "Para cualquiera que vaya a tocar o cantar delante de otros: un concierto, un examen, una audición, el recital de fin de curso, tres canciones en un bar. No está pensado para quitarte los nervios. Está pensado para que puedas tocar con ellos. Busca dónde estás ahora y lee solo eso."
+      },
+      "en": {
+        "nombre": "First-aid kit for right before you play: what to do about nerves, shaking or going blank",
+        "descripcion": "For anyone who is going to play or sing in front of other people: a concert, an exam, an audition, the end-of-year recital, three songs in a bar. It isn't meant to take your nerves away. It's meant to let you play with them. Look for where you are now and read only that."
+      },
+      "lecturas": [
+        "botiquin-antes-de-salir-a-tocar",
+        "botiquin-antes-de-salir-a-tocar-2",
+        "botiquin-antes-de-salir-a-tocar-3",
+        "botiquin-antes-de-salir-a-tocar-4",
+        "botiquin-antes-de-salir-a-tocar-5"
+      ],
+      "relacionadas": [
+        "miedo-escenico-en-musicos",
+        "audiciones",
+        "miedo",
+        "autoestima-dependiente"
+      ]
+    },
+    {
       "id": "sesion",
       "tipo": "sesion",
       "tema": null,
@@ -1322,31 +1396,6 @@
       ]
     },
     {
-      "id": "toca-aunque-tiembles",
-      "tipo": "serie",
-      "tema": "musica",
-      "es": {
-        "nombre": "Toca aunque tiembles",
-        "descripcion": "Un programa fundamentado en la Ciencia Contextual del Comportamiento (ACT/CBS) para músicos con ansiedad escénica. No reducir el miedo: aprender a tocar con él presente."
-      },
-      "lecturas": [
-        "toca-aunque-tiembles-1",
-        "toca-aunque-tiembles-2",
-        "toca-aunque-tiembles-3",
-        "toca-aunque-tiembles-4",
-        "toca-aunque-tiembles-5",
-        "toca-aunque-tiembles-6",
-        "toca-aunque-tiembles-7",
-        "toca-aunque-tiembles-8",
-        "toca-aunque-tiembles-9"
-      ],
-      "relacionadas": [
-        "audiciones",
-        "miedo",
-        "estres-y-ansiedad"
-      ]
-    },
-    {
       "id": "audiciones",
       "tipo": "serie",
       "tema": "musica",
@@ -1367,7 +1416,7 @@
         "ansiedad-audicion-6"
       ],
       "relacionadas": [
-        "toca-aunque-tiembles",
+        "miedo-escenico-en-musicos",
         "estres-y-ansiedad",
         "autoestima-genuina"
       ]

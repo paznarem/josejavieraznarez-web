@@ -354,6 +354,37 @@ blog/vinculo-y-apego-en-la-vida-adulta-18.html | He perdido a la persona a la qu
 blog/vinculo-y-apego-en-la-vida-adulta-19.html | Me ha fallado un amigo: cómo decidir si vuelvo a confiar
 blog/vinculo-y-apego-en-la-vida-adulta-20.html | Cuido de todos y nadie me cuida a mí: qué puedo cambiar
 blog/vinculo-y-apego-en-la-vida-adulta-21.html | Hacer amigos a los 50, a los 70 o a los 90: cómo empezar
+blog/miedo-escenico-en-musicos.html | Miedo escénico: lo he probado todo y sigo igual
+blog/miedo-escenico-en-musicos-2.html | Propranolol para tocar: ¿puedo tocar sin la pastilla?
+blog/miedo-escenico-en-musicos-3.html | En casa me sale y en el escenario me bloqueo: qué practicar
+blog/miedo-escenico-en-musicos-4.html | Un fallo al tocar y me siento un fraude: cómo salir de ahí
+blog/miedo-escenico-en-musicos-5.html | Perfeccionismo en músicos: «tengo que tocar perfecto»
+blog/miedo-escenico-en-musicos-6.html | Me apunto a audiciones y luego cancelo: cómo dejar de huir
+blog/miedo-escenico-en-musicos-7.html | Ansiedad en el conservatorio: qué cambiar y qué pedir
+blog/miedo-escenico-en-musicos-8.html | Ansiedad en la orquesta: me agobia mi compañero de atril
+blog/miedo-escenico-en-musicos-9.html | Nervios antes de tocar: por qué luchar contra ellos empeora
+blog/miedo-escenico-en-musicos-10.html | Ya no disfruto tocando: qué hacer si la música te da igual
+blog/miedo-escenico-en-musicos-11.html | Miedo escénico en músicos: seis habilidades para tocar
+blog/miedo-escenico-en-musicos-12.html | Perfeccionismo con la pareja, los amigos y la familia
+blog/miedo-escenico-en-musicos-13.html | No duermo antes de una audición: por dónde empezar
+blog/miedo-escenico-en-musicos-14.html | No me quito de la cabeza que voy a fallar al tocar
+blog/miedo-escenico-en-musicos-15.html | Me tiemblan las manos al tocar: qué hacer con el temblor
+blog/miedo-escenico-en-musicos-16.html | Me pierdo en mi cabeza mientras toco: volver al sonido
+blog/miedo-escenico-en-musicos-17.html | Pánico a tocar en público: cómo practicarlo poco a poco
+blog/miedo-escenico-en-musicos-18.html | Me machaco después de tocar mal: cómo tratarme bien
+blog/miedo-escenico-en-musicos-19.html | Mi profesor de música me humilla: qué hacer
+blog/miedo-escenico-en-musicos-20.html | Ya no sé para qué toco: cómo volver a lo que me importa
+blog/miedo-escenico-en-musicos-21.html | Se me cierra la garganta al cantar en público: qué hacer
+blog/miedo-escenico-en-musicos-22.html | Solo me gusta tocar en casa: ¿tengo que dar conciertos?
+blog/miedo-escenico-en-musicos-23.html | Volver a tocar un instrumento después de muchos años
+blog/miedo-escenico-en-musicos-24.html | Mi hijo quiere dejar el instrumento: ¿insisto o le dejo?
+blog/miedo-escenico-en-musicos-25.html | No sé si dejar la música: cómo decidir si sigo o cambio
+blog/miedo-escenico-en-musicos-26.html | Ejercicio para tocar con miedo escénico, paso a paso
+blog/botiquin-antes-de-salir-a-tocar.html | Mañana toco y no puedo dormir: qué hacer esta noche
+blog/botiquin-antes-de-salir-a-tocar-2.html | Nervios antes de salir al escenario: qué hacer ahora
+blog/botiquin-antes-de-salir-a-tocar-3.html | Temblor, error o mente en blanco al tocar: qué hacer
+blog/botiquin-antes-de-salir-a-tocar-4.html | Después de un concierto no dejo de pensar en los fallos
+blog/botiquin-antes-de-salir-a-tocar-5.html | Tarjeta para los nervios antes de tocar en público
 
 ## Descripciones
 
