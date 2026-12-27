@@ -488,7 +488,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Cuando la ansiedad y el estrés acompañan | When anxiety and stress come along |
 | Toca aunque tiembles | Play even if you tremble |
 | Miedo escénico en músicos · Toca aunque tiembles | Stage fright in musicians · Play even if you tremble |
-| Botiquín para antes de salir a tocar: qué hacer con los nervios, el temblor o la mente en blanco | First-aid kit for before you play: what to do about nerves, shaking or going blank |
+| Botiquín para antes de salir a tocar: qué hacer con los nervios, el temblor o la mente en blanco | First-aid kit for right before you play: what to do about nerves, shaking or going blank |
 | Ansiedad y estrés en una audición musical: cómo tocar bien con nervios (sin publicar) | Anxiety and stress in a music audition: how to play well with nerves |
 | Miedo escénico en el teatro, la danza y otras artes (sin publicar) | Stage fright in theater, dance and other performing arts |
 | Miedo a competir (sin publicar) | Fear of competing |
