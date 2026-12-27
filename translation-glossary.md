@@ -289,6 +289,14 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Antigüedad (en una empresa) | Seniority (nunca «length of service») |
 | Que te hagan fijo | Your job is made permanent |
 | Atrincherarse | Dig in |
+| Cara (de la autocompasión: tierna y firme) | Side (nunca «face») |
+| Un primer gesto, un gesto pequeño (algo que se puede hacer) | A first step, a small thing (nunca «gesture») |
+| Anticipar lo peor | Expect the worst |
+| Lo que te importa cuidar / ¿qué me gustaría cuidar? | What you want to take care of / what would I like to take care of? |
+| Criterio (alivio inmediato frente a lo que importa) | Criterion |
+| Si algo de lo que has leído te ha resonado | If something has struck a chord with you (nunca «has resonated») |
+| No llegar (a todo, como padre, como pareja) | Fall short; not keep up |
+| Encuentro (con un amigo) | Get-together |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
@@ -414,6 +422,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | No es una promesa de que…; es que… | That doesn't mean…; it means that… |
 | Así lo hizo ella | Here's how she did it |
 | Puedes empezar así: «…» | You could start with something like this: "…" |
+| Te das cuenta, distingues qué está pasando, eliges un paso pequeño y miras qué ocurrió | You notice, you tell one thing from another, you choose a small step and you look at what happened |
+| En mi trabajo de acompañamiento psicológico podemos partir de una situación… | In my psychological support sessions we can start from a situation… |
+| En la primera / segunda parte vimos… En esta tercera parte… | In the first / second part we saw… In this third part… (nunca «in part two») |
 | Si hay peligro ahora, lo primero es ponerte a salvo y pedir ayuda, sin esperar a reunir pruebas. Dejar constancia (fechas, mensajes, testigos) ayuda solo si es seguro hacerlo, y nunca desde un móvil o un ordenador que esa persona pueda revisar | If there is danger now, the first thing is to get to safety and ask for help; don't wait until you've gathered evidence. Keeping a record (dates, messages, witnesses) only helps if it is safe to do so, and never on a phone or computer that person can check |
 | Si hay amenazas o violencia en casa, el 016 atiende las 24 horas, es gratuito y no deja rastro en la factura (…) | If there are threats or violence at home, in Spain the 016 line is open 24 hours a day, is free and leaves no trace on the bill (…) |
 | Si en algún momento piensas en hacerte daño, llama al 024. Si temes por tu seguridad o la de otra persona, llama al 112 (fuera de España, al número de emergencias de tu país) | If at any point you think about harming yourself, in Spain call 024. If you fear for your safety or someone else's, call 112. Elsewhere, call your local emergency number |
