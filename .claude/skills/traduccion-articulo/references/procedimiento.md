@@ -130,6 +130,11 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Again», «yet» y «anymore» al final de una frase larga se unen a lo que no es: «choose what you do again», «explain what's happening to you yet» → «once again choose what you do», «you don't yet know how to explain…».
 - «Sostener» y «dar forma a» sin complemento claro: «my capacity to hold», «which gave shape to…» → «to be there for others», «the inspiration for…».
 - En páginas legales y tarifas, un «which» o un «they» que puede ir con dos cosas cambia una condición: se repite el sujeto. Cada condición se coteja con el español aunque el inglés publicado suene bien: en las tarifas faltaba «justificada» y en el aviso legal, parte del derecho de oposición.
+- Un inciso entre rayas en casi cada párrafo, como en español, cansa en inglés: se deja la raya donde da énfasis; lo demás, con comas, entre paréntesis o en una frase aparte.
+- La ristra de «No X. No Y. Solo Z» sin sujeto («Not getting rid of the activation. Not convincing yourself…») → «You don't get rid of… You don't convince yourself… You just notice».
+- «What there is, is learning», «that shift is silent», «the change of criterion»: una abstracción como sujeto → quién hace qué («what you have is something you learned»).
+- Una ley que «no se puede desobedecer» es, en inglés, «a law of nature»: las otras sí se desobedecen.
+- Británico de casa: «sofa», «heating», «football», «a series» → «couch», «heater», «soccer», «a TV show».
 - Un reemplazo automático deja restos que el comprobador no ve («pushd»). Después de cualquier reemplazo, se releen esas líneas.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
