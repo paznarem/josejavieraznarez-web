@@ -1155,6 +1155,43 @@
       ]
     },
     {
+      "id": "audiciones",
+      "tipo": "serie",
+      "tema": "musica",
+      "es": {
+        "nombre": "Ansiedad y estrés en una audición musical: cómo tocar bien con nervios",
+        "descripcion": "Preparar una prueba, tocarla con los nervios que haya y cuidar los días de después, salga como salga"
+      },
+      "en": {
+        "nombre": "Anxiety and stress in a music audition: how to play well with nerves",
+        "descripcion": "Preparing for an audition, playing it with whatever nerves there are and taking care of the days afterward, however it goes"
+      },
+      "lecturas": [
+        "ansiedad-en-una-audicion",
+        "ansiedad-en-una-audicion-2",
+        "ansiedad-en-una-audicion-3",
+        "ansiedad-en-una-audicion-4",
+        "ansiedad-en-una-audicion-5",
+        "ansiedad-en-una-audicion-6",
+        "ansiedad-en-una-audicion-7",
+        "ansiedad-en-una-audicion-8",
+        "ansiedad-en-una-audicion-9",
+        "ansiedad-en-una-audicion-10",
+        "ansiedad-en-una-audicion-11",
+        "ansiedad-en-una-audicion-12",
+        "ansiedad-en-una-audicion-13",
+        "ansiedad-en-una-audicion-14",
+        "ansiedad-en-una-audicion-15",
+        "ansiedad-en-una-audicion-16",
+        "ansiedad-en-una-audicion-17"
+      ],
+      "relacionadas": [
+        "miedo-escenico-en-musicos",
+        "rumiacion",
+        "miedo"
+      ]
+    },
+    {
       "id": "miedo-escenico-en-musicos",
       "tipo": "serie",
       "tema": "musica",
@@ -1393,32 +1430,6 @@
         "familia",
         "sin-traumas",
         "crianza-contextual"
-      ]
-    },
-    {
-      "id": "audiciones",
-      "tipo": "serie",
-      "tema": "musica",
-      "es": {
-        "nombre": "Cuando la ansiedad y el estrés acompañan",
-        "descripcion": "Una serie para músicos que preparan audiciones o actuaciones con estrés y ansiedad presentes. Desde el reencuadre funcional hasta el cierre operativo, con herramientas basadas en la Ciencia Contextual del Comportamiento."
-      },
-      "en": {
-        "nombre": "When anxiety and stress come along",
-        "descripcion": "Anxiety and stress are fully compatible with a competent musical audition. This article proposes a shift of direction: not to reduce activation, but to keep the repertoire available when it matters most. From Contextual Behavioral Science (CBS)."
-      },
-      "lecturas": [
-        "ansiedad-audicion-1",
-        "ansiedad-audicion-2",
-        "ansiedad-audicion-3",
-        "ansiedad-audicion-4",
-        "ansiedad-audicion-5",
-        "ansiedad-audicion-6"
-      ],
-      "relacionadas": [
-        "miedo-escenico-en-musicos",
-        "estres-y-ansiedad",
-        "autoestima-genuina"
       ]
     }
   ],

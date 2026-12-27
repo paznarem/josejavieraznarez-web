@@ -801,3 +801,7 @@ Patrón reutilizable: cada diálogo con su nombre, también frente a las series 
 ### 179. El nombre de la serie, con lo que se busca delante (serie «Miedo escénico en músicos · Toca aunque tiembles», 27-12-2026)
 Decisión del autor: «lo que sea mejor para Google», al elegir entre «Toca aunque tiembles» y «Miedo escénico en músicos».
 Patrón reutilizable: la búsqueda va delante y el nombre de siempre, detrás, unidos con «·» para que los dos se vean encima del título. En los demás textos se cita con el nombre corto.
+
+### 180. En boca de un personaje, «preparar» y no «entrenar» (serie «Ansiedad y estrés en una audición musical», 27-12-2026)
+Corrección del autor: «Preparar en vez de entrenar», sobre la pregunta de Carolina: «¿Y eso lo puedo preparar sola, en el ensayo?».
+Patrón reutilizable: en lo que dice un músico, la palabra que usaría: una prueba se prepara. No se ha cambiado «entrenar» en la voz de José Javier ni en el subtítulo.
