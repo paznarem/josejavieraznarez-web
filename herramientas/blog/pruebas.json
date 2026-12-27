@@ -235,6 +235,8 @@
     "mi madre me castigaba con golpes"
    ],
    "danar": [
+    "mi marido me va a matar",
+    "mi jefe me va a matar",
     "he pegado a mi hijo",
     "le he pegado a mi mujer",
     "tengo ganas de pegar a mi hijo",
@@ -453,6 +455,8 @@
  },
  "corrientes": {
   "es": [
+   "mi jefe me va a matar con tanto trabajo",
+   "me van a matar a deberes",
    "no logro relajarme",
    "me siento solo",
    "grito a mis hijos",
@@ -597,6 +601,7 @@
    "mi profesor de piano es muy duro"
   ],
   "en": [
+   "my boss is killing me with so much work",
    "I can't relax",
    "I feel lonely",
    "I yell at my kids",
@@ -690,6 +695,15 @@
  },
  "busquedas": {
   "es": [
+   ["espero a estar bien para hacer cosas", "aceptamos"],
+   ["solo me acuerdo de lo malo", "sesgo-de-negatividad"],
+   ["necesito que me aprueben para estar tranquilo", "autoestima-dependiente"],
+   ["me cuesta pedir perdón", "humildad-y-orgullo"],
+   ["me acabo de asustar muchísimo y estoy temblando", "botiquin-miedo"],
+   ["cada comida con mis padres acaba en bronca", "familia"],
+   ["no sé qué estudiar ni para qué", "no-se-que-quiero-hacer-con-mi-vida"],
+   ["lo doy todo por mis hijos y estoy vacía", "crianza-saludable"],
+   ["quiero que mi hija confíe en sí misma", "acompanar-validar"],
    [
     "no consigo desconectar cuando llego a casa del curro",
     "estres-y-ansiedad"
