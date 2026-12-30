@@ -98,7 +98,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Hipervalidación | Hypervalidation |
 | Reciprocidad | Reciprocity |
 | Rastreo / complacencia / intensificación (seguimiento de reglas) | Tracking / pliance / augmenting |
-| Marcos de comparación | Frames of comparison |
+| Marcos de comparación (A es mayor que B; también si el original dice «de distinción») | Frames of comparison |
 | Unión empática | Empathic joining |
 | Distanciamiento unificado | Unified detachment |
 | Meditación contextual | Contextual meditation |
@@ -406,6 +406,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 
 | Español | English |
 |---|---|
+| Compartir la cama con el bebé no es seguro en un sofá o un sillón, si nació antes de tiempo, o si alguien en la cama fuma, ha bebido alcohol o ha tomado drogas o medicación que da sueño | It is not safe to sleep with your baby on a couch or an armchair, or to share a bed if your baby was born early or if anyone in the bed smokes, has drunk alcohol, or has taken drugs or medication that causes drowsiness |
+| notar · dejar estar · volver · elegir · actuar | notice · let be · return · choose · act |
 | (en el móvil puede quedar en el registro de llamadas, de donde se puede borrar) | (the call may stay in your phone's call log, but you can delete it from there) |
 | No aparece en la factura, pero puede quedar en el registro de llamadas del móvil, de donde se puede borrar | The call doesn't appear on the bill, but it may stay in your phone's call log, and you can delete it from there |
 | Tienes dos puertas que no se excluyen, tu centro de salud y un profesional de la psicología | You have two doors, and you can use both: your health center and a psychology professional |
