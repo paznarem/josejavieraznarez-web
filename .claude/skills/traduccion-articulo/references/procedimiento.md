@@ -138,6 +138,10 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - Preguntas en fila dentro de una frase, con «?,» («did it work?, and in the long run?»): en inglés, cada una es una frase con su mayúscula.
 - «You have…» para señalar otra lectura («You have "Fear of competing"») suena a diagnóstico → «There's…», «See…».
 - «Nobody must…» no es una prohibición natural → «nobody can ever…».
+- Una pregunta entre comillas en mitad de la frase deja «?",»: «The question is no longer "How do I get out of this?", because…» → «…"How do I get out of this?" That question…».
+- «Desde» por punto de vista: «from which framework are you reading», «from RFT», «evaluate from what they didn't receive» → «what framework are you using to read», «RFT explains», «evaluate only by what they didn't receive».
+- «Llegar a consulta»: «arrive at consultation» → «come to sessions».
+- Escenas de una consulta que empiezan con el sustantivo y un relativo sin verbo («A father who cannot watch his son cry without…») → «A father can't see his son cry without…».
 - Un reemplazo automático deja restos que el comprobador no ve («pushd»). Después de cualquier reemplazo, se releen esas líneas.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
