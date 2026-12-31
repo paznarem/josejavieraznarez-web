@@ -307,6 +307,19 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Tener ganancias (una conducta que no ayuda) / lo que se puede perder | Has its advantages / There are also things you can lose |
 | Sirve para… (al presentar una herramienta) | This tool helps you… (nunca «It's for seeing…») |
 | Una regla más flexible, para ensayar | A more flexible rule to practice with |
+| Límite (que se pone a alguien) / sostener un límite | Limit («set a limit», no «boundary»: es lo que dice casi toda la web) / stand by it |
+| Tropiezo (algo que no sale) | Setback |
+| Discriminar (paso de las nueve preguntas) | Distinguish (nunca «discriminate», que se lee como discriminar a alguien) |
+| Revisar (una elección, un plan) | Reconsider (la elección, con datos nuevos); review (el plan, en una fecha); go back over it (darle vueltas) |
+| Continuar / ajustar / suspender / cambiar de dirección | Keep going / adjust / pause / change direction |
+| Cuatro salidas (persistir, ajustar, pasar a otro, dejarlo) | Four ways forward (persist, adjust, move on to another one, let it go) |
+| Un acto tierno / un acto firme | Something tender / something firm |
+| Socio (de un negocio) | Business partner (nunca «partner» a secas, menos aún en una frase sobre abuso) |
+| Te controla los contactos | Controls who you see (nunca «your contacts», que se lee como la agenda del móvil) |
+| Alguien de fuera (a quien contárselo) | Someone you trust outside the situation |
+| Comité de empresa | Works council; la primera vez, con «(the employees' representatives at the company)» |
+| Asociación de vecinos (del barrio) | Neighborhood association (no «homeowners' association», que es la comunidad del edificio) |
+| Duda vital / barrera del contexto / algo que me supera | A doubt about your life / a barrier in your context / something that's too much for me |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
@@ -455,6 +468,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Si alguien te humilla, te controla o te amenaza, no hace falta esperar a que vaya a más | If someone humiliates you, controls you or threatens you, you don't have to wait for it to get worse |
 | El 016 atiende las violencias contra las mujeres: es gratuito, funciona a cualquier hora y no aparece en la factura (…) | In Spain, the 016 line is for violence against women: it's free, open 24 hours a day and doesn't appear on the bill (…) |
 | Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona, sin que haga falta denunciar | The Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito) offer free help to anyone, even if they haven't reported anything to the police |
+| Pedir ayuda por cómo te afecta no es exagerar, y puedes hacerlo en cualquier momento | If you ask for help because of how it's affecting you, you aren't exaggerating, and you can do it at any time |
+| Guarda mensajes o deja constancia solo si es seguro y no desde un aparato que puedan revisar | Save messages or keep a record only if it's safe to do so, and not on a device that someone else can check |
+| Las herramientas de este artículo no sirven para aguantarlo | The tools in this article aren't meant to help you put up with it |
 | Quiero entender qué me pasa y aprender a responder de otra manera | I want to understand what's going on with me and learn to respond differently |
 | Escribo estas lecturas para quien necesita un acompañamiento y hoy no puede tenerlo con un psicólogo al lado. Son un proceso de enseñanza y aprendizaje, no un rato de lectura | I write these readings for people who need support and can't have a psychologist at their side today. They are a process of teaching and learning, not just something to read |
 | Mis servicios no constituyen atención clínica ni sanitaria, y no incluyen diagnóstico ni tratamiento de trastornos o patologías psicológicas, conforme a la Ley 44/2003 de Ordenación de las Profesiones Sanitarias y al Código Deontológico del Psicólogo en España (pie de todas las páginas) | My services are not clinical care or health care, and they do not include the diagnosis or treatment of psychological disorders or pathologies, in accordance with Spanish Law 44/2003 on the Regulation of Health Professions and the Spanish Psychologists' Code of Ethics |

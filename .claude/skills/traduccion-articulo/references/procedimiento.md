@@ -147,6 +147,10 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - La edad de hoy con un hecho de hace años: «Fifteen years ago, a 39-year-old driver…» se lee como que ya los tenía → «a driver who is now 39».
 - «Tiene ganancias: …» y «Lo que se puede perder es…», con una ristra de sustantivos o infinitivos: «What you can lose is living a life…» → «There are also things you can lose: you may live…», con sujeto y verbo en cada uno.
 - «Lo tuyo no cuenta», «lo mío»: «what matters to me doesn't count» cambia el sentido → «what's mine doesn't count».
+- «Reproche», «sin reproche», «reprochar»: «without reproach» suena a otro siglo → «without blame», «without blaming them»; a uno mismo, «self-reproach», «beat yourself up».
+- Un ejemplo que cambia de persona al traducir: «los sobrinos crecen» salió «the children grow up», y «un socio», «a partner». Se mira el español en cada parentesco y en cada oficio.
+- «No se trata de X, sino de Y»: «It isn't about reason beating emotion» → «The point isn't for reason to beat emotion, but to…».
+- «Pregúntale cómo está, a solas»: «ask them how they are when they're alone» dice otra cosa → «wait until you're alone with them, and ask them how they are».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
