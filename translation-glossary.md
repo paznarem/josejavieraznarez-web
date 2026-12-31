@@ -297,6 +297,16 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Si algo de lo que has leído te ha resonado | If something has struck a chord with you (nunca «has resonated») |
 | No llegar (a todo, como padre, como pareja) | Fall short; not keep up |
 | Encuentro (con un amigo) | Get-together |
+| El calendario (lo que «toca» a cada edad) | The timeline (nunca «timetable»); «lo que toca a tu edad», what you should have done by your age |
+| Cómo tratarte (final de muchos apartados) | How to be good to yourself (nunca «how to treat yourself», que se lee como darse un capricho o medicarse) |
+| ¿Para qué? (cuando nada ilusiona) | What's the point? (nunca «What for?» a secas); un «para qué» propio, a purpose |
+| Relación (entre dos cosas, al explicar los marcos relacionales) | Connection («relationship» se lee como la relación con una persona) |
+| Objetivo, meta | Goal (nunca «objective») |
+| Prácticas (de unos estudios) | Internship (nunca «placement») |
+| Escuela infantil de 0 a 3 | Daycare (nunca «nursery») |
+| Tener ganancias (una conducta que no ayuda) / lo que se puede perder | Has its advantages / There are also things you can lose |
+| Sirve para… (al presentar una herramienta) | This tool helps you… (nunca «It's for seeing…») |
+| Una regla más flexible, para ensayar | A more flexible rule to practice with |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
@@ -441,6 +451,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Pensar en no seguir viviendo | Thinking that you don't want to go on living (nunca «thinking about not going on living») |
 | No hace falta llegar al límite: se puede pedir ayuda en cualquier momento | You don't have to reach your limit: you can ask for help at any time |
 | Para empezar basta una frase como esta | A sentence like this is enough to get started |
+| Después, mira qué pasó —útil, incómodo o no realizado— y decide qué conservas y qué ajustas | Afterward, look at what happened (it helped, it felt uncomfortable or you didn't get around to it) and decide what to keep and what to adjust |
+| Si alguien te humilla, te controla o te amenaza, no hace falta esperar a que vaya a más | If someone humiliates you, controls you or threatens you, you don't have to wait for it to get worse |
+| El 016 atiende las violencias contra las mujeres: es gratuito, funciona a cualquier hora y no aparece en la factura (…) | In Spain, the 016 line is for violence against women: it's free, open 24 hours a day and doesn't appear on the bill (…) |
+| Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona, sin que haga falta denunciar | The Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito) offer free help to anyone, even if they haven't reported anything to the police |
 | Quiero entender qué me pasa y aprender a responder de otra manera | I want to understand what's going on with me and learn to respond differently |
 | Escribo estas lecturas para quien necesita un acompañamiento y hoy no puede tenerlo con un psicólogo al lado. Son un proceso de enseñanza y aprendizaje, no un rato de lectura | I write these readings for people who need support and can't have a psychologist at their side today. They are a process of teaching and learning, not just something to read |
 | Mis servicios no constituyen atención clínica ni sanitaria, y no incluyen diagnóstico ni tratamiento de trastornos o patologías psicológicas, conforme a la Ley 44/2003 de Ordenación de las Profesiones Sanitarias y al Código Deontológico del Psicólogo en España (pie de todas las páginas) | My services are not clinical care or health care, and they do not include the diagnosis or treatment of psychological disorders or pathologies, in accordance with Spanish Law 44/2003 on the Regulation of Health Professions and the Spanish Psychologists' Code of Ethics |

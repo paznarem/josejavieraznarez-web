@@ -143,6 +143,10 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Llegar a consulta»: «arrive at consultation» → «come to sessions».
 - Escenas de una consulta que empiezan con el sustantivo y un relativo sin verbo («A father who cannot watch his son cry without…») → «A father can't see his son cry without…».
 - Un reemplazo automático deja restos que el comprobador no ve («pushd»). Después de cualquier reemplazo, se releen esas líneas.
+- «Sirve para ver…» al presentar cada herramienta: «It's for seeing…» → «This tool helps you see…».
+- La edad de hoy con un hecho de hace años: «Fifteen years ago, a 39-year-old driver…» se lee como que ya los tenía → «a driver who is now 39».
+- «Tiene ganancias: …» y «Lo que se puede perder es…», con una ristra de sustantivos o infinitivos: «What you can lose is living a life…» → «There are also things you can lose: you may live…», con sujeto y verbo en cada uno.
+- «Lo tuyo no cuenta», «lo mío»: «what matters to me doesn't count» cambia el sentido → «what's mine doesn't count».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
