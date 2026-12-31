@@ -805,3 +805,31 @@ Patrón reutilizable: la búsqueda va delante y el nombre de siempre, detrás, u
 ### 180. En boca de un personaje, «preparar» y no «entrenar» (serie «Ansiedad y estrés en una audición musical», 27-12-2026)
 Corrección del autor: «Preparar en vez de entrenar», sobre la pregunta de Carolina: «¿Y eso lo puedo preparar sola, en el ensayo?».
 Patrón reutilizable: en lo que dice un músico, la palabra que usaría: una prueba se prepara. No se ha cambiado «entrenar» en la voz de José Javier ni en el subtítulo.
+
+### 181. El psicólogo no se sustituye por un amigo ni por el médico (serie «Miedo a hablar en público · Habla aunque te tiemble la voz», 31-12-2026)
+Corrección del autor: se distinguen «gancho y engaño con información»; no publicitarse no es callar para qué sirve un psicólogo. No todo el mundo tiene a alguien de confianza, y esa persona no siempre sabe ayudar.
+Patrón reutilizable (norma, para toda la web): en «Cuándo pedir ayuda», cada persona con su función: la de confianza acompaña, el médico mira la salud y la medicación, el psicólogo ayuda a cambiar lo que mantiene el problema. No se deriva al médico lo que es psicología. Matiza el precedente 176: sigue fuera el «busca un psicólogo» que suena a gancho.
+
+### 182. Entender una regla no basta: cómo se aprende la que compite (serie «Miedo a hablar en público · Habla aunque te tiemble la voz», 31-12-2026)
+Comentario del autor: es «la misión de esta serie»; no vale con «ya entiendo que sigo una regla».
+Patrón reutilizable: cómo se aprendió, qué la mantiene, qué regla flexible puede competir con ella y cómo se practica en sitios distintos. Con escenas, y solo donde ayude: el lector es una persona con dificultades, no un psicólogo.
+
+### 183. No todas las reglas inflexibles hay que cambiarlas (serie «Miedo a hablar en público · Habla aunque te tiemble la voz», 31-12-2026)
+Comentario del autor: «si bebo, no conduzco».
+Patrón reutilizable (norma): las reglas se pueden seguir, adaptar o dejar.
+
+### 184. Separar lo comprobado, el modelo y la hipótesis (serie «Miedo a hablar en público · Habla aunque te tiemble la voz», 31-12-2026)
+Comentario del autor: separar siempre lo visto en experimentos, los modelos y las hipótesis de cada caso.
+Patrón reutilizable (norma): se dice de cuál es cada afirmación, sin citar autores.
+
+### 185. La vergüenza se trabaja, no solo se comprende (serie «Miedo a hablar en público · Habla aunque te tiemble la voz», 31-12-2026)
+Comentario del autor: análisis funcional, regla aprendida, desesperanza creativa, validación y autocompasión como base, y los dos hexágonos; la aceptación, unida a los valores y a aprender reglas nuevas.
+Patrón reutilizable: ante la vergüenza, mostrar qué se hace, qué da y qué quita, y otra conducta hacia lo que importa.
+
+### 186. Adolescentes: la inflexibilidad y dónde se aprenden las reglas (serie «Miedo a hablar en público · Habla aunque te tiemble la voz», 31-12-2026)
+Comentario del autor: casa, familia, profesores, recreo, deporte, música, amigos, primeras parejas y primeros límites.
+Patrón reutilizable: en textos para adolescentes, los vértices de la inflexibilidad con escenas de esos sitios.
+
+### 187. Palabras cotidianas y subtítulos nada crípticos (serie «Miedo a hablar en público · Habla aunque te tiemble la voz», 31-12-2026)
+Corrección del autor: no sabía qué es un ajolote; quien llega del buscador y tiene que pensar mucho, lo deja.
+Patrón reutilizable (norma): ejemplos con palabras y escenas corrientes en España, y subtítulos que se entienden a la primera.
