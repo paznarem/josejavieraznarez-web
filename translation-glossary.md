@@ -319,6 +319,17 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Alguien de fuera (a quien contárselo) | Someone you trust outside the situation |
 | Comité de empresa | Works council; la primera vez, con «(the employees' representatives at the company)» |
 | Asociación de vecinos (del barrio) | Neighborhood association (no «homeowners' association», que es la comunidad del edificio) |
+| Cómo lo viviste / lo que viviste | How you experienced it, what it was like for you (nunca «how you lived it») / what you lived through |
+| Una decisión que salió de otra manera | A decision that didn't turn out as you hoped (nunca «turned out differently» a secas) |
+| La crianza (la etapa) / al terminar la crianza | The parenting years / once the parenting years end |
+| Desde quien cría / desde quien recuerda (el punto de vista de una lectura) | From the point of view of someone raising a child / of an adult looking back (nunca «from the side of the person who…») |
+| Maltrato, abuso (juntos, en una lista) | Mistreatment, abuse (los dos: «abuse» solo se deja uno) |
+| Hacer el vacío (a alguien) / retirar la palabra | Freeze someone out / refuse to speak to them |
+| Me hice solo / me he hecho a mí mismo | I'm self-made |
+| Emanciparse / autonomía (de un hijo) | Move out, become independent / independence |
+| Aval, avalar | Cosigning, cosign |
+| La sobremesa | Sitting and talking after lunch; «cuántas sobremesas», how many long lunches |
+| Encogerse (al pedir algo) | Shrink |
 | Duda vital / barrera del contexto / algo que me supera | A doubt about your life / a barrier in your context / something that's too much for me |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
@@ -467,6 +478,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Después, mira qué pasó —útil, incómodo o no realizado— y decide qué conservas y qué ajustas | Afterward, look at what happened (it helped, it felt uncomfortable or you didn't get around to it) and decide what to keep and what to adjust |
 | Si alguien te humilla, te controla o te amenaza, no hace falta esperar a que vaya a más | If someone humiliates you, controls you or threatens you, you don't have to wait for it to get worse |
 | El 016 atiende las violencias contra las mujeres: es gratuito, funciona a cualquier hora y no aparece en la factura (…) | In Spain, the 016 line is for violence against women: it's free, open 24 hours a day and doesn't appear on the bill (…) |
+| El 016 atiende a cualquier hora la violencia contra las mujeres y no deja rastro en la factura (…) (sin «gratis») | In Spain, the 016 line is for violence against women: it's open 24 hours a day and leaves no trace on the bill (…) |
+| Si hay un peligro inmediato, para ti o para otra persona, llama al 112 (fuera de España, al número de emergencias de tu país) | If there is immediate danger, to you or to someone else, call 112 (elsewhere, your local emergency number) |
+| Si alguien te intimida o te hace daño, puedes pedir orientación sin esperar a que el peligro sea inmediato | If someone is intimidating you or hurting you, you can ask for guidance without waiting for the danger to be immediate |
 | Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona, sin que haga falta denunciar | The Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito) offer free help to anyone, even if they haven't reported anything to the police |
 | Pedir ayuda por cómo te afecta no es exagerar, y puedes hacerlo en cualquier momento | If you ask for help because of how it's affecting you, you aren't exaggerating, and you can do it at any time |
 | Guarda mensajes o deja constancia solo si es seguro y no desde un aparato que puedan revisar | Save messages or keep a record only if it's safe to do so, and not on a device that someone else can check |

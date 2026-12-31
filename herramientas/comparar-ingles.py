@@ -43,6 +43,9 @@ def etiquetas(t):
     """Las etiquetas, en orden, sin los atributos que son texto."""
     t = re.sub(r'<!--.*?-->', '', t, flags=re.S)
     t = re.sub(r'(<script type="application/ld\+json">).*?(</script>)', r'\1\2', t, flags=re.S)
+    # Llevan el título de la lectura y la huella del buscador: cambian solos con el texto
+    t = re.sub(r'(<a class="boton" id="share-whatsapp" href=")[^"]*', r'\1', t)
+    t = re.sub(r'(data-indice="buscador\.json\?v=)\w+', r'\1', t)
     out = []
     for x in re.findall(r'<[a-zA-Z/!](?:[^<>"\']|"[^"]*"|\'[^\']*\')*>', t):
         out.append(re.sub(r'\s([\w-]+)="[^"]*"', lambda m: ' ' + m[1] if m[1] in TEXTOS else m[0], x))
