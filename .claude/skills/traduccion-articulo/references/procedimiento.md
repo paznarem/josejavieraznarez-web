@@ -151,6 +151,12 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - Un ejemplo que cambia de persona al traducir: «los sobrinos crecen» salió «the children grow up», y «un socio», «a partner». Se mira el español en cada parentesco y en cada oficio.
 - «No se trata de X, sino de Y»: «It isn't about reason beating emotion» → «The point isn't for reason to beat emotion, but to…».
 - «Pregúntale cómo está, a solas»: «ask them how they are when they're alone» dice otra cosa → «wait until you're alone with them, and ask them how they are».
+- «Cómo lo viviste», «lo que viví»: «how you lived it» no es inglés → «how you experienced it», «what it was like for you», «what you lived through».
+- «¿Qué es equivocarse?»: «what is making a mistake» se lee como «qué está causando un error» → «what counts as a mistake».
+- El punto de vista de una lectura («desde quien cría», «desde lo que dolió»): «from the side of the person who raises» → «takes the point of view of someone raising a child», «starts from what hurt».
+- «Conviene hacerlo si…», detrás de «puedes pedir ayuda»: «It's a good idea to do so if…» → «It's a good idea if…».
+- «Delante de» y «a»: «contaste delante de mis hijos algo» salió «you told my children something». Quién lo dijo, a quién y quién estaba delante se mira en el español.
+- Dos palabras españolas seguidas que dan la misma en inglés («maltrato, abuso» → «abuse»): se busca una para cada una, más aún en una frase de seguridad.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
