@@ -402,6 +402,37 @@ blog/ansiedad-en-una-audicion-14.html | Qué hacer el día antes de una audició
 blog/ansiedad-en-una-audicion-15.html | Qué hacer después de una audición, salga bien o salga mal
 blog/ansiedad-en-una-audicion-16.html | Me rechazan en todas las audiciones: ¿cómo sigo?
 blog/ansiedad-en-una-audicion-17.html | Audiciones de orquesta: cuánto cuestan y hasta cuándo ir
+blog/miedo-a-hablar-en-publico.html | Miedo a hablar en público: cómo hacerlo bien con nervios
+blog/miedo-a-hablar-en-publico-2.html | Estrés o ansiedad antes de un examen u oposición: qué hacer
+blog/miedo-a-hablar-en-publico-3.html | Me pongo rojo al hablar en público: qué hacer si se nota
+blog/miedo-a-hablar-en-publico-4.html | Nervios al hablar en público: lo he probado todo
+blog/miedo-a-hablar-en-publico-5.html | Me quedo en blanco al hablar en público: qué hacer
+blog/miedo-a-hablar-en-publico-6.html | Leo las diapositivas y hablo muy deprisa al exponer
+blog/miedo-a-hablar-en-publico-7.html | Evito hablar en público: cómo dejar de poner excusas
+blog/miedo-a-hablar-en-publico-8.html | Miedo a hacer el ridículo al hablar en público
+blog/miedo-a-hablar-en-publico-9.html | Perfeccionismo al hablar en público: cómo aflojar
+blog/miedo-a-hablar-en-publico-10.html | Se rieron de mí al exponer: cómo volver a hablar en público
+blog/miedo-a-hablar-en-publico-11.html | Sé lo que me pasa y no me atrevo a hablar: cómo cambiarlo
+blog/miedo-a-hablar-en-publico-12.html | Síndrome del impostor: miedo a hablar ante compañeros
+blog/miedo-a-hablar-en-publico-13.html | No sé de qué hablar: cómo preparar una charla sencilla
+blog/miedo-a-hablar-en-publico-14.html | Defensa del TFG, TFM o tesis: nervios ante el tribunal
+blog/miedo-a-hablar-en-publico-15.html | Qué hacer si me preguntan algo que no sé en una exposición
+blog/miedo-a-hablar-en-publico-16.html | Me cuesta hablar en las reuniones de trabajo: qué hacer
+blog/miedo-a-hablar-en-publico-17.html | Palabras para un funeral o una boda: ¿y si lloro?
+blog/miedo-a-hablar-en-publico-18.html | Cómo reclamar en el trabajo si me tiembla la voz
+blog/miedo-a-hablar-en-publico-19.html | Cómo dar una mala noticia a un familiar
+blog/miedo-a-hablar-en-publico-20.html | Mi hijo no quiere exponer en clase: cómo ayudarle
+blog/miedo-a-hablar-en-publico-21.html | Me da vergüenza exponer en clase: qué hago
+blog/miedo-a-hablar-en-publico-22.html | Hablo bien en público, pero lo paso fatal: qué hacer
+blog/miedo-a-hablar-en-publico-23.html | No quiero hablar en público: ¿es miedo o no me apetece?
+blog/miedo-a-hablar-en-publico-24.html | No dejo de pensar en lo que dije: qué hacer después
+blog/miedo-a-hablar-en-publico-25.html | Ejercicio de un minuto para hablar en público con nervios
+blog/miedo-a-hablar-en-publico-26.html | Sigo con miedo a hablar en público: qué más puedo hacer
+blog/botiquin-antes-de-hablar-en-publico.html | Mañana expongo y no puedo dormir: qué hacer esta noche
+blog/botiquin-antes-de-hablar-en-publico-2.html | Nervios justo antes de hablar en público: qué hacer ya
+blog/botiquin-antes-de-hablar-en-publico-3.html | Me tiembla la voz al hablar: qué hacer en ese momento
+blog/botiquin-antes-de-hablar-en-publico-4.html | Después de exponer no dejo de darle vueltas: qué hacer
+blog/botiquin-antes-de-hablar-en-publico-5.html | Tarjeta para los nervios antes de hablar en público
 
 ## Descripciones
 

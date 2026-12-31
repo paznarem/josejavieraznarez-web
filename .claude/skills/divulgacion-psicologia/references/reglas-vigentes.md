@@ -77,7 +77,9 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - De un refrán con varias versiones, la más respetuosa: «de qué careces», no «de qué cojeas» (135).
 - «Tú», no «uno» (78, 88). El lector, sin género (95).
 - «Lo que mucha gente llama…» para expresiones que el lector busca: «carga mental», «la ley del hielo» (104).
-- Sin «busca un psicólogo» ni «un profesional de la psicología»: los teléfonos, el médico o el fisioterapeuta cuando hay algo de salud, los apoyos del sitio y las personas de confianza, con una frase para empezar (176, norma; en los textos nuevos sustituye al 132).
+- Sin «busca un psicólogo» como gancho. En «Cuándo pedir ayuda», teléfonos y apoyos del sitio, y cada persona con su función: la de confianza acompaña, el médico mira la salud y la medicación, el psicólogo ayuda a cambiar lo que mantiene el problema (176 y 181, norma; en los textos nuevos sustituyen al 132).
+- Las reglas verbales: cómo se aprenden, qué las mantiene y cuál compite con ellas; se pueden seguir, adaptar o dejar (182 y 183). Separar lo comprobado, el modelo y la hipótesis (184).
+- Palabras y escenas corrientes en España; subtítulos que se entienden a la primera (187, norma).
 - Medicación: qué puede hacer, qué no y qué no se sabe de cada uno. Ni se banaliza ni se asusta, y no se retira por cuenta propia (174, norma).
 - Una etiqueta diagnóstica coloquial («tengo TOC») ni se confirma ni se niega: se describe la conducta y para qué sirve (85).
 - «¿TOC?» se puede usar en títulos, porque es una expresión popular; se cuentan sus dos usos (155). Sin criterios diagnósticos: basta con que preocupe (156).

@@ -552,7 +552,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Miedo escénico en el teatro, la danza y otras artes (sin publicar) | Stage fright in theater, dance and other performing arts |
 | Miedo a competir (sin publicar) | Fear of competing |
 | Sé hacerlo, pero cuando me evalúan me bloqueo (sin publicar) | I know how to do it, but when I'm evaluated I freeze |
-| Miedo escénico al hablar en público: habla aunque te tiemble la voz (sin publicar) | Fear of public speaking: speak even if your voice trembles |
+| Miedo a hablar en público · Habla aunque te tiemble la voz | Fear of public speaking · Speak even if your voice trembles |
+| Habla aunque te tiemble la voz (nombre corto, en menciones) | Speak even if your voice trembles |
+| Botiquín para antes de hablar en público: qué hacer con los nervios, la voz que tiembla o la mente en blanco | First-aid kit for right before you speak in public: what to do about nerves, a trembling voice or going blank |
 | Flexibilidad psicológica | Psychological flexibility |
 | Colecho | Co-sleeping |
 | Autocompasión | Self-compassion |
@@ -681,6 +683,33 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Dejarse cuidar | Let yourself be cared for |
 | Una ocasión que se repite | An occasion that repeats; mejor, «a regular chance to meet», «keep going back to something» |
 | Marco relacional: contexto relacional / contexto funcional | Relational context / functional context |
+
+## Hablar en público (serie «Habla aunque te tiemble la voz»)
+
+| Español | Inglés |
+|---|---|
+| Exponer (en clase, ante un tribunal) | Present; «presenting in class» |
+| Tribunal (de tesis, de oposición) | Panel |
+| TFG / TFM / tesis | Senior thesis / master's thesis / doctoral thesis |
+| Lo que quieres que se lleven | What you want people to take away |
+| ¿Qué querías cuidar? (lo que importa a alguien) | What did you care about? (no «take care of», que se lee como encargarse) |
+| Regla verbal: la que aprendí / la que puedo probar | Verbal rule: the rule I learned / the rule I can test |
+| Seguir, adaptar o dejar una regla | Follow it, adapt it or drop it |
+| Suena la frase | The sentence plays |
+| Estoy pensando que… | I'm having the thought that… |
+| La carta y la lluvia | The letter and the rain |
+| La mesa y el margen | The desk and the margin |
+| La pelota bajo el agua / sujetar la pelota | The ball under the water / holding the ball down |
+| La pared pintada | The writing on the wall |
+| Bastón / escondite | Cane / hiding place |
+| Barandilla (apoyo) / escalón | Handrail / rung |
+| Cabina de traducción | Translation booth |
+| Paso de entrada (en una reunión) | Entry step |
+| Tomar la palabra | Take the floor |
+| Quedarse en blanco | Go blank |
+| La repetición (de la jugada) / repasar | The replay / go over it, replay (no «review», que se lee como estudiar) |
+| Lo que te cuesta (el desgaste) | What it costs you, what it takes out of you |
+| Un profesional de la psicología | A psychology professional |
 
 ## No traducir nunca:
 
