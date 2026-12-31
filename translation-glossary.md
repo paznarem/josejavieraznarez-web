@@ -218,7 +218,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Horario | Schedule |
 | Condena (sobre uno mismo, sobre toda la persona) | Verdict (nunca «sentence» a secas: se lee como «frase») |
 | Residencia (de mayores) | Nursing home |
-| Primer piso / segundo piso | Second floor / third floor; «planta baja», ground floor |
+| Primer piso / segundo piso / tercero | Second floor / third floor / fourth floor; «planta baja» o «un bajo», ground floor |
 | Equipo sanitario | Health care team |
 | Modo amenaza | Threat mode |
 | Tu versión compasiva | Your compassionate self |
@@ -608,6 +608,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Contrafáctico | Counterfactual |
 | Análisis en cadena | Chain analysis |
 | Autovalidación | Self-validation |
+| Tres planos: pasó, pasa, puede | Three planes: happened, happening, can |
+| No tiene vuelta | Can't be undone |
+| Unir (una experiencia con otra, al explicar los marcos relacionales) | Connect one experience with another (nunca «join» ni «connect some experiences with others», que se lee como «con otras personas») |
+| Lo que un objeto despierta | What an object stirs up in you |
 
 ## Timidez, introversión y vergüenza (serie)
 
