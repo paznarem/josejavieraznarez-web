@@ -157,6 +157,9 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Conviene hacerlo si…», detrás de «puedes pedir ayuda»: «It's a good idea to do so if…» → «It's a good idea if…».
 - «Delante de» y «a»: «contaste delante de mis hijos algo» salió «you told my children something». Quién lo dijo, a quién y quién estaba delante se mira en el español.
 - Dos palabras españolas seguidas que dan la misma en inglés («maltrato, abuso» → «abuse»): se busca una para cada una, más aún en una frase de seguridad.
+- «Que algo traiga alivio no prueba que…», «que alguien siga vivo no hace…»: «That something brings relief doesn't prove…» → «The fact that something brings relief doesn't prove…».
+- «Preferir no hacerlo» detrás de una lista: «or choosing not to belong to another plane» se lee como que se elige no pertenecer → «or preferring not to, are on another plane».
+- Al cambiar un subtítulo, el índice escrito en la lectura 1 no se actualiza solo: se copia de la página (en «Hay dolores…» se habían quedado atrás 17 entradas).
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
