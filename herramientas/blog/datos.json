@@ -212,7 +212,9 @@
       "series": [
         "audiciones",
         "miedo-escenico-en-musicos",
-        "botiquin-antes-de-salir-a-tocar"
+        "botiquin-antes-de-salir-a-tocar",
+        "miedo-a-hablar-en-publico",
+        "botiquin-antes-de-hablar-en-publico"
       ]
     }
   ],
@@ -1262,6 +1264,79 @@
         "audiciones",
         "miedo",
         "autoestima-dependiente"
+      ]
+    },
+    {
+      "id": "miedo-a-hablar-en-publico",
+      "tipo": "serie",
+      "tema": "musica",
+      "es": {
+        "nombre": "Miedo a hablar en público · Habla aunque te tiemble la voz",
+        "descripcion": "Para quien se pone nervioso al hablar delante de otros: una exposición, una reunión, una entrevista, un brindis o una conversación difícil. No propone esperar a estar tranquilo. Propone aprender a decir lo que quieres decir con los nervios que haya y a tratarte bien después."
+      },
+      "en": {
+        "nombre": "Fear of public speaking · Speak even if your voice trembles",
+        "descripcion": "For anyone who gets nervous speaking in front of others: a presentation, a meeting, an interview, a toast or a difficult conversation. It doesn't suggest waiting until you're calm. It suggests learning to say what you want to say with whatever nerves there are, and to treat yourself well afterward."
+      },
+      "lecturas": [
+        "miedo-a-hablar-en-publico",
+        "miedo-a-hablar-en-publico-2",
+        "miedo-a-hablar-en-publico-3",
+        "miedo-a-hablar-en-publico-4",
+        "miedo-a-hablar-en-publico-5",
+        "miedo-a-hablar-en-publico-6",
+        "miedo-a-hablar-en-publico-7",
+        "miedo-a-hablar-en-publico-8",
+        "miedo-a-hablar-en-publico-9",
+        "miedo-a-hablar-en-publico-10",
+        "miedo-a-hablar-en-publico-11",
+        "miedo-a-hablar-en-publico-12",
+        "miedo-a-hablar-en-publico-13",
+        "miedo-a-hablar-en-publico-14",
+        "miedo-a-hablar-en-publico-15",
+        "miedo-a-hablar-en-publico-16",
+        "miedo-a-hablar-en-publico-17",
+        "miedo-a-hablar-en-publico-18",
+        "miedo-a-hablar-en-publico-19",
+        "miedo-a-hablar-en-publico-20",
+        "miedo-a-hablar-en-publico-21",
+        "miedo-a-hablar-en-publico-22",
+        "miedo-a-hablar-en-publico-23",
+        "miedo-a-hablar-en-publico-24",
+        "miedo-a-hablar-en-publico-25",
+        "miedo-a-hablar-en-publico-26"
+      ],
+      "relacionadas": [
+        "botiquin-antes-de-hablar-en-publico",
+        "miedo-escenico-en-musicos",
+        "timidez-introversion-y-verguenza",
+        "comparacion-social"
+      ]
+    },
+    {
+      "id": "botiquin-antes-de-hablar-en-publico",
+      "tipo": "botiquin",
+      "tema": "musica",
+      "es": {
+        "nombre": "Botiquín para antes de hablar en público: qué hacer con los nervios, la voz que tiembla o la mente en blanco",
+        "descripcion": "Para cualquiera que vaya a hablar delante de otros: una exposición, una reunión, una entrevista, una defensa, un brindis, una despedida. No quita los nervios. Te ayuda a hablar con ellos. Busca dónde estás y lee solo esa parte."
+      },
+      "en": {
+        "nombre": "First-aid kit for right before you speak in public: what to do about nerves, a trembling voice or going blank",
+        "descripcion": "For anyone who's going to speak in front of others: a presentation, a meeting, an interview, a defense, a toast, a farewell. It doesn't take away your nerves. It helps you speak with them. Find where you are and read only that part."
+      },
+      "lecturas": [
+        "botiquin-antes-de-hablar-en-publico",
+        "botiquin-antes-de-hablar-en-publico-2",
+        "botiquin-antes-de-hablar-en-publico-3",
+        "botiquin-antes-de-hablar-en-publico-4",
+        "botiquin-antes-de-hablar-en-publico-5"
+      ],
+      "relacionadas": [
+        "miedo-a-hablar-en-publico",
+        "miedo-escenico-en-musicos",
+        "timidez-introversion-y-verguenza",
+        "comparacion-social"
       ]
     },
     {
