@@ -111,7 +111,7 @@ def main():
                 continue
             for que, r in (('teléfonos', TELEFONOS), ('«in Spain»', re.compile('in Spain', re.I)),
                            ('«local emergency number»', re.compile('local emergency number'))):
-                if sorted(r.findall(x)) != sorted(r.findall(y)):
+                if sorted(z.lower() for z in r.findall(x)) != sorted(z.lower() for z in r.findall(y)):
                     fallos.append(f'{f}: cambian {que} en «{y[:70]}…»')
             for m in re.finditer(r'\b(\w+) \1\b', y, re.I):
                 if m[0].lower() not in ('that that', 'had had') and m[0] not in x:
