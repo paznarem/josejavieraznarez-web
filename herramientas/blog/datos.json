@@ -1368,6 +1368,10 @@
         "nombre": "La metáfora del rosal: tu vida en constante crecimiento",
         "descripcion": "Nacida observando un rosal familiar, esta metáfora te invita a mirar tu vida como un jardín donde conviven espinas, brotes y flores, sin elegir solo unos."
       },
+      "en": {
+        "nombre": "The rosebush metaphor: your life in constant growth",
+        "descripcion": "Inspired by my family's rosebush, this metaphor invites you to see your life as a garden where thorns, buds and flowers live side by side, and to look at all of them, not just some."
+      },
       "lecturas": [
         "la-metafora-del-rosal"
       ],
@@ -1480,6 +1484,10 @@
       "es": {
         "nombre": "Acompañar, validar, confiar: la crianza que construye identidad y fortaleza emocional",
         "descripcion": "Acompañar, validar y confiar, un día tras otro. Así se van construyendo la identidad y la fortaleza emocional con las que un hijo mirará el mundo."
+      },
+      "en": {
+        "nombre": "Support, validate, trust: parenting that builds identity and emotional strength",
+        "descripcion": "Supporting, validating and trusting, day after day. That's how children build the identity and the emotional strength they'll bring to the world."
       },
       "lecturas": [
         "acompanar-validar-confiar-crianza-identidad-fortaleza-emocional"
