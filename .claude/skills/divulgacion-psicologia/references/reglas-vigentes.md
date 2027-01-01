@@ -43,7 +43,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 | Aceptación | Frente a la resignación, con ejemplos de las dos en paralelo | 83 |
 | Defusión | Presente, yo como proceso y contexto, y valores, en la misma escena; cada proceso, junto a su contrario | 169 |
 | Exposición, extinción, moldeamiento | Para quién se hace, la frase que cambia y el proceso que se practica | 168 (norma) |
-| Activación | Unida a la ansiedad y al estrés, con su margen por arriba y por abajo. Si se puntúa, se dice de qué es el número: nivel de activación, del 0 al 10. «Energía» no es su sinónimo | 175, 193 |
+| Activación | Unida a la ansiedad y al estrés, con su margen por arriba y por abajo. Si se puntúa, se dice de qué es el número: nivel de activación, del 0 al 10. «Energía» no es su sinónimo. Es idiográfico: de cada músico, deportista o actor, sin un número bueno para todos | 175, 193 |
 | Comprender lo que hace quien daña | Se hace sitio a lo que se siente, no al trato | 173 (norma) |
 | Desesperanza creativa | Tres piezas: buscar soluciones es normal; a veces es luchar contra lo que se siente; se empieza validando lo intentado | 66 |
 | Seguir reglas | Rastreo (tracking), complacencia (pliance), intensificación (augmenting), contracomplacencia (counterpliance): solo las que el texto describe, cada una con su ejemplo. Ninguna es buena ni mala: importa si la regla es rígida o flexible | 43, 50, 71 |
