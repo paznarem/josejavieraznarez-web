@@ -540,6 +540,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Estudiar (el instrumento) | Practice (no «study») |
 | Ir a mil | Racing (no «speeding») |
 | Dar vueltas (a algo) | Going round in circles; ruminating |
+| Quién puede ayudarte, y a qué (tabla para músicos) | Who can help you, and with what |
+| El sueño que no vuelve | Sleep that doesn't go back to normal |
+| El comité de empresa (orquesta) | The workers' committee |
+| Mandar menos (una frase) | To have less say in what you do |
 
 ## Nombres de series de artículos:
 
