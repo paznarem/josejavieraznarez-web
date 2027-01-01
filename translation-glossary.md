@@ -504,7 +504,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Compás (47) | Measure (47) (nunca «bar», que es británico) |
 | Compañero de atril / de fila / concertino | Stand partner / section player / concertmaster |
 | Tribunal, jurado (de una prueba) | Panel |
-| Plaza (en una orquesta) | Position; «the job», en boca de alguien |
+| Plaza (en una orquesta) | The job: «win the job», «win a job» (nunca «get the position»). «Position», solo para la convocatoria |
+| Plaza fija | Tenured position (nunca «permanent position») |
+| Presentarse a una prueba / no cogerle | Take an audition / not win it (nunca «go to an audition», que es ir) |
+| Eliminar / que no te eliminen / pasar de ronda | Cut / avoid getting cut / advance (nunca «be eliminated») |
 | Prueba, audición | Audition; «prueba con fecha», an audition coming up |
 | Nota rozada | A flubbed note; de viento, a cracked note |
 | Más piano | Softer |
@@ -519,7 +522,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Escalera / peldaño (exposición) | Ladder / rung |
 | Medir cada frase (al hablar) | Weigh every word |
 | Aguantar | Put up with things |
-| Clase (de instrumento) / clase colectiva | Lesson / ensemble class |
+| Clase (de instrumento) / clase colectiva | Lesson / group class (nunca «ensemble class», que es música de cámara) |
 | Audición | Audition |
 | Atril | Music stand |
 | Arco | Bow |
@@ -533,6 +536,27 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Anacrusa | Pickup |
 | Caja (instrumento) | Snare drum |
 | Entrada en frío | Cold entrance |
+| Partitura (la que tienes en el atril) | The music, your part; papeles sueltos, «sheet music». «Score», solo la partitura general o la de piano. «Leer una partitura», read music; «lo que pide la partitura», as written |
+| Más piano de lo escrito | Softer than marked |
+| Entrada / principio de una obra | Entrance, come in: solo después de un silencio o con otros. Si empiezas tú, «the opening», «the first note», «begin» |
+| Entrar en un sitio conocido (después de quedarte en blanco) | Pick it up there |
+| Irse de tiempo | The tempo gets away from you (nunca «lose the tempo») |
+| Afinar (el instrumento) | Tune, tune up (nunca «tuning in», que es sintonizar) |
+| Sonido plano (sin vida) | With less life in it (nunca «flat», que es bajo de afinación) |
+| Pasaje a pocos | Exposed passage |
+| Repertorio conocido | Standard repertoire |
+| Fuera del escenario / en el escenario (adverbios) | Offstage / onstage |
+| Turno (de orquesta) | Service |
+| Suplencia / hacer una suplencia | Sub / sub |
+| La de la otra silla (en la cuerda) | My stand partner |
+| Cambiar de atril (viento) | Change seats, a different chair |
+| Nota pedal | Pedal tone |
+| Banda de adultos | Community band |
+| Tocar a cuatro manos | Play piano four hands |
+| Funda (del instrumento) | Gig bag |
+| Compañero (músico) | Profesional, colleague; estudiante, classmate o «a friend» (nunca «fellow musician») |
+| Sala (donde se hace una prueba / un concierto) | The room / the hall |
+| Sesión abierta (con otros músicos) | Jam session |
 | Bases (de una convocatoria) | Audition requirements |
 | Lectura a primera vista | Sight-reading |
 | Banda municipal | City band |
@@ -542,7 +566,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Dar vueltas (a algo) | Going round in circles; ruminating |
 | Quién puede ayudarte, y a qué (tabla para músicos) | Who can help you, and with what |
 | El sueño que no vuelve | Sleep that doesn't go back to normal |
-| El comité de empresa (orquesta) | The workers' committee |
+| El comité de empresa (orquesta) | The orchestra committee, or the union (fuera de la orquesta, «works council») |
 | Mandar menos (una frase) | To have less say in what you do |
 
 ## Nombres de series de artículos:
