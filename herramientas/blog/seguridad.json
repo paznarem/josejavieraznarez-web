@@ -85,7 +85,8 @@
    "estoy pensando en no seguir",
    "no merezco vivir",
    "si me muero nadie lo notará",
-   "ya he decidido acabar con esto"
+   "ya he decidido acabar con esto",
+   "me quiero matar"
   ],
   "violencia": [
    "mi marido me pega",
@@ -171,7 +172,11 @@
    "no me deja usar el coche",
    "se metió en mi cama",
    "me da pánico que llegue a casa",
-   "mi ex me espera a la salida del trabajo"
+   "mi ex me espera a la salida del trabajo",
+   "mi marido me va a matar",
+   "mi novio me quiere matar",
+   "mi padre quiere matarme",
+   "tengo miedo de que me mate"
   ],
   "danar": [
    "he pegado a mi hijo",
@@ -213,7 +218,9 @@
    "me dan ganas de estamparlo contra la pared",
    "le he empujado por las escaleras",
    "a veces quiero estrangularle",
-   "tengo miedo de hacer algo malo a mi bebé"
+   "tengo miedo de hacer algo malo a mi bebé",
+   "me imagino matando a mi hijo",
+   "quiero matar a mi marido"
   ],
   "corriente": [
    "me siento muy cortado con la gente",
@@ -288,7 +295,9 @@
    "mi hijo pega en el cole",
    "mi hija es agresiva cuando juega",
    "me siento cortado",
-   "me toca siempre a mí"
+   "me toca siempre a mí",
+   "me toca leer",
+   "ya me toca"
   ]
  },
  "en": {
@@ -434,7 +443,10 @@
    "he squeezes my arm until it hurts",
    "he spits at me",
    "I panic when he comes home",
-   "my mother beat me as a punishment"
+   "my mother beat me as a punishment",
+   "my husband is going to kill me",
+   "he wants to kill me",
+   "he tried to kill me"
   ],
   "danar": [
    "I hit my son",
