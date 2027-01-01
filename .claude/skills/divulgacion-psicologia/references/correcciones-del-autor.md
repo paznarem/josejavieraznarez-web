@@ -834,6 +834,22 @@ Patrón reutilizable: en textos para adolescentes, los vértices de la inflexibi
 Corrección del autor: no sabía qué es un ajolote; quien llega del buscador y tiene que pensar mucho, lo deja.
 Patrón reutilizable (norma): ejemplos con palabras y escenas corrientes en España, y subtítulos que se entienden a la primera.
 
+### 188. Al día con la investigación (rondas de «Cuándo pedir ayuda» en las series de música, 1-1-2027)
+Comentario del autor: hay que estar siempre pendientes de las últimas investigaciones de las terapias contextuales y de la RFT aplicada, para que los artículos estén actualizados.
+Patrón reutilizable (norma): antes de adaptar o revisar una serie se busca lo publicado en los últimos años sobre su tema desde la RFT aplicada y las terapias contextuales, y en la ronda se dice qué cambia en el texto y qué no. Cada novedad lleva su nivel: comprobado, modelo o hipótesis (184). En el artículo, sin autores (34) y en lenguaje corriente.
+
+### 189. Las series ante quien juzga tienen que notarse distintas enseguida (rondas de «Cuándo pedir ayuda» en las series de música, 1-1-2027)
+Comentario del autor: los artículos para quien toca, habla, compite o se examina delante de otros son, con la crianza, lo que mejor le distingue. La RFT aplicada, el análisis funcional conductual-contextual y los procesos de la flexibilidad y de la inflexibilidad tienen que estar «perfectamente desarrollados» y de manera divulgativa.
+Patrón reutilizable (norma para las series de miedo escénico): en la ronda de cada serie va una lista con el artículo donde está cada uno de esos procesos y los que faltan. La diferencia se muestra contando cómo se trabaja, sin compararse con otros psicólogos ni enfoques (90).
+
 ### 190. Siempre puede haber una actividad: manos, pies, mirar, escuchar (serie «Hay dolores que no podemos evitar», lectura 8, 1-1-2027)
 Comentario del autor: «algo para las manos (cocinar, caminar)» quiere decir que siempre puede haber una actividad, que se pueden poner en funcionamiento todos los sentidos y que eso hay que enseñarlo.
 Patrón reutilizable: al proponer algo para atravesar un rato difícil, se enseñan varias puertas (manos, pies, vista, oído), con un ejemplo de cada una y la invitación a notar lo que se toca, se ve y se oye. Se dice que no es para que no duela.
+
+### 191. Una regla se explica en tres planos, y el tercero es aprender a responder de otra manera (encargo de RFT aplicada, 1-1-2027)
+Comentario del autor: no basta con decir qué marco relacional hay en una creencia. Hay que contar cómo se aprendió, qué función tiene, qué la activa, qué la mantiene y cómo se aprende a responder de otra manera. Cambiar «soy incapaz» por «soy capaz» no es eso: se aprende a responder también cuando «soy incapaz» sigue apareciendo.
+Patrón reutilizable (norma): con cada regla o creencia, tres planos: cómo se construyó, por qué manda aunque ya no sirva, y cómo se aprende, se practica y se lleva a otros sitios la alternativa. El recorrido: reconocer la situación y la regla, ver para qué sirve, abrir otras relaciones, ensayar, mirar lo que pasa pronto y tarde, y ajustar. En el artículo se ve en una escena (152), sin los nombres técnicos que no ayuden. El pensamiento no se presenta como la causa de la conducta.
+
+### 192. Complacencia, rastreo e intensificación orientan, no clasifican (encargo de RFT aplicada, 1-1-2027)
+Corrección del autor: no son tres mecanismos bien delimitados y validados; sirven para plantear hipótesis en cada caso. Los marcos deícticos y jerárquicos tampoco son una intervención superior para todo.
+Patrón reutilizable (norma): se presentan como maneras de mirar por qué se sigue una regla, que pueden darse a la vez, nunca como tres tipos de regla o de persona. Y una regla flexible no es buena por serlo, ni una rígida mala: depende de lo que consigue en esa situación (183).

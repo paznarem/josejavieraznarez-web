@@ -25,6 +25,10 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Un término difícil** se ancla con una sola situación contada entera y repetida con el cambio; los demás ejemplos, después y en una línea (139).
 - En reglas verbales y marcos relacionales, uno de los ejemplos viene de las redes, sin nombrar a nadie (143).
 - Relaciones derivadas: la frase oída, lo que pasó y la regla que salió, en varias relaciones y situaciones (159).
+- **Al día con la investigación:** antes de adaptar o revisar una serie, buscar lo reciente de la RFT aplicada y de las terapias contextuales sobre su tema, y decir en la ronda qué cambia (188, norma).
+- **Series ante quien juzga** (música, hablar en público, deporte, escena, exámenes): la ronda lleva dónde está cada proceso de la RFT aplicada y cuáles faltan; la diferencia se muestra, sin compararse con nadie (189, norma).
+- **Cada regla o creencia, en tres planos:** cómo se construyó, por qué manda y cómo se aprende a responder de otra manera, con práctica y en sitios distintos. En una escena, sin más términos de los que ayuden (191, norma).
+- Complacencia, rastreo e intensificación: maneras de mirar un caso, no tres tipos cerrados (192, norma).
 
 ## 2. Parejas y fórmulas que van juntas
 
