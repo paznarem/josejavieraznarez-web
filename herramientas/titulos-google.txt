@@ -206,7 +206,7 @@ blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-14.html | Volver a hacer pla
 blog/que-ocurre-en-cada-sesion.html | Cómo es una sesión de psicoterapia contextual, paso a paso
 blog/la-metafora-del-rosal.html | La metáfora del rosal: espinas, brotes y flores de tu vida
 blog/la-clave-de-una-crianza-saludable.html | Crianza saludable: el equilibrio entre dar y recibir
-blog/acompanar-validar-confiar-crianza-identidad-fortaleza-emocional.html | Apego seguro y autoestima: acompañar, validar y confiar
+blog/acompanar-validar-confiar-crianza-identidad-fortaleza-emocional.html | Acompañar, validar y confiar: la autoestima de tu hijo
 blog/crianza-contextual-funcional-1.html | ¿Soy buena madre? Por qué esa pregunta no te ayuda
 blog/crianza-contextual-funcional-2.html | Lo que tu hijo te enseña: la crianza es aprendizaje mutuo
 blog/crianza-contextual-funcional-3.html | Cómo hablas a tu hijo: así moldea el lenguaje el vínculo
