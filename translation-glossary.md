@@ -540,8 +540,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Más piano de lo escrito | Softer than marked |
 | Entrada / principio de una obra | Entrance, come in: solo después de un silencio o con otros. Si empiezas tú, «the opening», «the first note», «begin» |
 | Entrar en un sitio conocido (después de quedarte en blanco) | Pick it up there |
-| Irse de tiempo | The tempo gets away from you (nunca «lose the tempo») |
-| Correr (al tocar) / «corres en el puente» | Rush / "you rush the transition" |
+| Irse de tiempo | The tempo gets away from you, en el momento de tocar; al revisarlo después, «my tempo wasn't steady in the development» (nunca «lose the tempo») |
+| Correr (al tocar) / «corres en el puente» | Rush / "you rush in the transition" |
 | Afinar (el instrumento) | Tune, tune up (nunca «tuning in», que es sintonizar) |
 | Ataques planos | Dull attacks |
 | Sonido plano (sin vida) | With less life in it (nunca «flat», que es bajo de afinación) |
@@ -566,7 +566,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Quedar segundo | Come in second (no «come second», que es británico) |
 | «Más por debajo» (segunda trompeta) | "More under the first trumpet" / play under |
 | Última ronda (orquesta / teatro musical) | Final round, finals / final callbacks |
-| Concierto de fin de carrera | Senior recital |
+| Concierto de fin de carrera | Final recital |
 | Ensayo con público | Run-through with an audience |
 | Tercer sistema (en una parte de violín) | Third line («system» es de piano o partitura general) |
 | A tempo 80 | With the metronome at 80 |
