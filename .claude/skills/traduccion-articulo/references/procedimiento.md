@@ -161,6 +161,9 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Preferir no hacerlo» detrás de una lista: «or choosing not to belong to another plane» se lee como que se elige no pertenecer → «or preferring not to, are on another plane».
 - Al cambiar un subtítulo, el índice escrito en la lectura 1 no se actualiza solo: se copia de la página (en «Hay dolores…» se habían quedado atrás 19 de 30).
 - Las palabras del oficio de quien lee. La frase es correcta y un músico, un actor o un deportista no la diría: «score» por lo que hay en el atril, «get the position», «go to an audition», «the sound was flatter» (para un músico, desafinado) → «the music», «win the job», «take an audition», «the sound had less life in it». Antes de traducir una serie para un oficio, se fijan sus términos en el glosario; los de los músicos están en «Términos musicales».
+- «Más allá de» por «pase lo que pase con»: «beyond changes in the weather» → «whatever the weather». «Caminar conforme a tus valores»: «walk in line with» suena a obedecer → «live in line with».
+- «Experimentar cómo…, cómo…, cómo…»: «experience how your leaves change» → «experience your leaves changing», y los demás, con su verbo.
+- «Ese apego», «ese vínculo»: «that kind of attachment» dice que hay tipos de apego, y la norma es que está o no está → «when children have that attachment».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 

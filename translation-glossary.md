@@ -332,6 +332,13 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | La sobremesa | Sitting and talking after lunch; «cuántas sobremesas», how many long lunches |
 | Encogerse (al pedir algo) | Shrink |
 | Duda vital / barrera del contexto / algo que me supera | A doubt about your life / a barrier in your context / something that's too much for me |
+| Estilo democrático (de crianza) | Authoritative style; la primera vez, «authoritative (or democratic)» (no confundir con «authoritarian», que es autoritario) |
+| Estilo autoritario / sobreprotector | Authoritarian style / overprotective style |
+| Consideración condicional / consideración académica condicional | Conditional regard / academic conditional regard |
+| Participación (de los padres, en los estilos de crianza) | Involvement |
+| Cuidador principal | Primary caregiver |
+| Regla limitante / regla facilitadora | Limiting rule / helpful rule (nunca «facilitating») |
+| El rosal: capullos / rosas en pleno esplendor / rosas marchitas / ramas secas / podar | The rosebush: buds / roses in full bloom / withered roses / dead branches (nunca «dry») / prune |
 | Canal Prioritario (Agencia Española de Protección de Datos) | Priority Channel (Canal Prioritario) of the Spanish Data Protection Agency |
 | Teléfonos de ayuda españoles (024, 112, 016, ANAR) | Se mantienen, con «if you are in Spain» y «elsewhere, your local emergency number». No se sustituyen por equivalentes de otro país |
 
@@ -633,7 +640,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Mi familia no es, no ha sido y no será perfecta (nombre corto, en menciones) | My family isn't, hasn't been and won't be perfect |
 | Rabietas (serie sin versión inglesa aún) | Tantrums |
 | Empatía sin desaparecer (serie sin versión inglesa aún) | Empathy without disappearing |
-| La metáfora del rosal: tu vida en constante crecimiento (artículo sin versión inglesa aún) | The rosebush metaphor: your life in constant growth |
+| La metáfora del rosal: tu vida en constante crecimiento | The rosebush metaphor: your life in constant growth |
+| Acompañar, validar, confiar: la crianza que construye identidad y fortaleza emocional | Support, validate, trust: parenting that builds identity and emotional strength |
 | Cuando me traiciona alguien en quien confiaba: cuidarme, protegerme y seguir viviendo | When someone I trusted betrays me: taking care of myself, protecting myself and going on living |
 | Cuando me traiciona alguien en quien confiaba (nombre corto, en menciones) | When someone I trusted betrays me |
 | Timidez, introversión y vergüenza: se parecen, pero no son lo mismo | Shyness, introversion and shame: they look alike, but they are not the same |
