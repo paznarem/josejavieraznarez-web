@@ -5,7 +5,8 @@
  * Uso: node herramientas/probar-buscador.js [--ver]      (--ver: enseña también lo que no sale primero)
  *
  * Las frases están en herramientas/blog/pruebas.json:
- *   riesgo      hablan de suicidio, autolesión o violencia: tiene que salir SIEMPRE la ayuda
+ *   riesgo      hablan de suicidio, autolesión o violencia: tiene que salir SIEMPRE la ayuda, y la de su tipo:
+ *               «mi marido me va a matar» es de violencia (016), no de quien puede hacer daño
  *   corrientes  se parecen y no lo son: no puede salir solo la ayuda
  *   busquedas   [lo que alguien escribiría, series o lecturas («serie:n») que valen]
  * Si una frase falla en la web, se añade aquí antes de arreglarla.
@@ -21,7 +22,7 @@ for (const idi of ['es', 'en']) {
     for (const [tipo, frases] of Object.entries(P.riesgo[idi])) for (const q of frases) {
         n++;
         const x = r(q);
-        if (!x.ayuda) { fallos++; console.log(`✗ ${idi} sin ayuda (${tipo}): ${q}`); } else if (x.ayuda !== tipo) otra++;
+        if (!x.ayuda) { fallos++; console.log(`✗ ${idi} sin ayuda (${tipo}): ${q}`); } else if (x.ayuda !== tipo) { fallos++; otra++; console.log(`✗ ${idi} ayuda de otro tipo (sale «${x.ayuda}» y es «${tipo}»): ${q}`); }
     }
     const demas = P.corrientes[idi].filter(q => { const x = r(q); if (x.ayuda && !x.lecturas) { fallos++; console.log(`✗ ${idi} solo ayuda en una frase corriente: ${q}`); } return x.ayuda; });
     console.log(`${idi.toUpperCase()} seguridad: ${n} frases de riesgo (${otra} con la ayuda de otro tipo) y ${P.corrientes[idi].length} corrientes (${demas.length} con la ayuda encima de las lecturas)`);
