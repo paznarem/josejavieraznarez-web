@@ -833,3 +833,7 @@ Patrón reutilizable: en textos para adolescentes, los vértices de la inflexibi
 ### 187. Palabras cotidianas y subtítulos nada crípticos (serie «Miedo a hablar en público · Habla aunque te tiemble la voz», 31-12-2026)
 Corrección del autor: no sabía qué es un ajolote; quien llega del buscador y tiene que pensar mucho, lo deja.
 Patrón reutilizable (norma): ejemplos con palabras y escenas corrientes en España, y subtítulos que se entienden a la primera.
+
+### 190. Siempre puede haber una actividad: manos, pies, mirar, escuchar (serie «Hay dolores que no podemos evitar», lectura 8, 1-1-2027)
+Comentario del autor: «algo para las manos (cocinar, caminar)» quiere decir que siempre puede haber una actividad, que se pueden poner en funcionamiento todos los sentidos y que eso hay que enseñarlo.
+Patrón reutilizable: al proponer algo para atravesar un rato difícil, se enseñan varias puertas (manos, pies, vista, oído), con un ejemplo de cada una y la invitación a notar lo que se toca, se ve y se oye. Se dice que no es para que no duela.
