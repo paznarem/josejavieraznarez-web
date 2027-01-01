@@ -82,6 +82,8 @@ El nombre de una serie sale solo de `datos.json`. El script avisa de las lectura
 - **Los teléfonos salen encima de cualquier resultado**, siempre. Reconocer una frase de riesgo no es infalible: con frases indirectas, que el buscador no había visto nunca, fallaba una de cada tres.
 - Si la frase habla de suicidio, autolesión o violencia, no decide el buscador: salen la ayuda y las lecturas de `ayuda`, y nada más. Si solo hay una señal suelta («moratones», «funeral»), sale la ayuda y, debajo, las lecturas.
 - Los textos de la ayuda están en `indice-blog.js` (`AYUDA` y `telefonos`) y salen de los que José Javier aprobó en los botiquines. **No se cambian sin su sí.**
+- **Quién hace daño a quién.** «Mi marido me va a matar» es de violencia (016); «me quiero matar», de crisis (024); «lo voy a matar», de quien puede hacer daño. En `js/buscador.js`, `OTROS` cambia lo que otra persona le hace a quien escribe por una marca, antes de mirar las reglas. `probar-buscador.js` falla si sale la ayuda de otro tipo: cada frase va en `pruebas.json` en el tipo que le toca.
+- «Me toca ya» o «me toca leer» (un turno) no son de violencia; «mi tío me toca», sí. Lo decide `TURNO`, en el mismo archivo.
 - Si alguien encuentra una frase que no se reconoce, se añade primero a `pruebas.json` y después a `seguridad.json` (o a las expresiones de `js/buscador.js`).
 - **Lo que se escribe no sale del dispositivo.** Ni a Analytics, ni a la dirección, ni al almacenamiento del navegador. La página lo promete: no se añade nada que lo incumpla.
 - En `js/buscador.js` no se usa `(?<=…)` ni `(?<!…)`: los iPhone antiguos no lo entienden y dejaría de funcionar entero.
