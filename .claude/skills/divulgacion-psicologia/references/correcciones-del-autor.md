@@ -859,3 +859,11 @@ Frase publicada: «Yo toco bien con un seis. Hoy estoy en un nueve», sin decir 
 Patrón reutilizable: cuando un texto puntúa lo que se nota, dice qué mide el número (activación: nervios, intensidad en el cuerpo y en la cabeza) y la escala (del 0 al 10). «Energía» se deja para el cansancio, la falta de chispa o el uso corriente, no como sinónimo de activación.
 Añadido del autor, el mismo día: insistir en que es idiográfico, individual de cada músico, de cada deportista y de cada actor. Junto al número se dice que es de cada persona, que cambia con la obra y con el día y que no hay uno bueno para todos.
 Segundo añadido, el mismo día: la activación es cuánto se moviliza el cuerpo; la ansiedad añade vivir la situación como amenaza, preocuparse y querer evitarla. El título de la lectura 13 pasa de «la energía que tengo hoy» a «la activación que tengo hoy».
+
+### 194. Crel, Cfunc y el marco jerárquico, sin su nombre (ronda de RFT aplicada en «Toca aunque tiembles», 1-1-2027)
+Propuesta del adaptador: enseñarlos con dos preguntas («¿a qué lo he unido aquí?, ¿qué me empuja a hacer?») y con la llave y el llavero, sin nombrarlos. Respuesta del autor: «Sí, sin nombre. Es divulgativo, no es para un psicólogo. Como has hecho hasta ahora».
+Patrón reutilizable: matiza el 146, que los nombraba en la serie de timidez. En los textos nuevos, los procesos de la RFT que no ayuden a quien lee se enseñan con una escena y una pregunta que pueda hacerse, sin el término. Los que ya se usan en la serie (complacencia, rastreo, función…) se quedan.
+
+### 195. Actualizar una serie publicada: retoques cortos y una herramienta para el caso de cada uno (ronda de RFT aplicada en «Toca aunque tiembles», 1-1-2027)
+Comentario del autor: «son retoques que nos ponen en 2026, que actualizan o complementan», y hay que mejorar donde se pueda ayudar con ejercicios, estrategias o herramientas idiográficas.
+Patrón reutilizable: al revisar una serie publicada no se reescribe. Se propone poco y donde falta, y un recorrido entero de una regla en una sola persona (191). Además se mira si quien lee tiene algo para analizar su propio caso: una hoja para rellenar, un mapa que dibujar, cómo leer lo que ha apuntado. La herramienta dice que es una suposición, no un diagnóstico, y que la de otro no sirve.

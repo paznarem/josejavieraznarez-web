@@ -737,6 +737,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | ¿Qué querías cuidar? (lo que importa a alguien) | What did you care about? (no «take care of», que se lee como encargarse) |
 | Regla verbal: la que aprendí / la que puedo probar | Verbal rule: the rule I learned / the rule I can test |
 | Seguir, adaptar o dejar una regla | Follow it, adapt it or drop it |
+| Tres motivos para seguir una regla | Three reasons for following a rule |
+| Ponerle otra regla al lado | Putting another rule beside the old one |
+| Tu regla, en una hoja | Your rule, on one page |
+| Tu mapa, dibujado (herramienta) | Your map, drawn by you |
 | Suena la frase | The sentence plays |
 | Estoy pensando que… | I'm having the thought that… |
 | La carta y la lluvia | The letter and the rain |
