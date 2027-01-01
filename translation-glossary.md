@@ -185,7 +185,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Tercera convocatoria | Third attempt |
 | Carné (de conducir) / sacarse el carné | Driver's license / learn to drive (el examen, «driving test») |
 | Glorieta | Roundabout |
-| Dar vueltas (a algo) | Go over (something) / go round in circles |
+| Dar vueltas (a algo) | Go over (something) / go around in circles (nunca «go round», que es británico) |
 | La vuelta (cada episodio de rumiación) | The loop (en plural, también «the circles») |
 | Ensayo sin estreno | A rehearsal without an opening night / that never opens |
 | Repasar (una escena, una conversación) | Replay / go over |
@@ -531,7 +531,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Digitación | Fingering |
 | Extractos (de orquesta) | Excerpts |
 | Biombo (en una audición) | Screen |
-| Bolo | Gig |
+| Bolo / gira de once bolos | Gig / eleven-date tour |
 | Afinación | Intonation |
 | Anacrusa | Pickup |
 | Caja (instrumento) | Snare drum |
@@ -541,10 +541,13 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Entrada / principio de una obra | Entrance, come in: solo después de un silencio o con otros. Si empiezas tú, «the opening», «the first note», «begin» |
 | Entrar en un sitio conocido (después de quedarte en blanco) | Pick it up there |
 | Irse de tiempo | The tempo gets away from you (nunca «lose the tempo») |
+| Correr (al tocar) / «corres en el puente» | Rush / "you rush the transition" |
 | Afinar (el instrumento) | Tune, tune up (nunca «tuning in», que es sintonizar) |
+| Ataques planos | Dull attacks |
 | Sonido plano (sin vida) | With less life in it (nunca «flat», que es bajo de afinación) |
 | Pasaje a pocos | Exposed passage |
 | Repertorio conocido | Standard repertoire |
+| Repertorio obligado (de una convocatoria) | Repertoire list; en otros contextos, required repertoire |
 | Fuera del escenario / en el escenario (adverbios) | Offstage / onstage |
 | Turno (de orquesta) | Service |
 | Suplencia / hacer una suplencia | Sub / sub |
@@ -558,12 +561,21 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Sala (donde se hace una prueba / un concierto) | The room / the hall |
 | Sesión abierta (con otros músicos) | Jam session |
 | Bases (de una convocatoria) | Audition requirements |
+| Avisos, convocatorias (que llegan o se publican) | Audition postings (nunca «announcements») |
+| Prueba perdida / perder una plaza | An audition you didn't win / not win the job (nunca «a lost audition» ni «lose the position») |
+| Quedar segundo | Come in second (no «come second», que es británico) |
+| «Más por debajo» (segunda trompeta) | "More under the first trumpet" / play under |
+| Última ronda (orquesta / teatro musical) | Final round, finals / final callbacks |
+| Concierto de fin de carrera | Senior recital |
+| Ensayo con público | Run-through with an audience |
+| Tercer sistema (en una parte de violín) | Third line («system» es de piano o partitura general) |
+| A tempo 80 | With the metronome at 80 |
 | Lectura a primera vista | Sight-reading |
 | Banda municipal | City band |
 | «Lo que van a escuchar» | What they'll be listening for |
 | Estudiar (el instrumento) | Practice (no «study») |
 | Ir a mil | Racing (no «speeding») |
-| Dar vueltas (a algo) | Going round in circles; ruminating |
+| Dar vueltas (a algo) | Going around in circles; ruminating |
 | Quién puede ayudarte, y a qué (tabla para músicos) | Who can help you, and with what |
 | El sueño que no vuelve | Sleep that doesn't go back to normal |
 | El comité de empresa (orquesta) | The orchestra committee, or the union (fuera de la orquesta, «works council») |
@@ -576,7 +588,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Toca aunque tiembles | Play even if you tremble |
 | Miedo escénico en músicos · Toca aunque tiembles | Stage fright in musicians · Play even if you tremble |
 | Botiquín para antes de salir a tocar: qué hacer con los nervios, el temblor o la mente en blanco | First-aid kit for right before you play: what to do about nerves, shaking or going blank |
-| Ansiedad y estrés en una audición musical: cómo tocar bien con nervios | Anxiety and stress in a music audition: how to play well with nerves |
+| Ansiedad y estrés en una audición musical: cómo tocar bien con nervios | Audition anxiety and stress: how to play well when you're nervous |
+| Ansiedad y estrés en una audición musical (nombre corto, en menciones) | Audition anxiety and stress |
 | Miedo escénico en el teatro, la danza y otras artes (sin publicar) | Stage fright in theater, dance and other performing arts |
 | Miedo a competir (sin publicar) | Fear of competing |
 | Sé hacerlo, pero cuando me evalúan me bloqueo (sin publicar) | I know how to do it, but when I'm evaluated I freeze |
