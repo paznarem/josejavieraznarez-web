@@ -853,3 +853,7 @@ Patrón reutilizable (norma): con cada regla o creencia, tres planos: cómo se c
 ### 192. Complacencia, rastreo e intensificación orientan, no clasifican (encargo de RFT aplicada, 1-1-2027)
 Corrección del autor: no son tres mecanismos bien delimitados y validados; sirven para plantear hipótesis en cada caso. Los marcos deícticos y jerárquicos tampoco son una intervención superior para todo.
 Patrón reutilizable (norma): se presentan como maneras de mirar por qué se sigue una regla, que pueden darse a la vez, nunca como tres tipos de regla o de persona. Y una regla flexible no es buena por serlo, ni una rígida mala: depende de lo que consigue en esa situación (183).
+
+### 193. El número es el nivel de activación, no de energía (serie «Ansiedad y estrés en una audición musical», lectura 13, 1-1-2027)
+Frase publicada: «Yo toco bien con un seis. Hoy estoy en un nueve», sin decir de qué era el seis. Comentario del autor: el número representa la activación. En el deporte y en la música se pregunta en qué nivel de activación estás: más que energía, son nervios, intensidad corporal y mental.
+Patrón reutilizable: cuando un texto puntúa lo que se nota, dice qué mide el número (activación: nervios, intensidad en el cuerpo y en la cabeza) y la escala (del 0 al 10). «Energía» se deja para el cansancio, la falta de chispa o el uso corriente, no como sinónimo de activación.
