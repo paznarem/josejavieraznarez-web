@@ -540,7 +540,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Más piano de lo escrito | Softer than marked |
 | Entrada / principio de una obra | Entrance, come in: solo después de un silencio o con otros. Si empiezas tú, «the opening», «the first note», «begin» |
 | Entrar en un sitio conocido (después de quedarte en blanco) | Pick it up there |
-| Irse de tiempo | The tempo gets away from you, en el momento de tocar; al revisarlo después, «my tempo wasn't steady in the development» (nunca «lose the tempo») |
+| Irse de tiempo | Tocando con otros, «you're not with the others»; al revisarlo después, «my tempo wasn't steady in the development» (nunca «lose the tempo» ni «the tempo got away from you») |
 | Correr (al tocar) / «corres en el puente» | Rush / "you rush in the transition" |
 | Afinar (el instrumento) | Tune, tune up (nunca «tuning in», que es sintonizar) |
 | Ataques planos | Dull attacks |
