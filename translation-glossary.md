@@ -553,7 +553,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Nota pedal | Pedal tone |
 | Banda de adultos | Community band |
 | Tocar a cuatro manos | Play piano four hands |
-| Funda, estuche (del instrumento) | Instrument case, case; el del contrabajo, contrabass case (no «gig bag» ni «bag») |
+| Funda, estuche (del instrumento) | Instrument case, case; el del contrabajo, double bass case (no «gig bag» ni «bag»). Contrabajo: «double bass» o «the bass», no «contrabass» |
 | Compañero (músico) | Profesional, colleague; estudiante, classmate o «a friend» (nunca «fellow musician») |
 | Sala (donde se hace una prueba / un concierto) | The room / the hall |
 | Sesión abierta (con otros músicos) | Jam session |
