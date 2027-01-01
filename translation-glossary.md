@@ -522,7 +522,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Escalera / peldaño (exposición) | Ladder / rung |
 | Medir cada frase (al hablar) | Weigh every word |
 | Aguantar | Put up with things |
-| Clase (de instrumento) / clase colectiva | Lesson / group class (nunca «ensemble class», que es música de cámara) |
+| Clase (de instrumento) / clase colectiva | Lesson / group class, si son alumnos del mismo instrumento; «ensemble class», si tocan en conjunto con instrumentos distintos |
 | Audición | Audition |
 | Atril | Music stand |
 | Arco | Bow |
@@ -553,7 +553,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Nota pedal | Pedal tone |
 | Banda de adultos | Community band |
 | Tocar a cuatro manos | Play piano four hands |
-| Funda (del instrumento) | Gig bag |
+| Funda, estuche (del instrumento) | Instrument case, case; el del contrabajo, contrabass case (no «gig bag» ni «bag») |
 | Compañero (músico) | Profesional, colleague; estudiante, classmate o «a friend» (nunca «fellow musician») |
 | Sala (donde se hace una prueba / un concierto) | The room / the hall |
 | Sesión abierta (con otros músicos) | Jam session |
