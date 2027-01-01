@@ -29,6 +29,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Series ante quien juzga** (música, hablar en público, deporte, escena, exámenes): la ronda lleva dónde está cada proceso de la RFT aplicada y cuáles faltan; la diferencia se muestra, sin compararse con nadie (189, norma).
 - **Cada regla o creencia, en tres planos:** cómo se construyó, por qué manda y cómo se aprende a responder de otra manera, con práctica y en sitios distintos. En una escena, sin más términos de los que ayuden (191, norma).
 - Complacencia, rastreo e intensificación: maneras de mirar un caso, no tres tipos cerrados (192, norma).
+- **Actualizar una serie publicada:** retoques cortos donde falta algo, un recorrido entero de una regla en una persona y alguna herramienta para que quien lee analice su propio caso (195).
 
 ## 2. Parejas y fórmulas que van juntas
 
@@ -90,7 +91,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Una mención mínima al respaldo científico, sin autores ni terapias (17). No se añaden datos sobre el mundo profesional del lector (11).
 - El miedo es algo con lo que se aprende a vivir, no algo que eliminar (84). Debajo del enfado se dice con «a veces» (98).
 - Identidad y dignidad: la etiqueta habla de lo vivido y puede crecer; la dignidad no depende de ella (145).
-- Crel y Cfunc se explican como dos pistas de una misma palabra: con qué se une y qué despierta (146).
+- Crel y Cfunc se explican como dos pistas de una misma palabra: con qué se une y qué despierta (146). En los textos nuevos, sin su nombre; tampoco el del marco jerárquico (194).
 - El servicio de pareja y familia es «acompañamiento», no «terapia»; los nombres de modelos no cambian (150). En páginas de servicio, sin casuística de condiciones (151).
 - «Teoría de Marcos Relacionales (TMR; en inglés, RFT)»; en los textos ingleses, solo RFT (161, norma).
 - En páginas de servicio, sin párrafos sobre los límites de los estudios ni afirmaciones de eficacia; si se nombra a alguien que amenaza o controla, el 112 y el enlace a la ayuda completa (162).
