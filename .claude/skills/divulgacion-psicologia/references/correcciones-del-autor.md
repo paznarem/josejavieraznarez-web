@@ -101,6 +101,23 @@ El blog tiene doble audiencia (músicos + terapeutas). No eliminar las referenci
 
 El autor validó explícitamente: las escenas de anclaje previas a conceptos densos, y la separación de preguntas al estilo "Para reflexionar". Mantener y replicar.
 
+### 198. El modelado, con su contexto y donde ya hay una escena (serie «Ansiedad y estrés en una audición musical», lectura 10, 2-1-2027)
+Comentario del autor: «igual hay que hablar del modelado, con perspectiva contextual»; lo relaciona con el aprendizaje vicario y pide que se valore.
+Aceptado: la risa en clase cuando una compañera pregunta. «No es copiar sin más. Cuenta quién se rio, dónde, y lo que te dijiste». Y a tu favor: a alguien le contestan con amabilidad, y a ti te cuesta menos llamar.
+Patrón reutilizable: cuando una regla se aprende viendo lo que le pasa a otro, se nombra el modelado detrás de esa escena, con lo que lo hace contextual (quién, dónde, qué se dijo quien miraba) y con un ejemplo en el que ayuda. «Aprendizaje vicario» no hace falta en el texto.
+
+### 199. Las relaciones derivadas viajan en los dos sentidos (serie «Ansiedad y estrés en una audición musical», lectura 3, 2-1-2027)
+Comentario del autor: van de la vida cotidiana (ocio, estudios, pareja, personas significativas) al escenario y del escenario a la vida. Una regla inflexible ante quien evalúa suele tener su correspondiente en las relaciones y en los demás desempeños; una regla flexible nueva, también.
+Patrón reutilizable (series ante quien juzga): un ejemplo en cada sentido, con la regla inflexible y con la respuesta nueva. Se dice que no siempre ocurre solo y que muchas veces hay que practicarlo también en el otro sitio.
+
+### 200. «Según adónde te lleve» se explica siempre (serie «Ansiedad y estrés en una audición musical», lecturas 8 y 17, 2-1-2027)
+Comentario del autor: «es la clave. Si no se entiende… igual hay que poner otro ejemplo».
+Patrón reutilizable: para decidir si una regla se sigue, se adapta o se deja, va la pregunta («¿me acerca a algo que me importa, o solo me evita sentirme mal un rato?») y la misma regla en dos días distintos, con resultados distintos. Nunca la fórmula sola.
+
+### 201. «La parte grave», no «el bajo», y otros detalles de audición (serie «Ansiedad y estrés en una audición musical», 2-1-2027)
+Correcciones del autor: «parte grave a todos», porque «el bajo» se puede entender como el instrumento. En una prueba, veinte compases ya es mucho: el «gracias» llega en el nueve. También encoge que no te pidan la cadencia que han tocado otros, o que te pidan un fragmento de orquesta y a los demás, tres.
+Patrón reutilizable: en textos para músicos, la línea grave del piano es «la parte grave»; «el bajo», solo el instrumento.
+
 ## Correcciones del lector real (artículo 2, revisión del hijo)
 
 Estas correcciones vienen del hijo del autor, que lee los textos como lo haría el lector modelo. Son precedentes de calibrado: muestran dónde el adaptador dejó pasar frases que parecían correctas pero que el lector no entiende a la primera.
