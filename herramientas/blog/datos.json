@@ -214,7 +214,9 @@
         "miedo-escenico-en-musicos",
         "botiquin-antes-de-salir-a-tocar",
         "miedo-a-hablar-en-publico",
-        "botiquin-antes-de-hablar-en-publico"
+        "botiquin-antes-de-hablar-en-publico",
+        "miedo-a-competir",
+        "botiquin-antes-de-actuar-o-competir"
       ]
     }
   ],
@@ -1336,6 +1338,69 @@
         "miedo-a-hablar-en-publico",
         "miedo-escenico-en-musicos",
         "timidez-introversion-y-verguenza",
+        "comparacion-social"
+      ]
+    },
+    {
+      "id": "miedo-a-competir",
+      "tipo": "serie",
+      "tema": "musica",
+      "es": {
+        "nombre": "Miedo a competir · Compite aunque te tiemblen las piernas",
+        "descripcion": "Para quien vive del deporte, para quien juega los domingos y para quien no se atreve a salir del vestuario. También para quienes entrenan y para quienes miran desde la grada. No busca quitarte los nervios. Enseña a jugar con ellos, a volver después de un fallo y a perder sin perderte."
+      },
+      "en": {
+        "nombre": "Fear of competing · Compete even if your legs shake",
+        "descripcion": "For people who make a living from sports, for people who play on Sundays and for people who don't dare leave the locker room. Also for those who coach and those who watch from the stands. It doesn't try to take away your nerves. It teaches you to play with them, to come back after a mistake and to lose without losing yourself."
+      },
+      "lecturas": [
+        "miedo-a-competir",
+        "miedo-a-competir-2",
+        "miedo-a-competir-3",
+        "miedo-a-competir-4",
+        "miedo-a-competir-5",
+        "miedo-a-competir-6",
+        "miedo-a-competir-7",
+        "miedo-a-competir-8",
+        "miedo-a-competir-9",
+        "miedo-a-competir-10",
+        "miedo-a-competir-11",
+        "miedo-a-competir-12",
+        "miedo-a-competir-13",
+        "miedo-a-competir-14",
+        "miedo-a-competir-15",
+        "miedo-a-competir-16"
+      ],
+      "relacionadas": [
+        "botiquin-antes-de-actuar-o-competir",
+        "miedo-a-hablar-en-publico",
+        "autoestima-dependiente",
+        "comparacion-social"
+      ]
+    },
+    {
+      "id": "botiquin-antes-de-actuar-o-competir",
+      "tipo": "botiquin",
+      "tema": "musica",
+      "es": {
+        "nombre": "Botiquín para antes de actuar, competir o examinarte: qué hacer con los nervios, las piernas que tiemblan o la mente en blanco",
+        "descripcion": "Para quien va a hacer algo delante de otros: una función, un partido, una exhibición, un rodaje, un examen con las manos. No quita los nervios. Te ayuda a salir con ellos. Busca dónde estás y lee solo esa parte."
+      },
+      "en": {
+        "nombre": "First-aid kit for right before you perform, compete or take a test: what to do about nerves, shaky legs or going blank",
+        "descripcion": "For anyone who's going to do something in front of others: a show, a game, an exhibition, a film shoot, a hands-on test. It doesn't take away your nerves. It helps you go out there with them. Find where you are and read only that part."
+      },
+      "lecturas": [
+        "botiquin-antes-de-actuar-o-competir",
+        "botiquin-antes-de-actuar-o-competir-2",
+        "botiquin-antes-de-actuar-o-competir-3",
+        "botiquin-antes-de-actuar-o-competir-4",
+        "botiquin-antes-de-actuar-o-competir-5"
+      ],
+      "relacionadas": [
+        "miedo-a-competir",
+        "miedo-a-hablar-en-publico",
+        "autoestima-dependiente",
         "comparacion-social"
       ]
     },

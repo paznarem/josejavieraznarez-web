@@ -859,6 +859,48 @@ en/blog/botiquin-antes-de-hablar-en-publico-2.html | Nervous right before speaki
 en/blog/botiquin-antes-de-hablar-en-publico-3.html | My voice shakes when I speak: what to do in the moment
 en/blog/botiquin-antes-de-hablar-en-publico-4.html | I can't stop going over my presentation: what to do tonight
 en/blog/botiquin-antes-de-hablar-en-publico-5.html | Card for public speaking nerves: before, during and after
+blog/miedo-a-competir.html | Entreno bien y compito mal: por qué me bloqueo y qué hacer
+blog/miedo-a-competir-2.html | Nervios antes de competir: me pesan las piernas, qué hago
+blog/miedo-a-competir-3.html | Miedo a perder cuando voy ganando: cómo evitar bloquearme
+blog/miedo-a-competir-4.html | Miedo a fallar un penalti: qué hacer en momentos decisivos
+blog/miedo-a-competir-5.html | Cómo seguir jugando después de un error en el partido
+blog/miedo-a-competir-6.html | Perfeccionismo en el deporte: exigirte sin machacarte
+blog/miedo-a-competir-7.html | Siempre soy suplente y no juego: qué puedo hacer
+blog/miedo-a-competir-8.html | Mi entrenador me grita: ¿me exige o me humilla?
+blog/miedo-a-competir-9.html | Grito a mis jugadores: cómo corregir sin humillar
+blog/miedo-a-competir-10.html | Miedo a volver a competir después de una lesión
+blog/miedo-a-competir-11.html | No supero una derrota en el deporte: qué hacer
+blog/miedo-a-competir-12.html | Me da vergüenza ir al gimnasio o a la piscina: cómo empezar
+blog/miedo-a-competir-13.html | Mi hijo lo pasa mal cuando compite: cómo ayudarle
+blog/miedo-a-competir-14.html | No quiero competir: cómo decírselo a mis padres
+blog/miedo-a-competir-15.html | He dejado el deporte y no sé quién soy: qué hacer ahora
+blog/miedo-a-competir-16.html | ¿Dejar de competir o seguir? Cómo decidirlo
+blog/botiquin-antes-de-actuar-o-competir.html | Nervios la noche antes de competir o actuar: qué hacer
+blog/botiquin-antes-de-actuar-o-competir-2.html | Nervios justo antes de salir a competir o a escena
+blog/botiquin-antes-de-actuar-o-competir-3.html | Me he equivocado en plena actuación o partido: qué hago
+blog/botiquin-antes-de-actuar-o-competir-4.html | Después de competir o actuar no puedo parar la cabeza
+blog/botiquin-antes-de-actuar-o-competir-5.html | Tarjeta para los nervios antes de actuar o competir
+en/blog/miedo-a-competir.html | Freezing in competition: why I train well but compete badly
+en/blog/miedo-a-competir-2.html | Pre-competition nerves: heavy legs and what to do about them
+en/blog/miedo-a-competir-3.html | Fear of losing when you're ahead: how to stop choking
+en/blog/miedo-a-competir-4.html | Penalty kick nerves: what to do in high-pressure moments
+en/blog/miedo-a-competir-5.html | How to bounce back after a mistake during a game
+en/blog/miedo-a-competir-6.html | Perfectionism in sports: high standards without burnout
+en/blog/miedo-a-competir-7.html | Always on the bench? What to do when you don't get to play
+en/blog/miedo-a-competir-8.html | My coach yells at me: tough coaching or humiliation?
+en/blog/miedo-a-competir-9.html | I yell at my players: how to correct without humiliating
+en/blog/miedo-a-competir-10.html | Fear of returning to sports after an injury
+en/blog/miedo-a-competir-11.html | I can't get over a loss in sports: what to do
+en/blog/miedo-a-competir-12.html | Too embarrassed to go to the gym or the pool: how to start
+en/blog/miedo-a-competir-13.html | My child gets anxious before competitions: how to help
+en/blog/miedo-a-competir-14.html | I don't want to compete: how to tell my parents
+en/blog/miedo-a-competir-15.html | Who am I without my sport? Life after retiring
+en/blog/miedo-a-competir-16.html | Should I quit my sport? How to decide
+en/blog/botiquin-antes-de-actuar-o-competir.html | Can't sleep the night before a competition or a show
+en/blog/botiquin-antes-de-actuar-o-competir-2.html | Nervous right before you compete or go on stage: what to do
+en/blog/botiquin-antes-de-actuar-o-competir-3.html | I made a mistake mid-game or mid-show: what to do now
+en/blog/botiquin-antes-de-actuar-o-competir-4.html | Can't switch off after a competition or a show: what to do
+en/blog/botiquin-antes-de-actuar-o-competir-5.html | Pocket card for nerves before you perform or compete
 
 ## Descripciones
 
