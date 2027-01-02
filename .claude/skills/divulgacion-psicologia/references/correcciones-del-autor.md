@@ -118,6 +118,18 @@ Patrón reutilizable: para decidir si una regla se sigue, se adapta o se deja, v
 Correcciones del autor: «parte grave a todos», porque «el bajo» se puede entender como el instrumento. En una prueba, veinte compases ya es mucho: el «gracias» llega en el nueve. También encoge que no te pidan la cadencia que han tocado otros, o que te pidan un fragmento de orquesta y a los demás, tres.
 Patrón reutilizable: en textos para músicos, la línea grave del piano es «la parte grave»; «el bajo», solo el instrumento.
 
+### 202. Que un músico no diga «esto es inventado» (series «Toca aunque tiembles» y «Ansiedad y estrés en una audición musical», 2-1-2027)
+Corrección de Pablo, violinista de orquesta: al cambiar a las personas de los ejemplos para que no se las reconozca, quedan escenas imposibles. Un oboe solista decía que lo habían cambiado de atril cuarenta o cincuenta veces, y siempre toca en el mismo sitio.
+Otras de la misma revisión: una oboísta en una orquesta de verbenas, un quinteto con tres fagotistas, una arpista a la que no se le ocurre llevar el arpa a la consulta, un saxofonista con «lengüeta», una estudiante de corno inglés, alguien que entra a escuchar una prueba de orquesta, una fagotista que puede cambiar el Mozart.
+Patrón reutilizable (norma): si se cambia el instrumento, se relee la escena entera, con el diálogo y las menciones posteriores, y se comprueba:
+- Sitio: en la orquesta rota la cuerda (violines, violas, chelos, contrabajos), menos sus solistas. El viento solista tiene puesto fijo. «Atril» y «compañero de atril», de la cuerda.
+- Plantilla: en un quinteto de viento hay un fagot, un oboe, un clarinete, una flauta y una trompa. En una verbena hay saxo, trompeta, trombón, teclado, guitarra, bajo y batería; no oboe, fagot ni viola.
+- Palabras: «caña», no «lengüeta»; «arco» y «resina», solo en la cuerda; en el saxo y el clarinete se escapa un gallo, no una «nota rozada»; en una parte de un solo instrumento, «línea», no «sistema».
+- Pruebas de orquesta: casi siempre a puerta cerrada, y muchas con biombo. El concierto obligado no lo elige el candidato.
+- Estudio: un oboe o una trompeta no aguantan seis horas al día.
+- Tamaño: un arpa o un contrabajo no se llevan a una consulta.
+Si hay duda, se le pregunta a Pablo; no se rellena.
+
 ## Correcciones del lector real (artículo 2, revisión del hijo)
 
 Estas correcciones vienen del hijo del autor, que lee los textos como lo haría el lector modelo. Son precedentes de calibrado: muestran dónde el adaptador dejó pasar frases que parecían correctas pero que el lector no entiende a la primera.

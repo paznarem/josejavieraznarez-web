@@ -82,6 +82,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Término difícil: se acompaña con un sinónimo entre comas o rayas, no se quita (4, 16). «Especificidad» y «en el aquí y ahora» se mantienen: tienen función técnica (6, 18).
 - El sujeto exacto: «la interpretación en una audición», no «una audición» (7). Terminología de músico: «fraseo», «articulación», «calidad del sonido» (8). No se inventan ejemplos musicales (5).
 - En música, «la parte grave», no «el bajo», que se lee como el instrumento (201).
+- **Cambiar de instrumento, de oficio o de sitio a la persona de un ejemplo obliga a repasar la escena entera**, para que un músico no diga «esto es inventado»: quién rota y quién no, cuántos hay de ese instrumento en cada grupo, qué palabra usa (caña, arco, atril), qué se puede llevar a una consulta. La lista, en el precedente 202 (Pablo, norma).
 - «Deja de ser X y se convierte en Y», sin definir X en negativo (10). Primero la variable, luego lo que cambia en la conducta (9).
 - «Gastar», «pagar», «precio», «invertir», solo en su sentido cotidiano, nunca como metáfora; «coste» sí (62, 78, 88 — norma). «Lo pago con quien tengo delante» se queda cuando es la frase del lector (104).
 - De un refrán con varias versiones, la más respetuosa: «de qué careces», no «de qué cojeas» (135).
