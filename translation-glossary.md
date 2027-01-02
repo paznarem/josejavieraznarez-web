@@ -63,6 +63,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 |---|---|
 | Activación / Arousal | Activation (nunca 'arousal' ni «energy», que es lo que falta cuando hay cansancio) |
 | Nivel de activación, del 0 al 10 / «estoy en un nueve» | Level of activation, from 0 to 10 / "my activation is at a nine" |
+| Margen (de activación) | Range ("your range is your own") |
+| Mi energía / mi tensión / mi inquietud (el mapa) | My energy / my tension / my worry |
 | Análisis funcional | Functional analysis |
 | Función (de la conducta) | Function (of behavior) |
 | Evaluación funcional | Functional assessment |
