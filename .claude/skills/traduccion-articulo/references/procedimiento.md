@@ -165,6 +165,10 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Experimentar cómo…, cómo…, cómo…»: «experience how your leaves change» → «experience your leaves changing», y los demás, con su verbo.
 - Lo que no es el texto de la lectura también se traduce y también se lee: la descripción de la serie en `datos.json`, la tarjeta de `contacto.json` y los textos fijos del índice. Se habían quedado en el inglés antiguo («with the attack on board», «sometimes torpedo you», y hasta un «Saltar al contenido» sin traducir).
 - «Ese apego», «ese vínculo»: «that kind of attachment» dice que hay tipos de apego, y la norma es que está o no está → «when children have that attachment».
+- «Y no era yo»: «it wasn't me» quiere decir «yo no lo hice» → «I didn't feel like myself».
+- «Venir sin fuerzas»: «no strength», cerca de un aviso de salud, suena a síntoma → «low on energy», «tired».
+- «Estar ya en lo que pasará»: «I'm in what might happen» → «I've jumped ahead to what might happen».
+- Un párrafo nuevo metido en una página ya publicada deja sin nombre al «she», «it» o «they» que venía detrás: se relee el párrafo siguiente, en los dos idiomas, y se dice quién es.
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
