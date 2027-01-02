@@ -120,7 +120,7 @@ Siempre estos puntos, aunque la respuesta sea «nada»:
 - **Ni CSS ni scripts en la página.** Si un bloque nuevo necesita estilo, va en `css/articulo.css`, con su versión oscura, y después `version-recursos.py`.
 - Nada de `fonts.googleapis.com` ni `fonts.gstatic.com`: las fuentes están en `/fuentes/`.
 - Lo que lleva `data-auto` lo ha puesto el script: no se toca.
-- **Título para Google:** el `<title>` y algunas meta descripciones en español salen de `herramientas/titulos-google.txt`, no del `h1`. En una serie o un artículo que se maqueta van en `meta.json` y el script los apunta ahí. Si un cambio hace que dejen de decir lo que da el artículo, se proponen a Pablo, se cambian en ese archivo y se ejecuta `python3 herramientas/titulos_google.py`.
+- **Título para Google:** el `<title>` y algunas meta descripciones, en los dos idiomas, salen de `herramientas/titulos-google.txt`, no del `h1`. En una serie o un artículo que se maqueta van en `meta.json` y el script los apunta ahí. Si un cambio hace que dejen de decir lo que da el artículo, se proponen a Pablo, se cambian en ese archivo y se ejecuta `python3 herramientas/titulos_google.py`.
 - El ld+json no se escribe a mano: lo genera `datos_estructurados.py`.
 
 ## Reglas aprendidas

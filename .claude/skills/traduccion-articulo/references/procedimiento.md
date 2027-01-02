@@ -16,7 +16,7 @@ Va entre la adaptación y la migración: se entra con el español aprobado y se 
 ## Paso 1 — Escribir los textos
 
 El inglés se escribe en Markdown, en `borradores/<serie>/en/`, para una serie y para un artículo suelto (formato en `herramientas/README-series.md`).
-- Primero `en/meta.json`: nombre y descripción de la serie, títulos, subtítulos y metadescripciones (máximo 160 caracteres).
+- Primero `en/meta.json`: nombre y descripción de la serie, títulos, títulos para Google (`titulo_google`, máximo 60), subtítulos y metadescripciones (máximo 160 caracteres).
 - Después, un `.md` por lectura, con **los mismos bloques, los mismos párrafos y las mismas marcas** que el español, en el mismo orden. Los párrafos no se vuelven a partir ni se juntan. Los enlaces, con la misma dirección que en español: el script pone la ruta.
 - El nombre de la serie se entiende solo con lo que va antes de los dos puntos, que es lo que sale encima del título.
 
@@ -25,7 +25,7 @@ El inglés se escribe en Markdown, en `borradores/<serie>/en/`, para una serie y
 ## Paso 2 — Qué se traduce
 
 - El título, el subtítulo y todo el cuerpo: párrafos, `h2`, `h3`, rótulos de los bloques, diálogos, cierre. Las negritas y las cursivas, las mismas. La firma sigue siendo `José Javier`.
-- `<title>`: lo pone el script, «Título — José Javier Aznárez | Contextual Psychologist», a partir del título inglés y **no** del `<title>` español, que es el de Google.
+- `<title>`: es `titulo_google`, en `en/meta.json`: 60 caracteres como máximo, sin nombre ni sufijo, con las palabras que se buscan en inglés al principio y distinto de los demás. Se escribe a partir de la lectura inglesa, **no** traduciendo el `<title>` español. Lo decide Pablo. Si no hay textos en `borradores/`, se apunta en `herramientas/titulos-google.txt` (ruta `en/blog/…`) y se ejecuta `python3 herramientas/titulos_google.py`.
 - **Lo que rodea al texto no se traduce:** menú, tema, serie, minutos, índice, teléfonos, siguiente lectura, contacto, compartir, pie, botones y cookies están en inglés en `herramientas/lecturas.js` y `lectura-cuerpo.js`.
 - Dos títulos tienen que ir tal cual, porque de ellos salen el recuadro de los teléfonos y el destacado: «When to ask for help» y «Here you'll learn…», este en su propio párrafo.
 - Si la lectura española tiene su propia frase de contacto (`herramientas/blog/contacto.json`, `es`), se traduce ahí mismo, en `en`.

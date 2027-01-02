@@ -20,7 +20,7 @@ import html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from serie_comun import RAIZ, CONTENEDORES, ErrorDeTexto, Serie, acotacion, leer, turno
-from datos_estructurados import PUESTO, SITIO, articulo as datos_articulo, escrito
+from datos_estructurados import SITIO, articulo as datos_articulo, escrito
 import titulos_google
 
 PLANTILLA = 'blog-template.html'
@@ -149,10 +149,8 @@ class Maqueta:
 
     # ---------- piezas de la página
     def para_google(self, f, m):
-        """(<title>, meta descripción). En español, el título para Google sale de meta.json
-        («titulo_google») o de herramientas/titulos-google.txt, donde queda apuntado."""
-        if not self.s.es:
-            return f'{m["titulo"]} — José Javier Aznárez | {PUESTO["en"]}', m['descripcion']
+        """(<title>, meta descripción). El título para Google sale de meta.json, en los dos
+        idiomas («titulo_google»), o de herramientas/titulos-google.txt, donde queda apuntado."""
         ruta, textos = self.ruta(f), {}
         for seccion, clave in (('titulos', 'titulo_google'), ('descripciones', 'descripcion_google')):
             textos[seccion] = m.get(clave) or self.google[seccion].get(ruta)
@@ -160,9 +158,9 @@ class Maqueta:
                 self.apuntes.append((seccion, ruta, m[clave]))
         titulo = textos['titulos']
         if not titulo:
-            raise ErrorDeTexto(f'es/meta.json: falta «titulo_google» en «{f}» (hasta {titulos_google.MAXIMO} caracteres)')
+            raise ErrorDeTexto(f'{self.s.idioma}/meta.json: falta «titulo_google» en «{f}» (hasta {titulos_google.MAXIMO} caracteres)')
         if len(titulo) > titulos_google.MAXIMO:
-            raise ErrorDeTexto(f'es/meta.json: el «titulo_google» de «{f}» tiene {len(titulo)} caracteres')
+            raise ErrorDeTexto(f'{self.s.idioma}/meta.json: el «titulo_google» de «{f}» tiene {len(titulo)} caracteres')
         return titulo, textos['descripciones'] or m['descripcion']
 
     def construir(self, f):

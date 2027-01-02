@@ -1,4 +1,5 @@
-# Títulos y descripciones para Google de las páginas en español (aprobados por Pablo, 23-12-2026).
+# Títulos y descripciones para Google (aprobados por Pablo: español, 23-12-2026; inglés, 2-1-2027).
+# En cada apartado, primero las páginas en español y después las inglesas (en/…).
 # Es lo que va en <title> y en la meta descripción. Cada línea: archivo | texto.
 # Se aplica con: python3 herramientas/titulos_google.py
 
@@ -433,6 +434,431 @@ blog/botiquin-antes-de-hablar-en-publico-2.html | Nervios justo antes de hablar 
 blog/botiquin-antes-de-hablar-en-publico-3.html | Me tiembla la voz al hablar: qué hacer en ese momento
 blog/botiquin-antes-de-hablar-en-publico-4.html | Después de exponer no dejo de darle vueltas: qué hacer
 blog/botiquin-antes-de-hablar-en-publico-5.html | Tarjeta para los nervios antes de hablar en público
+en/sobre-mi.html | About José Javier Aznárez Barrio, registered psychologist
+en/consentimiento-tarifas.html | Fees and informed consent: online sessions in Spanish
+en/blog/flexibilidad-psicologica-1.html | Psychological flexibility: stop living to avoid distress
+en/blog/flexibilidad-psicologica-2.html | Avoidance: why you do less and less and how to change it
+en/blog/flexibilidad-psicologica-3.html | Anxiety and avoidance: I know it's safe and still can't
+en/blog/autocompasion-autoestima-genuina.html | Self-compassion: what it is and its two sides
+en/blog/autocompasion-2.html | Why avoiding what hurts wears you out and solves nothing
+en/blog/autocompasion-3.html | How to practice self-compassion: a first step
+en/blog/humanidad-compartida.html | "It only happens to me": shame and common humanity
+en/blog/humanidad-compartida-2.html | Too ashamed to speak up: what to do when you keep quiet
+en/blog/humanidad-compartida-3.html | How to take a step while you still feel ashamed
+en/blog/aceptamos-y-no-nos-resignamos.html | Acceptance vs. resignation: what accepting really means
+en/blog/aceptamos-y-no-nos-resignamos-2.html | "I can't do it": dealing with a thought that won't go away
+en/blog/aceptamos-y-no-nos-resignamos-3.html | Acceptance: how to notice change when you feel the same
+en/blog/sesgo-de-negatividad-narrativa-personal.html | Negativity bias: why you remember the bad more than the good
+en/blog/sesgo-de-negatividad-narrativa-personal-2.html | Always expecting the worst: why it's so hard to stop
+en/blog/sesgo-de-negatividad-narrativa-personal-3.html | "This will go badly": how not to obey negative thoughts
+en/blog/sesgo-de-negatividad-narrativa-personal-4.html | What fear makes you put off in relationships and work
+en/blog/la-autoestima-dependiente-una-conducta-aprendida.html | Contingent self-esteem: what it is and where it comes from
+en/blog/la-autoestima-dependiente-una-conducta-aprendida-2.html | Why criticism crushes me or makes me push myself harder
+en/blog/la-autoestima-dependiente-una-conducta-aprendida-3.html | Afraid of being a burden: friendships where you only give
+en/blog/la-autoestima-dependiente-una-conducta-aprendida-4.html | Envious of a friend's success: what to do when it hurts
+en/blog/la-autoestima-dependiente-una-conducta-aprendida-5.html | How to stop justifying yourself: small steps to start today
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina.html | Genuine self-esteem: how to start before you feel confident
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-2.html | Afraid of saying something silly: how to speak up anyway
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-3.html | Embarrassed or scared and it won't go away: what to do
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-4.html | "I've always been like this": how to get past that label
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-5.html | "Am I good enough?" Work, values and being recognized
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-6.html | Self-doubt: what step to take while you still doubt yourself
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html | How to be good to yourself when you get something wrong
+en/blog/la-tirania-de-la-comparacion-social.html | Comparing yourself to others: when it helps, when it hurts
+en/blog/la-tirania-de-la-comparacion-social-2.html | Why it's hard to be happy when others do better than you
+en/blog/la-tirania-de-la-comparacion-social-3.html | Feeling inferior to others: how to stop punishing yourself
+en/blog/la-tirania-de-la-comparacion-social-4.html | Avoiding people and social media so you don't compare
+en/blog/la-tirania-de-la-comparacion-social-5.html | Afraid of being a bother: how to ask for help and say no
+en/blog/la-tirania-de-la-comparacion-social-6.html | "What will people think?" How to choose for yourself
+en/blog/la-tirania-de-la-comparacion-social-7.html | How to talk about yourself when you fear being judged
+en/blog/mi-humildad-barrera-autoestima.html | Why do I downplay my achievements? When humility erases you
+en/blog/mi-humildad-barrera-autoestima-2.html | How to accept a compliment without feeling you're bragging
+en/blog/mi-humildad-barrera-autoestima-3.html | Pride: why being corrected feels like an attack
+en/blog/mi-humildad-barrera-autoestima-4.html | Why it's so hard to admit you're wrong, and how to do it
+en/blog/mi-humildad-barrera-autoestima-5.html | Narcissistic behaviors: how to recognize them and set limits
+en/blog/mi-humildad-barrera-autoestima-6.html | What to say when someone blames, pressures or gaslights you
+en/blog/mi-humildad-barrera-autoestima-7.html | When to distance yourself from someone you care about
+en/blog/nuestra-procrastinacion-nuestra-companera.html | Why do I procrastinate on the things that matter most?
+en/blog/nuestra-procrastinacion-nuestra-companera-2.html | The relief of procrastinating and what it costs you later
+en/blog/nuestra-procrastinacion-nuestra-companera-3.html | Busy but getting nowhere: hidden forms of procrastination
+en/blog/nuestra-procrastinacion-nuestra-companera-4.html | Procrastination isn't laziness: what's behind it
+en/blog/nuestra-procrastinacion-nuestra-companera-5.html | How to get back to a task you're afraid of doing badly
+en/blog/nuestra-procrastinacion-nuestra-companera-6.html | Procrastination: how to start when you don't feel like it
+en/blog/nuestra-procrastinacion-nuestra-companera-7.html | Putting off texts and hard conversations: how to reply
+en/blog/nuestra-procrastinacion-nuestra-companera-8.html | The marathon of your life: keep going, doubts and all
+en/blog/la-tristeza-y-la-inactividad.html | Is my sadness normal? When it starts to narrow your life
+en/blog/la-tristeza-y-la-inactividad-2.html | I feel bad and don't know why: sadness, tiredness or both?
+en/blog/la-tristeza-y-la-inactividad-3.html | Feeling empty inside even when you do everything right
+en/blog/la-tristeza-y-la-inactividad-4.html | Why is everything so hard lately? How sadness stays
+en/blog/la-tristeza-y-la-inactividad-5.html | Canceling plans when you're sad: how to get chances back
+en/blog/la-tristeza-y-la-inactividad-6.html | What to do with the things you tell yourself when you're sad
+en/blog/la-tristeza-y-la-inactividad-7.html | Hiding your sadness: how to let people be there for you
+en/blog/la-tristeza-y-la-inactividad-8.html | No motivation to do anything: how to start without it
+en/blog/la-tristeza-y-la-inactividad-9.html | I don't enjoy anything anymore: making plans that fit you
+en/blog/la-tristeza-y-la-inactividad-10.html | Sadness, poor sleep and medication: what you can do
+en/blog/la-tristeza-y-la-inactividad-11.html | Pulling away from people when you're sad: how to come back
+en/blog/la-tristeza-y-la-inactividad-12.html | Sadness after having a baby, in older age or when alone
+en/blog/la-tristeza-y-la-inactividad-13.html | Afraid the sadness will come back: how to notice in time
+en/blog/la-tristeza-y-la-inactividad-14.html | How to ask for help when sadness is too much for you
+en/blog/botiquin-oleada-tristeza.html | Can't stop crying: what to do in the first few minutes
+en/blog/botiquin-oleada-tristeza-2.html | Crying for an hour: what to do and when to ask for help
+en/blog/botiquin-oleada-tristeza-3.html | Sad but not crying, and I can't get started: what to do
+en/blog/botiquin-oleada-tristeza-4.html | Card for a wave of sadness: what to do right now
+en/blog/cuando-el-estres-se-convierte-en-barrera.html | Stress or anxiety? How to tell them apart and what to do
+en/blog/cuando-el-estres-se-convierte-en-barrera-2.html | I can't keep up: what to do when it's all too much
+en/blog/cuando-el-estres-se-convierte-en-barrera-3.html | Exhausted from always doing your best: what to adjust
+en/blog/cuando-el-estres-se-convierte-en-barrera-4.html | Nervous before something important: how to go ahead anyway
+en/blog/cuando-el-estres-se-convierte-en-barrera-5.html | Fear of an interview or an exam: how to prepare
+en/blog/cuando-el-estres-se-convierte-en-barrera-6.html | I have anxiety and say no to everything: what to try
+en/blog/cuando-el-estres-se-convierte-en-barrera-7.html | How to stop replaying a conversation that's already over
+en/blog/cuando-el-estres-se-convierte-en-barrera-8.html | Blushing and looking nervous: what to do about it
+en/blog/cuando-el-estres-se-convierte-en-barrera-9.html | Phone or a drink to unwind: does it really help you rest?
+en/blog/cuando-el-estres-se-convierte-en-barrera-10.html | I keep studying but feel insecure: am I really preparing?
+en/blog/cuando-el-estres-se-convierte-en-barrera-11.html | I don't enjoy my hobbies anymore: what to do
+en/blog/cuando-el-estres-se-convierte-en-barrera-12.html | Should I quit my job or my studies? How to decide
+en/blog/cuando-el-estres-se-convierte-en-barrera-13.html | Under pressure and alone: keep it secret or tell someone?
+en/blog/cuando-el-estres-se-convierte-en-barrera-14.html | How to help someone who's suffering without taking over
+en/blog/cuando-el-estres-se-convierte-en-barrera-15.html | My child gets headaches before school: what to do
+en/blog/cuando-el-estres-se-convierte-en-barrera-16.html | My teen won't start homework: how much should I help?
+en/blog/cuando-el-estres-se-convierte-en-barrera-17.html | Parenting guilt: how to decide when it won't go away
+en/blog/cuando-el-estres-se-convierte-en-barrera-18.html | I yell at my kids when I'm stressed: how to repair it
+en/blog/cuando-el-estres-se-convierte-en-barrera-19.html | Caregiver burnout: how to keep caring for someone for years
+en/blog/cuando-el-estres-se-convierte-en-barrera-20.html | I still have anxiety: how to know if I'm making progress
+en/blog/cuando-el-estres-se-convierte-en-barrera-21.html | Pills for nerves or sleep: what do you take them for?
+en/blog/botiquin-crisis-de-ansiedad.html | Anxiety attack: what to do while it's happening
+en/blog/botiquin-crisis-de-ansiedad-2.html | Afraid of having another anxiety attack: what to do
+en/blog/botiquin-crisis-de-ansiedad-3.html | Anxiety attack or heart attack? When to call for help
+en/blog/botiquin-crisis-de-ansiedad-4.html | Nausea, sweating and feeling unreal in an anxiety attack
+en/blog/botiquin-crisis-de-ansiedad-5.html | Trying to calm down makes my anxiety worse: stay or leave?
+en/blog/botiquin-crisis-de-ansiedad-6.html | Anxiety attack and shouting: how to stop and make amends
+en/blog/botiquin-crisis-de-ansiedad-7.html | How to help someone having an anxiety attack
+en/blog/botiquin-crisis-de-ansiedad-8.html | After an anxiety attack: how to get back to your life
+en/blog/botiquin-crisis-de-ansiedad-9.html | Anxiety attack cards: what to do right now
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el.html | Is my fear warning me about something real? How to tell
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-2.html | Fear after a scare: why it happens and how to go back
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-3.html | Afraid of something that never happened to me: why?
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-4.html | Worrying about things that haven't happened yet: what to do
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-5.html | Canceling plans because of fear: how to break the loop
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-6.html | Why do I keep checking things over and over?
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-7.html | Safety responses: why I go and I'm still afraid
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-8.html | Is fear protecting me or shutting me in? Three questions
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-9.html | My child is afraid: how to help without doing it for them
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-10.html | Peer pressure: why it's so hard to say no to the group
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-11.html | Afraid to ask for something at work: how to do it safely
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-12.html | Fear of making the wrong decision: how to decide
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-13.html | Fear after a loss or a fall: how to go on
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-14.html | What I did out of fear: how to own it and repair it
+en/blog/tengo-miedo-y-no-se-que-hacer-con-el-15.html | My fear came back after I'd made progress: what to do
+en/blog/botiquin-cuando-aparece-el-miedo.html | About to cancel out of fear: what to do before you do
+en/blog/botiquin-cuando-aparece-el-miedo-2.html | How to prepare so you don't back out because of fear
+en/blog/botiquin-cuando-aparece-el-miedo-3.html | I backed out because of fear: what to do that same night
+en/blog/botiquin-cuando-aparece-el-miedo-4.html | Frozen with fear: why I couldn't move or speak
+en/blog/botiquin-cuando-aparece-el-miedo-5.html | When fear warns of real danger: how to protect yourself
+en/blog/botiquin-cuando-aparece-el-miedo-6.html | The days after being very afraid: how to look after yourself
+en/blog/botiquin-cuando-aparece-el-miedo-7.html | Card for fear: what to do right now
+en/blog/no-puedo-dejar-de-darle-vueltas.html | Rumination: is thinking helping or are you going in circles?
+en/blog/no-puedo-dejar-de-darle-vueltas-2.html | Why did they do this to me? When understanding doesn't help
+en/blog/no-puedo-dejar-de-darle-vueltas-3.html | I can't forget what they did to me: how to protect myself
+en/blog/no-puedo-dejar-de-darle-vueltas-4.html | How to stop beating yourself up after a mistake
+en/blog/no-puedo-dejar-de-darle-vueltas-5.html | One comment and I go over my whole life: how to come back
+en/blog/no-puedo-dejar-de-darle-vueltas-6.html | Rehearsing conversations in your head: how to start talking
+en/blog/no-puedo-dejar-de-darle-vueltas-7.html | With my kids but my mind is elsewhere: how to come back
+en/blog/no-puedo-dejar-de-darle-vueltas-8.html | Talking about my problems doesn't help: what to ask for
+en/blog/no-puedo-dejar-de-darle-vueltas-9.html | Waking up at 3 a.m. overthinking everything: what to do
+en/blog/no-puedo-dejar-de-darle-vueltas-10.html | Overthinking everything: what to do once you notice it
+en/blog/no-puedo-dejar-de-darle-vueltas-11.html | Ruminating again after feeling better: what to do
+en/blog/no-puedo-dejar-de-darle-vueltas-12.html | How to do what matters while you keep overthinking
+en/blog/cuando-me-enfado.html | Anger: how to stand up for what matters without shouting
+en/blog/cuando-me-enfado-2.html | Why am I so irritable lately? Why I snap at everything
+en/blog/cuando-me-enfado-3.html | They only listen when I yell: how to be heard without it
+en/blog/cuando-me-enfado-4.html | Disrespect or a "no" that hurts? How to tell the difference
+en/blog/cuando-me-enfado-5.html | How to say no in time instead of staying quiet and angry
+en/blog/cuando-me-enfado-6.html | Taking my anger out on others: how to stop
+en/blog/cuando-me-enfado-7.html | Losing patience with someone you care for: what to do
+en/blog/cuando-me-enfado-8.html | Walking on eggshells around their anger: how to find support
+en/blog/cuando-me-enfado-9.html | Still angry after an argument: what to do with the rage
+en/blog/cuando-me-enfado-10.html | Angry about what you can't change: how to go on
+en/blog/cuando-me-enfado-11.html | How to say what bothers you without attacking
+en/blog/cuando-me-enfado-12.html | I yelled and hurt someone: how to make amends and get help
+en/blog/botiquin-de-la-ira.html | About to explode with anger: what to do right now
+en/blog/botiquin-de-la-ira-2.html | Afraid of someone's anger: how to protect yourself now
+en/blog/botiquin-de-la-ira-3.html | Anger cards: if you may explode or their anger scares you
+en/blog/hay-dolores-que-no-podemos-evitar.html | How to live with a loss that can't be changed
+en/blog/hay-dolores-que-no-podemos-evitar-2.html | Estranged from a child or sibling: how to live with the loss
+en/blog/hay-dolores-que-no-podemos-evitar-3.html | Accepting a loss doesn't mean approving or giving up
+en/blog/hay-dolores-que-no-podemos-evitar-4.html | I've tried everything: when to keep trying, when to stop
+en/blog/hay-dolores-que-no-podemos-evitar-5.html | How to get through a very hard day
+en/blog/hay-dolores-que-no-podemos-evitar-6.html | I've stopped going out: isolating or looking after myself?
+en/blog/hay-dolores-que-no-podemos-evitar-7.html | Why did it happen? When to keep looking and when to rest
+en/blog/hay-dolores-que-no-podemos-evitar-8.html | Living with grief: why it hurts again years later
+en/blog/hay-dolores-que-no-podemos-evitar-9.html | Grieving a future that won't come: how to live with it
+en/blog/hay-dolores-que-no-podemos-evitar-10.html | One-sided relationships: I was there and now they're gone
+en/blog/hay-dolores-que-no-podemos-evitar-11.html | Ambiguous loss: how to live with not knowing
+en/blog/hay-dolores-que-no-podemos-evitar-12.html | Disenfranchised grief: when they say it was no big deal
+en/blog/hay-dolores-que-no-podemos-evitar-13.html | How to ask for answers about harm that can't be undone
+en/blog/hay-dolores-que-no-podemos-evitar-14.html | How to live with illness and uncertainty
+en/blog/hay-dolores-que-no-podemos-evitar-15.html | Still here but not the same: how to support someone you love
+en/blog/hay-dolores-que-no-podemos-evitar-16.html | Caring for someone with no backup: how to ask for a break
+en/blog/hay-dolores-que-no-podemos-evitar-17.html | Maybe I have less time left: how to live this stage
+en/blog/hay-dolores-que-no-podemos-evitar-18.html | "You're exaggerating": what to do when you're invalidated
+en/blog/hay-dolores-que-no-podemos-evitar-19.html | How to ask for help before you reach your limit
+en/blog/hay-dolores-que-no-podemos-evitar-20.html | "Calm down": how to be heard when you're crying or angry
+en/blog/hay-dolores-que-no-podemos-evitar-21.html | Afraid to set a limit: how to protect yourself first
+en/blog/hay-dolores-que-no-podemos-evitar-22.html | Could I have prevented it? Guilt and responsibility
+en/blog/hay-dolores-que-no-podemos-evitar-23.html | Self-criticism: how to talk to yourself after a mistake
+en/blog/hay-dolores-que-no-podemos-evitar-24.html | Others have it worse: do I have a right to ask for help?
+en/blog/hay-dolores-que-no-podemos-evitar-25.html | I hurt someone: how to make amends without self-punishment
+en/blog/hay-dolores-que-no-podemos-evitar-26.html | Fierce self-compassion: when you need something to change
+en/blog/hay-dolores-que-no-podemos-evitar-27.html | What to say to someone who is grieving, and what not to say
+en/blog/hay-dolores-que-no-podemos-evitar-28.html | How to help by removing barriers, not asking for more effort
+en/blog/hay-dolores-que-no-podemos-evitar-29.html | I can't do what I used to enjoy: how to go on
+en/blog/hay-dolores-que-no-podemos-evitar-30.html | It still hurts: caring for yourself when the pain stays
+en/blog/sanar-la-traicion.html | Betrayed by someone close: what to do first
+en/blog/sanar-la-traicion-2.html | How did I not notice? Blaming yourself after a betrayal
+en/blog/sanar-la-traicion-3.html | I don't trust anyone after a betrayal: where to start
+en/blog/sanar-la-traicion-4.html | After a betrayal: forgive, walk away or trust again?
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta.html | I got it wrong with my kids: was it really a mistake?
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-2.html | My child is crying and I want it to stop: how to help
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-3.html | My brother remembers a different childhood: looking at mine
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-4.html | "It's how I was raised": how much does childhood explain?
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-5.html | Mom guilt, dad guilt: if my child fails, have I failed?
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-6.html | Helping so people will love you: how to stop earning love
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-7.html | "Dad, you hit me": what counts as harm and how to repair it
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-8.html | How to talk with parents or adult children about old hurts
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-9.html | My parents have opinions about my life: limits as adults
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-10.html | How to be grateful to your parents without feeling in debt
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-11.html | How you were raised: what to keep and what to change
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-12.html | Helping adult children: how much, and how to talk about it
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-13.html | My adult children only call when they need something
+en/blog/mi-familia-no-es-no-ha-sido-y-no-sera-perfecta-14.html | Making plans of your own again once your kids are grown
+en/blog/que-ocurre-en-cada-sesion.html | What a contextual psychotherapy session is like
+en/blog/la-metafora-del-rosal.html | The rosebush metaphor: thorns, buds and flowers in your life
+en/blog/la-clave-de-una-crianza-saludable.html | Healthy parenting: the balance between giving and receiving
+en/blog/acompanar-validar-confiar-crianza-identidad-fortaleza-emocional.html | Support, validate, trust: building your child's self-esteem
+en/blog/crianza-contextual-funcional-1.html | Am I a good mother? Why that question doesn't help you
+en/blog/crianza-contextual-funcional-2.html | What your child teaches you: parenting as mutual learning
+en/blog/crianza-contextual-funcional-3.html | How you talk to your child: how words shape the bond
+en/blog/crianza-contextual-funcional-4.html | Why you react that way when your child cries: six processes
+en/blog/crianza-contextual-funcional-5.html | Co-regulation: what your child learns before they can talk
+en/blog/crianza-contextual-funcional-6.html | The bond with your child: what sustains it after a conflict
+en/blog/crianza-contextual-funcional-7.html | Kids, friends and screens: what only a family can give
+en/blog/colecho-1.html | Co-sleeping: why sleeping close to your baby makes sense
+en/blog/colecho-2.html | Co-sleeping by age: from newborn to 3 years
+en/blog/colecho-3.html | Co-sleeping and exhaustion: what no one asks the caregiver
+en/blog/colecho-4.html | Will co-sleeping make my child dependent? Empathy and limits
+en/blog/sin-traumas-1.html | Childhood wounds: how you read your parents' story
+en/blog/sin-traumas-2.html | What hurts isn't always harm: limits in parenting
+en/blog/sin-traumas-3.html | Intergenerational transmission: patterns, not harm
+en/blog/sin-traumas-4.html | Reciprocity: kids learn from how you look at your parents
+en/blog/no-se-que-quiero-hacer-con-mi-vida.html | I don't know what to do with my life: where to start
+en/blog/no-se-que-quiero-hacer-con-mi-vida-2.html | Ashamed of having no life plan at my age: how to respond
+en/blog/no-se-que-quiero-hacer-con-mi-vida-3.html | My life is stable but unfulfilling: what can I do?
+en/blog/no-se-que-quiero-hacer-con-mi-vida-4.html | I don't know the meaning of my life: living on autopilot
+en/blog/no-se-que-quiero-hacer-con-mi-vida-5.html | I always did what was expected: how to know what I want
+en/blog/no-se-que-quiero-hacer-con-mi-vida-6.html | I got what I wanted and feel empty: now what?
+en/blog/no-se-que-quiero-hacer-con-mi-vida-7.html | My life isn't what it should be at my age: stop comparing
+en/blog/no-se-que-quiero-hacer-con-mi-vida-8.html | Always thinking about my life, never acting: how to start
+en/blog/no-se-que-quiero-hacer-con-mi-vida-9.html | I have no passion and nothing excites me: finding meaning
+en/blog/no-se-que-quiero-hacer-con-mi-vida-10.html | How to know what really matters to you, beyond your goals
+en/blog/no-se-que-quiero-hacer-con-mi-vida-11.html | Afraid to change your life: how to try it on a small scale
+en/blog/no-se-que-quiero-hacer-con-mi-vida-12.html | I can't make a decision: how to decide without certainty
+en/blog/no-se-que-quiero-hacer-con-mi-vida-13.html | Choosing between two things you want: how to decide
+en/blog/no-se-que-quiero-hacer-con-mi-vida-14.html | Did I make the wrong choice? When to stay or change course
+en/blog/no-se-que-quiero-hacer-con-mi-vida-15.html | I know what I want but I don't do it: making room for it
+en/blog/no-se-que-quiero-hacer-con-mi-vida-16.html | I can't afford the life I want: what can I do?
+en/blog/no-se-que-quiero-hacer-con-mi-vida-17.html | I can't afford a house: how to start living in the meantime
+en/blog/no-se-que-quiero-hacer-con-mi-vida-18.html | I want to start a business: how to know if it's for me
+en/blog/no-se-que-quiero-hacer-con-mi-vida-19.html | My partner and I want different things: how to talk about it
+en/blog/no-se-que-quiero-hacer-con-mi-vida-20.html | I don't know if I want kids: how to decide without pressure
+en/blog/no-se-que-quiero-hacer-con-mi-vida-21.html | Busy schedule but lonely: how to choose who gets your time
+en/blog/no-se-que-quiero-hacer-con-mi-vida-22.html | I gave my kids everything: how to ask without demanding
+en/blog/no-se-que-quiero-hacer-con-mi-vida-23.html | My adult child cut off contact: how to go on living
+en/blog/no-se-que-quiero-hacer-con-mi-vida-24.html | Treated without respect by partner or family: what to do
+en/blog/no-se-que-quiero-hacer-con-mi-vida-25.html | I'm too hard on myself: how to treat myself better
+en/blog/no-se-que-quiero-hacer-con-mi-vida-26.html | I take care of everyone but myself: how to start
+en/blog/no-se-que-quiero-hacer-con-mi-vida-27.html | Hard to ask for help? How to start with something small
+en/blog/no-se-que-quiero-hacer-con-mi-vida-28.html | What used to fulfill me doesn't anymore: keep going or quit?
+en/blog/no-se-que-quiero-hacer-con-mi-vida-29.html | Do I need to see a psychologist? When to ask for help
+en/blog/no-se-que-quiero-hacer-con-mi-vida-30.html | Still don't know what to do with your life? Nine questions
+en/blog/como-aprendemos-a-estar-en-pareja.html | Losing yourself in a new relationship: how to avoid it
+en/blog/como-aprendemos-a-estar-en-pareja-2.html | I like someone but don't know how to approach them
+en/blog/como-aprendemos-a-estar-en-pareja-3.html | I don't like my child's partner: how to stay close
+en/blog/como-aprendemos-a-estar-en-pareja-4.html | My parents don't accept my partner: what can I do?
+en/blog/como-aprendemos-a-estar-en-pareja-5.html | Commitment and moving in together: how to talk about it
+en/blog/como-aprendemos-a-estar-en-pareja-6.html | Dating with kids and little time: how to make room
+en/blog/como-aprendemos-a-estar-en-pareja-7.html | Falling in love at 70: live together or keep separate homes?
+en/blog/como-aprendemos-a-estar-en-pareja-8.html | We never do anything together anymore: what couples can do
+en/blog/encontrarnos-en-pareja.html | Why do couples keep having the same argument?
+en/blog/encontrarnos-en-pareja-2.html | One pushes, the other withdraws: how to stop arguing
+en/blog/encontrarnos-en-pareja-3.html | My partner doesn't know what I need: how to ask for it
+en/blog/encontrarnos-en-pareja-4.html | Keeping quiet to avoid arguing with your partner
+en/blog/encontrarnos-en-pareja-5.html | "You always, you never": how to complain without attacking
+en/blog/encontrarnos-en-pareja-6.html | Missing how your relationship used to be: what to do
+en/blog/encontrarnos-en-pareja-7.html | My partner and I are very different: accept it or decide
+en/blog/encontrarnos-en-pareja-8.html | How to rebuild trust in a relationship after hurting someone
+en/blog/comprenderse-en-pareja.html | I don't know what to do about my relationship: how to decide
+en/blog/comprenderse-en-pareja-2.html | My partner doesn't want to change: what can I do?
+en/blog/comprenderse-en-pareja-3.html | Mental load in relationships: how to divide up chores
+en/blog/comprenderse-en-pareja-4.html | One wants to stay and the other doesn't: how to decide
+en/blog/comprenderse-en-pareja-5.html | I broke up and now I have doubts: did I make a mistake?
+en/blog/botiquin-crisis-de-pareja.html | Argument with your partner getting out of hand: what to do
+en/blog/botiquin-crisis-de-pareja-2.html | Not speaking after a fight with your partner: what to do
+en/blog/botiquin-crisis-de-pareja-3.html | Affair or sudden breakup: what to do in the first hours
+en/blog/botiquin-crisis-de-pareja-4.html | I'm afraid of my partner: how to protect myself
+en/blog/botiquin-crisis-de-pareja-5.html | Someone is threatening to post my photos: what to do now
+en/blog/botiquin-crisis-de-pareja-6.html | My daughter is afraid of her partner: how to help her
+en/blog/botiquin-crisis-de-pareja-7.html | Relationship crisis cards to keep handy
+en/blog/timidez-introversion-y-verguenza.html | Shy, introverted or ashamed? How to tell the difference
+en/blog/timidez-introversion-y-verguenza-2.html | Why do I go quiet in groups? What your silence is doing
+en/blog/timidez-introversion-y-verguenza-3.html | It's hard for me to approach people: how to take the step
+en/blog/timidez-introversion-y-verguenza-4.html | Being around people drains me: introversion or avoidance?
+en/blog/timidez-introversion-y-verguenza-5.html | Shame: what to do when people laugh at you
+en/blog/timidez-introversion-y-verguenza-6.html | "That's just how I am": how to stop obeying that sentence
+en/blog/timidez-introversion-y-verguenza-7.html | How to say no without damaging the relationship
+en/blog/timidez-introversion-y-verguenza-8.html | I talk too much and then regret it: what to do
+en/blog/timidez-introversion-y-verguenza-9.html | I can't stand being alone: how to learn to be on your own
+en/blog/timidez-introversion-y-verguenza-10.html | "Nothing embarrasses me": am I at ease, or is it armor?
+en/blog/timidez-introversion-y-verguenza-11.html | I want to speak up but I go quiet: what to do
+en/blog/timidez-introversion-y-verguenza-12.html | Too lazy to meet new people? What may be behind it
+en/blog/timidez-introversion-y-verguenza-13.html | I have no friends left: how to get back in touch
+en/blog/timidez-introversion-y-verguenza-14.html | My child doesn't play with other kids: encourage or wait?
+en/blog/timidez-introversion-y-verguenza-15.html | The same people always talk in meetings: what to do
+en/blog/timidez-introversion-y-verguenza-16.html | How to relate better to people and still be yourself
+en/blog/timidez-introversion-y-verguenza-17.html | I get stuck on words or go blank when I talk: what to do
+en/blog/timidez-introversion-y-verguenza-18.html | Can't speak with your voice: how to connect in your own way
+en/blog/timidez-introversion-y-verguenza-19.html | I tried to change and it didn't work: what happened?
+en/blog/timidez-introversion-y-verguenza-20.html | Keep trying or let it go? How to know when to stop
+en/blog/timidez-introversion-y-verguenza-21.html | Tired of trying: how to start again and when to get help
+en/blog/no-puedo-dejar-de-comprobar.html | I can't stop checking over and over: what to do
+en/blog/no-puedo-dejar-de-comprobar-2.html | I check everything and have no time left to live
+en/blog/no-puedo-dejar-de-comprobar-3.html | People say I have OCD: what's going on and what helps
+en/blog/no-puedo-dejar-de-comprobar-4.html | I check, avoid, put off and ask: where do I start?
+en/blog/no-puedo-dejar-de-comprobar-5.html | Always on top of everything and everyone: sharing the load
+en/blog/no-puedo-dejar-de-comprobar-6.html | Afraid of making mistakes at work: why I check so much
+en/blog/no-puedo-dejar-de-comprobar-7.html | Something went wrong once and now I check everything
+en/blog/no-puedo-dejar-de-comprobar-8.html | Why the more I check, the less sure I feel
+en/blog/no-puedo-dejar-de-comprobar-9.html | Redoing things until they feel right: how to stop
+en/blog/no-puedo-dejar-de-comprobar-10.html | Mental checking: how to stop replaying it in your head
+en/blog/no-puedo-dejar-de-comprobar-11.html | I need reassurance that it's okay: what to ask for
+en/blog/no-puedo-dejar-de-comprobar-12.html | I need to be sure of everything: how to decide with doubts
+en/blog/no-puedo-dejar-de-comprobar-13.html | Afraid of becoming careless if I stop checking
+en/blog/no-puedo-dejar-de-comprobar-14.html | I feel guilty about everything that could go wrong
+en/blog/no-puedo-dejar-de-comprobar-15.html | "I'm a bad person": what to do after a mistake
+en/blog/no-puedo-dejar-de-comprobar-16.html | When to stop checking your work: how to call it finished
+en/blog/no-puedo-dejar-de-comprobar-17.html | It's done but I still have doubts: getting on with my day
+en/blog/no-puedo-dejar-de-comprobar-18.html | I lose whole evenings to checking: how to get time back
+en/blog/no-puedo-dejar-de-comprobar-19.html | I made a mistake and can't get it out of my head
+en/blog/no-puedo-dejar-de-comprobar-20.html | I can't unwind after work: how to close out the day
+en/blog/no-puedo-dejar-de-comprobar-21.html | Did I say something wrong? Replaying conversations at home
+en/blog/no-puedo-dejar-de-comprobar-22.html | I know it but keep practicing: how not to wear yourself out
+en/blog/no-puedo-dejar-de-comprobar-23.html | Did I do the right thing? Doubting a decision already made
+en/blog/no-puedo-dejar-de-comprobar-24.html | I keep asking my partner if we're okay: how to stop
+en/blog/no-puedo-dejar-de-comprobar-25.html | I have to check everything for them: helping without burnout
+en/blog/no-puedo-dejar-de-comprobar-26.html | Always checking on my kids: how to care without hovering
+en/blog/no-puedo-dejar-de-comprobar-27.html | My child keeps asking "Is it right?": what to do
+en/blog/no-puedo-dejar-de-comprobar-28.html | I can't remember if I did it: doubt or memory loss?
+en/blog/no-puedo-dejar-de-comprobar-29.html | Checking is taking over my life: when and how to get help
+en/blog/no-puedo-dejar-de-comprobar-30.html | I've started checking again after getting better: what to do
+en/blog/vinculo-y-apego-en-la-vida-adulta.html | Attachment in adult life: what it is and what a bond is
+en/blog/vinculo-y-apego-en-la-vida-adulta-2.html | Same parents, such different siblings: why?
+en/blog/vinculo-y-apego-en-la-vida-adulta-3.html | We always end up arguing the same way: how to change it
+en/blog/vinculo-y-apego-en-la-vida-adulta-4.html | It hurts that they don't tell me things: what silence means
+en/blog/vinculo-y-apego-en-la-vida-adulta-5.html | My father never said he loved me: other ways of loving
+en/blog/vinculo-y-apego-en-la-vida-adulta-6.html | Types of bonds between adults: what each one gives you
+en/blog/vinculo-y-apego-en-la-vida-adulta-7.html | How to make friends as an adult and build real trust
+en/blog/vinculo-y-apego-en-la-vida-adulta-8.html | I feel lonely even with people around: what am I missing?
+en/blog/vinculo-y-apego-en-la-vida-adulta-9.html | Hard to ask for help and let others care for you? Start here
+en/blog/vinculo-y-apego-en-la-vida-adulta-10.html | I panic when they don't text back: fear of losing someone
+en/blog/vinculo-y-apego-en-la-vida-adulta-11.html | He calls me jealous but disappears: what if I'm right?
+en/blog/vinculo-y-apego-en-la-vida-adulta-12.html | Anxious or avoidant attachment: what a test can't tell you
+en/blog/vinculo-y-apego-en-la-vida-adulta-13.html | Just turned 18 or left home: what changes with your parents
+en/blog/vinculo-y-apego-en-la-vida-adulta-14.html | My adult son says his real family is someone else
+en/blog/vinculo-y-apego-en-la-vida-adulta-15.html | My adult children expect me to drop everything for them
+en/blog/vinculo-y-apego-en-la-vida-adulta-16.html | How to set limits with your parents and stay close
+en/blog/vinculo-y-apego-en-la-vida-adulta-17.html | My adult child won't talk to me: how to reach out
+en/blog/vinculo-y-apego-en-la-vida-adulta-18.html | I lost the person I always called: what do I do now?
+en/blog/vinculo-y-apego-en-la-vida-adulta-19.html | A friend let me down: how to decide whether to trust again
+en/blog/vinculo-y-apego-en-la-vida-adulta-20.html | I'm there for everyone and no one is there for me
+en/blog/vinculo-y-apego-en-la-vida-adulta-21.html | Making friends at 50, 70 or 90: how to start
+en/blog/miedo-escenico-en-musicos.html | Stage fright: I've tried everything and I still shake
+en/blog/miedo-escenico-en-musicos-2.html | Propranolol for stage fright: can I play without the pill?
+en/blog/miedo-escenico-en-musicos-3.html | I can play it at home but freeze on stage: what to practice
+en/blog/miedo-escenico-en-musicos-4.html | One wrong note and I feel like a fraud: how to get out of it
+en/blog/miedo-escenico-en-musicos-5.html | Perfectionism in musicians: "I have to play perfectly"
+en/blog/miedo-escenico-en-musicos-6.html | Signing up for auditions and then canceling: how to stop
+en/blog/miedo-escenico-en-musicos-7.html | Anxiety at the conservatory: what to change, what to ask for
+en/blog/miedo-escenico-en-musicos-8.html | Anxiety in the orchestra: my stand partner makes me nervous
+en/blog/miedo-escenico-en-musicos-9.html | Performance nerves: why fighting them makes them worse
+en/blog/miedo-escenico-en-musicos-10.html | I don't enjoy playing music anymore: what to do
+en/blog/miedo-escenico-en-musicos-11.html | Stage fright in musicians: six skills for playing with fear
+en/blog/miedo-escenico-en-musicos-12.html | Perfectionism with your partner, friends and family
+en/blog/miedo-escenico-en-musicos-13.html | Can't sleep before an audition: where to start
+en/blog/miedo-escenico-en-musicos-14.html | "I'm going to mess up": five ways to play with that thought
+en/blog/miedo-escenico-en-musicos-15.html | Shaking hands when playing music: what to do
+en/blog/miedo-escenico-en-musicos-16.html | Lost in your head while you play? Get back to the sound
+en/blog/miedo-escenico-en-musicos-17.html | Terrified of playing in front of people: practice in steps
+en/blog/miedo-escenico-en-musicos-18.html | Beating yourself up after a bad performance: what to do
+en/blog/miedo-escenico-en-musicos-19.html | My music teacher humiliates me: what to do
+en/blog/miedo-escenico-en-musicos-20.html | I don't know why I play anymore: back to what matters
+en/blog/miedo-escenico-en-musicos-21.html | My throat closes up when I sing in public: what to do
+en/blog/miedo-escenico-en-musicos-22.html | I only like playing at home: do I have to perform?
+en/blog/miedo-escenico-en-musicos-23.html | Playing an instrument again after many years
+en/blog/miedo-escenico-en-musicos-24.html | My child wants to quit an instrument: should I insist?
+en/blog/miedo-escenico-en-musicos-25.html | Should I quit music? How to decide to stay or change
+en/blog/miedo-escenico-en-musicos-26.html | Stage fright exercise: how to play with fear, step by step
+en/blog/botiquin-antes-de-salir-a-tocar.html | Concert tomorrow and can't sleep: what to do tonight
+en/blog/botiquin-antes-de-salir-a-tocar-2.html | Nervous right before going on stage: what to do now
+en/blog/botiquin-antes-de-salir-a-tocar-3.html | Shaking, a mistake or going blank while playing: what to do
+en/blog/botiquin-antes-de-salir-a-tocar-4.html | After a concert I can't stop thinking about my mistakes
+en/blog/botiquin-antes-de-salir-a-tocar-5.html | Card for performance nerves: before, during and after
+en/blog/ansiedad-en-una-audicion.html | Nervous at an audition: can you still play well?
+en/blog/ansiedad-en-una-audicion-2.html | Stress, anxiety or exhaustion before an audition?
+en/blog/ansiedad-en-una-audicion-3.html | I freeze in front of the audition panel: what to do
+en/blog/ansiedad-en-una-audicion-4.html | Recording an audition video: when to stop redoing it
+en/blog/ansiedad-en-una-audicion-5.html | Musicians and fear of mistakes: what if it could help?
+en/blog/ansiedad-en-una-audicion-6.html | How to keep playing after a mistake in an audition
+en/blog/ansiedad-en-una-audicion-7.html | I want the job so much I can't play: playing under pressure
+en/blog/ansiedad-en-una-audicion-8.html | What do I want to convey when I play? How to find it
+en/blog/ansiedad-en-una-audicion-9.html | Lost your love of playing? How to get back to the music
+en/blog/ansiedad-en-una-audicion-10.html | What audition panels look for and how to prepare
+en/blog/ansiedad-en-una-audicion-11.html | I can play it at home but not at auditions: how to practice
+en/blog/ansiedad-en-una-audicion-12.html | Practicing for hours and not improving: what to look at
+en/blog/ansiedad-en-una-audicion-13.html | Audition nerves: how much activation you need to play well
+en/blog/ansiedad-en-una-audicion-14.html | What to do the day before a music audition
+en/blog/ansiedad-en-una-audicion-15.html | What to do after an audition, whether it went well or badly
+en/blog/ansiedad-en-una-audicion-16.html | Rejected at every audition: how do I go on?
+en/blog/ansiedad-en-una-audicion-17.html | Orchestra auditions: what they cost and when to stop
+en/blog/miedo-a-hablar-en-publico.html | Fear of public speaking: how to speak well even with nerves
+en/blog/miedo-a-hablar-en-publico-2.html | Stress or anxiety before an exam or a talk: what to do
+en/blog/miedo-a-hablar-en-publico-3.html | I turn red when speaking in public: what if people notice?
+en/blog/miedo-a-hablar-en-publico-4.html | Nervous speaking in public: I've tried everything
+en/blog/miedo-a-hablar-en-publico-5.html | Going blank when speaking in public: what to do
+en/blog/miedo-a-hablar-en-publico-6.html | Reading my slides and talking too fast: how to change it
+en/blog/miedo-a-hablar-en-publico-7.html | Avoiding public speaking: how to stop making excuses
+en/blog/miedo-a-hablar-en-publico-8.html | Afraid of making a fool of yourself when you speak
+en/blog/miedo-a-hablar-en-publico-9.html | Perfectionism in public speaking: how to ease up
+en/blog/miedo-a-hablar-en-publico-10.html | They laughed at me when I presented: how to speak again
+en/blog/miedo-a-hablar-en-publico-11.html | I know what's wrong and still don't dare to speak up
+en/blog/miedo-a-hablar-en-publico-12.html | Impostor syndrome: afraid to speak in front of colleagues
+en/blog/miedo-a-hablar-en-publico-13.html | Don't know what to talk about? How to prepare a simple talk
+en/blog/miedo-a-hablar-en-publico-14.html | Thesis defense nerves: how to prepare for the panel
+en/blog/miedo-a-hablar-en-publico-15.html | What if they ask me something I don't know in a talk?
+en/blog/miedo-a-hablar-en-publico-16.html | I can't speak up in meetings at work: what to do
+en/blog/miedo-a-hablar-en-publico-17.html | Speaking at a funeral or a wedding: what if I cry?
+en/blog/miedo-a-hablar-en-publico-18.html | How to complain at work when your voice shakes
+en/blog/miedo-a-hablar-en-publico-19.html | How to break bad news to a family member
+en/blog/miedo-a-hablar-en-publico-20.html | My child doesn't want to present in class: how to help
+en/blog/miedo-a-hablar-en-publico-21.html | I'm embarrassed to present in class: what do I do?
+en/blog/miedo-a-hablar-en-publico-22.html | Good at public speaking but it drains me: what to do
+en/blog/miedo-a-hablar-en-publico-23.html | I don't want to speak in public: is it fear or a choice?
+en/blog/miedo-a-hablar-en-publico-24.html | I can't stop thinking about what I said: what to do after
+en/blog/miedo-a-hablar-en-publico-25.html | One-minute exercise for speaking in public with nerves
+en/blog/miedo-a-hablar-en-publico-26.html | Still afraid of public speaking: what else can I do?
+en/blog/botiquin-antes-de-hablar-en-publico.html | Presentation tomorrow and can't sleep: what to do tonight
+en/blog/botiquin-antes-de-hablar-en-publico-2.html | Nervous right before speaking in public: what to do now
+en/blog/botiquin-antes-de-hablar-en-publico-3.html | My voice shakes when I speak: what to do in the moment
+en/blog/botiquin-antes-de-hablar-en-publico-4.html | I can't stop going over my presentation: what to do tonight
+en/blog/botiquin-antes-de-hablar-en-publico-5.html | Card for public speaking nerves: before, during and after
 
 ## Descripciones
 
@@ -483,6 +909,20 @@ blog/sin-traumas-3.html | Temes repetir con tus hijos lo que viviste. Lo que pas
 blog/sin-traumas-4.html | Tus hijos ven cómo tratas a tus padres. Qué aprenden de esa mirada sobre los vínculos y por qué la reciprocidad no es una deuda.
 terapia-aceptacion-compromiso.html | Qué es la terapia de aceptación y compromiso (ACT), cómo es una sesión online y un ejercicio para empezar. José Javier Aznárez, psicólogo colegiado.
 acompanamiento-pareja-familia.html | Acompañamiento por videollamada para parejas y familias: cómo es una sesión, qué pasa si solo vienes tú y precio. José Javier Aznárez, psicólogo.
+en/blog/sesgo-de-negatividad-narrativa-personal-3.html | "This is going to go badly" sounds like an order. How to stop obeying it, see the other person without your story and make room for what you feel.
+en/blog/la-autoestima-dependiente-una-conducta-aprendida.html | You live with one eye on yourself and decide based on what others will think. What contingent self-esteem is and where that habit comes from.
+en/blog/la-autoestima-dependiente-una-conducta-aprendida-2.html | After a mistake you tell yourself "I don't measure up." Why criticism can paralyze you or make you push yourself harder, at work and in your time off.
+en/blog/la-autoestima-dependiente-una-conducta-aprendida-4.html | You're happy for your friend, and it hurts. What to do with envy, when disagreeing has a cost, and how it all shows up with your partner and children.
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-2.html | You have a question ready and your hand stops halfway up. How to speak up while you still have doubts, without letting a label decide for you.
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-3.html | The shame or the fear is still there and you have to decide. Why canceling or overpreparing helps today and weighs on you tomorrow, and what to do.
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-4.html | You keep replaying what you said yesterday. How to come back to the present, and what to do when "I've always been like this" decides for you.
+en/blog/de-una-autoestima-dependiente-a-una-autoestima-genuina-7.html | Someone you love doesn't understand you, or you get something wrong. How to stay present and talk to yourself without punishing yourself.
+en/blog/la-tirania-de-la-comparacion-social.html | There's always someone to measure yourself against. Why we compare ourselves, how we learn to value ourselves and when comparing starts giving orders.
+en/blog/la-tirania-de-la-comparacion-social-2.html | Someone close to you is doing well and you look for a flaw, in them or in yourself. What you get out of it, what happens next and how to respond.
+en/blog/la-tirania-de-la-comparacion-social-3.html | Someone else gets promoted and you tell yourself you're not enough. How to separate what happened from the verdict, and how to be good to yourself.
+en/blog/la-tirania-de-la-comparacion-social-4.html | You leave the group chat or skip dinner so you won't compare. What that gives you, what you miss and what to do when you go but aren't there.
+en/blog/la-tirania-de-la-comparacion-social-5.html | You don't ask for help so you won't be a bother. How to ask for recognition or support, say no and take your place, also as you get older.
+en/blog/la-tirania-de-la-comparacion-social-7.html | Before you speak, you've already decided that what you have to say doesn't count for much. What to do in your next conversation, meeting or request.
 
 ## Descripción de los datos estructurados
 # Excepción: en esta página la meta descripción y og:description ya eran distintas.
