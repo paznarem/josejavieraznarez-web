@@ -867,3 +867,7 @@ Patrón reutilizable: matiza el 146, que los nombraba en la serie de timidez. En
 ### 195. Actualizar una serie publicada: retoques cortos y una herramienta para el caso de cada uno (ronda de RFT aplicada en «Toca aunque tiembles», 1-1-2027)
 Comentario del autor: «son retoques que nos ponen en 2026, que actualizan o complementan», y hay que mejorar donde se pueda ayudar con ejercicios, estrategias o herramientas idiográficas.
 Patrón reutilizable: al revisar una serie publicada no se reescribe. Se propone poco y donde falta, y un recorrido entero de una regla en una sola persona (191). Además se mira si quien lee tiene algo para analizar su propio caso: una hoja para rellenar, un mapa que dibujar, cómo leer lo que ha apuntado. La herramienta dice que es una suposición, no un diagnóstico, y que la de otro no sirve.
+
+### 196. Dentro de la activación, energía y tensión; aparte, la inquietud (serie «Ansiedad y estrés en una audición musical», lectura 13, 2-1-2027)
+Comentario del autor: se puede llegar sin energía y con mucha tensión a la vez, y la ansiedad es otra pregunta: cuánto preocupa lo que pueda suceder. También el margen de cada uno puede ser más o menos ancho, y conviene conservar la activación cuando ayuda.
+Patrón reutilizable: al hablar de cómo llega alguien a una actuación se distinguen energía, tensión e inquietud, y después se mira por separado cómo se ha sentido, cómo ha actuado y cuánto esfuerzo le ha supuesto. Los números, para casa; no el día de la actuación. El objetivo no es un estado perfecto, sino ampliar el margen.
