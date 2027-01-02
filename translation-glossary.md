@@ -169,7 +169,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | El miedo se adelanta / avisa de algo real | Fear is getting ahead of things / is warning you about something real |
 | Previsión (lo que se anticipa) / dato | Prediction / fact, information (nunca «forecast» ni «a piece of data») |
 | Retirarse (de una situación) | Pull back |
-| Hacer balance (después) | Go over it afterwards |
+| Hacer balance (después) | Go over it afterward (nunca «afterwards», que es británico; tampoco «backwards») |
 | Escalera de apoyos / peldaño | Ladder of support / rung |
 | Margen (entre personas; para pedir algo) | A similar amount of say; room |
 | Para terminar (cierre de una lectura) | To finish |
@@ -258,6 +258,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Balance / revisión de cierre | Review / closing review |
 | Me doy cuenta, distingo, elijo un paso y miro qué pasó | I notice, I tell one thing from another, I choose a step and I look at what happened |
 | Lo mismo puede ayudar o limitar (apartado) | The same thing can help you or limit you |
+| No para añadir más teoría, sino para mirar juntos qué está ocurriendo en tu caso concreto (tarjetas de contacto) | The point isn't to add more theory, but to look together at what's going on in your particular case |
+| Desde la psicología contextual / desde la ACT (al final de una descripción) | Based on contextual psychology / on Acceptance and Commitment Therapy (ACT) (nunca «From…») |
 | Una frase para la consulta | Something to say at the appointment / something to take to the appointment (si es un episodio, una lista…) |
 | Hago de todo (sin que se me pase) | I'm trying everything (nunca «I do everything») |
 | Retirada / retirarse (en la tristeza) | Stepping back, withdrawing («cada retirada comprensible», every understandable step back) |
@@ -310,7 +312,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Tener ganancias (una conducta que no ayuda) / lo que se puede perder | Has its advantages / There are also things you can lose |
 | Sirve para… (al presentar una herramienta) | This tool helps you… (nunca «It's for seeing…») |
 | Una regla más flexible, para ensayar | A more flexible rule to practice with |
-| Límite (que se pone a alguien) / sostener un límite | Limit («set a limit», no «boundary»: es lo que dice casi toda la web) / stand by it |
+| Límite (que se pone a alguien) / sostener un límite | Limit («set a limit», no «boundary»: es lo que dice toda la web) / stand by it. «Boundary» queda solo para «frontera» («Cómo aprendemos a estar en pareja» 4) y para el «no» que se mantiene porque te hace daño («No sé qué quiero hacer con mi vida» 9) |
 | Tropiezo (algo que no sale) | Setback |
 | Discriminar (paso de las nueve preguntas) | Distinguish (nunca «discriminate», que se lee como discriminar a alguien) |
 | Revisar (una elección, un plan) | Reconsider (la elección, con datos nuevos); review (el plan, en una fecha); go back over it (darle vueltas) |
@@ -390,7 +392,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Última revisión | Last reviewed |
 | Si lo tuyo va por otro lado | If you're going through something else |
 | ¿Le vendría bien a alguien que conoces? | Do you know someone this could help? |
-| ¿Te está pasando ahora? (recuadro de los botiquines) / Abrir las tarjetas | Is it happening to you right now? / Open the cards |
+| ¿Te está pasando ahora? (recuadro de los botiquines) / Abrir las tarjetas | Is this happening to you right now? / Open the cards (siempre «this», también en la portada y en el índice del blog) |
 | Lo mismo en otros lugares de tu vida (apartado) | The same thing elsewhere in your life |
 | ¿Es así en mi caso? (apartado) | Is that what's happening to me? |
 | En la pareja / En la familia adulta / En el ocio / En la crianza (rótulos de «Lo mismo en otros lugares…») | In a relationship / In the family, among adults / In your free time / As a parent |
@@ -479,6 +481,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Si eres una mujer y sufres violencia por serlo, en la pareja o fuera de ella, el 016 atiende gratis las 24 horas, también por WhatsApp en el 600 000 016, y la llamada no aparece en la factura (…) | If you are a woman and you experience violence because you are a woman, in a relationship or outside one, in Spain the 016 line is free and open 24 hours a day, also by WhatsApp at 600 000 016, and the call doesn't appear on the bill (…) |
 | Para quien lo vive: «…» | And for the person living through it: "…" |
 | Preguntar directamente y sin juicio —«¿estás pensando en quitarte la vida?»— abre la conversación, y las revisiones disponibles no encuentran que aumente el riesgo | Asking directly and without judgment—"are you thinking about taking your own life?"—opens up the conversation, and the research reviews available have not found that it increases the risk |
+| Si algo de lo que has leído conecta con lo que estás viviendo, puedes escribirme. Un mensaje corto es suficiente (tarjeta de contacto) | If something you've read connects with what you're going through, you can write to me. A short message is enough |
 | Las Oficinas de Asistencia a las Víctimas del Delito atienden gratis a cualquier persona que haya sufrido un delito, aunque no haya denunciado | The Crime Victim Support Offices (Oficinas de Asistencia a las Víctimas del Delito) offer free help to anyone who has been the victim of a crime, even if they haven't reported it |
 | Si eres menor de edad, la Fundación ANAR atiende en el 116 111 y en el 900 20 20 10, gratis y a cualquier hora | If you're under 18, in Spain you can call the ANAR Foundation at 116 111 or 900 20 20 10, free of charge and at any hour |
 | Si piensas en hacerte daño o en quitarte la vida, llama al 024: es gratuito y atiende a cualquier hora | If you think about harming yourself or taking your own life, in Spain call 024: it's free and open at any hour |

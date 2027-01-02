@@ -61,7 +61,7 @@ const TXT = {
         serie: n => `Series "${n.replace(/^"(.*)"$/, '$1')}"`, de: (a, b) => `${a} of ${b}`, aqui: 'You are here', lista: n => `See the ${n} readings in the series`, laSerie: 'The series',
         colegiado: 'Registered psychologist', min: 'min read', m: 'min', indice: 'In this reading',
         siguiente: 'Next reading', seguir: 'Keep reading', completa: 'End of the series', relacionada: 'Related series', relacionado: 'Related article', empezar: 'Start reading', soloEspanol: 'The rest of this series is only in Spanish.',
-        contacto: ['Did this article resonate with you?', 'If something you have read connects with what you are going through, you can write to me. A short message is enough.'],
+        contacto: ['Did this article resonate with you?', 'If something you\'ve read connects with what you\'re going through, you can write to me. A short message is enough.'],
         cred: "I'm José Javier Aznárez Barrio, a registered psychologist in Spain (COP-N-02089), with a Master's in Contextual Therapies and a member of the ACBS.", conoceme: 'More about me',
         whatsapp: 'Message me on WhatsApp', wa: 'https://wa.me/34628301511?text=Hi%20Jos%C3%A9%20Javier%2C%20I%27m%20reaching%20out%20from%20your%20website%20and%20would%20like%20to%20ask%20you%20something.', flotante: 'Contact via WhatsApp',
         precio: "Writing to me doesn't mean starting therapy. If you decide to start, the first session is by video call, in Spanish: 60 minutes, €63.", sinPrecio: "Writing to me doesn't mean starting therapy. Sessions are in Spanish.", trabajo: 'How I work', foto: 'José Javier Aznárez, contextual psychologist',

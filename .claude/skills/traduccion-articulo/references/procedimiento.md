@@ -44,7 +44,7 @@ El inglés se escribe en Markdown, en `borradores/<serie>/en/`, para una serie y
 Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Para qué te sirve lo que haces» calcado: «what what you do is for» → «what purpose the things you do serve», «what this does for you».
 - Subordinadas en el orden del español: «the evening is when the empty house is felt most» → «evenings are when the house feels emptiest».
-- «That…» como sujeto: «That it hurts again isn't going backwards» → «Hurting again isn't going backwards».
+- «That…» como sujeto: «That it hurts again isn't going backwards» → «Hurting again isn't going backward».
 - «Ella» por «la persona»: en inglés es «them», no «her», si no se sabe quién es.
 - Infinitivo donde va gerundio: «accepting is to stop fighting» → «accepting means no longer fighting».
 - Oficios y trámites sin equivalente («gestoría»): se dice para qué se va, no se traduce el nombre.
@@ -163,6 +163,7 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - Las palabras del oficio de quien lee. La frase es correcta y un músico, un actor o un deportista no la diría: «score» por lo que hay en el atril, «get the position», «go to an audition», «the sound was flatter» (para un músico, desafinado) → «the music», «win the job», «take an audition», «the sound had less life in it». Antes de traducir una serie para un oficio, se fijan sus términos en el glosario; los de los músicos están en «Términos musicales».
 - «Más allá de» por «pase lo que pase con»: «beyond changes in the weather» → «whatever the weather». «Caminar conforme a tus valores»: «walk in line with» suena a obedecer → «live in line with».
 - «Experimentar cómo…, cómo…, cómo…»: «experience how your leaves change» → «experience your leaves changing», y los demás, con su verbo.
+- Lo que no es el texto de la lectura también se traduce y también se lee: la descripción de la serie en `datos.json`, la tarjeta de `contacto.json` y los textos fijos del índice. Se habían quedado en el inglés antiguo («with the attack on board», «sometimes torpedo you», y hasta un «Saltar al contenido» sin traducir).
 - «Ese apego», «ese vínculo»: «that kind of attachment» dice que hay tipos de apego, y la norma es que está o no está → «when children have that attachment».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
