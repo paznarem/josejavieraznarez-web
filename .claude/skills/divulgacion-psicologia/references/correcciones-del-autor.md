@@ -130,6 +130,29 @@ Patrón reutilizable (norma): si se cambia el instrumento, se relee la escena en
 - Tamaño: un arpa o un contrabajo no se llevan a una consulta.
 Si hay duda, se le pregunta a Pablo; no se rellena.
 
+### 203. La activación se aprende a lo largo de toda la serie (serie «Miedo a hablar en público», 2-1-2027)
+Comentario del autor: distinguir energía, tensión y preocupación «es el quid de la cuestión». Un párrafo corto no basta: pide opciones para cada caso, cómo conocerse y que se plasme donde más se puede aprender.
+Aceptado: un apartado propio con las tres preguntas, una tabla (qué notas, cómo se ve, qué puedes probar), un registro de cuatro líneas con dos personas que lo rellenan, y un recordatorio al ensayar, justo antes, justo después y al ver lo que cuesta.
+Patrón reutilizable (series ante quien juzga): las tres por separado, con lo que se puede probar en cada una, y las preguntas «¿cómo lo he pasado?» y «¿cómo ha salido?» siempre separadas. No es para quedarse en calma, es para no equivocarse de remedio.
+
+### 204. Ejemplos de distintos intérpretes, también en las series gemelas (serie «Miedo a hablar en público», 2-1-2027)
+Comentario del autor: más ejemplos, y de gente distinta. Quien llega a una serie puede no leer la de al lado.
+Patrón reutilizable: en una serie ante quien juzga salen músicos, bailarines, actores, opositores, conferenciantes y deportistas, aunque la serie sea de uno solo de esos mundos. La tabla es la forma corta de hacerlo: quién, qué le pasa, qué se dice. Las escenas de músicos pasan por el precedente 202.
+
+### 205. Una metáfora se explica en la misma lectura (serie «Miedo a hablar en público», 2-1-2027)
+Comentarios del autor: «la mesa y el margen» no se entiende; las metáforas tienen que estar bien explicadas; cuidado con «la cuenta» («sacó la cuenta él solo»).
+Corrección: «En esta lectura voy a llamar la mesa a lo que puedes hacer hoy […]. Y el margen, a lo que imaginas que puede pasar después». «Sacó la cuenta solo» pasa a «lo pensó solo».
+Patrón reutilizable: se dice qué es cada parte de la imagen, con ejemplos, donde sale por primera vez. En otra lectura se dice lo que significa, o se explica de nuevo en una frase: no basta con remitir al artículo. «Sacar la cuenta», por llegar a una conclusión, no se usa.
+
+### 206. Nada tan corto que no se entienda (serie «Miedo a hablar en público», 2-1-2027)
+Comentarios del autor: «no puede ser tan corto que no se entienda»; en la pastilla, «no seas críptico» y más específico; «flojo» no se entiende.
+Corrección de «flojo»: «tratarte bien no hace que te esfuerces menos, y puede hacer que te cueste menos volver a hablar».
+Patrón reutilizable: un dato de un estudio lleva detrás un ejemplo de la vida de alguien y por qué importa saberlo. Un adjetivo que resume («flojo») se cambia por lo que la persona hace o deja de hacer.
+
+### 207. La medicación, por clases y por lo que cambia (serie «Miedo a hablar en público», lectura 4, 2-1-2027)
+Aceptado: qué clases hay, qué suele pasar con el pulso, la tensión, la preocupación, la energía y cómo sale, con un ejemplo de cada uno, lo que no se sabe y qué contarle al médico.
+Patrón reutilizable: cada efecto lleva el nombre del medicamento del que se habla, porque no todos hacen lo mismo. Se separa lo que dicen los estudios de lo que es un razonamiento, y eso se le dice al autor en la ronda.
+
 ## Correcciones del lector real (artículo 2, revisión del hijo)
 
 Estas correcciones vienen del hijo del autor, que lee los textos como lo haría el lector modelo. Son precedentes de calibrado: muestran dónde el adaptador dejó pasar frases que parecían correctas pero que el lector no entiende a la primera.

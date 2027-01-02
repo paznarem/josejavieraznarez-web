@@ -31,6 +31,8 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - Complacencia, rastreo e intensificación: maneras de mirar un caso, no tres tipos cerrados (192, norma).
 - **Relaciones derivadas, en los dos sentidos:** del escenario a la vida y de la vida al escenario, con la regla inflexible y con la respuesta nueva (199).
 - **Seguir, adaptar o dejar una regla:** con la pregunta que lo decide y la misma regla en dos días distintos. «Según adónde te lleve», nunca a solas (200).
+- **Series ante quien juzga, los ejemplos:** de músicos, bailarines, actores, opositores, conferenciantes y deportistas, también en la serie de uno solo de esos mundos (204).
+- **Nada tan corto que no se entienda:** un dato de un estudio lleva detrás un ejemplo y por qué importa (206).
 - **Actualizar una serie publicada:** retoques cortos donde falta algo, un recorrido entero de una regla en una persona y alguna herramienta para que quien lee analice su propio caso (195).
 
 ## 2. Parejas y fórmulas que van juntas
@@ -46,7 +48,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 | Aceptación | Frente a la resignación, con ejemplos de las dos en paralelo | 83 |
 | Defusión | Presente, yo como proceso y contexto, y valores, en la misma escena; cada proceso, junto a su contrario | 169 |
 | Exposición, extinción, moldeamiento | Para quién se hace, la frase que cambia y el proceso que se practica | 168 (norma) |
-| Activación | Unida a la ansiedad y al estrés, con su margen por arriba y por abajo. Si se puntúa, se dice de qué es el número: nivel de activación, del 0 al 10. Es cuánto se moviliza el cuerpo; la ansiedad añade vivirlo como amenaza, preocuparse y querer evitarlo. «Energía» no es su sinónimo. Es idiográfico: de cada músico, deportista o actor, sin un número bueno para todos. Se distinguen la energía y la tensión, y aparte la inquietud; los números, solo en casa | 175, 193, 196 |
+| Activación | Unida a la ansiedad y al estrés, con su margen por arriba y por abajo. Si se puntúa, se dice de qué es el número: nivel de activación, del 0 al 10. Es cuánto se moviliza el cuerpo; la ansiedad añade vivirlo como amenaza, preocuparse y querer evitarlo. «Energía» no es su sinónimo. Es idiográfico: de cada músico, deportista o actor, sin un número bueno para todos. Se distinguen la energía y la tensión, y aparte la preocupación (o inquietud), con algo que probar en cada una, a lo largo de toda la serie; los números, solo en casa | 175, 193, 196, 203 |
 | Comprender lo que hace quien daña | Se hace sitio a lo que se siente, no al trato | 173 (norma) |
 | Desesperanza creativa | Tres piezas: buscar soluciones es normal; a veces es luchar contra lo que se siente; se empieza validando lo intentado | 66 |
 | Seguir reglas | Rastreo (tracking), complacencia (pliance), intensificación (augmenting), contracomplacencia (counterpliance): solo las que el texto describe, cada una con su ejemplo. Ninguna es buena ni mala: importa si la regla es rígida o flexible | 43, 50, 71 |
@@ -86,12 +88,14 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - «Deja de ser X y se convierte en Y», sin definir X en negativo (10). Primero la variable, luego lo que cambia en la conducta (9).
 - «Gastar», «pagar», «precio», «invertir», solo en su sentido cotidiano, nunca como metáfora; «coste» sí (62, 78, 88 — norma). «Lo pago con quien tengo delante» se queda cuando es la frase del lector (104).
 - De un refrán con varias versiones, la más respetuosa: «de qué careces», no «de qué cojeas» (135).
+- **Una metáfora se explica en la misma lectura**, diciendo qué es cada parte; en otra lectura no basta con remitir al artículo. «Sacar la cuenta» por pensar algo, no: «lo pensó él» (205).
+- «Flojo» no se entiende: se dice lo que la persona hace o deja de hacer (206).
 - «Tú», no «uno» (78, 88). El lector, sin género (95).
 - «Lo que mucha gente llama…» para expresiones que el lector busca: «carga mental», «la ley del hielo» (104).
 - Sin «busca un psicólogo» como gancho. En «Cuándo pedir ayuda», teléfonos y apoyos del sitio, y cada persona con su función: la de confianza acompaña, el médico mira la salud y la medicación, el psicólogo ayuda a cambiar lo que mantiene el problema (176 y 181, norma; en los textos nuevos sustituyen al 132).
 - Las reglas verbales: cómo se aprenden, qué las mantiene y cuál compite con ellas; se pueden seguir, adaptar o dejar (182 y 183). Separar lo comprobado, el modelo y la hipótesis (184).
 - Palabras y escenas corrientes en España; subtítulos que se entienden a la primera (187, norma).
-- Medicación: qué puede hacer, qué no y qué no se sabe de cada uno. Ni se banaliza ni se asusta, y no se retira por cuenta propia (174, norma).
+- Medicación: qué puede hacer, qué no y qué no se sabe de cada uno. Ni se banaliza ni se asusta, y no se retira por cuenta propia (174, norma). Por clases, con lo que cambia en el pulso, la tensión, la preocupación y la energía, y el nombre del medicamento en cada efecto (207).
 - Una etiqueta diagnóstica coloquial («tengo TOC») ni se confirma ni se niega: se describe la conducta y para qué sirve (85).
 - «¿TOC?» se puede usar en títulos, porque es una expresión popular; se cuentan sus dos usos (155). Sin criterios diagnósticos: basta con que preocupe (156).
 - Una mención mínima al respaldo científico, sin autores ni terapias (17). No se añaden datos sobre el mundo profesional del lector (11).

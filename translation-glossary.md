@@ -756,6 +756,10 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Tres motivos para seguir una regla | Three reasons for following a rule |
 | Ponerle otra regla al lado | Putting another rule beside the old one |
 | Tu regla, en una hoja | Your rule, on one page |
+| Energía / tensión / preocupación (las tres preguntas) | Energy / tension / worry; en el registro, «low, medium or high» |
+| ¿Cómo lo he pasado? / ¿cómo ha salido? | What was it like for me? / How did it go? |
+| Betabloqueantes / tranquilizantes | Beta-blockers / tranquilizers |
+| Lo que le dijeron / lo que entendió | What they were told / what they took it to mean |
 | Tu mapa, dibujado (herramienta) | Your map, drawn by you |
 | Suena la frase | The sentence plays |
 | Estoy pensando que… | I'm having the thought that… |
