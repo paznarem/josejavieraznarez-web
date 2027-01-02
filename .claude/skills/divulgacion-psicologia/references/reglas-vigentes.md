@@ -33,6 +33,9 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Seguir, adaptar o dejar una regla:** con la pregunta que lo decide y la misma regla en dos días distintos. «Según adónde te lleve», nunca a solas (200).
 - **Series ante quien juzga, los ejemplos:** de músicos, bailarines, actores, opositores, conferenciantes y deportistas, también en la serie de uno solo de esos mundos (204).
 - **Nada tan corto que no se entienda:** un dato de un estudio lleva detrás un ejemplo y por qué importa (206).
+- **Acción opuesta, siempre con los valores:** primero qué le importa, después lo contrario de lo que piden las ganas, y cuándo no toca (210).
+- **RFT en lo que se hace, no solo en los nombres:** qué se juntó con qué, qué hace hoy y qué se puede probar al lado. Se pasa frase por frase antes de entregar (214).
+- **Adolescentes:** las reglas de casa y las del sitio donde compiten, actúan o se examinan, que a veces se contradicen, con otra frase al lado (212).
 - **Actualizar una serie publicada:** retoques cortos donde falta algo, un recorrido entero de una regla en una persona y alguna herramienta para que quien lee analice su propio caso (195).
 
 ## 2. Parejas y fórmulas que van juntas
@@ -89,7 +92,10 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - «Gastar», «pagar», «precio», «invertir», solo en su sentido cotidiano, nunca como metáfora; «coste» sí (62, 78, 88 — norma). «Lo pago con quien tengo delante» se queda cuando es la frase del lector (104).
 - De un refrán con varias versiones, la más respetuosa: «de qué careces», no «de qué cojeas» (135).
 - **Una metáfora se explica en la misma lectura**, diciendo qué es cada parte; en otra lectura no basta con remitir al artículo. «Sacar la cuenta» por pensar algo, no: «lo pensó él» (205).
+- Si una metáfora no se entiende a la primera, se explica entera o se quita, también las del autor, preguntándoselo (209).
 - «Flojo» no se entiende: se dice lo que la persona hace o deja de hacer (206).
+- «Ejercicios» o «tareas», no «deberes» (211).
+- Deportes, oficios y usos de España, comprobados: que se haga así y que lo diga quien lo practica (208).
 - «Tú», no «uno» (78, 88). El lector, sin género (95).
 - «Lo que mucha gente llama…» para expresiones que el lector busca: «carga mental», «la ley del hielo» (104).
 - Sin «busca un psicólogo» como gancho. En «Cuándo pedir ayuda», teléfonos y apoyos del sitio, y cada persona con su función: la de confianza acompaña, el médico mira la salud y la medicación, el psicólogo ayuda a cambiar lo que mantiene el problema (176 y 181, norma; en los textos nuevos sustituyen al 132).
@@ -109,6 +115,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 
 ## 4. Series: partes, títulos y remisiones
 
+- Un artículo añadido a una serie cumple todo lo que se le ha pedido a los demás (213).
 - **Longitud:** orientativa. Las series recientes tienen partes de 1.300 a 2.900 palabras, y la última puede llegar a 4.000; los artículos sueltos, entre 1.500 y 5.000. Se respetan los cortes del autor si cada parte responde a una sola pregunta (31, 91). Si pasa de unas 3.000 palabras y responde a dos, se recomienda partirla, también si es la primera (111).
 - **Partir una parte:** se propone si es muy larga o si reúne dos barreras en las que se reconocen personas distintas, sobre todo si una puede estar en peligro (99). Cada mitad lleva título de barrera, subtítulo, pregunta con la dirección del cambio y todos los apartados fijos de la serie; se renumeran entradas y anuncios (46, 97). Lo que falte lo escribe el adaptador, sin contenido clínico, y **se entrega aparte, señalado como texto nuevo** (97).
 - Se divide todo lo que haga falta para que el lector encuentre enseguida lo suyo, también si la parte no es larga (154).
