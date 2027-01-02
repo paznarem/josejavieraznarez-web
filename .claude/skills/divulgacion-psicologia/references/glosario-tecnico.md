@@ -214,7 +214,7 @@ Limitar la libertad de alguien con dinero, vigilancia, aislamiento o amenazas. E
 ## Conceptos de crianza y apego
 
 ### Estilos parentales (autoritativo / autoritario / permisivo / negligente)
-José Javier los usa críticamente: los menciona para **proponer un marco distinto** (el de procesos, no categorías). Se mantienen tal cual, incluyendo su contextualización crítica.
+José Javier los usa críticamente: los menciona para **proponer un marco distinto** (el de procesos, no categorías). Se mantienen tal cual, incluyendo su contextualización crítica. Fuera de esa crítica no se usan como nombre de una manera de criar: se dice lo que hace el adulto (precedente 197).
 
 ### Apego
 Sin calificativos (precedente 164): en la crianza está o no está. «Seguro», «ansioso», «evitativo» y «desorganizado» solo aparecen entre comillas, para hablar de la etiqueta; tampoco se dice «vínculo seguro» o «inseguro» con ese sentido. Con quien maltrata hay un vínculo de supervivencia, no apego (165). **Apego no es lo mismo que vínculo** (121): el vínculo es una relación que importa; el apego, un tipo de vínculo en el que la otra persona es además el refugio. En la crianza es asimétrico; entre adultos puede ser recíproco.

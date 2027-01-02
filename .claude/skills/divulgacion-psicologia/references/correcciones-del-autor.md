@@ -871,3 +871,8 @@ Patrón reutilizable: al revisar una serie publicada no se reescribe. Se propone
 ### 196. Dentro de la activación, energía y tensión; aparte, la inquietud (serie «Ansiedad y estrés en una audición musical», lectura 13, 2-1-2027)
 Comentario del autor: se puede llegar sin energía y con mucha tensión a la vez, y la ansiedad es otra pregunta: cuánto preocupa lo que pueda suceder. También el margen de cada uno puede ser más o menos ancho, y conviene conservar la activación cuando ayuda.
 Patrón reutilizable: al hablar de cómo llega alguien a una actuación se distinguen energía, tensión e inquietud, y después se mira por separado cómo se ha sentido, cómo ha actuado y cuánto esfuerzo le ha supuesto. Los números, para casa; no el día de la actuación. El objetivo no es un estado perfecto, sino ampliar el margen.
+
+### 197. Ni «democrático» ni «autoritativo»: lo que hace el adulto («Acompañar, validar, confiar», 2-1-2027)
+Frase publicada: «Estilo democrático». Comentario del autor: «democrático» hace pensar en una democracia, cuando todos los artículos de crianza hablan de la necesaria asimetría; «autoritativo» establece categorías. Pidió algo procesual: responsable, comprometido y presente en las decisiones, con el hijo en el centro, desde el amor y la seguridad.
+Frase aprobada: «Acompañar con responsabilidad, compromiso y presencia». Las otras dos tarjetas pasan a «Controlar y exigir obediencia» y «Sobreproteger».
+Patrón reutilizable: en crianza se nombra lo que el adulto hace, no el estilo al que pertenece, y se dice que su responsabilidad es mayor que la del hijo. «Autoritativo» solo aparece al explicar la clasificación clásica para cuestionarla.
