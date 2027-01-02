@@ -524,6 +524,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Prueba, audición | Audition; «prueba con fecha», an audition coming up |
 | Nota rozada | A flubbed note; de viento, a cracked note |
 | Más piano | Softer |
+| La parte grave (del piano, de una obra) | The bass line (nunca «the bass» a secas, que se lee como el instrumento) |
+| Cadencia (de un concierto) | Cadenza |
 | Lo que suena / volver a lo que suena | The sound / come back to the sound (nunca «what's sounding») |
 | Apretar (el arco, la mano) | Squeeze, grip, con su objeto; sin objeto, tense up |
 | La regla que te aprieta | The rule that has a grip on you |
@@ -750,6 +752,7 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | ¿Qué querías cuidar? (lo que importa a alguien) | What did you care about? (no «take care of», que se lee como encargarse) |
 | Regla verbal: la que aprendí / la que puedo probar | Verbal rule: the rule I learned / the rule I can test |
 | Seguir, adaptar o dejar una regla | Follow it, adapt it or drop it |
+| Regla tajante (que conviene dejar como está) | An absolute rule |
 | Tres motivos para seguir una regla | Three reasons for following a rule |
 | Ponerle otra regla al lado | Putting another rule beside the old one |
 | Tu regla, en una hoja | Your rule, on one page |

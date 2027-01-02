@@ -29,6 +29,8 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - **Series ante quien juzga** (música, hablar en público, deporte, escena, exámenes): la ronda lleva dónde está cada proceso de la RFT aplicada y cuáles faltan; la diferencia se muestra, sin compararse con nadie (189, norma).
 - **Cada regla o creencia, en tres planos:** cómo se construyó, por qué manda y cómo se aprende a responder de otra manera, con práctica y en sitios distintos. En una escena, sin más términos de los que ayuden (191, norma).
 - Complacencia, rastreo e intensificación: maneras de mirar un caso, no tres tipos cerrados (192, norma).
+- **Relaciones derivadas, en los dos sentidos:** del escenario a la vida y de la vida al escenario, con la regla inflexible y con la respuesta nueva (199).
+- **Seguir, adaptar o dejar una regla:** con la pregunta que lo decide y la misma regla en dos días distintos. «Según adónde te lleve», nunca a solas (200).
 - **Actualizar una serie publicada:** retoques cortos donde falta algo, un recorrido entero de una regla en una persona y alguna herramienta para que quien lee analice su propio caso (195).
 
 ## 2. Parejas y fórmulas que van juntas
@@ -52,6 +54,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 | Flexibilidad psicológica | Inflexibilidad, como dimensión independiente, donde se hable de comprobar el cambio. Son dos trabajos, con ejemplos en los que conviven | 70, 170 (norma) |
 | Análisis funcional | Entero: «análisis funcional conductual-contextual» | 67 |
 | Un sitio, hora o persona que se ha vuelto la señal de empezar | Estímulo discriminativo (no condicionamiento), y que ahí se puede aprender otra respuesta | 94 |
+| Aprender viendo lo que le pasa a otro | Modelado, con quién era, dónde y lo que te dijiste, y un ejemplo en el que ayuda | 198 |
 | Generalización | Lo que añaden las palabras: transferencia de funciones y relaciones derivadas, con la escena | 60, 73 |
 | Conducta operante | Se distingue por las consecuencias. Si hay un malestar real, se aclara que se aprende lo que lo rodea, no el malestar | 73 |
 | Asertividad | La autocompasión firme llevada a una conversación, si ya está en la serie | 69 |
@@ -78,6 +81,7 @@ El número entre paréntesis es el precedente. **(norma)** quiere decir que rige
 - «Pensamiento» lleva puente conductual («una respuesta verbal que funciona como una orden») (14). Estímulo aversivo condicionado: «una señal que el cuerpo aprende como amenaza dentro de esa red de significados» (15).
 - Término difícil: se acompaña con un sinónimo entre comas o rayas, no se quita (4, 16). «Especificidad» y «en el aquí y ahora» se mantienen: tienen función técnica (6, 18).
 - El sujeto exacto: «la interpretación en una audición», no «una audición» (7). Terminología de músico: «fraseo», «articulación», «calidad del sonido» (8). No se inventan ejemplos musicales (5).
+- En música, «la parte grave», no «el bajo», que se lee como el instrumento (201).
 - «Deja de ser X y se convierte en Y», sin definir X en negativo (10). Primero la variable, luego lo que cambia en la conducta (9).
 - «Gastar», «pagar», «precio», «invertir», solo en su sentido cotidiano, nunca como metáfora; «coste» sí (62, 78, 88 — norma). «Lo pago con quien tengo delante» se queda cuando es la frase del lector (104).
 - De un refrán con varias versiones, la más respetuosa: «de qué careces», no «de qué cojeas» (135).
