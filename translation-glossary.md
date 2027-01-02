@@ -334,8 +334,8 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | La sobremesa | Sitting and talking after lunch; «cuántas sobremesas», how many long lunches |
 | Encogerse (al pedir algo) | Shrink |
 | Duda vital / barrera del contexto / algo que me supera | A doubt about your life / a barrier in your context / something that's too much for me |
-| Estilo democrático (de crianza) | Authoritative style; la primera vez, «authoritative (or democratic)» (no confundir con «authoritarian», que es autoritario) |
-| Estilo autoritario / sobreprotector | Authoritarian style / overprotective style |
+| Acompañar con responsabilidad, compromiso y presencia (la manera de criar que protege) | Being responsible, committed and present; «this way of supporting children». Nunca «democratic» ni «authoritative»: José Javier rechaza los dos nombres (precedente 197) |
+| Controlar y exigir obediencia / Sobreproteger (antes, «estilo autoritario / sobreprotector») | Controlling the child and demanding obedience / Overprotecting |
 | Consideración condicional / consideración académica condicional | Conditional regard / academic conditional regard |
 | Participación (de los padres, en los estilos de crianza) | Involvement |
 | Cuidador principal | Primary caregiver |
