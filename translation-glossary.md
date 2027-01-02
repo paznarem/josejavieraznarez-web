@@ -606,7 +606,9 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | Ansiedad y estrés en una audición musical: cómo tocar bien con nervios | Audition anxiety and stress: how to play well when you're nervous |
 | Ansiedad y estrés en una audición musical (nombre corto, en menciones) | Audition anxiety and stress |
 | Miedo escénico en el teatro, la danza y otras artes (sin publicar) | Stage fright in theater, dance and other performing arts |
-| Miedo a competir (sin publicar) | Fear of competing |
+| Miedo a competir · Compite aunque te tiemblen las piernas | Fear of competing · Compete even if your legs shake |
+| Compite aunque te tiemblen las piernas (nombre corto, en menciones) | Compete even if your legs shake |
+| Botiquín para antes de actuar, competir o examinarte: qué hacer con los nervios, las piernas que tiemblan o la mente en blanco | First-aid kit for right before you perform, compete or take a test: what to do about nerves, shaky legs or going blank |
 | Sé hacerlo, pero cuando me evalúan me bloqueo (sin publicar) | I know how to do it, but when I'm evaluated I freeze |
 | Miedo a hablar en público · Habla aunque te tiemble la voz | Fear of public speaking · Speak even if your voice trembles |
 | Habla aunque te tiemble la voz (nombre corto, en menciones) | Speak even if your voice trembles |
@@ -776,6 +778,40 @@ Antes de traducir, usa este glosario obligatorio de terminología. Siempre que a
 | La repetición (de la jugada) / repasar | The replay / go over it, replay (no «review», que se lee como estudiar) |
 | Lo que te cuesta (el desgaste) | What it costs you, what it takes out of you |
 | Un profesional de la psicología | A psychology professional |
+
+## Deporte (serie «Compite aunque te tiemblen las piernas»)
+
+| Español | Inglés |
+|---|---|
+| Competir / la competición | Compete / competition; una carrera de atletismo, meet |
+| Entrenamiento | Practice; lo que se hace durante meses, training |
+| Salir (a competir, a escena) | Go out there |
+| Convocatoria, lista / hacer la lista / no me convocan | Roster / decide the roster (nunca «make the list», que es entrar en ella) / I don't get picked |
+| Suplente / «soy suplente» | Substitute, on the bench / "I'm a benchwarmer" |
+| Marcador / vivir pendiente del marcador | Scoreboard, score / with your eyes on the scoreboard |
+| Grada / banquillo / vestuario | Stands / bench / locker room |
+| Portería / portero (en todos los deportes) | Goal / goalkeeper |
+| Jugada / quitarse de la jugada | Play / back out of the play |
+| El partido que no se ve | The game nobody sees |
+| Piernas de plomo | Legs like lead |
+| Primer minuto (decidir el) | First minute (decide on your…) |
+| Gesto (técnico) | Movement; «gesto de vuelta», your way-back move; el que eliges hacer, move |
+| Lo siguiente (después de un fallo) | The next thing |
+| «Siempre igual» (lo que oye quien falla) | "Same as always" |
+| Suena la frase (en esta serie) | It's running in my head (nunca «plays», que se lee como jugar) |
+| Adonde tiras / punto de penalti | Target / penalty spot |
+| Exigir (quien entrena) / exigirme | Push / push myself; «exigencia», high standards |
+| Rebajar (a una persona) | Put down |
+| Listón | Bar |
+| El alta (médica) | Medical clearance, cleared to play |
+| Persona delegada de protección | Child protection officer |
+| Empujar (la pelota) / pegar | Push it / hit it |
+| Acercar / alejar (de lo que quiero) | Bring me closer / take me away |
+| Balonmano | Team handball la primera vez; después, handball |
+| Fútbol / pádel / pelota (vasca) | Soccer / padel / Basque pelota |
+| Examen con las manos | Hands-on test; en los títulos, practical test |
+| ¿Qué bolsillo? (motivos de un intento) | Which pocket? |
+| Atender a (lo que haces) | Pay attention to |
 
 ## No traducir nunca:
 

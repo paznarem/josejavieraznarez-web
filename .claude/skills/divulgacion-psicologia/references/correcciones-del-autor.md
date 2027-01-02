@@ -153,6 +153,39 @@ Patrón reutilizable: un dato de un estudio lleva detrás un ejemplo de la vida 
 Aceptado: qué clases hay, qué suele pasar con el pulso, la tensión, la preocupación, la energía y cómo sale, con un ejemplo de cada uno, lo que no se sabe y qué contarle al médico.
 Patrón reutilizable: cada efecto lleva el nombre del medicamento del que se habla, porque no todos hacen lo mismo. Se separa lo que dicen los estudios de lo que es un razonamiento, y eso se le dice al autor en la ronda.
 
+### 208. Los ejemplos de deporte, con deportes y palabras de España (serie «Compite aunque te tiemblen las piernas», 2-1-2027)
+Comentarios del autor: varios deportes y palabras no los reconoce alguien que lee aquí, o no son exactos.
+Corrección: pádel y pelota vasca en lugar de golf o tiro con arco; nada que no se pueda hacer en ese deporte (un tiro libre no se «pide»); «pelota» donde se explica y «bola» en lo que dice quien juega; la jerga se explica la primera vez o se cambia.
+Patrón reutilizable: cada escena de un oficio o un deporte se comprueba (¿eso se hace así?, ¿lo diría quien lo practica?) y se entiende sin haberlo practicado.
+
+### 209. Una metáfora que no se entiende a la primera se explica entera o se quita (serie «Compite aunque te tiemblen las piernas», 2-1-2027)
+Comentarios del autor sobre metáforas de la adaptación y también suyas: «no se entiende», «¿qué es la bolsa?», «¿qué luz?».
+Corrección: los garbanzos pasan a ser papeles con un momento escrito en cada uno; el carro de los balones dice qué es cada balón, qué es el carro y quién empuja; la nieve dice qué es el camino y qué es la nieve.
+Patrón reutilizable: amplía el 205. Detrás de la escena, una o dos frases que digan qué es cada cosa. Si hacen falta más, la metáfora no sirve. Vale también para las del original, preguntándoselo antes.
+
+### 210. La acción opuesta, siempre con los valores (serie «Compite aunque te tiemblen las piernas», 2-1-2027)
+Comentario del autor: sin el valor, la acción opuesta es «poner buena cara».
+Corrección: antes de moverse, la pregunta «¿qué compañero quiero ser, juegue o no juegue?»; la acción sale de la respuesta, y otro día la misma respuesta pide irse a casa.
+Patrón reutilizable: primero qué le importa, después lo contrario de lo que piden las ganas. Se dice cuándo no toca: si la emoción avisa de un trato injusto, se habla.
+
+### 211. «Ejercicios» o «tareas», no «deberes» (serie «Compite aunque te tiemblen las piernas», 2-1-2027)
+Comentario del autor: prefiere «ejercicios» o «tareas»; «deberes» suena a obligación.
+Patrón reutilizable: vale para todo texto nuevo. En las páginas ya publicadas queda como tarea aparte, sin prisa (Pablo, 2-1-2027).
+
+### 212. Adolescentes: las reglas de casa y las de la competición (serie «Compite aunque te tiemblen las piernas», 2-1-2027)
+Comentario del autor en la lectura 14: los adolescentes reciben en casa unas reglas y al competir otras contrarias, y se les pide rendir igual que en el entrenamiento.
+Corrección: una tabla con lo que se dice en casa, lo que se dice donde compiten y lo que le pasa a él; un apartado para «el jueves me sale y el domingo no»; las reglas que valen en todas partes.
+Patrón reutilizable: con adolescentes, las reglas salen de los sitios por los que se mueven (casa, equipo, clase, móvil, quien les gusta), con otra frase al lado que puedan probar. No se les pide elegir entre su casa y su deporte.
+
+### 213. Un artículo nuevo cumple lo mismo que los demás (serie «Compite aunque te tiemblen las piernas», 2-1-2027)
+Comentario del autor: los artículos añadidos (9 y 14) tenían que llevar lo que ya se le había pedido a la serie.
+Patrón reutilizable: antes de entregar un texto nuevo se pasa la misma lista que al resto (RFT con ejemplos, reglas con otra al lado, autocompasión tierna y firme, valores, inflexibilidad, ejemplos de otras personas que pasan por lo mismo, teléfonos) y se dice qué se ha puesto y dónde.
+
+### 214. La matriz de RFT se pasa frase por frase antes de entregar (serie «Compite aunque te tiemblen las piernas», 2-1-2027)
+Comentario del autor: pide que la RFT se vea en lo que se hace, no solo en los nombres.
+Corrección: una palabra inventada («tarpo») que pasa a doler por lo que se pone a su lado; las tres maneras de seguir la misma regla, desde fuera iguales; la misma regla, que un día sirve y otro no.
+Patrón reutilizable: cada apartado con RFT responde a tres cosas: qué se juntó con qué, qué hace eso con la persona hoy y qué puede probar ella para que no sea la única unión. Nunca «reprograma» ni «borra».
+
 ## Correcciones del lector real (artículo 2, revisión del hijo)
 
 Estas correcciones vienen del hijo del autor, que lee los textos como lo haría el lector modelo. Son precedentes de calibrado: muestran dónde el adaptador dejó pasar frases que parecían correctas pero que el lector no entiende a la primera.

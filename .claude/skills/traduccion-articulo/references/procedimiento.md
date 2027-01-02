@@ -169,6 +169,15 @@ Se lee antes de traducir, y es la lista que se da a los lectores (Paso 4):
 - «Venir sin fuerzas»: «no strength», cerca de un aviso de salud, suena a síntoma → «low on energy», «tired».
 - «Estar ya en lo que pasará»: «I'm in what might happen» → «I've jumped ahead to what might happen».
 - Un párrafo nuevo metido en una página ya publicada deja sin nombre al «she», «it» o «they» que venía detrás: se relee el párrafo siguiente, en los dos idiomas, y se dice quién es.
+- «And» donde el inglés pide «but»: «it works here and not there», «he understood it, and he couldn't do it» → «but». En la serie de competir pararon a los cinco lectores.
+- «Oír» una frase que está en la cabeza: «shoot while hearing that you'll be benched» suena a que lo dice el entrenador → «while your mind tells you that…».
+- En un texto de deporte, «the sentence plays» se lee como jugar, y «the lead» (el plomo de las piernas), como ir en cabeza → «is still running in your head», «the heaviness». Y «spot» no puede ser a la vez el punto de penalti y el sitio adonde se tira: «target».
+- El marcador en contra va detrás del verbo: «at four–five down», «six down» → «down four–five», «down by six».
+- «Company» por con quién estás se lee como una empresa → «someone else with you», «who you go with».
+- «Make the list» es entrar en la lista, no hacerla → «decide the roster».
+- «Needs to» en una regla de protección: «nobody who coaches needs to be alone with a minor» se lee como que es opcional → «no coach should ever…».
+- Varias condiciones en un aviso, sin repetir el «if»: «if your chest hurts, you're having trouble breathing, you faint…» → «if…, if…, if… or if…».
+- El paso de una lista de urgencia sin verbo: «A small mistake: the next thing», «give them the next thing» → «go on to the next thing», «help them on to the next thing».
 
 `comprobar-serie.py` avisa de las palabras dobles («what what»); el resto solo se ve leyendo.
 
