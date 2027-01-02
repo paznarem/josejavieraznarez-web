@@ -18,7 +18,7 @@
  * Escribe:
  *     blog/index.html y en/blog/index.html, solo entre «<!-- generado: … -->» y «<!-- /generado: … -->»
  *     blog/buscador.json y en/blog/buscador.json
- *     index.html y en/index.html, solo entre las marcas «generado: temas»
+ *     index.html y en/index.html, solo entre las marcas «generado: confianza» y «generado: temas»
  *
  * Cómo se usa cada archivo y qué hacer con una lectura nueva: herramientas/README-blog.md
  */
@@ -44,6 +44,7 @@ const TXT = {
         dir: 'blog', portada: 'index.html', min: 'min', lecturas: n => n + (n === 1 ? ' lectura' : ' lecturas'),
         tipo: { serie: 'Serie', botiquin: 'Para el momento', articulo: 'Artículo', sesion: 'Artículo' },
         cifra: n => `${n} lecturas de libre acceso, ordenadas por lo que te pasa.`,
+        confianza: n => `${n}+ artículos de libre acceso`,
         meta: n => `${n} lecturas gratuitas de psicología contextual: ansiedad, miedo, tristeza, duelo, autoestima, crianza… Cuenta lo que te pasa y encuentra por dónde empezar.`,
         leer: 'Leer', cuentalo: '¿Qué te pasa? Cuéntalo aquí', ahora: '¿Te está pasando ahora mismo?',
         telefonos: 'Si hay peligro, llama al <a href="tel:112">112</a>. Si piensas en quitarte la vida, llama al <a href="tel:024">024</a>. Fuera de España, al número de emergencias de tu país.',
@@ -52,6 +53,7 @@ const TXT = {
         dir: 'en/blog', portada: 'en/index.html', min: 'min', lecturas: n => n + (n === 1 ? ' reading' : ' readings'),
         tipo: { serie: 'Series', botiquin: 'For the moment', articulo: 'Article', sesion: 'Article' },
         cifra: n => `${n} free readings, organized by what you're going through.`,
+        confianza: n => `${n}+ free articles`,
         meta: n => `${n} free contextual psychology readings: anxiety, fear, sadness, grief, self-esteem, parenting… Say what's going on and find where to start.`,
         leer: 'Read', cuentalo: 'What\'s going on? Say it here', ahora: 'Is this happening to you right now?',
         telefonos: 'If there is danger, in Spain call <a href="tel:112">112</a>. If you are thinking of taking your life, in Spain call <a href="tel:024">024</a>. Elsewhere, call your local emergency number.',
@@ -257,8 +259,10 @@ ${suena.map((l, i) => { const [p, q] = partes(L[l].titulo), c = idi === 'es' ? [
         }
         return h;
     };
-    // La sección de artículos de la portada
+    // En la portada: la franja de confianza y la sección de artículos
     escribir[T.portada] = rellenar(T.portada, {
+        // redondeada hacia abajo a la centena: «400+» sigue siendo verdad al publicar más
+        confianza: `                <a href="blog/index.html" class="trust-link">${T.confianza(Math.floor(n / 100) * 100)}</a>`,
         temas: `            <p class="blog-cifra">${T.cifra(n)}</p>
             <a class="blog-busca" href="blog/index.html#buscador"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16.5 16.5L21 21"/></svg>${esc(T.cuentalo)}</a>
             <ul class="blog-temas">

@@ -10,7 +10,7 @@ node herramientas/probar-buscador.js           # la ayuda en crisis y violencia,
 python3 herramientas/version-recursos.py       # si has tocado algo de css/ o js/; antes que lecturas.js
 ```
 
-El mismo script escribe además, **en las dos portadas**, la sección «Artículos para comprenderte mejor»: la cifra, el acceso al buscador y los temas.
+El mismo script escribe además, **en las dos portadas**, la sección «Artículos para comprenderte mejor»: la cifra, el acceso al buscador y los temas. Y la cifra de artículos de la franja de confianza, redondeada hacia abajo a la centena («400+»).
 
 ## Cómo se monta una lectura
 
