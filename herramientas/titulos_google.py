@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pone en las páginas en español su título y su descripción para Google.
+"""Pone en las páginas, en español y en inglés, su título y su descripción para Google.
 
 Los textos están en herramientas/titulos-google.txt. Solo cambia <title> y la
 meta descripción: ni el h1, ni og:title, ni og:description, ni los datos

@@ -55,9 +55,9 @@ borradores/<serie>/          (no se sube al repo)
 }
 ```
 
-**`titulo_google`** (solo en `es/meta.json`, obligatorio en series nuevas) es el `<title>`: lo que sale en Google. Máximo 60 caracteres, con las palabras que se buscan al principio, sin nombre ni sufijo, sin prometer resultados y distinto de todos los demás. Lo decide Pablo, no hace falta el sí de José Javier. El `h1`, `og:title` y la imagen siguen con `titulo`. Opcional, `descripcion_google` (máximo 150) si la meta descripción debe ser distinta de `descripcion`. El script los apunta en `herramientas/titulos-google.txt`; las series antiguas, sin estos campos, los toman de ahí.
+**`titulo_google`** (en `es/meta.json` y en `en/meta.json`, obligatorio en series nuevas) es el `<title>`: lo que sale en Google. Máximo 60 caracteres, con las palabras que se buscan al principio, sin nombre ni sufijo, sin prometer resultados y distinto de todos los demás. Lo decide Pablo, no hace falta el sí de José Javier. El `h1`, `og:title` y la imagen siguen con `titulo`. Opcional, `descripcion_google` (máximo 150) si la meta descripción debe ser distinta de `descripcion`. El script los apunta en `herramientas/titulos-google.txt`; las series antiguas, sin estos campos, los toman de ahí.
 
-El inglés sigue con `<title>` = «título — José Javier Aznárez | Contextual Psychologist».
+El inglés se escribe en inglés natural, a partir de la lectura inglesa y de lo que se busca en inglés, no traduciendo el español.
 
 Si una serie y su botiquín se publican juntos, van los dos en `series`, en su orden.
 

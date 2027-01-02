@@ -22,7 +22,7 @@ import functools, html, http.server, json, os, re, subprocess, sys, threading
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from serie_comun import RAIZ, ErrorDeTexto, Serie, acotacion, bloques, firma, leer, turno
-from datos_estructurados import PUESTO, poner
+from datos_estructurados import poner
 import partir_parrafos
 import titulos_google
 
@@ -196,14 +196,11 @@ def paginas(s):
         ld = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', t, re.S)[1])
         serie = s.serie_de(f)[0]['nombre']
         visible = lambda p: html.unescape(re.search(p, t, re.S)[1])
-        if s.es:
-            en_title, en_meta = google['titulos'].get(ruta), google['descripciones'].get(ruta, m['descripcion'])
-            if not en_title:
-                r['metadatos'].append(f'{quien}: sin título para Google en herramientas/titulos-google.txt')
-            elif len(en_title) > titulos_google.MAXIMO:
-                r['metadatos'].append(f'{quien}: el título para Google tiene {len(en_title)} caracteres')
-        else:
-            en_title, en_meta = f'{m["titulo"]} — José Javier Aznárez | {PUESTO["en"]}', m['descripcion']
+        en_title, en_meta = google['titulos'].get(ruta), google['descripciones'].get(ruta, m['descripcion'])
+        if not en_title:
+            r['metadatos'].append(f'{quien}: sin título para Google en herramientas/titulos-google.txt')
+        elif len(en_title) > titulos_google.MAXIMO:
+            r['metadatos'].append(f'{quien}: el título para Google tiene {len(en_title)} caracteres')
         esperado = {
             'title': (visible(r'<title>(.*?)</title>'), en_title),
             'h1': (html.unescape(re.sub(r'<[^>]+>', '', re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S)[1])), m['titulo']),
